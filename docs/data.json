@@ -2332,6 +2332,40 @@
    "type": "erreur",
    "marche": "",
    "texte": "Connexion refusée (401). Vérifie la clé API, l'e-mail et le mot de passe de la clé dans les secrets GitHub. Détail : {\"errorCode\":\"error.invalid.api.key\"}"
+  },
+  {
+   "date": "2026-11-29T18:39:40Z",
+   "type": "amelioration",
+   "marche": "",
+   "texte": "Bilan de la semaine (vrais trades) : Cassure 4 h -5.32 € (2 trades), semaine d'avant +0.00 € ; Rapide 5 min +0.28 € (16 trades), semaine d'avant +0.28 € [réglages d'origine : +0.58 € (7) | ADX_RAPIDE_MIN=20, FILTRE_BOLLINGER=oui, SUIVI_RAPIDE_PCT=2 : +0.24 € (4) | ADX_RAPIDE_MIN=20, FILTRE_BOLLINGER=oui, GARDE_RAPIDE_APRES_R=1.5, GARDE_RAPIDE_PCT=60, SORTIE_ENTREE_R=0.5, SUIVI_RAPIDE_PCT=2 : -0.17 € (1) | ADX_RAPIDE_MIN=20, EMPILER_RAPIDE=2, FILTRE_BOLLINGER=oui, GARDE_RAPIDE_APRES_R=1.5, GARDE_RAPIDE_PCT=60, SORTIE_CONFIRMEE_RAPIDE=3, SORTIE_ENTREE_R=0.5, SUIVI_RAPIDE_PCT=1 : -0.37 € (4)]."
+  },
+  {
+   "date": "2026-11-29T18:39:40Z",
+   "type": "amelioration",
+   "marche": "",
+   "texte": "Cassure 4 h : garde-fou « 3 stops d'affilée » sur l'historique : +34.0 R avec (2 pauses de 24 h) contre +34.0 R sans.",
+   "strategie": "cassure_4h"
+  },
+  {
+   "date": "2026-11-29T18:39:40Z",
+   "type": "amelioration",
+   "marche": "",
+   "texte": "Cassure 4 h : 4 variantes testées, on garde tout tel quel (aucune variante ne fait mieux sur les deux moitiés de la période ; réglages actuels : +34.0 R sur 50 trades en backtest (+10.4 R puis +23.5 R)).",
+   "strategie": "cassure_4h"
+  },
+  {
+   "date": "2026-11-29T18:39:40Z",
+   "type": "amelioration",
+   "marche": "",
+   "texte": "Rapide 5 min : garde-fou « 3 stops d'affilée » sur l'historique : +6.1 R avec (0 pause de 24 h) contre +6.1 R sans.",
+   "strategie": "rapide"
+  },
+  {
+   "date": "2026-11-29T18:39:40Z",
+   "type": "amelioration",
+   "marche": "",
+   "texte": "Rapide 5 min : CHANGEMENT ADOPTÉ, filtre des bandes de Bollinger oui → non : +7.1 R contre +6.1 R (+2.2 / +4.8 R sur les deux moitiés, 92 trades). Il sera vérifié dimanche prochain et annulé s'il fait moins bien.",
+   "strategie": "rapide"
   }
  ],
  "statut": "ok",
@@ -15572,10 +15606,17 @@
  "valeur_depart": 98.21,
  "pauses_stops": {},
  "amelioration": {
-  "dernier_passage": "2026-11-25T08:56:00Z",
-  "mode": "suggestions",
+  "dernier_passage": "2026-11-29T18:39:40Z",
+  "mode": "auto",
   "debut_auto": "2026-11-29",
-  "en_observation": {},
+  "en_observation": {
+   "rapide": {
+    "date": "2026-11-29T18:39:40Z",
+    "reglage": "FILTRE_BOLLINGER",
+    "avant": "oui",
+    "apres": "non"
+   }
+  },
   "historique": [
    {
     "date": "2026-11-25T08:56:00Z",
@@ -15648,22 +15689,41 @@
      "pire_baisse_R": -3.25,
      "reussite_pct": 30.9
     }
+   },
+   {
+    "date": "2026-11-29T18:39:40Z",
+    "strategie": "rapide",
+    "reglage": "FILTRE_BOLLINGER",
+    "avant": "oui",
+    "apres": "non",
+    "statut": "adopté",
+    "score": {
+     "R": 7.09,
+     "trades": 92,
+     "R_1": 2.25,
+     "R_2": 4.85,
+     "pire_baisse_R": -2.28,
+     "reussite_pct": 30.4
+    },
+    "score_ancien": {
+     "R": 6.07,
+     "trades": 83,
+     "R_1": 1.64,
+     "R_2": 4.43,
+     "pire_baisse_R": -2.84,
+     "reussite_pct": 31.3
+    }
    }
   ],
   "reglages": {
-   "tendance_4h": {
-    "ADX_TENDANCE_MIN": 20.0,
-    "SUIVI_TENDANCE_ATR": 5.0,
-    "TP_PARTIEL_ATR": 1.0
-   },
    "cassure_4h": {
     "CASSURE_ENTREE": 20.0,
     "CASSURE_SORTIE": 20.0
    },
    "rapide": {
     "ADX_RAPIDE_MIN": 20.0,
-    "FILTRE_BOLLINGER": "oui",
-    "SUIVI_RAPIDE_PCT": 2.0
+    "FILTRE_BOLLINGER": "non",
+    "SUIVI_RAPIDE_PCT": 1.0
    }
   }
  },
