@@ -2373,10 +2373,16 @@
    "marche": "GOLD",
    "texte": "[Rapide] Réglages changés à partir de maintenant : Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale). Avant : Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, Bollinger qui s'élargissent, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale). Le bilan sépare les trades d'avant et d'après.",
    "strategie": "rapide"
+  },
+  {
+   "date": "2026-11-29T19:33:49Z",
+   "type": "erreur",
+   "marche": "",
+   "texte": "Connexion refusée (401). Vérifie la clé API, l'e-mail et le mot de passe de la clé dans les secrets GitHub. Détail : {\"errorCode\":\"error.invalid.api.key\"}"
   }
  ],
- "statut": "ok",
- "derniere_execution": "2026-11-29T19:32:24Z",
+ "statut": "erreur",
+ "derniere_execution": "2026-11-29T19:33:49Z",
  "historique": [
   {
    "date": "2026-11-27T17:03:25Z",
