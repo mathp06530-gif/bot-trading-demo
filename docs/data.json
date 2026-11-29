@@ -2317,12 +2317,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-29T06:19:24Z",
+ "derniere_execution": "2026-11-29T06:20:25Z",
  "historique": [
-  {
-   "date": "2026-11-27T03:48:24Z",
-   "valeur": 92.86
-  },
   {
    "date": "2026-11-27T03:49:24Z",
    "valeur": 92.86
@@ -14318,6 +14314,10 @@
   {
    "date": "2026-11-29T06:19:24Z",
    "valeur": 92.63
+  },
+  {
+   "date": "2026-11-29T06:20:25Z",
+   "valeur": 92.63
   }
  ],
  "compte": {
@@ -14897,17 +14897,34 @@
  "actualites": {
   "annonces": [
    {
-    "date": "2026-11-25T13:30Z",
-    "titre": "Core PCE Price Index m/m"
+    "date": "2026-12-04T13:30Z",
+    "titre": "Average Hourly Earnings m/m"
    },
    {
-    "date": "2026-11-25T13:30Z",
-    "titre": "Prelim GDP q/q"
+    "date": "2026-12-04T13:30Z",
+    "titre": "Non-Farm Employment Change"
+   },
+   {
+    "date": "2026-12-04T13:30Z",
+    "titre": "Unemployment Rate"
    }
   ],
-  "lu_le": "2026-11-29T05:19:22.763546+00:00",
+  "lu_le": "2026-11-29T06:20:21.934007+00:00",
   "pause": null,
-  "prochaines": [],
+  "prochaines": [
+   {
+    "date": "2026-12-04T13:30Z",
+    "titre": "Average Hourly Earnings m/m"
+   },
+   {
+    "date": "2026-12-04T13:30Z",
+    "titre": "Non-Farm Employment Change"
+   },
+   {
+    "date": "2026-12-04T13:30Z",
+    "titre": "Unemployment Rate"
+   }
+  ],
   "pauses_marches": {}
  },
  "_derniere_pause_notee": null,
