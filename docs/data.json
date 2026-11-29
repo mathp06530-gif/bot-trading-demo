@@ -2263,12 +2263,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-28T23:59:23Z",
+ "derniere_execution": "2026-11-29T00:00:23Z",
  "historique": [
-  {
-   "date": "2026-11-26T21:27:23Z",
-   "valeur": 92.86
-  },
   {
    "date": "2026-11-26T21:28:23Z",
    "valeur": 92.86
@@ -14264,6 +14260,10 @@
   {
    "date": "2026-11-28T23:59:23Z",
    "valeur": 92.63
+  },
+  {
+   "date": "2026-11-29T00:00:23Z",
+   "valeur": 92.63
   }
  ],
  "compte": {
@@ -14768,7 +14768,8 @@
   "2026-11-25": 93.99,
   "2026-11-26": 92.86,
   "2026-11-27": 92.79,
-  "2026-11-28": 92.63
+  "2026-11-28": 92.63,
+  "2026-11-29": 92.63
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -14826,7 +14827,7 @@
   }
  },
  "garde_fous": {
-  "debut_jour": 92.79,
+  "debut_jour": 92.63,
   "plus_haut": 97.04,
   "regles": {
    "perte_max_pct": 50.0,
@@ -14837,7 +14838,7 @@
    "pause_stops_h": 24.0
   },
   "coupe_circuit": false,
-  "jour": "2026-11-28"
+  "jour": "2026-11-29"
  },
  "actualites": {
   "annonces": [
@@ -14863,7 +14864,7 @@
    "prix": 3654.47,
    "plus_haut_20": 3685.3,
    "plus_bas_20": 3426.62,
-   "ema200": 3888.51,
+   "ema200": 3888.5,
    "action": "Refusé : marché fermé",
    "atr": 44.68,
    "empilement": "position 2/3 possible quand le prix aura avancé de 182.82 de plus dans le bon sens",
