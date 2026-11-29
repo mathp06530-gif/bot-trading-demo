@@ -2280,13 +2280,9 @@
    "texte": "Connexion refusée (401). Vérifie la clé API, l'e-mail et le mot de passe de la clé dans les secrets GitHub. Détail : {\"errorCode\":\"error.invalid.api.key\"}"
   }
  ],
- "statut": "erreur",
- "derniere_execution": "2026-11-29T01:17:48Z",
+ "statut": "ok",
+ "derniere_execution": "2026-11-29T01:18:23Z",
  "historique": [
-  {
-   "date": "2026-11-26T22:42:23Z",
-   "valeur": 92.86
-  },
   {
    "date": "2026-11-26T22:43:23Z",
    "valeur": 92.86
@@ -14282,6 +14278,10 @@
   {
    "date": "2026-11-29T01:16:23Z",
    "valeur": 92.63
+  },
+  {
+   "date": "2026-11-29T01:18:23Z",
+   "valeur": 92.63
   }
  ],
  "compte": {
@@ -14869,7 +14869,7 @@
     "titre": "Prelim GDP q/q"
    }
   ],
-  "lu_le": "2026-11-29T00:17:21.543775+00:00",
+  "lu_le": "2026-11-29T01:18:22.032988+00:00",
   "pause": null,
   "prochaines": [],
   "pauses_marches": {}
