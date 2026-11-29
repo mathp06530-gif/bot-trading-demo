@@ -2366,15 +2366,18 @@
    "marche": "",
    "texte": "Rapide 5 min : CHANGEMENT ADOPTÉ, filtre des bandes de Bollinger oui → non : +7.1 R contre +6.1 R (+2.2 / +4.8 R sur les deux moitiés, 92 trades). Il sera vérifié dimanche prochain et annulé s'il fait moins bien.",
    "strategie": "rapide"
+  },
+  {
+   "date": "2026-11-29T18:40:22Z",
+   "type": "analyse",
+   "marche": "GOLD",
+   "texte": "[Rapide] Réglages changés à partir de maintenant : Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale). Avant : Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, Bollinger qui s'élargissent, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale). Le bilan sépare les trades d'avant et d'après.",
+   "strategie": "rapide"
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-29T18:39:23Z",
+ "derniere_execution": "2026-11-29T18:40:23Z",
  "historique": [
-  {
-   "date": "2026-11-27T16:09:25Z",
-   "valeur": 93.22
-  },
   {
    "date": "2026-11-27T16:10:26Z",
    "valeur": 93.22
@@ -14370,6 +14373,10 @@
   {
    "date": "2026-11-29T18:39:23Z",
    "valeur": 92.63
+  },
+  {
+   "date": "2026-11-29T18:40:23Z",
+   "valeur": 92.63
   }
  ],
  "compte": {
@@ -14924,7 +14931,7 @@
    "nom": "Rapide 5 min (or)",
    "unite": "MINUTE_5",
    "risque_pct": 1.0,
-   "reglages": "Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, Bollinger qui s'élargissent, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale)",
+   "reglages": "Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale)",
    "marches": [
     "GOLD"
    ],
@@ -15015,7 +15022,7 @@
  "pause": false,
  "rapide": {
   "deals": [],
-  "nom": "Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, Bollinger qui s'élargissent, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale)",
+  "nom": "Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale)",
   "marches": {
    "GOLD": {
     "tendance": "BUY",
