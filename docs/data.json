@@ -2310,13 +2310,9 @@
    "texte": "Connexion refusée (401). Vérifie la clé API, l'e-mail et le mot de passe de la clé dans les secrets GitHub. Détail : {\"errorCode\":\"error.invalid.api.key\"}"
   }
  ],
- "statut": "erreur",
- "derniere_execution": "2026-11-29T04:05:49Z",
+ "statut": "ok",
+ "derniere_execution": "2026-11-29T04:06:23Z",
  "historique": [
-  {
-   "date": "2026-11-27T01:28:24Z",
-   "valeur": 92.86
-  },
   {
    "date": "2026-11-27T01:29:24Z",
    "valeur": 92.86
@@ -14311,6 +14307,10 @@
   },
   {
    "date": "2026-11-29T04:04:23Z",
+   "valeur": 92.63
+  },
+  {
+   "date": "2026-11-29T04:06:23Z",
    "valeur": 92.63
   }
  ],
