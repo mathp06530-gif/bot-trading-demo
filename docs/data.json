@@ -2441,12 +2441,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-30T10:38:23Z",
+ "derniere_execution": "2026-11-30T10:39:23Z",
  "historique": [
-  {
-   "date": "2026-11-28T08:20:25Z",
-   "valeur": 92.79
-  },
   {
    "date": "2026-11-28T08:21:24Z",
    "valeur": 92.79
@@ -14442,15 +14438,19 @@
   {
    "date": "2026-11-30T10:38:23Z",
    "valeur": 92.0
+  },
+  {
+   "date": "2026-11-30T10:39:23Z",
+   "valeur": 92.01
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.0,
+  "solde": 92.01,
   "depot": 92.46,
-  "resultat_latent": -0.46,
-  "disponible": 69.14
+  "resultat_latent": -0.45,
+  "disponible": 69.15
  },
  "positions": [
   {
@@ -14487,7 +14487,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3649.47,
-   "resultat": -0.19,
+   "resultat": -0.18,
    "ouverte_le": "2026-11-30T05:45:33.661",
    "id": "00000000-776a-757a-049f-c46d0015549e",
    "stop": 3685.97,
@@ -15063,7 +15063,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T05:45:33Z",
    "statut": "ouvert",
-   "resultat": -0.19,
+   "resultat": -0.18,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15091,7 +15091,7 @@
   "2026-11-27": 92.79,
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
-  "2026-11-30": 92.0
+  "2026-11-30": 92.01
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15200,7 +15200,7 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3656.89,
+   "prix": 3659.66,
    "plus_haut_20": 3704.67,
    "plus_bas_20": 3426.62,
    "ema200": 3879.79,
@@ -15242,9 +15242,9 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3659.425,
+    "prix": 3659.52,
     "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 46.30 de plus dans le bon sens"
+    "empilement": "position 2/2 possible quand le prix aura avancé de 46.39 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
@@ -15957,7 +15957,7 @@
    3653.71,
    3662.11,
    3647.16,
-   3656.89
+   3659.66
   ],
   "cassure_4h-SILVER": [
    1796025600,
@@ -15971,7 +15971,7 @@
    3656.53,
    3659.85,
    3656.26,
-   3659.43
+   3659.52
   ]
  },
  "nettoyage": "2026-11-26"
