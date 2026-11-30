@@ -2418,15 +2418,18 @@
    "marche": "GOLD",
    "texte": "[Rapide] Stop suiveur déplacé de 3701.58 à 3697.60 pour garder le gain.",
    "strategie": "rapide"
+  },
+  {
+   "date": "2026-11-30T04:50:24Z",
+   "type": "fermeture",
+   "marche": "GOLD",
+   "texte": "[Rapide] Plus d'accord avec la tendance de fond 1 h / 4 h (confirmé sur 3 bougies) : position fermée (gain/perte : -0.17). Statut : ACCEPTED",
+   "strategie": "rapide"
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-30T04:49:24Z",
+ "derniere_execution": "2026-11-30T04:50:25Z",
  "historique": [
-  {
-   "date": "2026-11-28T02:16:23Z",
-   "valeur": 92.79
-  },
   {
    "date": "2026-11-28T02:17:24Z",
    "valeur": 92.79
@@ -14422,38 +14425,28 @@
   {
    "date": "2026-11-30T04:49:24Z",
    "valeur": 92.09
+  },
+  {
+   "date": "2026-11-30T04:50:25Z",
+   "valeur": 92.09
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
   "solde": 92.09,
-  "depot": 92.63,
-  "resultat_latent": -0.54,
+  "depot": 92.46,
+  "resultat_latent": -0.37,
   "disponible": 72.49
  },
  "positions": [
-  {
-   "marche": "GOLD",
-   "nom": "Gold",
-   "sens": "SELL",
-   "taille": 0.02,
-   "prix_entree": 3664.92,
-   "resultat": -0.18,
-   "ouverte_le": "2026-11-30T02:40:24.112",
-   "id": "00000000-7769-7a3a-049f-c46d0015549e",
-   "stop": 3697.6,
-   "stop_garanti": true,
-   "objectif": null,
-   "strategie": "rapide"
-  },
   {
    "marche": "ETHUSD",
    "nom": "Ethereum/USD",
    "sens": "SELL",
    "taille": 0.021,
    "prix_entree": 1659.3,
-   "resultat": -0.36,
+   "resultat": -0.37,
    "ouverte_le": "2026-11-30T01:02:26.188",
    "id": "00000000-7768-de5a-049f-c46d0015549e",
    "stop": 1705.83,
@@ -14957,7 +14950,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T01:02:26Z",
    "statut": "ouvert",
-   "resultat": -0.36,
+   "resultat": -0.37,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -14975,11 +14968,11 @@
    "objectif": null,
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T02:40:24Z",
-   "statut": "ouvert",
-   "resultat": -0.18,
-   "ferme_le": null,
-   "prix_sortie": null,
-   "motif_sortie": null,
+   "statut": "ferme",
+   "resultat": -0.17,
+   "ferme_le": "2026-11-30T04:50:23Z",
+   "prix_sortie": 3674.27,
+   "motif_sortie": "[Rapide] Croisement inverse",
    "strategie": "rapide",
    "reglages": {
     "ADX_RAPIDE_MIN": 20.0,
@@ -14990,7 +14983,8 @@
     "GARDE_RAPIDE_PCT": 60.0,
     "SORTIE_CONFIRMEE_RAPIDE": 3.0,
     "EMPILER_RAPIDE": 2.0
-   }
+   },
+   "resultat_estime": false
   }
  ],
  "historique_jour": {
@@ -15143,9 +15137,7 @@
  },
  "pause": false,
  "rapide": {
-  "deals": [
-   "00000000-7769-7a3a-049f-c46d0015549e"
-  ],
+  "deals": [],
   "nom": "Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale)",
   "marches": {
    "GOLD": {
@@ -15156,7 +15148,7 @@
      "tendance_4h": "SELL"
     },
     "prix": 3674.2200000000003,
-    "action": "Position gardée : le signal contraire n'est pas encore confirmé",
+    "action": "À l'écart : signal 5 min en hausse, mais tendance 1 h en baisse et 4 h en baisse (pas d'accord)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 47.39 de plus dans le bon sens"
    }
   },
@@ -15880,10 +15872,10 @@
    44.41
   ],
   "rapide-GOLD": [
-   1796013900,
-   3675.5,
-   3676.03,
-   3674.1,
+   1796014200,
+   3674.64,
+   3674.64,
+   3674.11,
    3674.22
   ]
  },
