@@ -23,7 +23,7 @@
  "nom": "Élan crypto 4 h (bot à part, expérimental)",
  "risque_pct": 1.0,
  "actif": true,
- "dernier_tour": "2026-11-30T01:02:24Z",
+ "dernier_tour": "2026-11-30T02:38:05Z",
  "deals": {
   "00000000-7768-de5a-049f-c46d0015549e": {
    "epic": "ETHUSD",
@@ -35,7 +35,7 @@
    "stop": 1705.83394243363,
    "ouvert_le": "2026-11-30T01:02:24Z",
    "risque_eur": 0.89,
-   "resultat": 0.0
+   "resultat": -0.17
   }
  },
  "ordres": [],
@@ -49,7 +49,7 @@
    "sma200": 1979.9926999999998,
    "bougie": "2026-11-29 20:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
-   "action": "VENTE de 0.021"
+   "action": "Position en cours"
   },
   "LTCUSD": {
    "nom": "Litecoin",
@@ -88,7 +88,7 @@
  "capital_depart": 92.86,
  "bilan": {
   "realise": 0,
-  "latent": 0,
+  "latent": -0.17,
   "trades": 0,
   "gagnants": 0,
   "blocage": null
