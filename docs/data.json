@@ -2421,12 +2421,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-30T04:25:25Z",
+ "derniere_execution": "2026-11-30T04:26:24Z",
  "historique": [
-  {
-   "date": "2026-11-28T01:52:23Z",
-   "valeur": 92.79
-  },
   {
    "date": "2026-11-28T01:53:24Z",
    "valeur": 92.79
@@ -14422,15 +14418,19 @@
   {
    "date": "2026-11-30T04:25:25Z",
    "valeur": 92.38
+  },
+  {
+   "date": "2026-11-30T04:26:24Z",
+   "valeur": 92.37
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.38,
+  "solde": 92.37,
   "depot": 92.63,
-  "resultat_latent": -0.25,
-  "disponible": 72.86
+  "resultat_latent": -0.26,
+  "disponible": 72.84
  },
  "positions": [
   {
@@ -14453,7 +14453,7 @@
    "sens": "SELL",
    "taille": 0.021,
    "prix_entree": 1659.3,
-   "resultat": -0.22,
+   "resultat": -0.23,
    "ouverte_le": "2026-11-30T01:02:26.188",
    "id": "00000000-7768-de5a-049f-c46d0015549e",
    "stop": 1705.83,
@@ -14957,7 +14957,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T01:02:26Z",
    "statut": "ouvert",
-   "resultat": -0.22,
+   "resultat": -0.23,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15004,7 +15004,7 @@
   "2026-11-27": 92.79,
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
-  "2026-11-30": 92.38
+  "2026-11-30": 92.37
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15113,7 +15113,7 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3666.88,
+   "prix": 3665.5299999999997,
    "plus_haut_20": 3703.34,
    "plus_bas_20": 3426.62,
    "ema200": 3882.07,
@@ -15125,7 +15125,7 @@
   "SILVER": {
    "nom": "Silver",
    "tendance": null,
-   "prix": 44.271,
+   "prix": 44.2525,
    "plus_haut_20": 44.58,
    "plus_bas_20": 38.2,
    "ema200": 49.63,
@@ -15155,9 +15155,9 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3666.195,
+    "prix": 3666.505,
     "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 37.60 de plus dans le bon sens"
+    "empilement": "position 2/2 possible quand le prix aura avancé de 37.97 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
@@ -15870,21 +15870,21 @@
    3664.16,
    3672.1,
    3663.7,
-   3666.88
+   3665.53
   ],
   "cassure_4h-SILVER": [
    1796011200,
    44.23,
    44.41,
    44.21,
-   44.27
+   44.25
   ],
   "rapide-GOLD": [
    1796012700,
    3666.3,
-   3666.34,
-   3666.01,
-   3666.2
+   3666.56,
+   3665.51,
+   3666.51
   ]
  },
  "nettoyage": "2026-11-26"
