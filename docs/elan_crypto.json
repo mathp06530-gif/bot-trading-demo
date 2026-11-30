@@ -23,7 +23,7 @@
  "nom": "Élan crypto 4 h (bot à part, expérimental)",
  "risque_pct": 1.0,
  "actif": true,
- "dernier_tour": "2026-11-30T02:38:05Z",
+ "dernier_tour": "2026-11-30T04:03:48Z",
  "deals": {
   "00000000-7768-de5a-049f-c46d0015549e": {
    "epic": "ETHUSD",
@@ -35,7 +35,7 @@
    "stop": 1705.83394243363,
    "ouvert_le": "2026-11-30T01:02:24Z",
    "risque_eur": 0.89,
-   "resultat": -0.17
+   "resultat": -0.31
   }
  },
  "ordres": [],
@@ -44,10 +44,10 @@
    "nom": "Ethereum",
    "n": 50,
    "sens": -1,
-   "prix": 1654.305,
-   "atr": 31.02263,
-   "sma200": 1979.9926999999998,
-   "bougie": "2026-11-29 20:00:00+00:00",
+   "prix": 1673.355,
+   "atr": 31.72173,
+   "sma200": 1976.6363499999998,
+   "bougie": "2026-11-30 00:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "Position en cours"
   },
@@ -55,10 +55,10 @@
    "nom": "Litecoin",
    "n": 50,
    "sens": 1,
-   "prix": 43.61,
-   "atr": 0.8806,
-   "sma200": 48.447300000000006,
-   "bougie": "2026-11-29 20:00:00+00:00",
+   "prix": 43.57,
+   "atr": 0.86235,
+   "sma200": 48.3816,
+   "bougie": "2026-11-30 00:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   },
@@ -66,10 +66,10 @@
    "nom": "Solana",
    "n": 50,
    "sens": 1,
-   "prix": 71.31,
-   "atr": 1.43316,
-   "sma200": 81.71008950000001,
-   "bougie": "2026-11-29 20:00:00+00:00",
+   "prix": 71.9325,
+   "atr": 1.44204,
+   "sma200": 81.564627,
+   "bougie": "2026-11-30 00:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   },
@@ -77,10 +77,10 @@
    "nom": "XRP",
    "n": 200,
    "sens": -1,
-   "prix": 0.9386,
-   "atr": 0.01729,
-   "sma200": 1.07420105,
-   "bougie": "2026-11-29 20:00:00+00:00",
+   "prix": 0.94335,
+   "atr": 0.01749,
+   "sma200": 1.0723053,
+   "bougie": "2026-11-30 00:00:00+00:00",
    "regle": "Élan 200 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   }
@@ -88,7 +88,7 @@
  "capital_depart": 92.86,
  "bilan": {
   "realise": 0,
-  "latent": -0.17,
+  "latent": -0.31,
   "trades": 0,
   "gagnants": 0,
   "blocage": null
