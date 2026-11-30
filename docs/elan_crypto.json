@@ -23,7 +23,7 @@
  "nom": "Élan crypto 4 h (bot à part, expérimental)",
  "risque_pct": 1.0,
  "actif": true,
- "dernier_tour": "2026-11-30T15:58:05Z",
+ "dernier_tour": "2026-11-30T16:59:17Z",
  "deals": {
   "00000000-7768-de5a-049f-c46d0015549e": {
    "epic": "ETHUSD",
@@ -35,7 +35,7 @@
    "stop": 1705.83394243363,
    "ouvert_le": "2026-11-30T01:02:24Z",
    "risque_eur": 0.89,
-   "resultat": 0.48
+   "resultat": 0.47
   }
  },
  "ordres": [],
@@ -44,10 +44,10 @@
    "nom": "Ethereum",
    "n": 50,
    "sens": -1,
-   "prix": 1654.085,
-   "atr": 30.93307,
-   "sma200": 1969.69715,
-   "bougie": "2026-11-30 08:00:00+00:00",
+   "prix": 1632.245,
+   "atr": 32.17357,
+   "sma200": 1966.06935,
+   "bougie": "2026-11-30 12:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "Position en cours"
   },
@@ -55,10 +55,10 @@
    "nom": "Litecoin",
    "n": 50,
    "sens": 1,
-   "prix": 43.09,
-   "atr": 0.82256,
-   "sma200": 48.241899999999994,
-   "bougie": "2026-11-30 08:00:00+00:00",
+   "prix": 42.91,
+   "atr": 0.82416,
+   "sma200": 48.168375,
+   "bougie": "2026-11-30 12:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   },
@@ -66,10 +66,10 @@
    "nom": "Solana",
    "n": 50,
    "sens": 1,
-   "prix": 70.95,
-   "atr": 1.36672,
-   "sma200": 81.262352,
-   "bougie": "2026-11-30 08:00:00+00:00",
+   "prix": 70.645,
+   "atr": 1.38339,
+   "sma200": 81.104627,
+   "bougie": "2026-11-30 12:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   },
@@ -77,10 +77,10 @@
    "nom": "XRP",
    "n": 200,
    "sens": -1,
-   "prix": 0.93571,
-   "atr": 0.01669,
-   "sma200": 1.068375075,
-   "bougie": "2026-11-30 08:00:00+00:00",
+   "prix": 0.92636,
+   "atr": 0.01707,
+   "sma200": 1.066370075,
+   "bougie": "2026-11-30 12:00:00+00:00",
    "regle": "Élan 200 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   }
@@ -88,7 +88,7 @@
  "capital_depart": 92.86,
  "bilan": {
   "realise": 0,
-  "latent": 0.48,
+  "latent": 0.47,
   "trades": 0,
   "gagnants": 0,
   "blocage": null
