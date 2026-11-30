@@ -2428,12 +2428,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-30T05:38:24Z",
+ "derniere_execution": "2026-11-30T05:39:24Z",
  "historique": [
-  {
-   "date": "2026-11-28T03:05:23Z",
-   "valeur": 92.79
-  },
   {
    "date": "2026-11-28T03:06:23Z",
    "valeur": 92.79
@@ -14429,15 +14425,19 @@
   {
    "date": "2026-11-30T05:38:24Z",
    "valeur": 92.17
+  },
+  {
+   "date": "2026-11-30T05:39:24Z",
+   "valeur": 92.19
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.17,
+  "solde": 92.19,
   "depot": 92.46,
-  "resultat_latent": -0.29,
-  "disponible": 75.99
+  "resultat_latent": -0.27,
+  "disponible": 76.02
  },
  "positions": [
   {
@@ -14446,7 +14446,7 @@
    "sens": "SELL",
    "taille": 0.021,
    "prix_entree": 1659.3,
-   "resultat": -0.29,
+   "resultat": -0.27,
    "ouverte_le": "2026-11-30T01:02:26.188",
    "id": "00000000-7768-de5a-049f-c46d0015549e",
    "stop": 1705.83,
@@ -14950,7 +14950,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T01:02:26Z",
    "statut": "ouvert",
-   "resultat": -0.29,
+   "resultat": -0.27,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -14998,7 +14998,7 @@
   "2026-11-27": 92.79,
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
-  "2026-11-30": 92.17
+  "2026-11-30": 92.19
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15107,7 +15107,7 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3657.61,
+   "prix": 3652.59,
    "plus_haut_20": 3703.34,
    "plus_bas_20": 3426.62,
    "ema200": 3882.07,
@@ -15148,7 +15148,7 @@
      "tendance_4h": "SELL",
      "adx": 16.9
     },
-    "prix": 3655.92,
+    "prix": 3652.07,
     "action": "En attente : tendance 5 min trop faible (ADX 17 ≤ 20)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 47.39 de plus dans le bon sens"
    }
@@ -15858,7 +15858,7 @@
    3664.16,
    3676.84,
    3651.41,
-   3657.61
+   3652.59
   ],
   "cassure_4h-SILVER": [
    1796011200,
@@ -15871,8 +15871,8 @@
    1796016900,
    3656.07,
    3658.84,
-   3654.12,
-   3655.92
+   3651.78,
+   3652.07
   ]
  },
  "nettoyage": "2026-11-26"
