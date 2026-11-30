@@ -2594,12 +2594,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-30T22:39:24Z",
+ "derniere_execution": "2026-11-30T22:40:24Z",
  "historique": [
-  {
-   "date": "2026-11-28T20:30:24Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-28T20:31:24Z",
    "valeur": 92.63
@@ -14595,6 +14591,10 @@
   {
    "date": "2026-11-30T22:39:24Z",
    "valeur": 92.44
+  },
+  {
+   "date": "2026-11-30T22:40:24Z",
+   "valeur": 92.44
   }
  ],
  "compte": {
@@ -14612,7 +14612,7 @@
    "sens": "SELL",
    "taille": 0.021,
    "prix_entree": 1659.3,
-   "resultat": 0.16,
+   "resultat": 0.15,
    "ouverte_le": "2026-11-30T01:02:26.188",
    "id": "00000000-7768-de5a-049f-c46d0015549e",
    "stop": 1705.83,
@@ -15130,7 +15130,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T01:02:26Z",
    "statut": "ouvert",
-   "resultat": 0.16,
+   "resultat": 0.15,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
