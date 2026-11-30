@@ -2400,13 +2400,9 @@
    "texte": "Connexion refusée (401). Vérifie la clé API, l'e-mail et le mot de passe de la clé dans les secrets GitHub. Détail : {\"errorCode\":\"error.invalid.api.key\"}"
   }
  ],
- "statut": "erreur",
- "derniere_execution": "2026-11-30T00:01:49Z",
+ "statut": "ok",
+ "derniere_execution": "2026-11-30T00:02:28Z",
  "historique": [
-  {
-   "date": "2026-11-27T21:29:24Z",
-   "valeur": 92.79
-  },
   {
    "date": "2026-11-27T21:30:25Z",
    "valeur": 92.79
@@ -14402,6 +14398,10 @@
   {
    "date": "2026-11-30T00:00:28Z",
    "valeur": 92.63
+  },
+  {
+   "date": "2026-11-30T00:02:28Z",
+   "valeur": 92.63
   }
  ],
  "compte": {
@@ -15016,23 +15016,23 @@
  "cassure": {
   "GOLD": {
    "nom": "Gold",
-   "tendance": "SELL",
-   "prix": 3694.235,
+   "tendance": null,
+   "prix": 3683.805,
    "plus_haut_20": 3685.3,
    "plus_bas_20": 3426.62,
-   "ema200": 3886.18,
-   "action": "Refusé : cassure trop ancienne (depuis le 2026-11-11 12:00)",
-   "atr": 44.16,
+   "ema200": 3884.26,
+   "action": "Aucune action",
+   "atr": 44.85,
    "empilement": "position 2/3 possible quand le prix aura avancé de 182.82 de plus dans le bon sens",
    "dernier_refus": "cassure trop ancienne (depuis le 2026-11-11 12:00)"
   },
   "SILVER": {
    "nom": "Silver",
    "tendance": null,
-   "prix": 44.1575,
+   "prix": 44.181,
    "plus_haut_20": 44.58,
    "plus_bas_20": 38.2,
-   "ema200": 49.73,
+   "ema200": 49.68,
    "action": "Aucune action",
    "atr": 1.0,
    "empilement": "position 2/3 possible quand le prix aura avancé de 3.75 de plus dans le bon sens",
@@ -15057,7 +15057,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3688.6099999999997,
+    "prix": 3685.2,
     "action": "À l'écart : signal 5 min en hausse, mais tendance 1 h en baisse et 4 h en baisse (pas d'accord)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 40.96 de plus dans le bon sens"
    }
@@ -15763,25 +15763,25 @@
  "cassure_garde": {},
  "graph_live": {
   "cassure_4h-GOLD": [
-   1795982400,
-   3658.0,
-   3703.34,
-   3649.51,
-   3694.24
+   1795996800,
+   3694.11,
+   3696.99,
+   3683.49,
+   3683.8
   ],
   "cassure_4h-SILVER": [
-   1795982400,
-   43.64,
-   44.52,
-   43.61,
-   44.16
+   1795996800,
+   44.34,
+   44.37,
+   44.18,
+   44.18
   ],
   "rapide-GOLD": [
    1795996800,
    3694.11,
    3696.99,
-   3688.59,
-   3688.61
+   3682.38,
+   3685.2
   ]
  },
  "nettoyage": "2026-11-26"
