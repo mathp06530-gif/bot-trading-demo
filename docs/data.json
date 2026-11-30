@@ -2600,12 +2600,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-30T23:04:24Z",
+ "derniere_execution": "2026-11-30T23:05:23Z",
  "historique": [
-  {
-   "date": "2026-11-28T20:54:24Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-28T20:55:25Z",
    "valeur": 92.63
@@ -14601,15 +14597,19 @@
   {
    "date": "2026-11-30T23:04:24Z",
    "valeur": 92.18
+  },
+  {
+   "date": "2026-11-30T23:05:23Z",
+   "valeur": 92.15
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.18,
+  "solde": 92.15,
   "depot": 91.87,
-  "resultat_latent": 0.31,
-  "disponible": 72.71
+  "resultat_latent": 0.28,
+  "disponible": 72.67
  },
  "positions": [
   {
@@ -15353,7 +15353,7 @@
   "2026-11-27": 92.79,
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
-  "2026-11-30": 92.18
+  "2026-11-30": 92.15
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15501,10 +15501,10 @@
      "signal_5min": "SELL",
      "tendance_1h": "SELL",
      "tendance_4h": "SELL",
-     "adx": 8.2
+     "adx": 8.8
     },
-    "prix": 3628.465,
-    "action": "En attente : tendance 5 min trop faible (ADX 8 ≤ 20)",
+    "prix": 3629.85,
+    "action": "En attente : tendance 5 min trop faible (ADX 9 ≤ 20)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 46.23 de plus dans le bon sens"
    }
   },
@@ -16223,11 +16223,11 @@
    42.98
   ],
   "rapide-GOLD": [
-   1796079600,
-   3629.71,
-   3630.24,
-   3626.71,
-   3628.47
+   1796079900,
+   3628.66,
+   3629.86,
+   3628.61,
+   3629.85
   ]
  },
  "nettoyage": "2026-11-26"
