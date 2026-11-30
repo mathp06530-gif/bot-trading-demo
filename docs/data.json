@@ -2441,12 +2441,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-30T11:02:23Z",
+ "derniere_execution": "2026-11-30T11:03:24Z",
  "historique": [
-  {
-   "date": "2026-11-28T08:44:24Z",
-   "valeur": 92.79
-  },
   {
    "date": "2026-11-28T08:45:24Z",
    "valeur": 92.79
@@ -14442,6 +14438,10 @@
   {
    "date": "2026-11-30T11:02:23Z",
    "valeur": 91.82
+  },
+  {
+   "date": "2026-11-30T11:03:24Z",
+   "valeur": 91.82
   }
  ],
  "compte": {
@@ -14450,7 +14450,7 @@
   "solde": 91.82,
   "depot": 92.46,
   "resultat_latent": -0.64,
-  "disponible": 68.96
+  "disponible": 68.95
  },
  "positions": [
   {
@@ -15242,7 +15242,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3664.07,
+    "prix": 3664.45,
     "action": "Position gardée : le signal contraire n'est pas encore confirmé",
     "empilement": "position 2/2 possible quand le prix aura avancé de 47.89 de plus dans le bon sens"
    }
@@ -15971,7 +15971,7 @@
    3662.27,
    3665.82,
    3662.27,
-   3664.07
+   3664.45
   ]
  },
  "nettoyage": "2026-11-26"
