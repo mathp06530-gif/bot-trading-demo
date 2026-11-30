@@ -2594,12 +2594,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-30T18:49:24Z",
+ "derniere_execution": "2026-11-30T18:50:24Z",
  "historique": [
-  {
-   "date": "2026-11-28T16:40:23Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-28T16:41:23Z",
    "valeur": 92.63
@@ -14595,15 +14591,19 @@
   {
    "date": "2026-11-30T18:49:24Z",
    "valeur": 92.61
+  },
+  {
+   "date": "2026-11-30T18:50:24Z",
+   "valeur": 92.6
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.61,
+  "solde": 92.6,
   "depot": 91.87,
-  "resultat_latent": 0.74,
-  "disponible": 73.41
+  "resultat_latent": 0.73,
+  "disponible": 73.4
  },
  "positions": [
   {
@@ -14626,7 +14626,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3649.8,
-   "resultat": 0.24,
+   "resultat": 0.23,
    "ouverte_le": "2026-11-30T05:45:24.338",
    "id": "00000000-776a-7514-049f-c46d0015549e",
    "stop": 3686.3,
@@ -15178,7 +15178,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T05:45:24Z",
    "statut": "ouvert",
-   "resultat": 0.24,
+   "resultat": 0.23,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15347,7 +15347,7 @@
   "2026-11-27": 92.79,
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
-  "2026-11-30": 92.61
+  "2026-11-30": 92.6
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15490,18 +15490,19 @@
   "nom": "Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale)",
   "marches": {
    "GOLD": {
-    "tendance": "BUY",
+    "tendance": "SELL",
     "filtre": {
-     "signal_5min": "BUY",
+     "signal_5min": "SELL",
      "tendance_1h": "SELL",
-     "tendance_4h": "SELL"
+     "tendance_4h": "SELL",
+     "adx": 10.9
     },
-    "prix": 3636.3,
-    "action": "À l'écart : signal 5 min en hausse, mais tendance 1 h en baisse et 4 h en baisse (pas d'accord)",
+    "prix": 3636.62,
+    "action": "En attente : tendance 5 min trop faible (ADX 11 ≤ 20)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 46.23 de plus dans le bon sens"
    }
   },
-  "tendance": "BUY",
+  "tendance": "SELL",
   "meilleur": {},
   "entree_bougie": {
    "GOLD": "2026-11-30T16:20:00"
@@ -16216,11 +16217,11 @@
    43.12
   ],
   "rapide-GOLD": [
-   1796064300,
-   3636.4,
-   3637.13,
-   3634.81,
-   3636.3
+   1796064600,
+   3635.8,
+   3636.62,
+   3635.66,
+   3636.62
   ]
  },
  "nettoyage": "2026-11-26"
