@@ -2600,12 +2600,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-30T23:05:23Z",
+ "derniere_execution": "2026-11-30T23:06:23Z",
  "historique": [
-  {
-   "date": "2026-11-28T20:55:25Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-28T20:56:24Z",
    "valeur": 92.63
@@ -14601,15 +14597,19 @@
   {
    "date": "2026-11-30T23:05:23Z",
    "valeur": 92.15
+  },
+  {
+   "date": "2026-11-30T23:06:23Z",
+   "valeur": 92.13
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.15,
+  "solde": 92.13,
   "depot": 91.87,
-  "resultat_latent": 0.28,
-  "disponible": 72.67
+  "resultat_latent": 0.26,
+  "disponible": 72.64
  },
  "positions": [
   {
@@ -14618,7 +14618,7 @@
    "sens": "SELL",
    "taille": 0.021,
    "prix_entree": 1659.3,
-   "resultat": -0.07,
+   "resultat": -0.09,
    "ouverte_le": "2026-11-30T01:02:26.188",
    "id": "00000000-7768-de5a-049f-c46d0015549e",
    "stop": 1705.83,
@@ -14632,7 +14632,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3649.8,
-   "resultat": 0.37,
+   "resultat": 0.36,
    "ouverte_le": "2026-11-30T05:45:24.338",
    "id": "00000000-776a-7514-049f-c46d0015549e",
    "stop": 3686.3,
@@ -15136,7 +15136,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T01:02:26Z",
    "statut": "ouvert",
-   "resultat": -0.07,
+   "resultat": -0.09,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15184,7 +15184,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T05:45:24Z",
    "statut": "ouvert",
-   "resultat": 0.37,
+   "resultat": 0.36,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15353,7 +15353,7 @@
   "2026-11-27": 92.79,
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
-  "2026-11-30": 92.15
+  "2026-11-30": 92.13
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15474,7 +15474,7 @@
   "SILVER": {
    "nom": "Silver",
    "tendance": null,
-   "prix": 42.979,
+   "prix": 43.0955,
    "plus_haut_20": 45.01,
    "plus_bas_20": 38.2,
    "ema200": 49.39,
@@ -15503,7 +15503,7 @@
      "tendance_4h": "SELL",
      "adx": 8.8
     },
-    "prix": 3629.85,
+    "prix": 3630.8050000000003,
     "action": "En attente : tendance 5 min trop faible (ADX 9 ≤ 20)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 46.23 de plus dans le bon sens"
    }
@@ -16218,16 +16218,16 @@
   "cassure_4h-SILVER": [
    1796068800,
    43.02,
-   43.16,
+   43.18,
    42.92,
-   42.98
+   43.1
   ],
   "rapide-GOLD": [
    1796079900,
    3628.66,
-   3629.86,
-   3628.61,
-   3629.85
+   3630.83,
+   3628.34,
+   3630.81
   ]
  },
  "nettoyage": "2026-11-26"
