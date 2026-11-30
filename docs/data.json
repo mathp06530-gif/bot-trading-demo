@@ -2407,12 +2407,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-30T02:34:24Z",
+ "derniere_execution": "2026-11-30T02:35:24Z",
  "historique": [
-  {
-   "date": "2026-11-28T00:00:23Z",
-   "valeur": 92.79
-  },
   {
    "date": "2026-11-28T00:01:23Z",
    "valeur": 92.79
@@ -14408,15 +14404,19 @@
   {
    "date": "2026-11-30T02:34:24Z",
    "valeur": 92.54
+  },
+  {
+   "date": "2026-11-30T02:35:24Z",
+   "valeur": 92.52
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.54,
+  "solde": 92.52,
   "depot": 92.63,
-  "resultat_latent": -0.09,
-  "disponible": 76.46
+  "resultat_latent": -0.11,
+  "disponible": 76.43
  },
  "positions": [
   {
@@ -14425,7 +14425,7 @@
    "sens": "SELL",
    "taille": 0.021,
    "prix_entree": 1659.3,
-   "resultat": -0.09,
+   "resultat": -0.11,
    "ouverte_le": "2026-11-30T01:02:26.188",
    "id": "00000000-7768-de5a-049f-c46d0015549e",
    "stop": 1705.83,
@@ -14929,7 +14929,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T01:02:26Z",
    "statut": "ouvert",
-   "resultat": -0.09,
+   "resultat": -0.11,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -14948,7 +14948,7 @@
   "2026-11-27": 92.79,
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
-  "2026-11-30": 92.54
+  "2026-11-30": 92.52
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15096,10 +15096,10 @@
      "signal_5min": "SELL",
      "tendance_1h": "SELL",
      "tendance_4h": "SELL",
-     "adx": 19.2
+     "adx": 19.8
     },
-    "prix": 3661.55,
-    "action": "En attente : tendance 5 min trop faible (ADX 19 ≤ 20)",
+    "prix": 3660.86,
+    "action": "En attente : tendance 5 min trop faible (ADX 20 ≤ 20)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 40.96 de plus dans le bon sens"
    }
   },
@@ -15818,11 +15818,11 @@
    43.92
   ],
   "rapide-GOLD": [
-   1796005800,
-   3667.58,
-   3668.13,
-   3659.2,
-   3661.55
+   1796006100,
+   3660.24,
+   3660.89,
+   3660.06,
+   3660.86
   ]
  },
  "nettoyage": "2026-11-26"
