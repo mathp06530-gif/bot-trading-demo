@@ -2404,15 +2404,18 @@
    "type": "erreur",
    "marche": "",
    "texte": "Connexion refusée (401). Vérifie la clé API, l'e-mail et le mot de passe de la clé dans les secrets GitHub. Détail : {\"errorCode\":\"error.invalid.api.key\"}"
+  },
+  {
+   "date": "2026-11-30T02:40:24Z",
+   "type": "ordre",
+   "marche": "GOLD",
+   "texte": "[Rapide] VENTE de 0.02 à 3664.92, stop garanti à 36.66 $.",
+   "strategie": "rapide"
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-11-30T02:39:24Z",
+ "derniere_execution": "2026-11-30T02:40:24Z",
  "historique": [
-  {
-   "date": "2026-11-28T00:05:23Z",
-   "valeur": 92.79
-  },
   {
    "date": "2026-11-28T00:06:24Z",
    "valeur": 92.79
@@ -14408,24 +14411,42 @@
   {
    "date": "2026-11-30T02:39:24Z",
    "valeur": 92.45
+  },
+  {
+   "date": "2026-11-30T02:40:24Z",
+   "valeur": 92.35
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.45,
+  "solde": 92.35,
   "depot": 92.63,
-  "resultat_latent": -0.18,
-  "disponible": 76.32
+  "resultat_latent": -0.28,
+  "disponible": 76.17
  },
  "positions": [
+  {
+   "marche": "GOLD",
+   "nom": "Gold",
+   "sens": "SELL",
+   "taille": 0.02,
+   "prix_entree": 3664.92,
+   "resultat": -0.01,
+   "ouverte_le": "2026-11-30T02:40:24.112",
+   "id": "00000000-7769-7a3a-049f-c46d0015549e",
+   "stop": 3701.58,
+   "stop_garanti": true,
+   "objectif": null,
+   "strategie": "rapide"
+  },
   {
    "marche": "ETHUSD",
    "nom": "Ethereum/USD",
    "sens": "SELL",
    "taille": 0.021,
    "prix_entree": 1659.3,
-   "resultat": -0.18,
+   "resultat": -0.28,
    "ouverte_le": "2026-11-30T01:02:26.188",
    "id": "00000000-7768-de5a-049f-c46d0015549e",
    "stop": 1705.83,
@@ -14929,12 +14950,40 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T01:02:26Z",
    "statut": "ouvert",
-   "resultat": -0.18,
+   "resultat": -0.28,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
    "strategie": "autre",
    "reglages": null
+  },
+  {
+   "id": "00000000-7769-7a3a-049f-c46d0015549e",
+   "marche": "GOLD",
+   "nom": "Gold",
+   "sens": "SELL",
+   "taille": 0.02,
+   "prix_entree": 3664.92,
+   "stop": 3701.58,
+   "objectif": null,
+   "stop_garanti": true,
+   "ouvert_le": "2026-11-30T02:40:24Z",
+   "statut": "ouvert",
+   "resultat": -0.01,
+   "ferme_le": null,
+   "prix_sortie": null,
+   "motif_sortie": null,
+   "strategie": "rapide",
+   "reglages": {
+    "ADX_RAPIDE_MIN": 20.0,
+    "FILTRE_BOLLINGER": "non",
+    "SUIVI_RAPIDE_PCT": 1.0,
+    "SORTIE_ENTREE_R": 0.5,
+    "GARDE_RAPIDE_APRES_R": 1.5,
+    "GARDE_RAPIDE_PCT": 60.0,
+    "SORTIE_CONFIRMEE_RAPIDE": 3.0,
+    "EMPILER_RAPIDE": 2.0
+   }
   }
  ],
  "historique_jour": {
@@ -14948,7 +14997,7 @@
   "2026-11-27": 92.79,
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
-  "2026-11-30": 92.45
+  "2026-11-30": 92.35
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15087,7 +15136,9 @@
  },
  "pause": false,
  "rapide": {
-  "deals": [],
+  "deals": [
+   "00000000-7769-7a3a-049f-c46d0015549e"
+  ],
   "nom": "Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale)",
   "marches": {
    "GOLD": {
@@ -15096,17 +15147,22 @@
      "signal_5min": "SELL",
      "tendance_1h": "SELL",
      "tendance_4h": "SELL",
-     "adx": 19.8
+     "adx": 20.4
     },
-    "prix": 3663.05,
-    "action": "En attente : tendance 5 min trop faible (ADX 20 ≤ 20)",
+    "prix": 3665.4,
+    "action": "VENTE de 0.02",
     "empilement": "position 2/2 possible quand le prix aura avancé de 40.96 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
-  "meilleur": {},
+  "meilleur": {
+   "00000000-7769-7a3a-049f-c46d0015549e": {
+    "depuis": "2026-11-30T02:40:00",
+    "prix": 3664.92
+   }
+  },
   "entree_bougie": {
-   "GOLD": "2026-11-27T14:50:00"
+   "GOLD": "2026-11-30T02:35:00"
   }
  },
  "debut_test": "2026-11-20T16:20:00Z",
@@ -15818,11 +15874,11 @@
    43.94
   ],
   "rapide-GOLD": [
-   1796006100,
-   3660.24,
-   3664.19,
-   3658.81,
-   3663.05
+   1796006400,
+   3663.19,
+   3665.94,
+   3663.19,
+   3665.4
   ]
  },
  "nettoyage": "2026-11-26"
