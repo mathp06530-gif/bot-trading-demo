@@ -11,35 +11,54 @@
    "type": "analyse",
    "marche": "LTCUSD",
    "texte": "Signal ignoré : spread trop cher par rapport au stop."
+  },
+  {
+   "date": "2026-11-30T01:02:24Z",
+   "type": "ordre",
+   "marche": "ETHUSD",
+   "texte": "VENTE de 0.021 à 1659.3, stop garanti à 46.534 (risque max ≈ 0.89 €)."
   }
  ],
  "depuis": "2026-11-26T15:49:17Z",
  "nom": "Élan crypto 4 h (bot à part, expérimental)",
  "risque_pct": 1.0,
  "actif": true,
- "dernier_tour": "2026-11-29T23:41:19Z",
- "deals": {},
+ "dernier_tour": "2026-11-30T01:02:24Z",
+ "deals": {
+  "00000000-7768-de5a-049f-c46d0015549e": {
+   "epic": "ETHUSD",
+   "nom": "Ethereum",
+   "sens": -1,
+   "direction": "SELL",
+   "taille": 0.021,
+   "prix_entree": 1659.3,
+   "stop": 1705.83394243363,
+   "ouvert_le": "2026-11-30T01:02:24Z",
+   "risque_eur": 0.89,
+   "resultat": 0.0
+  }
+ },
  "ordres": [],
  "marches": {
   "ETHUSD": {
    "nom": "Ethereum",
    "n": 50,
-   "sens": 1,
-   "prix": 1667.055,
-   "atr": 29.50898,
-   "sma200": 1983.4384,
-   "bougie": "2026-11-29 16:00:00+00:00",
+   "sens": -1,
+   "prix": 1654.305,
+   "atr": 31.02263,
+   "sma200": 1979.9926999999998,
+   "bougie": "2026-11-29 20:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
-   "action": "En attente d'un signal"
+   "action": "VENTE de 0.021"
   },
   "LTCUSD": {
    "nom": "Litecoin",
    "n": 50,
    "sens": 1,
-   "prix": 43.89,
-   "atr": 0.84296,
-   "sma200": 48.512275,
-   "bougie": "2026-11-29 16:00:00+00:00",
+   "prix": 43.61,
+   "atr": 0.8806,
+   "sma200": 48.447300000000006,
+   "bougie": "2026-11-29 20:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   },
@@ -47,10 +66,10 @@
    "nom": "Solana",
    "n": 50,
    "sens": 1,
-   "prix": 72.205,
-   "atr": 1.34052,
-   "sma200": 81.8576145,
-   "bougie": "2026-11-29 16:00:00+00:00",
+   "prix": 71.31,
+   "atr": 1.43316,
+   "sma200": 81.71008950000001,
+   "bougie": "2026-11-29 20:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   },
@@ -58,10 +77,10 @@
    "nom": "XRP",
    "n": 200,
    "sens": -1,
-   "prix": 0.94765,
-   "atr": 0.01647,
-   "sma200": 1.0761037,
-   "bougie": "2026-11-29 16:00:00+00:00",
+   "prix": 0.9386,
+   "atr": 0.01729,
+   "sma200": 1.07420105,
+   "bougie": "2026-11-29 20:00:00+00:00",
    "regle": "Élan 200 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   }
@@ -84,9 +103,20 @@
    "marge": 0.5,
    "nom": "Litecoin/USD",
    "devise": "USD"
+  },
+  "ETHUSD": {
+   "statut": "TRADEABLE",
+   "taille_min": 0.001,
+   "pas": 0.001,
+   "stop_min_pct": 0.5,
+   "stop_min_points": null,
+   "marge": 0.5,
+   "nom": "Ethereum/USD",
+   "devise": "USD"
   }
  },
  "signaux_utilises": {
-  "LTCUSD": "2026-11-27 12:00:00+00:00"
+  "LTCUSD": "2026-11-27 12:00:00+00:00",
+  "ETHUSD": "2026-11-29 20:00:00+00:00"
  }
 }
