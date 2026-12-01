@@ -2612,12 +2612,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T00:08:23Z",
+ "derniere_execution": "2026-12-01T00:09:24Z",
  "historique": [
-  {
-   "date": "2026-11-28T21:56:24Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-28T21:57:24Z",
    "valeur": 92.63
@@ -14613,15 +14609,19 @@
   {
    "date": "2026-12-01T00:08:23Z",
    "valeur": 92.51
+  },
+  {
+   "date": "2026-12-01T00:09:24Z",
+   "valeur": 92.55
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.51,
+  "solde": 92.55,
   "depot": 91.87,
-  "resultat_latent": 0.64,
-  "disponible": 73.08
+  "resultat_latent": 0.68,
+  "disponible": 73.12
  },
  "positions": [
   {
@@ -14630,7 +14630,7 @@
    "sens": "SELL",
    "taille": 0.021,
    "prix_entree": 1659.3,
-   "resultat": 0,
+   "resultat": -0.01,
    "ouverte_le": "2026-11-30T01:02:26.188",
    "id": "00000000-7768-de5a-049f-c46d0015549e",
    "stop": 1705.83,
@@ -14644,7 +14644,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3649.8,
-   "resultat": 0.63,
+   "resultat": 0.68,
    "ouverte_le": "2026-11-30T05:45:24.338",
    "id": "00000000-776a-7514-049f-c46d0015549e",
    "stop": 3686.3,
@@ -15148,7 +15148,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T01:02:26Z",
    "statut": "ouvert",
-   "resultat": 0,
+   "resultat": -0.01,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15196,7 +15196,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T05:45:24Z",
    "statut": "ouvert",
-   "resultat": 0.63,
+   "resultat": 0.68,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15366,7 +15366,7 @@
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
-  "2026-12-01": 92.51
+  "2026-12-01": 92.55
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15516,7 +15516,7 @@
      "tendance_4h": "SELL",
      "adx": 16.2
     },
-    "prix": 3615.165,
+    "prix": 3612.115,
     "action": "En attente : tendance 5 min trop faible (ADX 16 ≤ 20)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 46.23 de plus dans le bon sens"
    }
@@ -16239,8 +16239,8 @@
    1796083500,
    3618.74,
    3618.74,
-   3614.22,
-   3615.16
+   3612.11,
+   3612.11
   ]
  },
  "nettoyage": "2026-11-26"
