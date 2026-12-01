@@ -2775,13 +2775,9 @@
    "texte": "Connexion refusée (429). Vérifie la clé API, l'e-mail et le mot de passe de la clé dans les secrets GitHub. Détail : {\"errorCode\":\"error.too-many.requests\"}"
   }
  ],
- "statut": "erreur",
- "derniere_execution": "2026-12-01T12:44:21Z",
+ "statut": "ok",
+ "derniere_execution": "2026-12-01T12:45:25Z",
  "historique": [
-  {
-   "date": "2026-11-29T10:24:25Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T10:25:25Z",
    "valeur": 92.63
@@ -14777,6 +14773,10 @@
   {
    "date": "2026-12-01T12:43:24Z",
    "valeur": 90.46
+  },
+  {
+   "date": "2026-12-01T12:45:25Z",
+   "valeur": 90.46
   }
  ],
  "compte": {
@@ -15670,7 +15670,7 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3668.565,
+   "prix": 3667.22,
    "plus_haut_20": 3704.67,
    "plus_bas_20": 3551.45,
    "ema200": 3863.71,
@@ -15710,7 +15710,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3667.85,
+    "prix": 3664.165,
     "action": "À l'écart : signal 5 min en hausse, mais tendance 1 h en baisse et 4 h en baisse (pas d'accord)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 39.73 de plus dans le bon sens"
    }
@@ -16420,7 +16420,7 @@
    3659.39,
    3677.45,
    3655.41,
-   3668.57
+   3667.22
   ],
   "cassure_4h-SILVER": [
    1796126400,
@@ -16430,11 +16430,11 @@
    44.33
   ],
   "rapide-GOLD": [
-   1796128800,
-   3669.5,
-   3669.61,
-   3667.68,
-   3667.85
+   1796129100,
+   3665.17,
+   3665.8,
+   3663.74,
+   3664.16
   ]
  },
  "nettoyage": "2026-11-26"
