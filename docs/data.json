@@ -2752,12 +2752,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T08:58:25Z",
+ "derniere_execution": "2026-12-01T08:59:25Z",
  "historique": [
-  {
-   "date": "2026-11-29T06:41:25Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T06:42:25Z",
    "valeur": 92.63
@@ -14753,15 +14749,19 @@
   {
    "date": "2026-12-01T08:58:25Z",
    "valeur": 90.8
+  },
+  {
+   "date": "2026-12-01T08:59:25Z",
+   "valeur": 90.81
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 90.8,
+  "solde": 90.81,
   "depot": 90.82,
-  "resultat_latent": -0.02,
-  "disponible": 87.44
+  "resultat_latent": -0.01,
+  "disponible": 87.45
  },
  "positions": [
   {
@@ -14770,7 +14770,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3649.8,
-   "resultat": -0.02,
+   "resultat": -0.01,
    "ouverte_le": "2026-11-30T05:45:24.338",
    "id": "00000000-776a-7514-049f-c46d0015549e",
    "stop": 3686.3,
@@ -15323,7 +15323,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T05:45:24Z",
    "statut": "ouvert",
-   "resultat": -0.02,
+   "resultat": -0.01,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15551,7 +15551,7 @@
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
-  "2026-12-01": 90.8
+  "2026-12-01": 90.81
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15660,7 +15660,7 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3651.7349999999997,
+   "prix": 3650.245,
    "plus_haut_20": 3704.67,
    "plus_bas_20": 3544.4,
    "ema200": 3865.76,
@@ -15672,7 +15672,7 @@
   "SILVER": {
    "nom": "Silver",
    "tendance": null,
-   "prix": 44.122,
+   "prix": 44.088499999999996,
    "plus_haut_20": 45.01,
    "plus_bas_20": 40.71,
    "ema200": 49.21,
@@ -15700,7 +15700,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3650.73,
+    "prix": 3650.38,
     "action": "À l'écart : signal 5 min en hausse, mais tendance 1 h en baisse et 4 h en baisse (pas d'accord)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 39.73 de plus dans le bon sens"
    }
@@ -16408,23 +16408,23 @@
   "cassure_4h-GOLD": [
    1796112000,
    3650.3,
-   3652.02,
+   3654.4,
    3640.85,
-   3651.73
+   3650.24
   ],
   "cassure_4h-SILVER": [
    1796112000,
    43.89,
-   44.16,
+   44.19,
    43.66,
-   44.12
+   44.09
   ],
   "rapide-GOLD": [
    1796115300,
    3654.0,
    3654.0,
-   3650.11,
-   3650.73
+   3649.89,
+   3650.38
   ]
  },
  "nettoyage": "2026-11-26"
