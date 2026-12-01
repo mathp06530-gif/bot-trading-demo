@@ -2728,12 +2728,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T06:25:25Z",
+ "derniere_execution": "2026-12-01T06:26:24Z",
  "historique": [
-  {
-   "date": "2026-11-29T04:12:23Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T04:13:23Z",
    "valeur": 92.63
@@ -14729,6 +14725,10 @@
   {
    "date": "2026-12-01T06:25:25Z",
    "valeur": 91.1
+  },
+  {
+   "date": "2026-12-01T06:26:24Z",
+   "valeur": 91.1
   }
  ],
  "compte": {
@@ -15676,7 +15676,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3634.68,
+    "prix": 3633.285,
     "action": "À l'écart : signal 5 min en hausse, mais tendance 1 h en baisse et 4 h en baisse (pas d'accord)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 39.73 de plus dans le bon sens"
    }
@@ -16399,8 +16399,8 @@
    1796106300,
    3633.51,
    3634.75,
-   3633.51,
-   3634.68
+   3632.7,
+   3633.28
   ]
  },
  "nettoyage": "2026-11-26"
