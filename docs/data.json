@@ -2632,12 +2632,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T01:02:24Z",
+ "derniere_execution": "2026-12-01T01:03:24Z",
  "historique": [
-  {
-   "date": "2026-11-28T22:49:23Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-28T22:50:23Z",
    "valeur": 92.63
@@ -14633,15 +14629,19 @@
   {
    "date": "2026-12-01T01:02:24Z",
    "valeur": 92.62
+  },
+  {
+   "date": "2026-12-01T01:03:24Z",
+   "valeur": 92.39
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.62,
+  "solde": 92.39,
   "depot": 91.87,
-  "resultat_latent": 0.75,
-  "disponible": 69.88
+  "resultat_latent": 0.52,
+  "disponible": 69.63
  },
  "positions": [
   {
@@ -14650,7 +14650,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3611.51,
-   "resultat": -0.01,
+   "resultat": -0.09,
    "ouverte_le": "2026-12-01T00:15:24.093",
    "id": "00000000-77b1-6735-049f-c46d0015549e",
    "stop": 3642.71,
@@ -14664,7 +14664,7 @@
    "sens": "SELL",
    "taille": 0.021,
    "prix_entree": 1659.3,
-   "resultat": 0.03,
+   "resultat": 0.01,
    "ouverte_le": "2026-11-30T01:02:26.188",
    "id": "00000000-7768-de5a-049f-c46d0015549e",
    "stop": 1705.83,
@@ -14678,7 +14678,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3649.8,
-   "resultat": 0.69,
+   "resultat": 0.61,
    "ouverte_le": "2026-11-30T05:45:24.338",
    "id": "00000000-776a-7514-049f-c46d0015549e",
    "stop": 3686.3,
@@ -15182,7 +15182,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T01:02:26Z",
    "statut": "ouvert",
-   "resultat": 0.03,
+   "resultat": 0.01,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15230,7 +15230,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T05:45:24Z",
    "statut": "ouvert",
-   "resultat": 0.69,
+   "resultat": 0.61,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15399,7 +15399,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T00:15:24Z",
    "statut": "ouvert",
-   "resultat": -0.01,
+   "resultat": -0.09,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15428,7 +15428,7 @@
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
-  "2026-12-01": 92.62
+  "2026-12-01": 92.39
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15579,9 +15579,9 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3607.335,
+    "prix": 3615.0299999999997,
     "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 31.56 de plus dans le bon sens"
+    "empilement": "position 2/2 possible quand le prix aura avancé de 40.54 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
@@ -16308,7 +16308,7 @@
    3612.18,
    3619.83,
    3607.14,
-   3607.34
+   3615.03
   ]
  },
  "nettoyage": "2026-11-26"
