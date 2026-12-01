@@ -2797,12 +2797,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T14:25:22Z",
+ "derniere_execution": "2026-12-01T14:26:23Z",
  "historique": [
-  {
-   "date": "2026-11-29T12:07:25Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T12:08:25Z",
    "valeur": 92.63
@@ -14798,15 +14794,19 @@
   {
    "date": "2026-12-01T14:25:22Z",
    "valeur": 90.6
+  },
+  {
+   "date": "2026-12-01T14:26:23Z",
+   "valeur": 90.62
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 90.6,
+  "solde": 90.62,
   "depot": 90.46,
-  "resultat_latent": 0.14,
-  "disponible": 87.24
+  "resultat_latent": 0.16,
+  "disponible": 87.26
  },
  "positions": [
   {
@@ -14815,7 +14815,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3648.15,
-   "resultat": 0.14,
+   "resultat": 0.16,
    "ouverte_le": "2026-12-01T13:45:24.626",
    "id": "00000000-780d-c6e6-049f-c46d0015549e",
    "stop": 3675.15,
@@ -15596,7 +15596,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T13:45:24Z",
    "statut": "ouvert",
-   "resultat": 0.14,
+   "resultat": 0.16,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15625,7 +15625,7 @@
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
-  "2026-12-01": 90.6
+  "2026-12-01": 90.62
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15776,9 +15776,9 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3640.38,
+    "prix": 3639.31,
     "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 28.39 de plus dans le bon sens"
+    "empilement": "position 2/2 possible quand le prix aura avancé de 27.30 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
@@ -16504,8 +16504,8 @@
    1796135100,
    3640.44,
    3640.74,
-   3640.31,
-   3640.38
+   3638.95,
+   3639.31
   ]
  },
  "nettoyage": "2026-11-26"
