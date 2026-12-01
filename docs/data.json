@@ -2631,13 +2631,9 @@
    "texte": "Connexion refusée (401). Vérifie la clé API, l'e-mail et le mot de passe de la clé dans les secrets GitHub. Détail : {\"errorCode\":\"error.invalid.api.key\"}"
   }
  ],
- "statut": "erreur",
- "derniere_execution": "2026-12-01T00:44:49Z",
+ "statut": "ok",
+ "derniere_execution": "2026-12-01T00:45:24Z",
  "historique": [
-  {
-   "date": "2026-11-28T22:31:25Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-28T22:32:24Z",
    "valeur": 92.63
@@ -14633,15 +14629,19 @@
   {
    "date": "2026-12-01T00:43:24Z",
    "valeur": 92.53
+  },
+  {
+   "date": "2026-12-01T00:45:24Z",
+   "valeur": 92.6
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.53,
+  "solde": 92.6,
   "depot": 91.87,
-  "resultat_latent": 0.66,
-  "disponible": 69.77
+  "resultat_latent": 0.73,
+  "disponible": 69.86
  },
  "positions": [
   {
@@ -14650,7 +14650,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3611.51,
-   "resultat": -0.03,
+   "resultat": 0,
    "ouverte_le": "2026-12-01T00:15:24.093",
    "id": "00000000-77b1-6735-049f-c46d0015549e",
    "stop": 3642.71,
@@ -14664,7 +14664,7 @@
    "sens": "SELL",
    "taille": 0.021,
    "prix_entree": 1659.3,
-   "resultat": 0,
+   "resultat": 0.02,
    "ouverte_le": "2026-11-30T01:02:26.188",
    "id": "00000000-7768-de5a-049f-c46d0015549e",
    "stop": 1705.83,
@@ -14678,7 +14678,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3649.8,
-   "resultat": 0.68,
+   "resultat": 0.71,
    "ouverte_le": "2026-11-30T05:45:24.338",
    "id": "00000000-776a-7514-049f-c46d0015549e",
    "stop": 3686.3,
@@ -15182,7 +15182,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T01:02:26Z",
    "statut": "ouvert",
-   "resultat": 0,
+   "resultat": 0.02,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15230,7 +15230,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T05:45:24Z",
    "statut": "ouvert",
-   "resultat": 0.68,
+   "resultat": 0.71,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15399,7 +15399,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T00:15:24Z",
    "statut": "ouvert",
-   "resultat": -0.03,
+   "resultat": 0,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15428,7 +15428,7 @@
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
-  "2026-12-01": 92.53
+  "2026-12-01": 92.6
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15514,7 +15514,7 @@
     "titre": "Unemployment Rate"
    }
   ],
-  "lu_le": "2026-11-30T23:43:22.416720+00:00",
+  "lu_le": "2026-12-01T00:45:22.150970+00:00",
   "pause": null,
   "prochaines": [
    {
@@ -15537,7 +15537,7 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3607.99,
+   "prix": 3612.33,
    "plus_haut_20": 3704.67,
    "plus_bas_20": 3426.62,
    "ema200": 3870.2,
@@ -15579,16 +15579,16 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3612.365,
+    "prix": 3611.42,
     "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 36.65 de plus dans le bon sens"
+    "empilement": "position 2/2 possible quand le prix aura avancé de 35.32 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
   "meilleur": {
    "00000000-77b1-6735-049f-c46d0015549e": {
     "depuis": "2026-12-01T00:15:00",
-    "prix": 3607.27
+    "prix": 3605.4
    }
   },
   "entree_bougie": {
@@ -16293,8 +16293,8 @@
    1796083200,
    3620.11,
    3623.49,
-   3605.93,
-   3607.99
+   3605.4,
+   3612.33
   ],
   "cassure_4h-SILVER": [
    1796083200,
@@ -16304,11 +16304,11 @@
    42.9
   ],
   "rapide-GOLD": [
-   1796085600,
-   3607.56,
-   3612.43,
-   3605.4,
-   3612.36
+   1796085900,
+   3610.82,
+   3611.89,
+   3610.66,
+   3611.42
   ]
  },
  "nettoyage": "2026-11-26"
