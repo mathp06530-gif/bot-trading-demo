@@ -2783,12 +2783,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T13:50:23Z",
+ "derniere_execution": "2026-12-01T13:51:23Z",
  "historique": [
-  {
-   "date": "2026-11-29T11:32:24Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T11:33:24Z",
    "valeur": 92.63
@@ -14784,15 +14780,19 @@
   {
    "date": "2026-12-01T13:50:23Z",
    "valeur": 90.44
+  },
+  {
+   "date": "2026-12-01T13:51:23Z",
+   "valeur": 90.43
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 90.44,
+  "solde": 90.43,
   "depot": 90.46,
-  "resultat_latent": -0.02,
-  "disponible": 87.07
+  "resultat_latent": -0.03,
+  "disponible": 87.06
  },
  "positions": [
   {
@@ -15611,7 +15611,7 @@
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
-  "2026-12-01": 90.44
+  "2026-12-01": 90.43
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15697,7 +15697,7 @@
     "titre": "Unemployment Rate"
    }
   ],
-  "lu_le": "2026-12-01T12:50:22.539028+00:00",
+  "lu_le": "2026-12-01T13:51:21.211681+00:00",
   "pause": null,
   "prochaines": [
    {
@@ -15762,9 +15762,9 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3648.53,
+    "prix": 3649.42,
     "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 36.61 de plus dans le bon sens"
+    "empilement": "position 2/2 possible quand le prix aura avancé de 37.50 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
@@ -16489,9 +16489,9 @@
   "rapide-GOLD": [
    1796133000,
    3647.89,
-   3648.79,
+   3650.35,
    3647.59,
-   3648.53
+   3649.42
   ]
  },
  "nettoyage": "2026-11-26"
