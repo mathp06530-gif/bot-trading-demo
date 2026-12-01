@@ -2758,12 +2758,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T12:00:25Z",
+ "derniere_execution": "2026-12-01T12:01:24Z",
  "historique": [
-  {
-   "date": "2026-11-29T09:44:24Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T09:45:25Z",
    "valeur": 92.63
@@ -14759,6 +14755,10 @@
   {
    "date": "2026-12-01T12:00:25Z",
    "valeur": 90.46
+  },
+  {
+   "date": "2026-12-01T12:01:24Z",
+   "valeur": 90.46
   }
  ],
  "compte": {
@@ -15652,22 +15652,22 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3659.89,
+   "prix": 3657.0,
    "plus_haut_20": 3704.67,
-   "plus_bas_20": 3544.4,
-   "ema200": 3865.76,
+   "plus_bas_20": 3551.45,
+   "ema200": 3863.71,
    "action": "Aucune action",
-   "atr": 39.46,
+   "atr": 38.74,
    "empilement": "position 2/3 possible quand le prix aura avancé de 182.82 de plus dans le bon sens",
    "dernier_refus": "cassure trop ancienne (depuis le 2026-11-11 12:00)"
   },
   "SILVER": {
    "nom": "Silver",
    "tendance": null,
-   "prix": 44.348,
+   "prix": 44.275,
    "plus_haut_20": 45.01,
-   "plus_bas_20": 40.71,
-   "ema200": 49.21,
+   "plus_bas_20": 40.84,
+   "ema200": 49.16,
    "action": "Aucune action",
    "atr": 0.88,
    "empilement": "position 2/3 possible quand le prix aura avancé de 3.75 de plus dans le bon sens",
@@ -15692,7 +15692,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3658.445,
+    "prix": 3656.77,
     "action": "À l'écart : signal 5 min en hausse, mais tendance 1 h en baisse et 4 h en baisse (pas d'accord)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 39.73 de plus dans le bon sens"
    }
@@ -16398,25 +16398,25 @@
  "cassure_garde": {},
  "graph_live": {
   "cassure_4h-GOLD": [
-   1796112000,
-   3650.3,
-   3670.23,
-   3640.85,
-   3659.89
+   1796126400,
+   3659.39,
+   3660.04,
+   3656.9,
+   3657.0
   ],
   "cassure_4h-SILVER": [
-   1796112000,
-   43.89,
-   44.44,
-   43.66,
-   44.35
+   1796126400,
+   44.3,
+   44.33,
+   44.27,
+   44.27
   ],
   "rapide-GOLD": [
    1796126400,
    3659.39,
    3660.04,
-   3658.19,
-   3658.45
+   3655.41,
+   3656.77
   ]
  },
  "nettoyage": "2026-11-26"
