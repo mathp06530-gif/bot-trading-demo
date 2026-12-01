@@ -2970,12 +2970,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T23:56:23Z",
+ "derniere_execution": "2026-12-01T23:57:23Z",
  "historique": [
-  {
-   "date": "2026-11-29T21:36:24Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T21:37:25Z",
    "valeur": 92.63
@@ -14971,6 +14967,10 @@
   {
    "date": "2026-12-01T23:56:23Z",
    "valeur": 91.0
+  },
+  {
+   "date": "2026-12-01T23:57:23Z",
+   "valeur": 91.0
   }
  ],
  "compte": {
@@ -16006,7 +16006,7 @@
   "SILVER": {
    "nom": "Silver",
    "tendance": null,
-   "prix": 42.993,
+   "prix": 42.959,
    "plus_haut_20": 45.01,
    "plus_bas_20": 41.28,
    "ema200": 49.05,
@@ -16036,9 +16036,9 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3597.61,
+    "prix": 3596.62,
     "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 25.84 de plus dans le bon sens"
+    "empilement": "position 2/2 possible quand le prix aura avancé de 24.84 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
@@ -16757,15 +16757,15 @@
    1796155200,
    43.36,
    43.44,
-   42.97,
-   42.99
+   42.96,
+   42.96
   ],
   "rapide-GOLD": [
    1796169300,
    3597.61,
    3597.89,
-   3597.26,
-   3597.61
+   3596.57,
+   3596.62
   ]
  },
  "nettoyage": "2026-11-26"
