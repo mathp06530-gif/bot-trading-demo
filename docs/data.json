@@ -2867,12 +2867,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T15:18:23Z",
+ "derniere_execution": "2026-12-01T15:19:23Z",
  "historique": [
-  {
-   "date": "2026-11-29T13:00:25Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T13:01:25Z",
    "valeur": 92.63
@@ -14868,15 +14864,19 @@
   {
    "date": "2026-12-01T15:18:23Z",
    "valeur": 91.04
+  },
+  {
+   "date": "2026-12-01T15:19:23Z",
+   "valeur": 91.08
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 91.04,
+  "solde": 91.08,
   "depot": 90.5,
-  "resultat_latent": 0.54,
-  "disponible": 87.69
+  "resultat_latent": 0.58,
+  "disponible": 87.73
  },
  "positions": [
   {
@@ -15724,7 +15724,7 @@
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
-  "2026-12-01": 91.04
+  "2026-12-01": 91.08
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15833,7 +15833,7 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3621.75,
+   "prix": 3614.77,
    "plus_haut_20": 3704.67,
    "plus_bas_20": 3551.45,
    "ema200": 3863.71,
@@ -15845,7 +15845,7 @@
   "SILVER": {
    "nom": "Silver",
    "tendance": null,
-   "prix": 43.200500000000005,
+   "prix": 43.1365,
    "plus_haut_20": 45.01,
    "plus_bas_20": 40.84,
    "ema200": 49.16,
@@ -15875,9 +15875,9 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3616.05,
+    "prix": 3614.28,
     "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 6.90 de plus dans le bon sens"
+    "empilement": "position 2/2 possible quand le prix aura avancé de 5.07 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
@@ -16589,22 +16589,22 @@
    1796126400,
    3659.39,
    3677.45,
-   3617.97,
-   3621.75
+   3612.06,
+   3614.77
   ],
   "cassure_4h-SILVER": [
    1796126400,
    44.3,
    44.51,
-   43.11,
-   43.2
+   43.07,
+   43.14
   ],
   "rapide-GOLD": [
    1796138100,
    3621.26,
    3622.51,
    3612.06,
-   3616.05
+   3614.28
   ]
  },
  "nettoyage": "2026-11-26"
