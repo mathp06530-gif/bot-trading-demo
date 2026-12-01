@@ -2929,12 +2929,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T19:15:23Z",
+ "derniere_execution": "2026-12-01T19:16:23Z",
  "historique": [
-  {
-   "date": "2026-11-29T16:55:24Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T16:56:24Z",
    "valeur": 92.63
@@ -14930,6 +14926,10 @@
   {
    "date": "2026-12-01T19:15:23Z",
    "valeur": 91.13
+  },
+  {
+   "date": "2026-12-01T19:16:23Z",
+   "valeur": 91.13
   }
  ],
  "compte": {
@@ -14947,7 +14947,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3645.1,
-   "resultat": 0.66,
+   "resultat": 0.65,
    "ouverte_le": "2026-12-01T15:00:23.831",
    "id": "00000000-780e-ce86-049f-c46d0015549e",
    "stop": 3632.98,
@@ -15771,7 +15771,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T15:00:23Z",
    "statut": "ouvert",
-   "resultat": 0.66,
+   "resultat": 0.65,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15980,7 +15980,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3609.17,
+    "prix": 3609.21,
     "action": "Position conservée",
     "empilement": "2 position(s) ouverte(s) sur ce marché (maximum 2)"
    }
@@ -16711,9 +16711,9 @@
   "rapide-GOLD": [
    1796152500,
    3609.5,
-   3609.51,
-   3609.17,
-   3609.17
+   3609.77,
+   3609.0,
+   3609.21
   ]
  },
  "nettoyage": "2026-11-26"
