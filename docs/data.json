@@ -2923,12 +2923,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T18:48:23Z",
+ "derniere_execution": "2026-12-01T18:49:23Z",
  "historique": [
-  {
-   "date": "2026-11-29T16:29:24Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T16:30:23Z",
    "valeur": 92.63
@@ -14924,15 +14920,19 @@
   {
    "date": "2026-12-01T18:48:23Z",
    "valeur": 91.11
+  },
+  {
+   "date": "2026-12-01T18:49:23Z",
+   "valeur": 91.12
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 91.11,
+  "solde": 91.12,
   "depot": 90.5,
-  "resultat_latent": 0.61,
-  "disponible": 84.42
+  "resultat_latent": 0.62,
+  "disponible": 84.44
  },
  "positions": [
   {
@@ -14941,7 +14941,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3645.1,
-   "resultat": 0.64,
+   "resultat": 0.65,
    "ouverte_le": "2026-12-01T15:00:23.831",
    "id": "00000000-780e-ce86-049f-c46d0015549e",
    "stop": 3632.98,
@@ -15765,7 +15765,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T15:00:23Z",
    "statut": "ouvert",
-   "resultat": 0.64,
+   "resultat": 0.65,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15822,7 +15822,7 @@
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
-  "2026-12-01": 91.11
+  "2026-12-01": 91.12
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15931,7 +15931,7 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3606.21,
+   "prix": 3609.85,
    "plus_haut_20": 3704.67,
    "plus_bas_20": 3552.16,
    "ema200": 3861.14,
@@ -15974,7 +15974,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3609.75,
+    "prix": 3610.32,
     "action": "Position conservée",
     "empilement": "2 position(s) ouverte(s) sur ce marché (maximum 2)"
    }
@@ -16693,7 +16693,7 @@
    3605.31,
    3613.65,
    3595.91,
-   3606.21
+   3609.85
   ],
   "cassure_4h-SILVER": [
    1796140800,
@@ -16705,9 +16705,9 @@
   "rapide-GOLD": [
    1796150700,
    3606.8,
-   3610.31,
+   3610.46,
    3606.4,
-   3609.75
+   3610.32
   ]
  },
  "nettoyage": "2026-11-26"
