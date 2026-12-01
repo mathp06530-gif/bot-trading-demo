@@ -2710,12 +2710,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T03:41:24Z",
+ "derniere_execution": "2026-12-01T03:42:24Z",
  "historique": [
-  {
-   "date": "2026-11-29T01:27:23Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T01:28:23Z",
    "valeur": 92.63
@@ -14711,15 +14707,19 @@
   {
    "date": "2026-12-01T03:41:24Z",
    "valeur": 91.43
+  },
+  {
+   "date": "2026-12-01T03:42:24Z",
+   "valeur": 91.37
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 91.43,
+  "solde": 91.37,
   "depot": 91.8,
-  "resultat_latent": -0.37,
-  "disponible": 71.6
+  "resultat_latent": -0.43,
+  "disponible": 71.53
  },
  "positions": [
   {
@@ -14728,7 +14728,7 @@
    "sens": "SELL",
    "taille": 0.021,
    "prix_entree": 1659.3,
-   "resultat": -0.82,
+   "resultat": -0.83,
    "ouverte_le": "2026-11-30T01:02:26.188",
    "id": "00000000-7768-de5a-049f-c46d0015549e",
    "stop": 1705.83,
@@ -14742,7 +14742,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3649.8,
-   "resultat": 0.45,
+   "resultat": 0.41,
    "ouverte_le": "2026-11-30T05:45:24.338",
    "id": "00000000-776a-7514-049f-c46d0015549e",
    "stop": 3686.3,
@@ -15246,7 +15246,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T01:02:26Z",
    "statut": "ouvert",
-   "resultat": -0.82,
+   "resultat": -0.83,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15294,7 +15294,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T05:45:24Z",
    "statut": "ouvert",
-   "resultat": 0.45,
+   "resultat": 0.41,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15522,7 +15522,7 @@
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
-  "2026-12-01": 91.43
+  "2026-12-01": 91.37
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15671,7 +15671,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3623.5699999999997,
+    "prix": 3626.33,
     "action": "À l'écart : signal 5 min en hausse, mais tendance 1 h en baisse et 4 h en baisse (pas d'accord)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 39.73 de plus dans le bon sens"
    }
@@ -16393,9 +16393,9 @@
   "rapide-GOLD": [
    1796096400,
    3623.28,
-   3623.68,
+   3626.8,
    3621.25,
-   3623.57
+   3626.33
   ]
  },
  "nettoyage": "2026-11-26"
