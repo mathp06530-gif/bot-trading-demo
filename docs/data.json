@@ -2701,10 +2701,16 @@
    "marche": "GOLD",
    "texte": "[Rapide] Plus d'accord avec la tendance de fond 1 h / 4 h (confirmé sur 3 bougies) : position fermée (gain/perte : 0.01). Statut : ACCEPTED",
    "strategie": "rapide"
+  },
+  {
+   "date": "2026-12-01T03:40:49Z",
+   "type": "erreur",
+   "marche": "",
+   "texte": "Connexion refusée (401). Vérifie la clé API, l'e-mail et le mot de passe de la clé dans les secrets GitHub. Détail : {\"errorCode\":\"error.invalid.api.key\"}"
   }
  ],
- "statut": "ok",
- "derniere_execution": "2026-12-01T03:39:25Z",
+ "statut": "erreur",
+ "derniere_execution": "2026-12-01T03:40:49Z",
  "historique": [
   {
    "date": "2026-11-29T01:26:23Z",
