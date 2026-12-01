@@ -2776,12 +2776,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T13:43:25Z",
+ "derniere_execution": "2026-12-01T13:44:25Z",
  "historique": [
-  {
-   "date": "2026-11-29T11:24:25Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T11:25:24Z",
    "valeur": 92.63
@@ -14777,6 +14773,10 @@
   {
    "date": "2026-12-01T13:43:25Z",
    "valeur": 90.46
+  },
+  {
+   "date": "2026-12-01T13:44:24Z",
+   "valeur": 90.46
   }
  ],
  "compte": {
@@ -15670,7 +15670,7 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3646.66,
+   "prix": 3646.83,
    "plus_haut_20": 3704.67,
    "plus_bas_20": 3551.45,
    "ema200": 3863.71,
@@ -15711,7 +15711,7 @@
      "tendance_4h": "SELL",
      "adx": 19.1
     },
-    "prix": 3645.71,
+    "prix": 3646.3,
     "action": "En attente : tendance 5 min trop faible (ADX 19 ≤ 20)",
     "empilement": "position 2/2 possible quand le prix aura avancé de 39.73 de plus dans le bon sens"
    }
@@ -16420,8 +16420,8 @@
    1796126400,
    3659.39,
    3677.45,
-   3645.49,
-   3646.66
+   3642.96,
+   3646.83
   ],
   "cassure_4h-SILVER": [
    1796126400,
@@ -16435,7 +16435,7 @@
    3645.76,
    3648.46,
    3642.96,
-   3645.71
+   3646.3
   ]
  },
  "nettoyage": "2026-11-26"
