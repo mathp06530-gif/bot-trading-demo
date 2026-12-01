@@ -2632,12 +2632,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T01:07:24Z",
+ "derniere_execution": "2026-12-01T01:08:24Z",
  "historique": [
-  {
-   "date": "2026-11-28T22:54:23Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-28T22:55:22Z",
    "valeur": 92.63
@@ -14633,15 +14629,19 @@
   {
    "date": "2026-12-01T01:07:24Z",
    "valeur": 92.12
+  },
+  {
+   "date": "2026-12-01T01:08:24Z",
+   "valeur": 92.25
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 92.12,
+  "solde": 92.25,
   "depot": 91.87,
-  "resultat_latent": 0.25,
-  "disponible": 69.33
+  "resultat_latent": 0.38,
+  "disponible": 69.47
  },
  "positions": [
   {
@@ -14650,7 +14650,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3611.51,
-   "resultat": -0.22,
+   "resultat": -0.15,
    "ouverte_le": "2026-12-01T00:15:24.093",
    "id": "00000000-77b1-6735-049f-c46d0015549e",
    "stop": 3642.71,
@@ -14678,7 +14678,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3649.8,
-   "resultat": 0.49,
+   "resultat": 0.55,
    "ouverte_le": "2026-11-30T05:45:24.338",
    "id": "00000000-776a-7514-049f-c46d0015549e",
    "stop": 3686.3,
@@ -15230,7 +15230,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-11-30T05:45:24Z",
    "statut": "ouvert",
-   "resultat": 0.49,
+   "resultat": 0.55,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15399,7 +15399,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T00:15:24Z",
    "statut": "ouvert",
-   "resultat": -0.22,
+   "resultat": -0.15,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15428,7 +15428,7 @@
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
-  "2026-12-01": 92.12
+  "2026-12-01": 92.25
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15579,9 +15579,9 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3619.2349999999997,
+    "prix": 3618.35,
     "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 43.67 de plus dans le bon sens"
+    "empilement": "position 2/2 possible quand le prix aura avancé de 41.76 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
@@ -16306,9 +16306,9 @@
   "rapide-GOLD": [
    1796087100,
    3614.64,
-   3620.07,
+   3623.45,
    3613.59,
-   3619.23
+   3618.35
   ]
  },
  "nettoyage": "2026-11-26"
