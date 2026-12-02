@@ -3025,12 +3025,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-02T04:14:25Z",
+ "derniere_execution": "2026-12-02T04:15:24Z",
  "historique": [
-  {
-   "date": "2026-11-30T01:56:24Z",
-   "valeur": 92.71
-  },
   {
    "date": "2026-11-30T01:57:24Z",
    "valeur": 92.7
@@ -15026,15 +15022,19 @@
   {
    "date": "2026-12-02T04:14:25Z",
    "valeur": 90.66
+  },
+  {
+   "date": "2026-12-02T04:15:24Z",
+   "valeur": 90.6
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 90.66,
+  "solde": 90.6,
   "depot": 90.81,
-  "resultat_latent": -0.15,
-  "disponible": 84.0
+  "resultat_latent": -0.21,
+  "disponible": 83.94
  },
  "positions": [
   {
@@ -15043,7 +15043,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3572.75,
-   "resultat": -0.4,
+   "resultat": -0.42,
    "ouverte_le": "2026-12-02T02:14:24.250",
    "id": "00000000-7814-2b4c-049f-c46d0015549e",
    "stop": 3608.46,
@@ -15057,7 +15057,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3607.49,
-   "resultat": 0.24,
+   "resultat": 0.22,
    "ouverte_le": "2026-12-01T21:10:23.530",
    "id": "00000000-7811-fecb-049f-c46d0015549e",
    "stop": 3606.99,
@@ -15925,7 +15925,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T21:10:23Z",
    "statut": "ouvert",
-   "resultat": 0.24,
+   "resultat": 0.22,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15953,7 +15953,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-02T02:14:24Z",
    "statut": "ouvert",
-   "resultat": -0.4,
+   "resultat": -0.42,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15983,7 +15983,7 @@
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
   "2026-12-01": 91.01,
-  "2026-12-02": 90.66
+  "2026-12-02": 90.6
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -16129,18 +16129,18 @@
   "nom": "Rapide 5 min : EMA 9/50 dans le sens des tendances 1 h et 4 h, ADX > 20, stop 1 %, suiveur 1 %, sortie au prix d'entrée après +0.5 R, garde 60 % du gain après +1.5 R, sortie si le croisement inverse dure 3 bougies, jusqu'à 2 position(s), risque 1 % (expérimentale)",
   "marches": {
    "GOLD": {
-    "tendance": "SELL",
+    "tendance": "BUY",
     "filtre": {
-     "signal_5min": "SELL",
+     "signal_5min": "BUY",
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3593.365,
-    "action": "Position conservée",
+    "prix": 3595.49,
+    "action": "Position gardée : le signal contraire n'est pas encore confirmé",
     "empilement": "2 position(s) ouverte(s) sur ce marché (maximum 2)"
    }
   },
-  "tendance": "SELL",
+  "tendance": "BUY",
   "meilleur": {
    "00000000-7811-fecb-049f-c46d0015549e": {
     "depuis": "2026-12-01T21:10:00",
@@ -16864,11 +16864,11 @@
    42.88
   ],
   "rapide-GOLD": [
-   1796184600,
-   3591.57,
-   3593.59,
-   3591.02,
-   3593.36
+   1796184900,
+   3594.68,
+   3595.64,
+   3594.07,
+   3595.49
   ]
  },
  "nettoyage": "2026-11-26"
