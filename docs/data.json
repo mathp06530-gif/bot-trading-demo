@@ -2991,12 +2991,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-02T01:04:23Z",
+ "derniere_execution": "2026-12-02T01:05:23Z",
  "historique": [
-  {
-   "date": "2026-11-29T22:44:24Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T22:45:25Z",
    "valeur": 92.63
@@ -14992,15 +14988,19 @@
   {
    "date": "2026-12-02T01:04:23Z",
    "valeur": 91.18
+  },
+  {
+   "date": "2026-12-02T01:05:23Z",
+   "valeur": 91.19
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 91.18,
+  "solde": 91.19,
   "depot": 90.81,
-  "resultat_latent": 0.37,
-  "disponible": 87.86
+  "resultat_latent": 0.38,
+  "disponible": 87.87
  },
  "positions": [
   {
@@ -15009,7 +15009,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3607.49,
-   "resultat": 0.38,
+   "resultat": 0.37,
    "ouverte_le": "2026-12-01T21:10:23.530",
    "id": "00000000-7811-fecb-049f-c46d0015549e",
    "stop": 3620.4,
@@ -15877,7 +15877,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T21:10:23Z",
    "statut": "ouvert",
-   "resultat": 0.38,
+   "resultat": 0.37,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15907,7 +15907,7 @@
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
   "2026-12-01": 91.01,
-  "2026-12-02": 91.18
+  "2026-12-02": 91.19
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -16058,16 +16058,16 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3586.155,
+    "prix": 3586.355,
     "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 14.15 de plus dans le bon sens"
+    "empilement": "position 2/2 possible quand le prix aura avancé de 14.35 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
   "meilleur": {
    "00000000-7811-fecb-049f-c46d0015549e": {
     "depuis": "2026-12-01T21:10:00",
-    "prix": 3583.2200000000003
+    "prix": 3580.835
    }
   },
   "entree_bougie": {
@@ -16783,11 +16783,11 @@
    42.76
   ],
   "rapide-GOLD": [
-   1796173200,
-   3587.32,
-   3590.79,
-   3580.84,
-   3586.16
+   1796173500,
+   3588.01,
+   3588.01,
+   3586.36,
+   3586.36
   ]
  },
  "nettoyage": "2026-11-26"
