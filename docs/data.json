@@ -2967,15 +2967,18 @@
    "marche": "GOLD",
    "texte": "[Rapide] Stop suiveur déplacé de 3639.26 à 3635.32 pour garder le gain.",
    "strategie": "rapide"
+  },
+  {
+   "date": "2026-12-02T00:00:23Z",
+   "type": "stop",
+   "marche": "GOLD",
+   "texte": "[Rapide] Stop suiveur déplacé de 3635.32 à 3631.47 pour garder le gain.",
+   "strategie": "rapide"
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-01T23:59:23Z",
+ "derniere_execution": "2026-12-02T00:00:23Z",
  "historique": [
-  {
-   "date": "2026-11-29T21:39:24Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T21:40:25Z",
    "valeur": 92.63
@@ -14971,15 +14974,19 @@
   {
    "date": "2026-12-01T23:59:23Z",
    "valeur": 91.01
+  },
+  {
+   "date": "2026-12-02T00:00:23Z",
+   "valeur": 91.02
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 91.01,
+  "solde": 91.02,
   "depot": 90.81,
-  "resultat_latent": 0.2,
-  "disponible": 87.68
+  "resultat_latent": 0.21,
+  "disponible": 87.69
  },
  "positions": [
   {
@@ -14988,10 +14995,10 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3607.49,
-   "resultat": 0.2,
+   "resultat": 0.19,
    "ouverte_le": "2026-12-01T21:10:23.530",
    "id": "00000000-7811-fecb-049f-c46d0015549e",
-   "stop": 3635.32,
+   "stop": 3631.47,
    "stop_garanti": true,
    "objectif": null,
    "strategie": "rapide"
@@ -15851,12 +15858,12 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3607.49,
-   "stop": 3635.32,
+   "stop": 3631.47,
    "objectif": null,
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T21:10:23Z",
    "statut": "ouvert",
-   "resultat": 0.2,
+   "resultat": 0.19,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15885,7 +15892,8 @@
   "2026-11-28": 92.63,
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
-  "2026-12-01": 91.01
+  "2026-12-01": 91.01,
+  "2026-12-02": 91.02
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -15943,7 +15951,7 @@
   }
  },
  "garde_fous": {
-  "debut_jour": 92.26,
+  "debut_jour": 91.02,
   "plus_haut": 97.04,
   "regles": {
    "perte_max_pct": 50.0,
@@ -15954,7 +15962,7 @@
    "pause_stops_h": 24.0
   },
   "coupe_circuit": false,
-  "jour": "2026-12-01"
+  "jour": "2026-12-02"
  },
  "actualites": {
   "annonces": [
@@ -15997,7 +16005,7 @@
    "prix": 3596.51,
    "plus_haut_20": 3704.67,
    "plus_bas_20": 3552.16,
-   "ema200": 3858.72,
+   "ema200": 3858.71,
    "action": "Aucune action",
    "atr": 39.81,
    "empilement": "position 2/3 possible quand le prix aura avancé de 182.82 de plus dans le bon sens",
@@ -16036,16 +16044,16 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3596.385,
-    "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 24.61 de plus dans le bon sens"
+    "prix": 3595.515,
+    "action": "Stop suiveur déplacé",
+    "empilement": "position 2/2 possible quand le prix aura avancé de 23.52 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
   "meilleur": {
    "00000000-7811-fecb-049f-c46d0015549e": {
     "depuis": "2026-12-01T21:10:00",
-    "prix": 3596.43
+    "prix": 3594.055
    }
   },
   "entree_bougie": {
@@ -16761,11 +16769,11 @@
    42.96
   ],
   "rapide-GOLD": [
-   1796169300,
-   3597.61,
-   3597.89,
-   3596.23,
-   3596.39
+   1796169600,
+   3595.34,
+   3596.07,
+   3595.23,
+   3595.51
   ]
  },
  "nettoyage": "2026-11-26"
