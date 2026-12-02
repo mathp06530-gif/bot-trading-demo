@@ -187,6 +187,21 @@ def momentum_fin(d, tz, heure_derniere, seuil=0.0):
     return out
 
 
+def adaptatif(d, entrees, fenetre=120):
+    """Suit le momentum OU le retournement : garde le sens qui a gagné (brut) sur les `fenetre` derniers signaux
+    déjà terminés (aucune triche : seulement le passé)."""
+    r = (d.mid_c / d.mid_o - 1)
+    gains = [s * r.get(t, np.nan) for t, s in entrees]
+    out = []
+    for k, (t, s) in enumerate(entrees):
+        passe = np.array(gains[max(0, k - fenetre):k], dtype=float)
+        passe = passe[np.isfinite(passe)]
+        if len(passe) < fenetre // 2:
+            continue
+        out.append((t, s if passe.mean() > 0 else -s))
+    return out
+
+
 def retournement_ouverture(d15, tz, h_ouv, m_ouv):
     """Bougies 15 min. Mouvement de la 1re demi-heure ; s'il dépasse son écart-type des 20 derniers jours, on joue
     le retour pendant 1 h (4 bougies)."""
@@ -223,6 +238,8 @@ def regles(dossier):
         out.append(("1b. Dérive de nuit, après une baisse US", e, derive_nuit(d, True), 60, 1, d))
         out.append(("4. Momentum dernière heure US", e, momentum_fin(d, "America/New_York", 15), 60, 1, d))
         out.append(("4b. Momentum dernière heure US, journée > 1 %", e, momentum_fin(d, "America/New_York", 15, 0.01), 60, 1, d))
+        out.append(("4e. Dernière heure US ADAPTATIVE (suit ce qui marche)", e, adaptatif(d, momentum_fin(d, "America/New_York", 15)), 60, 1, d))
+        out.append(("4f. Dernière heure US ADAPTATIVE, journée > 1 %", e, adaptatif(d, momentum_fin(d, "America/New_York", 15, 0.01), 60), 60, 1, d))
     for e in ["DE40", "UK100"]:
         d = h(e)
         if d is None:
@@ -230,6 +247,7 @@ def regles(dossier):
         tz, hd = ("Europe/Berlin", 16) if e == "DE40" else ("Europe/London", 15)
         out.append(("4c. Momentum dernière heure Europe", e, momentum_fin(d, tz, hd), 60, 1, d))
         out.append(("4d. Momentum dernière heure Europe, journée > 1 %", e, momentum_fin(d, tz, hd, 0.01), 60, 1, d))
+        out.append(("4g. Dernière heure Europe ADAPTATIVE", e, adaptatif(d, momentum_fin(d, tz, hd)), 60, 1, d))
         out.append(("1c. Ouverture Europe 8h-9h Paris (achat)", e, heure_fixe(d, "Europe/Paris", 8, +1), 60, 1, d))
     for e in PAIRES_USD_DEVANT + PAIRES_USD_DERRIERE:
         d = h(e)
