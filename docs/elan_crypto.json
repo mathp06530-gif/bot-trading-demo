@@ -41,7 +41,7 @@
  "nom": "Élan crypto 4 h (bot à part, expérimental)",
  "risque_pct": 1.0,
  "actif": true,
- "dernier_tour": "2026-12-02T01:09:38Z",
+ "dernier_tour": "2026-12-02T03:49:41Z",
  "deals": {},
  "ordres": [
   {
@@ -93,7 +93,7 @@
    "sma200": 79.96363950000001,
    "bougie": "2026-12-01 20:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
-   "action": "Spread trop cher"
+   "action": "Signal déjà utilisé"
   },
   "XRPUSD": {
    "nom": "XRP",
