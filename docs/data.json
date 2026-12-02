@@ -3039,12 +3039,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-02T04:38:24Z",
+ "derniere_execution": "2026-12-02T04:39:24Z",
  "historique": [
-  {
-   "date": "2026-11-30T02:20:24Z",
-   "valeur": 92.7
-  },
   {
    "date": "2026-11-30T02:21:25Z",
    "valeur": 92.72
@@ -15040,6 +15036,10 @@
   {
    "date": "2026-12-02T04:38:24Z",
    "valeur": 90.53
+  },
+  {
+   "date": "2026-12-02T04:39:24Z",
+   "valeur": 90.53
   }
  ],
  "compte": {
@@ -16079,7 +16079,7 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3600.8199999999997,
+   "prix": 3600.135,
    "plus_haut_20": 3704.67,
    "plus_bas_20": 3557.69,
    "ema200": 3853.42,
@@ -16091,7 +16091,7 @@
   "SILVER": {
    "nom": "Silver",
    "tendance": null,
-   "prix": 43.069,
+   "prix": 43.071,
    "plus_haut_20": 45.01,
    "plus_bas_20": 41.34,
    "ema200": 48.92,
@@ -16119,7 +16119,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3600.525,
+    "prix": 3600.38,
     "action": "À l'écart : signal 5 min en hausse, mais tendance 1 h en baisse et 4 h en baisse (pas d'accord)",
     "empilement": "2 position(s) ouverte(s) sur ce marché (maximum 2)"
    }
@@ -16829,12 +16829,12 @@
    3587.68,
    3602.18,
    3586.62,
-   3600.82
+   3600.14
   ],
   "cassure_4h-SILVER": [
    1796184000,
    42.76,
-   43.09,
+   43.1,
    42.74,
    43.07
   ],
@@ -16843,7 +16843,7 @@
    3601.88,
    3602.07,
    3599.53,
-   3600.53
+   3600.38
   ]
  },
  "nettoyage": "2026-11-26"
