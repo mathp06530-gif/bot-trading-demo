@@ -88,3 +88,17 @@ Les limites, honnêtement :
 2. Les frais simulés sont ceux de MoonX. Une société de comptes financés facture souvent plus cher sur la crypto (spread, commission), ce qui réduit ces chiffres.
 3. D'autres règles (gain max par jour, interdiction des « paris », bots interdits) peuvent faire annuler un paiement. Dans la réalité, environ 7 % des participants touchent un paiement.
 4. **Il faut avoir 18 ans et passer la vérification d'identité à son propre nom. Le compte d'un parent est interdit** (« tiers »).
+
+## Partie 4 bis : avec les règles EXACTES de l'offre MoonX 10 k (capture de Mathis, 2/12/2026)
+
+L'offre : 79 $, étape 1 à +10 %, perte max 4 % par jour et **6 %** au total, 5 jours de trading minimum, levier 1:100. Sur le compte financé : règle de cohérence 45 %, paiement tous les 14 jours, 80 % pour le trader.
+Les 6 % de perte totale sont plus serrés que les 8 % du challenge type, ce qui fait baisser les chances.
+
+- Sur 75 réglages testés (5 méthodes × 3 cryptos × 5 mises), **15 sont positifs**. En moyenne, ils sont négatifs.
+- Le meilleur plan est 1 trade par jour sur ETH ou SOL, stop 2 %, objectif 4 %, 1,5 à 2 % du compte risqués :
+  - challenge réussi 26 à 32 % du temps ;
+  - au moins un paiement **12 à 16 %** du temps (1 essai sur 7 ou 8), 1 100 à 1 450 $ en moyenne ;
+  - 500 à 640 $ dépensés en moyenne avant ce premier paiement, soit +64 à +134 $ par essai.
+- Sur BTC, le même plan est presque à zéro. Le scalping et le Silver Bullet perdent.
+- Ces chiffres sont fragiles : on a choisi le meilleur réglage parmi 75. Il faut s'attendre à moins en vrai.
+- « Connectez votre IA (MCP) » est un bouton général de MoonX. Ce n'est pas une preuve que les bots sont autorisés sur un compte financé : il faut le confirmer dans les conditions de l'offre. Et il faut toujours avoir 18 ans, avec une vérification d'identité à son propre nom.
