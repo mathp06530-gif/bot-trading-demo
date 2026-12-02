@@ -21,3 +21,22 @@ Au total, 66 couples piste x marché. Tableau complet : RAPPORT.md.
 1. Les effets d'heure publiés sont réels avant frais : le hasard ne les explique pas. Mais ils valent 0,5 à 3 pb par trade, alors que le spread Capital.com coûte 0,3 à 2 pb sur les indices et le forex, et beaucoup plus sur la crypto et l'argent.
 2. Le seul effet assez gros (fin de séance US les jours qui bougent) a changé de sens en 2024. Aujourd'hui, c'est le **retournement** qui marche, ce qui confirme la piste déjà suivie en direct.
 3. Rien n'est ajouté à l'armée de bots.
+
+---
+
+# Partie 2 : crypto très court avec les frais MoonX / BYDFi (2/12/2026)
+
+Frais BYDFi pour les futures perpétuels : 0,02 % par côté en ordre limite (4 pb aller-retour) et 0,055-0,06 % au marché (13 pb avec le glissement). Ces chiffres viennent de Coin Bureau (01/2026) et de FXEmpire. Le connecteur MoonX ne donne pas l'écart achat/vente du forex et des CFD : impossible de recalculer les pistes indices/or/forex avec les vrais frais MoonX. Mais même avec zéro frais, ces pistes étaient au mieux à +3 pb, et elles se sont inversées en 2024.
+
+Données : bougies 5 min des perpétuels Binance, de 2020 à 11/2026 (BTC, ETH, SOL, XRP, DOGE), plus les taux de financement. 23 pistes × 5 cryptos ≈ 115 tests. Avec autant de tests, 1 ou 2 « p < 0,01 » peuvent sortir par pur hasard.
+
+**Aucune piste ne gagne avec des ordres au marché.** Trois petites pistes tiennent sur les 3 périodes, mais seulement avec des ordres limite (et à condition qu'ils soient remplis) :
+| Piste | Résultat |
+|---|---|
+| Capture du financement extrême sur BTC : 5 min avant le financement, se placer du côté qui le reçoit quand le taux dépasse 2 écarts-types, garder 1 h | +9 pb brut (12,6 / 6,8 / 6,6 selon la période), soit +5 pb net en limite, environ 60 trades par an. Le prix seul (sans le financement) est aussi positif sur les 3 périodes. Les seuils 1,5 et 3 écarts-types restent positifs. **Mais ça ne marche ni sur ETH, ni sur XRP, ni sur DOGE**, et c'est instable sur SOL. |
+| Le BTC mène ETH : après une bougie 5 min du BTC à plus de 3 écarts-types, si ETH n'a pas encore suivi, prendre ETH dans le même sens pendant 1 h | +4,3 / +6,1 / +6,3 pb brut, soit +1,3 pb net en limite. C'est faux sur SOL et faible sur XRP et DOGE. |
+| Achat dans l'heure qui suit l'échéance des options Deribit (vendredi 8 h-9 h UTC), BTC et ETH | BTC +10 / +4,7 / +8,7 pb, ETH +7,8 / +6,2 / +10,5 pb, soit environ +4 pb net en limite, une fois par semaine. Le sens a été choisi avant 2023 et s'est confirmé ensuite. |
+
+Rejeté : momentum de fin de journée (fort avant 2023, disparu ensuite), excès de 5 min (ni le retour ni la suite ne tiennent), flux acheteurs, Shen 2022, ouverture de Wall Street, trou du CME (« le trou se referme » : faux, il perd sur BTC et SOL), heure avant le financement.
+
+Ordres de grandeur : +5 pb par trade × environ 60 trades par an sur 1 000 € exposés (100 € avec un levier de 10), cela fait environ +30 € par an. C'est une vraie petite avance, pas une machine à 10 k€.
