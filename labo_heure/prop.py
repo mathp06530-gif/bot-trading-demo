@@ -19,18 +19,22 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from crypto import bougies  # noqa: E402
 from doubler import FRAIS, atr, en15, hasard, rejouer, silver_bullet, supertrend  # noqa: E402
 
-PRIX, CAP, OBJ, PERTE_JOUR, PERTE_MAX, PART = 85.0, 10000.0, 0.08, 0.04, 0.08, 0.80
-JOURS_CHALLENGE, JOURS_FINANCE, PAIEMENT_JOURS, PAIEMENT_MIN = 30, 90, 14, 100.0
+# Règles EXACTES de l'offre MoonX 10 k (capture de Mathis, 2/12/2026) : 79 $, étape 1 +10 %, perte max 4 %/jour et
+# 6 % au total, 5 jours de trading minimum, levier 1:100 ; financé : pas d'objectif, mêmes pertes max, règle de
+# cohérence 45 % (le meilleur jour <= 45 % du gain de la période), paiement tous les 14 jours, 80 % pour le trader.
+# Pas de limite de temps affichée pour l'étape 1 : on la coupe à 60 jours.
+PRIX, CAP, OBJ, PERTE_JOUR, PERTE_MAX, PART = 79.0, 10000.0, 0.10, 0.04, 0.06, 0.80
+JOURS_CHALLENGE, JOURS_FINANCE, PAIEMENT_JOURS, PAIEMENT_MIN, COHERENCE, JOURS_MIN = 60, 90, 14, 1.0, 0.45, 5
 
 
-def gros_pari(d):
-    """Un trade par jour à 0 h UTC, sens au hasard, stop 2 %, objectif 4 % (2R) : peu de trades, frais faibles."""
+def gros_pari(d, stop=0.02, obj=0.04):
+    """Un trade par jour à 0 h UTC, sens au hasard, stop et objectif fixes : peu de trades, frais faibles."""
     rng = np.random.default_rng(5)
     out = []
     for i in np.where((d.index.hour == 0) & (d.index.minute == 0))[0]:
         s = 1 if rng.random() < 0.5 else -1
         e = d.open.iloc[i]
-        out.append((i, s, e * (1 - 0.02 * s), e * (1 + 0.04 * s), i + 287))
+        out.append((i, s, e * (1 - stop * s), e * (1 + obj * s), i + 287))
     return out
 
 
@@ -40,6 +44,7 @@ def jouer(tr, debut, jours, risque, regle_paiement):
     a, b = t.searchsorted(debut), t.searchsorted(debut + pd.Timedelta(days=jours))
     eq, jour, depart_jour, paye = CAP, None, CAP, 0.0
     dernier_paiement = debut
+    jours_trades, gains_jour = set(), {}
     for k in range(a, b):
         tk = t.iloc[k]
         if tk.date() != jour:
@@ -48,14 +53,18 @@ def jouer(tr, debut, jours, risque, regle_paiement):
         pire = eq - notion * tr.pire.iloc[k]
         if pire < depart_jour * (1 - PERTE_JOUR) or pire < CAP * (1 - PERTE_MAX):
             return "raté", paye, tk
-        eq += notion * tr.net.iloc[k]
+        g = notion * tr.net.iloc[k]
+        eq += g
+        jours_trades.add(tk.date())
+        gains_jour[tk.date()] = gains_jour.get(tk.date(), 0.0) + g
         if eq < depart_jour * (1 - PERTE_JOUR) or eq < CAP * (1 - PERTE_MAX):
             return "raté", paye, tk
-        if not regle_paiement and eq >= CAP * (1 + OBJ):
+        if not regle_paiement and eq >= CAP * (1 + OBJ) and len(jours_trades) >= JOURS_MIN:
             return "réussi", 0.0, tk
         if regle_paiement and tk - dernier_paiement >= pd.Timedelta(days=PAIEMENT_JOURS) and eq - CAP >= PAIEMENT_MIN:
-            paye += PART * (eq - CAP)
-            eq, dernier_paiement = CAP, tk
+            if max(gains_jour.values()) <= COHERENCE * (eq - CAP):
+                paye += PART * (eq - CAP)
+                eq, dernier_paiement, gains_jour = CAP, tk, {}
     return "temps", paye, debut + pd.Timedelta(days=jours)
 
 
@@ -93,15 +102,16 @@ def principal():
         for nom, base, sig in [("Supertrend 10/3 15 min (meilleure méthode d'influenceur)", d15, supertrend(d15)),
                                ("Silver Bullet ICT", d, silver_bullet(d)),
                                ("Gros pari quotidien au hasard (stop 2 %, objectif 4 %)", d, gros_pari(d)),
+                               ("Gros pari quotidien au hasard (stop 1,5 %, objectif 4,5 %)", d, gros_pari(d, 0.015, 0.045)),
                                ("Pile ou face 5 min (stop 1 ATR, 2R)", d, hasard(d))]:
             tr = rejouer(base, sig, FRAIS)
-            for risque in (0.005, 0.01, 0.02, 0.035):
+            for risque in (0.0025, 0.005, 0.01, 0.015, 0.02):
                 r = simuler(tr, risque)
                 r.update({"methode": nom, "marche": s, "risque_par_trade_pct": round(risque * 100, 1)})
                 res.append(r)
                 print(r, flush=True)
     sortie.write_text(json.dumps(res, indent=1, ensure_ascii=False))
-    L = ["# Labo « compte financé 10 k » (challenge type 1 étape, 85 $)", "",
+    L = ["# Labo « compte financé MoonX 10 k » (règles exactes de l'offre, 79 $)", "",
          f"Règles simulées : objectif +{OBJ*100:.0f} % en {JOURS_CHALLENGE} j, perte max {PERTE_JOUR*100:.0f} %/jour et {PERTE_MAX*100:.0f} % au total ; "
          f"financé : paiement toutes les {PAIEMENT_JOURS} j (min {PAIEMENT_MIN:.0f} $), {PART*100:.0f} % pour toi, {JOURS_FINANCE} j joués. Frais MoonX au marché.", "",
          "| Méthode | Marché | Risque / trade | Challenge réussi | Au moins 1 paiement | Paiement moyen si payé | Essais avant 1 paiement | Coût moyen avant 1 paiement | Gain moyen par essai (après 85 $) |",
