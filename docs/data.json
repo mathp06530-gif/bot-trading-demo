@@ -3016,10 +3016,16 @@
    "marche": "GOLD",
    "texte": "[Rapide] Stop suiveur déplacé de 3610.66 à 3606.99 pour garder le gain.",
    "strategie": "rapide"
+  },
+  {
+   "date": "2026-12-02T03:24:49Z",
+   "type": "erreur",
+   "marche": "",
+   "texte": "Connexion refusée (401). Vérifie la clé API, l'e-mail et le mot de passe de la clé dans les secrets GitHub. Détail : {\"errorCode\":\"error.invalid.api.key\"}"
   }
  ],
- "statut": "ok",
- "derniere_execution": "2026-12-02T03:23:24Z",
+ "statut": "erreur",
+ "derniere_execution": "2026-12-02T03:24:49Z",
  "historique": [
   {
    "date": "2026-11-30T01:06:24Z",
