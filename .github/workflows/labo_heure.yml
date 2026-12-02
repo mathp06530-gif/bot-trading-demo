@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [claude/project-thread-e84xh6]
-    paths: ["labo_heure/*.py", ".github/workflows/labo_heure.yml"]
+    paths: ["labo_heure/*.py", "labo_heure/*.sh", ".github/workflows/labo_heure.yml"]
 
 permissions:
   contents: write
@@ -41,15 +41,27 @@ jobs:
         with:
           path: donnees_heure
           key: labo-heure-v1-${{ github.run_id }}
+      - uses: actions/cache/restore@v4
+        with:
+          path: donnees_binance
+          key: labo-binance-v1-${{ github.run_id }}
+          restore-keys: labo-binance-v1-
+      - run: bash labo_heure/binance.sh donnees_binance
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: donnees_binance
+          key: labo-binance-v1-${{ github.run_id }}
+      - run: python -u labo_heure/crypto.py donnees_binance labo_heure/RAPPORT_CRYPTO.md labo_heure/resultats_crypto.json
       - run: python -u labo_heure/labo.py donnees_heure labo_heure/RAPPORT.md labo_heure/resultats.json
       - run: |
           git config user.name "bot-trading-demo"
           git config user.email "bot-trading-demo@users.noreply.github.com"
-          cp labo_heure/RAPPORT.md labo_heure/resultats.json /tmp/
+          cp labo_heure/RAPPORT*.md labo_heure/resultats*.json /tmp/
           for i in 1 2 3 4 5; do
             git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard "origin/$GITHUB_REF_NAME"
-            cp /tmp/RAPPORT.md /tmp/resultats.json labo_heure/
-            git add labo_heure/RAPPORT.md labo_heure/resultats.json
+            cp /tmp/RAPPORT*.md /tmp/resultats*.json labo_heure/
+            git add labo_heure/RAPPORT*.md labo_heure/resultats*.json
             git diff --cached --quiet && exit 0
             git commit -qm "Labo une heure max : résultats"
             git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
