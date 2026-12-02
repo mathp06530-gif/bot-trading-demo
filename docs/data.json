@@ -2977,12 +2977,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-02T00:34:23Z",
+ "derniere_execution": "2026-12-02T00:35:24Z",
  "historique": [
-  {
-   "date": "2026-11-29T22:14:25Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T22:15:24Z",
    "valeur": 92.63
@@ -14978,15 +14974,19 @@
   {
    "date": "2026-12-02T00:34:23Z",
    "valeur": 91.01
+  },
+  {
+   "date": "2026-12-02T00:35:24Z",
+   "valeur": 91.04
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 91.01,
+  "solde": 91.04,
   "depot": 90.81,
-  "resultat_latent": 0.2,
-  "disponible": 87.68
+  "resultat_latent": 0.23,
+  "disponible": 87.71
  },
  "positions": [
   {
@@ -14995,7 +14995,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3607.49,
-   "resultat": 0.2,
+   "resultat": 0.24,
    "ouverte_le": "2026-12-01T21:10:23.530",
    "id": "00000000-7811-fecb-049f-c46d0015549e",
    "stop": 3631.47,
@@ -15863,7 +15863,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T21:10:23Z",
    "statut": "ouvert",
-   "resultat": 0.2,
+   "resultat": 0.24,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15893,7 +15893,7 @@
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
   "2026-12-01": 91.01,
-  "2026-12-02": 91.01
+  "2026-12-02": 91.04
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -16044,9 +16044,9 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3595.6400000000003,
+    "prix": 3594.485,
     "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 23.71 de plus dans le bon sens"
+    "empilement": "position 2/2 possible quand le prix aura avancé de 22.56 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
@@ -16769,11 +16769,11 @@
    42.92
   ],
   "rapide-GOLD": [
-   1796171400,
-   3597.97,
-   3600.09,
-   3595.26,
-   3595.64
+   1796171700,
+   3595.43,
+   3595.59,
+   3593.32,
+   3594.49
   ]
  },
  "nettoyage": "2026-11-26"
