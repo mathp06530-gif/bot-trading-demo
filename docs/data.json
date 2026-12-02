@@ -3024,13 +3024,9 @@
    "texte": "Connexion refusée (401). Vérifie la clé API, l'e-mail et le mot de passe de la clé dans les secrets GitHub. Détail : {\"errorCode\":\"error.invalid.api.key\"}"
   }
  ],
- "statut": "erreur",
- "derniere_execution": "2026-12-02T03:24:49Z",
+ "statut": "ok",
+ "derniere_execution": "2026-12-02T03:25:24Z",
  "historique": [
-  {
-   "date": "2026-11-30T01:06:24Z",
-   "valeur": 92.71
-  },
   {
    "date": "2026-11-30T01:07:25Z",
    "valeur": 92.68
@@ -15026,15 +15022,19 @@
   {
    "date": "2026-12-02T03:23:24Z",
    "valeur": 91.35
+  },
+  {
+   "date": "2026-12-02T03:25:24Z",
+   "valeur": 91.34
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 91.35,
+  "solde": 91.34,
   "depot": 90.81,
-  "resultat_latent": 0.54,
-  "disponible": 84.72
+  "resultat_latent": 0.53,
+  "disponible": 84.71
  },
  "positions": [
   {
@@ -15983,7 +15983,7 @@
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
   "2026-12-01": 91.01,
-  "2026-12-02": 91.35
+  "2026-12-02": 91.34
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -16092,7 +16092,7 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3574.235,
+   "prix": 3574.6000000000004,
    "plus_haut_20": 3704.67,
    "plus_bas_20": 3557.69,
    "ema200": 3856.09,
@@ -16104,7 +16104,7 @@
   "SILVER": {
    "nom": "Silver",
    "tendance": null,
-   "prix": 42.406,
+   "prix": 42.431,
    "plus_haut_20": 45.01,
    "plus_bas_20": 41.28,
    "ema200": 48.99,
@@ -16135,7 +16135,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3575.395,
+    "prix": 3575.615,
     "action": "Position conservée",
     "empilement": "2 position(s) ouverte(s) sur ce marché (maximum 2)"
    }
@@ -16854,21 +16854,21 @@
    3595.34,
    3603.6,
    3570.83,
-   3574.24
+   3574.6
   ],
   "cassure_4h-SILVER": [
    1796169600,
    42.94,
    43.11,
    42.24,
-   42.41
+   42.43
   ],
   "rapide-GOLD": [
-   1796181600,
-   3574.05,
-   3576.35,
-   3572.19,
-   3575.39
+   1796181900,
+   3575.75,
+   3576.14,
+   3575.39,
+   3575.61
   ]
  },
  "nettoyage": "2026-11-26"
