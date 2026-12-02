@@ -208,13 +208,117 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 861,
+  "brut_pb": 5.77,
+  "t_brut": 2.32,
+  "net_taker_pb": -7.23,
+  "net_maker_pb": 1.77,
+  "gagnants_maker_pct": 49.2,
+  "p_hasard": 0.004,
+  "avant 2023": {
+   "n": 292,
+   "brut_pb": 8.84
+  },
+  "2023-2024": {
+   "n": 266,
+   "brut_pb": 6.95
+  },
+  "2025-2026": {
+   "n": 303,
+   "brut_pb": 1.77
+  },
+  "verdict": "réel avant frais, mangé par les frais",
+  "piste": "3c. Capture financement, seuil 1,5 é.-t. (robustesse)",
+  "marche": "BTCUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 161,
+  "brut_pb": 18.81,
+  "t_brut": 2.21,
+  "net_taker_pb": 5.81,
+  "net_maker_pb": 14.81,
+  "gagnants_maker_pct": 51.6,
+  "p_hasard": 0.001,
+  "avant 2023": {
+   "n": 81,
+   "brut_pb": 29.89
+  },
+  "2023-2024": {
+   "n": 65,
+   "brut_pb": 2.21
+  },
+  "2025-2026": {
+   "n": 15,
+   "brut_pb": 30.93
+  },
+  "verdict": "réel avant frais, mangé par les frais",
+  "piste": "3d. Capture financement, seuil 3 é.-t. (robustesse)",
+  "marche": "BTCUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 441,
+  "brut_pb": 1.51,
+  "t_brut": 0.96,
+  "net_taker_pb": -11.49,
+  "net_maker_pb": -2.49,
+  "gagnants_maker_pct": 42.6,
+  "p_hasard": 0.117,
+  "avant 2023": {
+   "n": 180,
+   "brut_pb": -0.25
+  },
+  "2023-2024": {
+   "n": 171,
+   "brut_pb": 4.07
+  },
+  "2025-2026": {
+   "n": 90,
+   "brut_pb": 0.16
+  },
+  "verdict": "non",
+  "piste": "3e. Capture financement, 10 min seulement",
+  "marche": "BTCUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 441,
+  "brut_pb": 5.27,
+  "t_brut": 1.37,
+  "net_taker_pb": -7.73,
+  "net_maker_pb": 1.27,
+  "gagnants_maker_pct": 48.1,
+  "p_hasard": 0.035,
+  "avant 2023": {
+   "n": 180,
+   "brut_pb": 5.86
+  },
+  "2023-2024": {
+   "n": 171,
+   "brut_pb": 4.23
+  },
+  "2025-2026": {
+   "n": 90,
+   "brut_pb": 6.04
+  },
+  "verdict": "PISTE (récente)",
+  "piste": "3f. Capture financement : part du PRIX seul (sans le financement reçu)",
+  "marche": "BTCUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 2526,
   "brut_pb": 3.05,
   "t_brut": 2.51,
   "net_taker_pb": -9.95,
   "net_maker_pb": -0.95,
   "gagnants_maker_pct": 47.0,
-  "p_hasard": 0.022,
+  "p_hasard": 0.027,
   "avant 2023": {
    "n": 1096,
    "brut_pb": 1.91
@@ -240,7 +344,7 @@
   "net_taker_pb": -12.32,
   "net_maker_pb": -3.32,
   "gagnants_maker_pct": 43.6,
-  "p_hasard": 0.25,
+  "p_hasard": 0.222,
   "avant 2023": {
    "n": 1095,
    "brut_pb": 0.77
@@ -266,7 +370,7 @@
   "net_taker_pb": -12.58,
   "net_maker_pb": -3.58,
   "gagnants_maker_pct": 45.8,
-  "p_hasard": 0.321,
+  "p_hasard": 0.307,
   "avant 2023": {
    "n": 1095,
    "brut_pb": 1.75
@@ -292,7 +396,7 @@
   "net_taker_pb": -12.58,
   "net_maker_pb": -3.58,
   "gagnants_maker_pct": 44.7,
-  "p_hasard": 0.317,
+  "p_hasard": 0.318,
   "avant 2023": {
    "n": 1095,
    "brut_pb": 1.41
@@ -318,7 +422,7 @@
   "net_taker_pb": -13.67,
   "net_maker_pb": -4.67,
   "gagnants_maker_pct": 38.9,
-  "p_hasard": 0.837,
+  "p_hasard": 0.822,
   "avant 2023": {
    "n": 3986,
    "brut_pb": -0.7
@@ -344,7 +448,7 @@
   "net_taker_pb": -12.33,
   "net_maker_pb": -3.33,
   "gagnants_maker_pct": 48.4,
-  "p_hasard": 0.145,
+  "p_hasard": 0.157,
   "avant 2023": {
    "n": 3986,
    "brut_pb": 0.7
@@ -370,7 +474,7 @@
   "net_taker_pb": -12.48,
   "net_maker_pb": -3.48,
   "gagnants_maker_pct": 39.0,
-  "p_hasard": 0.401,
+  "p_hasard": 0.396,
   "avant 2023": {
    "n": 520,
    "brut_pb": -0.8
@@ -390,13 +494,39 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 186,
+  "brut_pb": -8.16,
+  "t_brut": -1.01,
+  "net_taker_pb": -21.16,
+  "net_maker_pb": -12.16,
+  "gagnants_maker_pct": 36.0,
+  "p_hasard": 0.963,
+  "avant 2023": {
+   "n": 94,
+   "brut_pb": 3.51
+  },
+  "2023-2024": {
+   "n": 47,
+   "brut_pb": -20.26
+  },
+  "2025-2026": {
+   "n": 45,
+   "brut_pb": -19.88
+  },
+  "verdict": "non",
+  "piste": "9. Trou du CME (dimanche soir) : retour 1 h",
+  "marche": "BTCUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 1804,
   "brut_pb": -1.43,
   "t_brut": -0.61,
   "net_taker_pb": -14.43,
   "net_maker_pb": -5.43,
   "gagnants_maker_pct": 45.7,
-  "p_hasard": 0.909,
+  "p_hasard": 0.893,
   "avant 2023": {
    "n": 783,
    "brut_pb": 1.58
@@ -416,13 +546,39 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 361,
+  "brut_pb": 8.12,
+  "t_brut": 1.63,
+  "net_taker_pb": -4.88,
+  "net_maker_pb": 4.12,
+  "gagnants_maker_pct": 51.0,
+  "p_hasard": 0.017,
+  "avant 2023": {
+   "n": 157,
+   "brut_pb": 10.05
+  },
+  "2023-2024": {
+   "n": 104,
+   "brut_pb": 4.7
+  },
+  "2025-2026": {
+   "n": 100,
+   "brut_pb": 8.65
+  },
+  "verdict": "PISTE (récente)",
+  "piste": "10. Heure après l'échéance Deribit vendredi 8 h (achat, choisi avant 2023)",
+  "marche": "BTCUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 2526,
   "brut_pb": 2.65,
   "t_brut": 2.46,
   "net_taker_pb": -10.35,
   "net_maker_pb": -1.35,
   "gagnants_maker_pct": 44.5,
-  "p_hasard": 0.017,
+  "p_hasard": 0.013,
   "avant 2023": {
    "n": 1096,
    "brut_pb": 8.42
@@ -448,7 +604,7 @@
   "net_taker_pb": -6.22,
   "net_maker_pb": 2.78,
   "gagnants_maker_pct": 47.6,
-  "p_hasard": 0.0,
+  "p_hasard": 0.001,
   "avant 2023": {
    "n": 477,
    "brut_pb": 13.84
@@ -474,7 +630,7 @@
   "net_taker_pb": -11.94,
   "net_maker_pb": -2.94,
   "gagnants_maker_pct": 44.5,
-  "p_hasard": 0.175,
+  "p_hasard": 0.201,
   "avant 2023": {
    "n": 1096,
    "brut_pb": 2.29
@@ -500,7 +656,7 @@
   "net_taker_pb": -15.64,
   "net_maker_pb": -6.64,
   "gagnants_maker_pct": 52.9,
-  "p_hasard": 0.979,
+  "p_hasard": 0.975,
   "avant 2023": {
    "n": 1448,
    "brut_pb": -1.89
@@ -526,7 +682,7 @@
   "net_taker_pb": -10.36,
   "net_maker_pb": -1.36,
   "gagnants_maker_pct": 42.9,
-  "p_hasard": 0.03,
+  "p_hasard": 0.027,
   "avant 2023": {
    "n": 1448,
    "brut_pb": 1.89
@@ -552,7 +708,7 @@
   "net_taker_pb": -18.04,
   "net_maker_pb": -9.04,
   "gagnants_maker_pct": 50.8,
-  "p_hasard": 0.985,
+  "p_hasard": 0.982,
   "avant 2023": {
    "n": 460,
    "brut_pb": 0.26
@@ -578,7 +734,7 @@
   "net_taker_pb": -13.1,
   "net_maker_pb": -4.1,
   "gagnants_maker_pct": 46.5,
-  "p_hasard": 0.605,
+  "p_hasard": 0.629,
   "avant 2023": {
    "n": 1567,
    "brut_pb": 0.77
@@ -604,7 +760,7 @@
   "net_taker_pb": -11.83,
   "net_maker_pb": -2.83,
   "gagnants_maker_pct": 46.4,
-  "p_hasard": 0.39,
+  "p_hasard": 0.38,
   "avant 2023": {
    "n": 177,
    "brut_pb": -1.89
@@ -624,13 +780,117 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 780,
+  "brut_pb": -3.87,
+  "t_brut": -1.04,
+  "net_taker_pb": -16.87,
+  "net_maker_pb": -7.87,
+  "gagnants_maker_pct": 46.0,
+  "p_hasard": 0.899,
+  "avant 2023": {
+   "n": 293,
+   "brut_pb": -4.64
+  },
+  "2023-2024": {
+   "n": 230,
+   "brut_pb": 5.62
+  },
+  "2025-2026": {
+   "n": 257,
+   "brut_pb": -11.5
+  },
+  "verdict": "non",
+  "piste": "3c. Capture financement, seuil 1,5 é.-t. (robustesse)",
+  "marche": "ETHUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 180,
+  "brut_pb": -3.31,
+  "t_brut": -0.38,
+  "net_taker_pb": -16.31,
+  "net_maker_pb": -7.31,
+  "gagnants_maker_pct": 44.4,
+  "p_hasard": 0.697,
+  "avant 2023": {
+   "n": 90,
+   "brut_pb": -7.16
+  },
+  "2023-2024": {
+   "n": 65,
+   "brut_pb": -6.96
+  },
+  "2025-2026": {
+   "n": 25,
+   "brut_pb": 20.07
+  },
+  "verdict": "non",
+  "piste": "3d. Capture financement, seuil 3 é.-t. (robustesse)",
+  "marche": "ETHUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 399,
+  "brut_pb": -6.46,
+  "t_brut": -2.56,
+  "net_taker_pb": -19.46,
+  "net_maker_pb": -10.46,
+  "gagnants_maker_pct": 40.9,
+  "p_hasard": 0.999,
+  "avant 2023": {
+   "n": 177,
+   "brut_pb": -13.72
+  },
+  "2023-2024": {
+   "n": 144,
+   "brut_pb": 1.29
+  },
+  "2025-2026": {
+   "n": 78,
+   "brut_pb": -4.28
+  },
+  "verdict": "non",
+  "piste": "3e. Capture financement, 10 min seulement",
+  "marche": "ETHUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 399,
+  "brut_pb": -4.0,
+  "t_brut": -0.72,
+  "net_taker_pb": -17.0,
+  "net_maker_pb": -8.0,
+  "gagnants_maker_pct": 44.4,
+  "p_hasard": 0.838,
+  "avant 2023": {
+   "n": 177,
+   "brut_pb": -10.8
+  },
+  "2023-2024": {
+   "n": 144,
+   "brut_pb": 4.01
+  },
+  "2025-2026": {
+   "n": 78,
+   "brut_pb": -3.36
+  },
+  "verdict": "non",
+  "piste": "3f. Capture financement : part du PRIX seul (sans le financement reçu)",
+  "marche": "ETHUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 2526,
   "brut_pb": 3.8,
   "t_brut": 2.35,
   "net_taker_pb": -9.2,
   "net_maker_pb": -0.2,
   "gagnants_maker_pct": 46.9,
-  "p_hasard": 0.037,
+  "p_hasard": 0.038,
   "avant 2023": {
    "n": 1096,
    "brut_pb": 2.94
@@ -656,7 +916,7 @@
   "net_taker_pb": -11.04,
   "net_maker_pb": -2.04,
   "gagnants_maker_pct": 44.5,
-  "p_hasard": 0.047,
+  "p_hasard": 0.051,
   "avant 2023": {
    "n": 1094,
    "brut_pb": 3.21
@@ -669,7 +929,7 @@
    "n": 699,
    "brut_pb": 2.04
   },
-  "verdict": "réel avant frais, mangé par les frais",
+  "verdict": "non",
   "piste": "6. Shen 2022 : 16h30-17h NY suit le début de journée",
   "marche": "ETHUSDT",
   "debut": "2020-01-01",
@@ -682,7 +942,7 @@
   "net_taker_pb": -11.53,
   "net_maker_pb": -2.53,
   "gagnants_maker_pct": 47.7,
-  "p_hasard": 0.119,
+  "p_hasard": 0.099,
   "avant 2023": {
    "n": 1093,
    "brut_pb": 3.57
@@ -708,7 +968,7 @@
   "net_taker_pb": -12.56,
   "net_maker_pb": -3.56,
   "gagnants_maker_pct": 46.1,
-  "p_hasard": 0.36,
+  "p_hasard": 0.355,
   "avant 2023": {
    "n": 1095,
    "brut_pb": 2.45
@@ -734,7 +994,7 @@
   "net_taker_pb": -12.07,
   "net_maker_pb": -3.07,
   "gagnants_maker_pct": 41.9,
-  "p_hasard": 0.152,
+  "p_hasard": 0.151,
   "avant 2023": {
    "n": 3896,
    "brut_pb": 1.78
@@ -760,7 +1020,7 @@
   "net_taker_pb": -13.93,
   "net_maker_pb": -4.93,
   "gagnants_maker_pct": 48.7,
-  "p_hasard": 0.842,
+  "p_hasard": 0.844,
   "avant 2023": {
    "n": 3896,
    "brut_pb": -1.78
@@ -786,7 +1046,7 @@
   "net_taker_pb": -10.91,
   "net_maker_pb": -1.91,
   "gagnants_maker_pct": 40.6,
-  "p_hasard": 0.202,
+  "p_hasard": 0.184,
   "avant 2023": {
    "n": 484,
    "brut_pb": 3.05
@@ -806,13 +1066,91 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 1688,
+  "brut_pb": 5.32,
+  "t_brut": 1.77,
+  "net_taker_pb": -7.68,
+  "net_maker_pb": 1.32,
+  "gagnants_maker_pct": 46.0,
+  "p_hasard": 0.009,
+  "avant 2023": {
+   "n": 781,
+   "brut_pb": 4.34
+  },
+  "2023-2024": {
+   "n": 454,
+   "brut_pb": 6.07
+  },
+  "2025-2026": {
+   "n": 453,
+   "brut_pb": 6.26
+  },
+  "verdict": "SOLIDE en ordres limite",
+  "piste": "8. Le BTC mène : la crypto suit un gros mouvement du BTC, 1 h",
+  "marche": "ETHUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 1897,
+  "brut_pb": 3.13,
+  "t_brut": 1.7,
+  "net_taker_pb": -9.87,
+  "net_maker_pb": -0.87,
+  "gagnants_maker_pct": 41.4,
+  "p_hasard": 0.001,
+  "avant 2023": {
+   "n": 862,
+   "brut_pb": -0.1
+  },
+  "2023-2024": {
+   "n": 520,
+   "brut_pb": 7.56
+  },
+  "2025-2026": {
+   "n": 515,
+   "brut_pb": 4.05
+  },
+  "verdict": "PISTE (récente)",
+  "piste": "8b. Le BTC mène : version 15 min",
+  "marche": "ETHUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 236,
+  "brut_pb": 0.5,
+  "t_brut": 0.06,
+  "net_taker_pb": -12.5,
+  "net_maker_pb": -3.5,
+  "gagnants_maker_pct": 42.4,
+  "p_hasard": 0.442,
+  "avant 2023": {
+   "n": 118,
+   "brut_pb": 19.64
+  },
+  "2023-2024": {
+   "n": 49,
+   "brut_pb": -34.24
+  },
+  "2025-2026": {
+   "n": 69,
+   "brut_pb": -7.57
+  },
+  "verdict": "non",
+  "piste": "9. Trou du CME (dimanche soir) : retour 1 h",
+  "marche": "ETHUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 1804,
   "brut_pb": -3.44,
   "t_brut": -1.16,
   "net_taker_pb": -16.44,
   "net_maker_pb": -7.44,
   "gagnants_maker_pct": 44.4,
-  "p_hasard": 0.982,
+  "p_hasard": 0.977,
   "avant 2023": {
    "n": 783,
    "brut_pb": 3.58
@@ -832,13 +1170,39 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 361,
+  "brut_pb": 8.09,
+  "t_brut": 1.69,
+  "net_taker_pb": -4.91,
+  "net_maker_pb": 4.09,
+  "gagnants_maker_pct": 50.7,
+  "p_hasard": 0.046,
+  "avant 2023": {
+   "n": 157,
+   "brut_pb": 7.76
+  },
+  "2023-2024": {
+   "n": 104,
+   "brut_pb": 6.24
+  },
+  "2025-2026": {
+   "n": 100,
+   "brut_pb": 10.54
+  },
+  "verdict": "PISTE (récente)",
+  "piste": "10. Heure après l'échéance Deribit vendredi 8 h (achat, choisi avant 2023)",
+  "marche": "ETHUSDT",
+  "debut": "2020-01-01",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 2261,
   "brut_pb": 2.25,
   "t_brut": 1.42,
   "net_taker_pb": -10.75,
   "net_maker_pb": -1.75,
   "gagnants_maker_pct": 46.8,
-  "p_hasard": 0.101,
+  "p_hasard": 0.117,
   "avant 2023": {
    "n": 833,
    "brut_pb": 6.4
@@ -864,7 +1228,7 @@
   "net_taker_pb": -9.03,
   "net_maker_pb": -0.03,
   "gagnants_maker_pct": 50.1,
-  "p_hasard": 0.059,
+  "p_hasard": 0.071,
   "avant 2023": {
    "n": 495,
    "brut_pb": 8.29
@@ -890,7 +1254,7 @@
   "net_taker_pb": -11.97,
   "net_maker_pb": -2.97,
   "gagnants_maker_pct": 48.0,
-  "p_hasard": 0.291,
+  "p_hasard": 0.276,
   "avant 2023": {
    "n": 830,
    "brut_pb": -0.51
@@ -916,7 +1280,7 @@
   "net_taker_pb": -15.16,
   "net_maker_pb": -6.16,
   "gagnants_maker_pct": 51.5,
-  "p_hasard": 0.804,
+  "p_hasard": 0.81,
   "avant 2023": {
    "n": 1002,
    "brut_pb": -3.17
@@ -942,7 +1306,7 @@
   "net_taker_pb": -10.84,
   "net_maker_pb": -1.84,
   "gagnants_maker_pct": 45.4,
-  "p_hasard": 0.191,
+  "p_hasard": 0.184,
   "avant 2023": {
    "n": 1002,
    "brut_pb": 3.17
@@ -968,7 +1332,7 @@
   "net_taker_pb": -1.92,
   "net_maker_pb": 7.08,
   "gagnants_maker_pct": 53.7,
-  "p_hasard": 0.005,
+  "p_hasard": 0.009,
   "avant 2023": {
    "n": 268,
    "brut_pb": 17.55
@@ -994,7 +1358,7 @@
   "net_taker_pb": -12.95,
   "net_maker_pb": -3.95,
   "gagnants_maker_pct": 48.2,
-  "p_hasard": 0.663,
+  "p_hasard": 0.619,
   "avant 2023": {
    "n": 1209,
    "brut_pb": -1.09
@@ -1020,7 +1384,7 @@
   "net_taker_pb": -3.05,
   "net_maker_pb": 5.95,
   "gagnants_maker_pct": 48.6,
-  "p_hasard": 0.086,
+  "p_hasard": 0.062,
   "avant 2023": {
    "n": 130,
    "brut_pb": 32.03
@@ -1040,13 +1404,117 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 565,
+  "brut_pb": 13.84,
+  "t_brut": 1.54,
+  "net_taker_pb": 0.84,
+  "net_maker_pb": 9.84,
+  "gagnants_maker_pct": 50.8,
+  "p_hasard": 0.004,
+  "avant 2023": {
+   "n": 191,
+   "brut_pb": 26.73
+  },
+  "2023-2024": {
+   "n": 246,
+   "brut_pb": 13.06
+  },
+  "2025-2026": {
+   "n": 128,
+   "brut_pb": -3.91
+  },
+  "verdict": "réel avant frais, mangé par les frais",
+  "piste": "3c. Capture financement, seuil 1,5 é.-t. (robustesse)",
+  "marche": "SOLUSDT",
+  "debut": "2020-09-14",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 146,
+  "brut_pb": 30.35,
+  "t_brut": 1.03,
+  "net_taker_pb": 17.35,
+  "net_maker_pb": 26.35,
+  "gagnants_maker_pct": 48.6,
+  "p_hasard": 0.002,
+  "avant 2023": {
+   "n": 69,
+   "brut_pb": 52.34
+  },
+  "2023-2024": {
+   "n": 50,
+   "brut_pb": 17.94
+  },
+  "2025-2026": {
+   "n": 27,
+   "brut_pb": -2.85
+  },
+  "verdict": "SOLIDE même au marché",
+  "piste": "3d. Capture financement, seuil 3 é.-t. (robustesse)",
+  "marche": "SOLUSDT",
+  "debut": "2020-09-14",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 360,
+  "brut_pb": -5.09,
+  "t_brut": -0.85,
+  "net_taker_pb": -18.09,
+  "net_maker_pb": -9.09,
+  "gagnants_maker_pct": 41.7,
+  "p_hasard": 0.965,
+  "avant 2023": {
+   "n": 130,
+   "brut_pb": -4.49
+  },
+  "2023-2024": {
+   "n": 158,
+   "brut_pb": -5.69
+  },
+  "2025-2026": {
+   "n": 72,
+   "brut_pb": -4.84
+  },
+  "verdict": "non",
+  "piste": "3e. Capture financement, 10 min seulement",
+  "marche": "SOLUSDT",
+  "debut": "2020-09-14",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 360,
+  "brut_pb": -2.98,
+  "t_brut": -0.23,
+  "net_taker_pb": -15.98,
+  "net_maker_pb": -6.98,
+  "gagnants_maker_pct": 45.3,
+  "p_hasard": 0.678,
+  "avant 2023": {
+   "n": 130,
+   "brut_pb": 3.57
+  },
+  "2023-2024": {
+   "n": 158,
+   "brut_pb": 1.42
+  },
+  "2025-2026": {
+   "n": 72,
+   "brut_pb": -24.45
+  },
+  "verdict": "non",
+  "piste": "3f. Capture financement : part du PRIX seul (sans le financement reçu)",
+  "marche": "SOLUSDT",
+  "debut": "2020-09-14",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 2264,
   "brut_pb": 2.62,
   "t_brut": 1.05,
   "net_taker_pb": -10.38,
   "net_maker_pb": -1.38,
   "gagnants_maker_pct": 49.3,
-  "p_hasard": 0.321,
+  "p_hasard": 0.322,
   "avant 2023": {
    "n": 834,
    "brut_pb": -2.94
@@ -1072,7 +1540,7 @@
   "net_taker_pb": -10.96,
   "net_maker_pb": -1.96,
   "gagnants_maker_pct": 48.3,
-  "p_hasard": 0.136,
+  "p_hasard": 0.151,
   "avant 2023": {
    "n": 830,
    "brut_pb": 5.3
@@ -1098,7 +1566,7 @@
   "net_taker_pb": -12.42,
   "net_maker_pb": -3.42,
   "gagnants_maker_pct": 46.9,
-  "p_hasard": 0.388,
+  "p_hasard": 0.387,
   "avant 2023": {
    "n": 827,
    "brut_pb": 4.43
@@ -1124,7 +1592,7 @@
   "net_taker_pb": -11.69,
   "net_maker_pb": -2.69,
   "gagnants_maker_pct": 47.9,
-  "p_hasard": 0.25,
+  "p_hasard": 0.236,
   "avant 2023": {
    "n": 831,
    "brut_pb": 4.66
@@ -1150,7 +1618,7 @@
   "net_taker_pb": -14.32,
   "net_maker_pb": -5.32,
   "gagnants_maker_pct": 43.9,
-  "p_hasard": 0.814,
+  "p_hasard": 0.794,
   "avant 2023": {
    "n": 2578,
    "brut_pb": 0.41
@@ -1176,7 +1644,7 @@
   "net_taker_pb": -11.68,
   "net_maker_pb": -2.68,
   "gagnants_maker_pct": 50.0,
-  "p_hasard": 0.159,
+  "p_hasard": 0.187,
   "avant 2023": {
    "n": 2578,
    "brut_pb": -0.41
@@ -1202,7 +1670,7 @@
   "net_taker_pb": -15.67,
   "net_maker_pb": -6.67,
   "gagnants_maker_pct": 41.8,
-  "p_hasard": 0.698,
+  "p_hasard": 0.751,
   "avant 2023": {
    "n": 436,
    "brut_pb": -2.67
@@ -1222,13 +1690,91 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 2757,
+  "brut_pb": -6.96,
+  "t_brut": -2.18,
+  "net_taker_pb": -19.96,
+  "net_maker_pb": -10.96,
+  "gagnants_maker_pct": 45.0,
+  "p_hasard": 0.997,
+  "avant 2023": {
+   "n": 1202,
+   "brut_pb": -10.08
+  },
+  "2023-2024": {
+   "n": 974,
+   "brut_pb": -9.67
+  },
+  "2025-2026": {
+   "n": 581,
+   "brut_pb": 4.07
+  },
+  "verdict": "non",
+  "piste": "8. Le BTC mène : la crypto suit un gros mouvement du BTC, 1 h",
+  "marche": "SOLUSDT",
+  "debut": "2020-09-14",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 3204,
+  "brut_pb": -1.41,
+  "t_brut": -0.65,
+  "net_taker_pb": -14.41,
+  "net_maker_pb": -5.41,
+  "gagnants_maker_pct": 43.9,
+  "p_hasard": 0.901,
+  "avant 2023": {
+   "n": 1377,
+   "brut_pb": -2.5
+  },
+  "2023-2024": {
+   "n": 1158,
+   "brut_pb": 0.41
+  },
+  "2025-2026": {
+   "n": 669,
+   "brut_pb": -2.33
+  },
+  "verdict": "non",
+  "piste": "8b. Le BTC mène : version 15 min",
+  "marche": "SOLUSDT",
+  "debut": "2020-09-14",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 263,
+  "brut_pb": -21.59,
+  "t_brut": -2.33,
+  "net_taker_pb": -34.59,
+  "net_maker_pb": -25.59,
+  "gagnants_maker_pct": 42.6,
+  "p_hasard": 0.998,
+  "avant 2023": {
+   "n": 96,
+   "brut_pb": -20.61
+  },
+  "2023-2024": {
+   "n": 87,
+   "brut_pb": -29.92
+  },
+  "2025-2026": {
+   "n": 80,
+   "brut_pb": -13.7
+  },
+  "verdict": "non",
+  "piste": "9. Trou du CME (dimanche soir) : retour 1 h",
+  "marche": "SOLUSDT",
+  "debut": "2020-09-14",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 1619,
   "brut_pb": -2.54,
   "t_brut": -0.6,
   "net_taker_pb": -15.54,
   "net_maker_pb": -6.54,
   "gagnants_maker_pct": 46.2,
-  "p_hasard": 0.887,
+  "p_hasard": 0.893,
   "avant 2023": {
    "n": 598,
    "brut_pb": 8.05
@@ -1243,6 +1789,32 @@
   },
   "verdict": "non",
   "piste": "5. Ouverture Wall Street 1 h (achat, choisi avant 2023)",
+  "marche": "SOLUSDT",
+  "debut": "2020-09-14",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 323,
+  "brut_pb": -4.79,
+  "t_brut": -0.68,
+  "net_taker_pb": -17.79,
+  "net_maker_pb": -8.79,
+  "gagnants_maker_pct": 42.1,
+  "p_hasard": 0.68,
+  "avant 2023": {
+   "n": 119,
+   "brut_pb": 0.53
+  },
+  "2023-2024": {
+   "n": 104,
+   "brut_pb": -1.26
+  },
+  "2025-2026": {
+   "n": 100,
+   "brut_pb": -14.79
+  },
+  "verdict": "non",
+  "piste": "10. Heure après l'échéance Deribit vendredi 8 h (vente, choisi avant 2023)",
   "marche": "SOLUSDT",
   "debut": "2020-09-14",
   "fin": "2026-11-30"
@@ -1306,7 +1878,7 @@
   "net_taker_pb": -12.49,
   "net_maker_pb": -3.49,
   "gagnants_maker_pct": 44.7,
-  "p_hasard": 0.378,
+  "p_hasard": 0.372,
   "avant 2023": {
    "n": 1068,
    "brut_pb": 2.61
@@ -1358,7 +1930,7 @@
   "net_taker_pb": -8.83,
   "net_maker_pb": 0.17,
   "gagnants_maker_pct": 42.9,
-  "p_hasard": 0.017,
+  "p_hasard": 0.019,
   "avant 2023": {
    "n": 1401,
    "brut_pb": 7.1
@@ -1384,7 +1956,7 @@
   "net_taker_pb": -4.49,
   "net_maker_pb": 4.51,
   "gagnants_maker_pct": 57.1,
-  "p_hasard": 0.004,
+  "p_hasard": 0.005,
   "avant 2023": {
    "n": 502,
    "brut_pb": 21.06
@@ -1410,7 +1982,7 @@
   "net_taker_pb": -15.82,
   "net_maker_pb": -6.82,
   "gagnants_maker_pct": 47.1,
-  "p_hasard": 0.96,
+  "p_hasard": 0.957,
   "avant 2023": {
    "n": 1562,
    "brut_pb": -7.06
@@ -1436,7 +2008,7 @@
   "net_taker_pb": -16.92,
   "net_maker_pb": -7.92,
   "gagnants_maker_pct": 49.8,
-  "p_hasard": 0.792,
+  "p_hasard": 0.795,
   "avant 2023": {
    "n": 209,
    "brut_pb": -3.26
@@ -1456,13 +2028,117 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 823,
+  "brut_pb": -8.29,
+  "t_brut": -1.51,
+  "net_taker_pb": -21.29,
+  "net_maker_pb": -12.29,
+  "gagnants_maker_pct": 48.2,
+  "p_hasard": 0.992,
+  "avant 2023": {
+   "n": 314,
+   "brut_pb": -7.21
+  },
+  "2023-2024": {
+   "n": 257,
+   "brut_pb": -5.66
+  },
+  "2025-2026": {
+   "n": 252,
+   "brut_pb": -12.32
+  },
+  "verdict": "non",
+  "piste": "3c. Capture financement, seuil 1,5 é.-t. (robustesse)",
+  "marche": "XRPUSDT",
+  "debut": "2020-01-06",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 185,
+  "brut_pb": -7.33,
+  "t_brut": -0.56,
+  "net_taker_pb": -20.33,
+  "net_maker_pb": -11.33,
+  "gagnants_maker_pct": 49.2,
+  "p_hasard": 0.831,
+  "avant 2023": {
+   "n": 92,
+   "brut_pb": -9.7
+  },
+  "2023-2024": {
+   "n": 71,
+   "brut_pb": -6.68
+  },
+  "2025-2026": {
+   "n": 22,
+   "brut_pb": 0.51
+  },
+  "verdict": "non",
+  "piste": "3d. Capture financement, seuil 3 é.-t. (robustesse)",
+  "marche": "XRPUSDT",
+  "debut": "2020-01-06",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 472,
+  "brut_pb": -8.26,
+  "t_brut": -2.38,
+  "net_taker_pb": -21.26,
+  "net_maker_pb": -12.26,
+  "gagnants_maker_pct": 44.7,
+  "p_hasard": 1.0,
+  "avant 2023": {
+   "n": 209,
+   "brut_pb": -13.85
+  },
+  "2023-2024": {
+   "n": 158,
+   "brut_pb": -8.41
+  },
+  "2025-2026": {
+   "n": 105,
+   "brut_pb": 3.1
+  },
+  "verdict": "non",
+  "piste": "3e. Capture financement, 10 min seulement",
+  "marche": "XRPUSDT",
+  "debut": "2020-01-06",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 472,
+  "brut_pb": -9.96,
+  "t_brut": -1.31,
+  "net_taker_pb": -22.96,
+  "net_maker_pb": -13.96,
+  "gagnants_maker_pct": 47.0,
+  "p_hasard": 0.978,
+  "avant 2023": {
+   "n": 209,
+   "brut_pb": -13.37
+  },
+  "2023-2024": {
+   "n": 158,
+   "brut_pb": -6.69
+  },
+  "2025-2026": {
+   "n": 105,
+   "brut_pb": -8.08
+  },
+  "verdict": "non",
+  "piste": "3f. Capture financement : part du PRIX seul (sans le financement reçu)",
+  "marche": "XRPUSDT",
+  "debut": "2020-01-06",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 2516,
   "brut_pb": 1.42,
   "t_brut": 0.7,
   "net_taker_pb": -11.58,
   "net_maker_pb": -2.58,
   "gagnants_maker_pct": 47.7,
-  "p_hasard": 0.393,
+  "p_hasard": 0.389,
   "avant 2023": {
    "n": 1086,
    "brut_pb": 2.24
@@ -1488,7 +2164,7 @@
   "net_taker_pb": -12.15,
   "net_maker_pb": -3.15,
   "gagnants_maker_pct": 45.1,
-  "p_hasard": 0.315,
+  "p_hasard": 0.277,
   "avant 2023": {
    "n": 1079,
    "brut_pb": -0.48
@@ -1514,7 +2190,7 @@
   "net_taker_pb": -12.15,
   "net_maker_pb": -3.15,
   "gagnants_maker_pct": 48.2,
-  "p_hasard": 0.279,
+  "p_hasard": 0.289,
   "avant 2023": {
    "n": 1059,
    "brut_pb": 0.26
@@ -1540,7 +2216,7 @@
   "net_taker_pb": -10.88,
   "net_maker_pb": -1.88,
   "gagnants_maker_pct": 47.4,
-  "p_hasard": 0.075,
+  "p_hasard": 0.078,
   "avant 2023": {
    "n": 1083,
    "brut_pb": 2.08
@@ -1566,7 +2242,7 @@
   "net_taker_pb": -13.8,
   "net_maker_pb": -4.8,
   "gagnants_maker_pct": 42.6,
-  "p_hasard": 0.744,
+  "p_hasard": 0.725,
   "avant 2023": {
    "n": 3652,
    "brut_pb": -0.29
@@ -1592,7 +2268,7 @@
   "net_taker_pb": -12.2,
   "net_maker_pb": -3.2,
   "gagnants_maker_pct": 50.0,
-  "p_hasard": 0.252,
+  "p_hasard": 0.263,
   "avant 2023": {
    "n": 3652,
    "brut_pb": 0.29
@@ -1618,7 +2294,7 @@
   "net_taker_pb": -10.26,
   "net_maker_pb": -1.26,
   "gagnants_maker_pct": 41.6,
-  "p_hasard": 0.181,
+  "p_hasard": 0.19,
   "avant 2023": {
    "n": 555,
    "brut_pb": 3.02
@@ -1638,13 +2314,91 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 3177,
+  "brut_pb": 3.06,
+  "t_brut": 1.17,
+  "net_taker_pb": -9.94,
+  "net_maker_pb": -0.94,
+  "gagnants_maker_pct": 45.6,
+  "p_hasard": 0.073,
+  "avant 2023": {
+   "n": 1297,
+   "brut_pb": 2.46
+  },
+  "2023-2024": {
+   "n": 1197,
+   "brut_pb": 0.17
+  },
+  "2025-2026": {
+   "n": 683,
+   "brut_pb": 9.26
+  },
+  "verdict": "non",
+  "piste": "8. Le BTC mène : la crypto suit un gros mouvement du BTC, 1 h",
+  "marche": "XRPUSDT",
+  "debut": "2020-01-06",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 3766,
+  "brut_pb": 5.25,
+  "t_brut": 2.92,
+  "net_taker_pb": -7.75,
+  "net_maker_pb": 1.25,
+  "gagnants_maker_pct": 44.1,
+  "p_hasard": 0.0,
+  "avant 2023": {
+   "n": 1504,
+   "brut_pb": 5.54
+  },
+  "2023-2024": {
+   "n": 1466,
+   "brut_pb": 4.0
+  },
+  "2025-2026": {
+   "n": 796,
+   "brut_pb": 7.0
+  },
+  "verdict": "PISTE (récente)",
+  "piste": "8b. Le BTC mène : version 15 min",
+  "marche": "XRPUSDT",
+  "debut": "2020-01-06",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 250,
+  "brut_pb": 9.05,
+  "t_brut": 1.17,
+  "net_taker_pb": -3.95,
+  "net_maker_pb": 5.05,
+  "gagnants_maker_pct": 46.8,
+  "p_hasard": 0.07,
+  "avant 2023": {
+   "n": 120,
+   "brut_pb": 26.33
+  },
+  "2023-2024": {
+   "n": 67,
+   "brut_pb": -4.16
+  },
+  "2025-2026": {
+   "n": 63,
+   "brut_pb": -9.81
+  },
+  "verdict": "non",
+  "piste": "9. Trou du CME (dimanche soir) : retour 1 h",
+  "marche": "XRPUSDT",
+  "debut": "2020-01-06",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 1799,
   "brut_pb": 5.38,
   "t_brut": 1.69,
   "net_taker_pb": -7.62,
   "net_maker_pb": 1.38,
   "gagnants_maker_pct": 52.3,
-  "p_hasard": 0.005,
+  "p_hasard": 0.007,
   "avant 2023": {
    "n": 778,
    "brut_pb": 8.69
@@ -1664,13 +2418,39 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 359,
+  "brut_pb": -4.73,
+  "t_brut": -0.79,
+  "net_taker_pb": -17.73,
+  "net_maker_pb": -8.73,
+  "gagnants_maker_pct": 42.6,
+  "p_hasard": 0.748,
+  "avant 2023": {
+   "n": 155,
+   "brut_pb": 10.77
+  },
+  "2023-2024": {
+   "n": 104,
+   "brut_pb": -12.68
+  },
+  "2025-2026": {
+   "n": 100,
+   "brut_pb": -20.49
+  },
+  "verdict": "non",
+  "piste": "10. Heure après l'échéance Deribit vendredi 8 h (vente, choisi avant 2023)",
+  "marche": "XRPUSDT",
+  "debut": "2020-01-06",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 2330,
   "brut_pb": 4.36,
   "t_brut": 1.94,
   "net_taker_pb": -8.64,
   "net_maker_pb": 0.36,
   "gagnants_maker_pct": 44.8,
-  "p_hasard": 0.011,
+  "p_hasard": 0.018,
   "avant 2023": {
    "n": 903,
    "brut_pb": 13.37
@@ -1696,7 +2476,7 @@
   "net_taker_pb": -5.97,
   "net_maker_pb": 3.03,
   "gagnants_maker_pct": 45.0,
-  "p_hasard": 0.011,
+  "p_hasard": 0.018,
   "avant 2023": {
    "n": 403,
    "brut_pb": 20.55
@@ -1722,7 +2502,7 @@
   "net_taker_pb": -15.53,
   "net_maker_pb": -6.53,
   "gagnants_maker_pct": 44.6,
-  "p_hasard": 0.89,
+  "p_hasard": 0.895,
   "avant 2023": {
    "n": 903,
    "brut_pb": -8.05
@@ -1800,7 +2580,7 @@
   "net_taker_pb": 0.65,
   "net_maker_pb": 9.65,
   "gagnants_maker_pct": 60.3,
-  "p_hasard": 0.0,
+  "p_hasard": 0.001,
   "avant 2023": {
    "n": 490,
    "brut_pb": 25.91
@@ -1826,7 +2606,7 @@
   "net_taker_pb": -17.29,
   "net_maker_pb": -8.29,
   "gagnants_maker_pct": 47.5,
-  "p_hasard": 0.97,
+  "p_hasard": 0.984,
   "avant 2023": {
    "n": 1176,
    "brut_pb": -10.26
@@ -1852,7 +2632,7 @@
   "net_taker_pb": -14.9,
   "net_maker_pb": -5.9,
   "gagnants_maker_pct": 48.0,
-  "p_hasard": 0.63,
+  "p_hasard": 0.597,
   "avant 2023": {
    "n": 126,
    "brut_pb": 24.97
@@ -1872,13 +2652,117 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 708,
+  "brut_pb": -7.74,
+  "t_brut": -0.91,
+  "net_taker_pb": -20.74,
+  "net_maker_pb": -11.74,
+  "gagnants_maker_pct": 49.3,
+  "p_hasard": 0.946,
+  "avant 2023": {
+   "n": 230,
+   "brut_pb": 1.15
+  },
+  "2023-2024": {
+   "n": 278,
+   "brut_pb": -22.97
+  },
+  "2025-2026": {
+   "n": 200,
+   "brut_pb": 3.23
+  },
+  "verdict": "non",
+  "piste": "3c. Capture financement, seuil 1,5 é.-t. (robustesse)",
+  "marche": "DOGEUSDT",
+  "debut": "2020-07-10",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 154,
+  "brut_pb": 4.17,
+  "t_brut": 0.15,
+  "net_taker_pb": -8.83,
+  "net_maker_pb": 0.17,
+  "gagnants_maker_pct": 44.2,
+  "p_hasard": 0.329,
+  "avant 2023": {
+   "n": 58,
+   "brut_pb": 59.93
+  },
+  "2023-2024": {
+   "n": 81,
+   "brut_pb": -33.84
+  },
+  "2025-2026": {
+   "n": 15,
+   "brut_pb": -6.15
+  },
+  "verdict": "non",
+  "piste": "3d. Capture financement, seuil 3 é.-t. (robustesse)",
+  "marche": "DOGEUSDT",
+  "debut": "2020-07-10",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 396,
+  "brut_pb": -1.99,
+  "t_brut": -0.28,
+  "net_taker_pb": -14.99,
+  "net_maker_pb": -5.99,
+  "gagnants_maker_pct": 45.7,
+  "p_hasard": 0.769,
+  "avant 2023": {
+   "n": 126,
+   "brut_pb": -15.0
+  },
+  "2023-2024": {
+   "n": 192,
+   "brut_pb": 6.49
+  },
+  "2025-2026": {
+   "n": 78,
+   "brut_pb": -1.87
+  },
+  "verdict": "non",
+  "piste": "3e. Capture financement, 10 min seulement",
+  "marche": "DOGEUSDT",
+  "debut": "2020-07-10",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 396,
+  "brut_pb": -7.87,
+  "t_brut": -0.61,
+  "net_taker_pb": -20.87,
+  "net_maker_pb": -11.87,
+  "gagnants_maker_pct": 45.5,
+  "p_hasard": 0.868,
+  "avant 2023": {
+   "n": 126,
+   "brut_pb": 12.16
+  },
+  "2023-2024": {
+   "n": 192,
+   "brut_pb": -29.36
+  },
+  "2025-2026": {
+   "n": 78,
+   "brut_pb": 12.68
+  },
+  "verdict": "non",
+  "piste": "3f. Capture financement : part du PRIX seul (sans le financement reçu)",
+  "marche": "DOGEUSDT",
+  "debut": "2020-07-10",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 2335,
   "brut_pb": 6.74,
   "t_brut": 2.57,
   "net_taker_pb": -6.26,
   "net_maker_pb": 2.74,
   "gagnants_maker_pct": 48.0,
-  "p_hasard": 0.036,
+  "p_hasard": 0.045,
   "avant 2023": {
    "n": 905,
    "brut_pb": 6.11
@@ -1904,7 +2788,7 @@
   "net_taker_pb": -9.81,
   "net_maker_pb": -0.81,
   "gagnants_maker_pct": 47.4,
-  "p_hasard": 0.039,
+  "p_hasard": 0.059,
   "avant 2023": {
    "n": 904,
    "brut_pb": 2.02
@@ -1917,7 +2801,7 @@
    "n": 696,
    "brut_pb": 5.32
   },
-  "verdict": "PISTE (récente)",
+  "verdict": "non",
   "piste": "6. Shen 2022 : 16h30-17h NY suit le début de journée",
   "marche": "DOGEUSDT",
   "debut": "2020-07-10",
@@ -1930,7 +2814,7 @@
   "net_taker_pb": -5.95,
   "net_maker_pb": 3.05,
   "gagnants_maker_pct": 49.1,
-  "p_hasard": 0.0,
+  "p_hasard": 0.001,
   "avant 2023": {
    "n": 891,
    "brut_pb": 13.3
@@ -1956,7 +2840,7 @@
   "net_taker_pb": -8.65,
   "net_maker_pb": 0.35,
   "gagnants_maker_pct": 48.4,
-  "p_hasard": 0.013,
+  "p_hasard": 0.01,
   "avant 2023": {
    "n": 904,
    "brut_pb": 6.03
@@ -1982,7 +2866,7 @@
   "net_taker_pb": -14.6,
   "net_maker_pb": -5.6,
   "gagnants_maker_pct": 42.7,
-  "p_hasard": 0.844,
+  "p_hasard": 0.843,
   "avant 2023": {
    "n": 3133,
    "brut_pb": -4.02
@@ -2008,7 +2892,7 @@
   "net_taker_pb": -11.4,
   "net_maker_pb": -2.4,
   "gagnants_maker_pct": 49.9,
-  "p_hasard": 0.164,
+  "p_hasard": 0.169,
   "avant 2023": {
    "n": 3133,
    "brut_pb": 4.02
@@ -2034,7 +2918,7 @@
   "net_taker_pb": -11.8,
   "net_maker_pb": -2.8,
   "gagnants_maker_pct": 41.7,
-  "p_hasard": 0.368,
+  "p_hasard": 0.372,
   "avant 2023": {
    "n": 538,
    "brut_pb": 3.03
@@ -2054,13 +2938,91 @@
   "fin": "2026-11-30"
  },
  {
+  "n": 2881,
+  "brut_pb": 0.79,
+  "t_brut": 0.19,
+  "net_taker_pb": -12.21,
+  "net_maker_pb": -3.21,
+  "gagnants_maker_pct": 45.9,
+  "p_hasard": 0.435,
+  "avant 2023": {
+   "n": 1247,
+   "brut_pb": -6.01
+  },
+  "2023-2024": {
+   "n": 1004,
+   "brut_pb": 3.43
+  },
+  "2025-2026": {
+   "n": 630,
+   "brut_pb": 10.02
+  },
+  "verdict": "non",
+  "piste": "8. Le BTC mène : la crypto suit un gros mouvement du BTC, 1 h",
+  "marche": "DOGEUSDT",
+  "debut": "2020-07-10",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 3389,
+  "brut_pb": 2.42,
+  "t_brut": 1.08,
+  "net_taker_pb": -10.58,
+  "net_maker_pb": -1.58,
+  "gagnants_maker_pct": 43.8,
+  "p_hasard": 0.027,
+  "avant 2023": {
+   "n": 1444,
+   "brut_pb": 3.79
+  },
+  "2023-2024": {
+   "n": 1212,
+   "brut_pb": 0.35
+  },
+  "2025-2026": {
+   "n": 733,
+   "brut_pb": 3.16
+  },
+  "verdict": "réel avant frais, mangé par les frais",
+  "piste": "8b. Le BTC mène : version 15 min",
+  "marche": "DOGEUSDT",
+  "debut": "2020-07-10",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 249,
+  "brut_pb": 12.9,
+  "t_brut": 1.27,
+  "net_taker_pb": -0.1,
+  "net_maker_pb": 8.9,
+  "gagnants_maker_pct": 47.0,
+  "p_hasard": 0.07,
+  "avant 2023": {
+   "n": 98,
+   "brut_pb": 34.05
+  },
+  "2023-2024": {
+   "n": 72,
+   "brut_pb": 4.98
+  },
+  "2025-2026": {
+   "n": 79,
+   "brut_pb": -6.11
+  },
+  "verdict": "non",
+  "piste": "9. Trou du CME (dimanche soir) : retour 1 h",
+  "marche": "DOGEUSDT",
+  "debut": "2020-07-10",
+  "fin": "2026-11-30"
+ },
+ {
   "n": 1667,
   "brut_pb": 6.13,
   "t_brut": 1.12,
   "net_taker_pb": -6.87,
   "net_maker_pb": 2.13,
   "gagnants_maker_pct": 52.7,
-  "p_hasard": 0.011,
+  "p_hasard": 0.012,
   "avant 2023": {
    "n": 646,
    "brut_pb": 1.2
@@ -2075,6 +3037,32 @@
   },
   "verdict": "PISTE (récente)",
   "piste": "5. Ouverture Wall Street 1 h (vente, choisi avant 2023)",
+  "marche": "DOGEUSDT",
+  "debut": "2020-07-10",
+  "fin": "2026-11-30"
+ },
+ {
+  "n": 333,
+  "brut_pb": 6.07,
+  "t_brut": 0.72,
+  "net_taker_pb": -6.93,
+  "net_maker_pb": 2.07,
+  "gagnants_maker_pct": 53.2,
+  "p_hasard": 0.264,
+  "avant 2023": {
+   "n": 129,
+   "brut_pb": 3.78
+  },
+  "2023-2024": {
+   "n": 104,
+   "brut_pb": -0.1
+  },
+  "2025-2026": {
+   "n": 100,
+   "brut_pb": 15.43
+  },
+  "verdict": "non",
+  "piste": "10. Heure après l'échéance Deribit vendredi 8 h (achat, choisi avant 2023)",
   "marche": "DOGEUSDT",
   "debut": "2020-07-10",
   "fin": "2026-11-30"
