@@ -12,6 +12,7 @@ Si le prix saute par-dessus le stop (fréquent sur les memecoins), la perte est 
 elle peut dépasser 5 €. Résultats dans docs/armee/memecoins.json.
 """
 import json
+import os
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -32,7 +33,52 @@ LIQUIDITE_MIN = 100_000
 VOLUME_MIN = 500_000
 AGE_MIN_H = 24
 # Monnaies « non meme » à ignorer (stablecoins, SOL, grosses cryptos)
-EXCLUS = {"SOL", "WSOL", "USDC", "USDT", "JUP", "JTO", "RAY", "PYTH", "BTC", "ETH", "WBTC", "CBBTC", "JITOSOL", "MSOL"}
+EXCLUS = {"SOL", "WSOL", "USDC", "USDT", "JUP", "JTO", "RAY", "PYTH", "BTC", "ETH", "WETH", "WBTC", "CBBTC", "JITOSOL", "MSOL"}
+
+# --- SECTION RÉEL (MoonX) ----------------------------------------------------------------------------
+# Double verrou : aucun ordre réel tant que MOONX_REEL ne vaut pas "oui" ET que les outils d'ordre MoonX
+# ne sont pas branchés (MOONX_OUTIL_ACHAT / MOONX_OUTIL_VENTE). Décision de Mathis prévue le 9/12/2026.
+REEL = os.getenv("MOONX_REEL", "non").strip().lower() == "oui"
+MISE_REELLE_EUR = float(os.getenv("MOONX_MISE_EUR", "5") or 5)   # montant réel par trade quand ce sera activé
+OUTIL_ACHAT = os.getenv("MOONX_OUTIL_ACHAT", "").strip()
+OUTIL_VENTE = os.getenv("MOONX_OUTIL_VENTE", "").strip()
+
+
+def statut_reel():
+    branche = bool(os.getenv("MOONX_MCP_TOKEN", "").strip())
+    outils = bool(OUTIL_ACHAT and OUTIL_VENTE)
+    if REEL and branche and outils:
+        msg = f"ACTIF : chaque achat fictif est aussi passé en réel sur MoonX ({MISE_REELLE_EUR:.0f} € par trade)."
+    elif not branche:
+        msg = "Désactivé. MoonX pas encore branché (secret MOONX_MCP_TOKEN à ajouter)."
+    elif not outils:
+        msg = "Désactivé. MoonX branché, ordres pas encore câblés (en attente de la liste des outils MoonX)."
+    else:
+        msg = "Désactivé (interrupteur sur « non »). Prêt à être allumé après la décision du 9/12."
+    return {"actif": REEL and branche and outils, "branche": branche, "ordres_cables": outils,
+            "mise_eur": MISE_REELLE_EUR, "message": msg}
+
+
+def ordre_reel(sens, position, noter):
+    """Passe l'ordre réel sur MoonX. Ne fait RIEN si la section réel est désactivée."""
+    st = statut_reel()
+    if not st["actif"]:
+        return None
+    from memecoins.moonx import MoonX, ErreurMoonX
+    try:
+        mx = MoonX()
+        mx.connexion()
+        outil = OUTIL_ACHAT if sens == "achat" else OUTIL_VENTE
+        gabarit = os.getenv("MOONX_ARGS_ACHAT" if sens == "achat" else "MOONX_ARGS_VENTE", "{}")
+        args = json.loads(gabarit.replace("{jeton}", position.get("jeton", "")).replace("{pool}", position["pool"])
+                          .replace("{montant}", str(MISE_REELLE_EUR)))
+        rep = mx.appeler(outil, args)
+        noter(f"RÉEL MoonX : {sens} {position['nom']} envoyé.")
+        return rep
+    except (ErreurMoonX, ValueError) as e:
+        noter(f"RÉEL MoonX : {sens} {position['nom']} en erreur ({str(e)[:150]}).")
+        return {"erreur": str(e)[:200]}
+
 
 http = requests.Session()
 http.headers.update({"Accept": "application/json;version=20230302", "User-Agent": "bot-trading-demo"})
@@ -110,6 +156,8 @@ def tour():
                 fermes.insert(0, {**p, "sortie": sortie, "prix_sortie": px, "euros": euros,
                                   "ferme_le": maintenant().strftime("%Y-%m-%dT%H:%MZ")})
                 ouverts.remove(p)
+                if p.get("reel"):
+                    fermes[0]["reel_sortie"] = ordre_reel("vente", p, noter)
                 noter(f"{p['nom']} : {'OBJECTIF atteint' if sortie == 'objectif' else 'stop touché'}, {euros:+.2f} €.")
 
     # 2. Chercher de nouvelles occasions
@@ -129,9 +177,10 @@ def tour():
             except Exception:
                 continue
             if liq >= LIQUIDITE_MIN and vol >= VOLUME_MIN and age_h >= AGE_MIN_H:
-                candidats.append((vol, a["address"], nom))
+                base_id = (((p.get("relationships") or {}).get("base_token") or {}).get("data") or {}).get("id", "")
+                candidats.append((vol, a["address"], nom, base_id.replace("solana_", "")))
         candidats.sort(reverse=True)
-        for vol, pool, nom in candidats[:12]:
+        for vol, pool, nom, jeton in candidats[:12]:
             if len(ouverts) >= POSITIONS_MAX:
                 break
             try:
@@ -155,8 +204,9 @@ def tour():
             mise = round(min(MISE_MAX, RISQUE_EUR / (stop_pct + FRAIS)), 2)
             ouverts.append({"pool": pool, "nom": nom, "ouvert_le": maintenant().strftime("%Y-%m-%dT%H:%MZ"),
                             "prix_entree": entree, "stop": entree - dist, "objectif": entree + OBJECTIF_R * dist,
-                            "mise": mise, "stop_pct": round(stop_pct * 100, 2), "latent": 0.0,
+                            "jeton": jeton, "mise": mise, "stop_pct": round(stop_pct * 100, 2), "latent": 0.0,
                             "lien": f"https://www.geckoterminal.com/solana/pools/{pool}"})
+            ouverts[-1]["reel"] = ordre_reel("achat", ouverts[-1], noter)
             noter(f"ACHAT FICTIF {nom} : mise {mise} €, stop -{stop_pct * 100:.1f} %, objectif +{OBJECTIF_R * stop_pct * 100:.1f} %.")
         # oublier les pools trop anciens dans la mémoire des bougies
         if len(vus) > 300:
@@ -169,6 +219,7 @@ def tour():
     etat["encaisse"] = round(encaisse, 2)
     etat["latent"] = round(latent, 2)
     etat["gagnants"] = sum(1 for f in fermes if f["euros"] > 0)
+    etat["reel"] = statut_reel()
     etat["maj"] = maintenant().strftime("%Y-%m-%dT%H:%M:%SZ")
     del fermes[300:]
     FICHIER.parent.mkdir(parents=True, exist_ok=True)

@@ -66,6 +66,9 @@ td.n{font-family:var(--mono);text-align:right}
   <div class="tab" id="meme-fermes" style="margin-top:10px"></div>
   <div class="note">Memecoins Solana tendance (prix publics GeckoTerminal, les mêmes pools que MoonX). 100 € fictifs, 5 € de risque par trade, stop 1,5 ATR, objectif 2 fois le stop, 1 % de frais comptés. Si le prix saute le stop, la perte est comptée au vrai prix.</div>
 
+  <h2>Réel MoonX (section à part)</h2>
+  <div class="carte" id="reel"><div class="l">Statut</div><div class="v att" style="font-size:16px">Désactivé</div></div>
+
   <h2>Les recrues (soldats qui ont réussi l'entraînement)</h2>
   <div class="grille" id="backtest"></div>
   <div class="tab" id="recrues" style="margin-top:10px"></div>
@@ -153,6 +156,16 @@ async function chargerMeme(){
       `<td class="n ${cl(x.euros)}">${eur(x.euros)}</td>`]),
     "Aucun trade fictif fermé pour l'instant.");
 }
+async function chargerReel(){
+  const [m, o] = await Promise.all([lire("armee/memecoins.json"), lire("armee/moonx_outils.json")]);
+  const r = m.reel || {};
+  const outils = (o.outils || []).length;
+  document.getElementById("reel").innerHTML = `<div class="l">Statut</div>
+    <div class="v ${r.actif ? "pos" : "att"}" style="font-size:16px">${r.actif ? "ACTIF (argent réel)" : "Désactivé"}</div>
+    <div class="note">${r.message || "MoonX pas encore branché."}</div>
+    <div class="note">MoonX : ${o.statut || "pas encore contacté"}${outils ? " · " + (o.outils || []).map(x => x.nom).join(", ") : ""}</div>`;
+}
+chargerReel(); setInterval(chargerReel, 60000);
 chargerMeme(); setInterval(chargerMeme, 60000);
 charger(); setInterval(charger, 60000);
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
