@@ -25,7 +25,12 @@ class ErreurMoonX(Exception):
 
 class MoonX:
     def __init__(self, jeton: str | None = None):
-        self.jeton = (jeton or os.getenv("MOONX_MCP_TOKEN", "")).strip()
+        brut = (jeton or os.getenv("MOONX_MCP_TOKEN", "")).strip().strip('"').strip("'")
+        # accepte aussi le lien complet collé par erreur (https://api.moon-x.io/mcp?token=...)
+        if "token=" in brut:
+            brut = brut.split("token=", 1)[1].split("&", 1)[0]
+        self.jeton = brut.strip()
+        self.forme = ("commence par mcp_" if self.jeton.startswith("mcp_") else "ne commence PAS par mcp_") + f", {len(self.jeton)} caractères"
         if not self.jeton:
             raise ErreurMoonX("Secret MOONX_MCP_TOKEN absent : MoonX n'est pas branché.")
         self.http = requests.Session()
@@ -102,6 +107,8 @@ def decouverte():
         resultat["statut"] = f"Connecté : {len(resultat['outils'])} outils disponibles."
     except ErreurMoonX as e:
         resultat["statut"] = str(e)
+        if "mx" in locals():
+            resultat["forme_du_jeton"] = mx.forme   # jamais le jeton lui-même
     SORTIE.parent.mkdir(parents=True, exist_ok=True)
     SORTIE.write_text(json.dumps(resultat, indent=1, ensure_ascii=False))
     print(resultat["statut"])
