@@ -40,3 +40,29 @@ Données : bougies 5 min des perpétuels Binance, de 2020 à 11/2026 (BTC, ETH, 
 Rejeté : momentum de fin de journée (fort avant 2023, disparu ensuite), excès de 5 min (ni le retour ni la suite ne tiennent), flux acheteurs, Shen 2022, ouverture de Wall Street, trou du CME (« le trou se referme » : faux, il perd sur BTC et SOL), heure avant le financement.
 
 Ordres de grandeur : +5 pb par trade × environ 60 trades par an sur 1 000 € exposés (100 € avec un levier de 10), cela fait environ +30 € par an. C'est une vraie petite avance, pas une machine à 10 k€.
+
+---
+
+# Partie 3 : doubler ou tripler en 7 à 14 jours (2/12/2026)
+
+Méthodes d'influenceurs codées avec leurs règles publiques : EMA 9/21 + RSI, RSI + Bollinger, chasse aux stops d'Asie (SMC/ICT), Silver Bullet ICT, rebond VWAP, tortues (Donchian), Supertrend 15 min. On y ajoute une référence « pile ou face ».
+Banc d'essai : BTC, ETH et SOL de 2020 à 2026, bougies 5 min, frais MoonX au marché. Chaque fenêtre de 7 et de 14 jours depuis 2021 a été rejouée avec 6 façons de miser : prudent 2 %, 10 %, 25 %, 50 %, pyramide et martingale.
+Tableau complet : RAPPORT_DOUBLER.md.
+
+1. **Toutes les méthodes d'influenceurs perdent trade après trade une fois les frais payés**, de -0,02 R (Supertrend) à -0,64 R. Avec un stop serré en 5 min, les frais pèsent très lourd : même le pile ou face perd 0,4 à 0,8 R par trade.
+2. Les meilleures chances de doubler en 14 jours ne viennent pas d'une méthode. Elles viennent du **levier pur** :
+
+| Façon de jouer (14 jours) | Doublé | Triplé | Compte détruit |
+|---|---|---|---|
+| ETH acheté et gardé, levier x20 | 23,7 % | 17,1 % | 65,8 % |
+| SOL acheté et gardé, levier x10 | 24,6 % | 13,0 % | 54,8 % |
+| BTC acheté et gardé, levier x20 | 22,2 % | 12,8 % | 56,3 % |
+| BTC acheté et gardé, levier x10 | 15,6 % | 5,7 % | 30,1 % |
+| Supertrend SOL + martingale (meilleure méthode d'influenceur) | 16,1 % | 10,2 % | 57,1 % |
+| Silver Bullet SOL + pyramide | 4,2 % | 1,7 % | 0 % (mais perte dans 90 % des cas) |
+
+Acheter ou vendre donne à peu près les mêmes chances : c'est une loterie sur la volatilité, pas une prévision.
+3. En clair, **doubler en 14 jours, ça arrive environ 1 fois sur 4 ou 5, et on perd tout environ 1 fois sur 2.** En moyenne, on perd de l'argent.
+4. Ce qui reste à faire : ne jamais engager tout le compte dans ce type de pari. N'y mettre qu'une petite part qu'on accepte de perdre, et laisser le reste aux pistes du labo, qui ont une petite avance réelle.
+
+Note : dans ce banc, la ligne « capture du financement » ne compte pas le financement reçu, elle est donc sous-estimée. Le vrai chiffre est dans RAPPORT_CRYPTO.md.
