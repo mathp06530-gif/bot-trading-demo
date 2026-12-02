@@ -1,0 +1,51 @@
+name: Armée - entraînement (backtest de toutes les recrues)
+
+# Télécharge l'historique Capital.com démo, teste chaque soldat sur chaque marché,
+# et écrit la liste des recrues dans docs/armee/entrainement.json.
+# Relancé chaque dimanche soir pour garder les recrues à jour.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-trq8vo]
+    paths: ["armee/agents.py", "armee/entrainement.py", "armee/reglages.py", ".github/workflows/entrainement.yml"]
+  schedule:
+    - cron: "0 18 * * 0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: entrainement-${{ github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  entrainer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Entraîner l'armée
+        env:
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_PASSWORD: ${{ secrets.CAPITAL_PASSWORD }}
+        run: python -m armee.entrainement
+      - name: Enregistrer les recrues
+        run: |
+          git config user.name "armee-de-bots"
+          git config user.email "armee-de-bots@users.noreply.github.com"
+          cp docs/armee/entrainement.json /tmp/entrainement.json
+          for essai in 1 2 3 4 5; do
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard "origin/$GITHUB_REF_NAME"
+            mkdir -p docs/armee && cp /tmp/entrainement.json docs/armee/entrainement.json
+            git add docs/armee/entrainement.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "Entraînement de l'armée $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((RANDOM % 5 + 2))
+          done
+          exit 1
