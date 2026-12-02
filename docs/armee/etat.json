@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-02T12:00Z",
+   "message": "Tendance (retour sur EMA 20) sur US100 (HOUR) : achat : ordre refusé (REJECTED)."
+  },
+  {
    "date": "2026-12-02T11:00Z",
    "message": "Supertrend sur US30 (HOUR) : achat : ordre refusé (REJECTED)."
   },
@@ -22,6 +26,22 @@
   }
  ],
  "ordres": [
+  {
+   "date": "2026-12-02T12:00Z",
+   "marche": "US100",
+   "unite": "HOUR",
+   "soldat": "tendance",
+   "sens": "BUY",
+   "taille": 0.036,
+   "prix": 0,
+   "stop": null,
+   "objectif": null,
+   "risque_eur": 4.92,
+   "gain_vise_eur": 9.84,
+   "statut": "REJECTED",
+   "deal_id": "00000000-7848-db8e-049f-c46d0015549e",
+   "raison": "RC_NOT_ENOUGH_MARGIN"
+  },
   {
    "date": "2026-12-02T11:00Z",
    "marche": "US30",
@@ -72,15 +92,15 @@
   }
  ],
  "derniere_bougie": {
-  "GOLD|HOUR": "2026-12-02T10:00Z",
-  "DE40|HOUR": "2026-12-02T10:00Z",
-  "US500|HOUR": "2026-12-02T10:00Z",
-  "NATURALGAS|HOUR": "2026-12-02T10:00Z",
-  "US100|HOUR": "2026-12-02T10:00Z",
-  "US30|HOUR": "2026-12-02T10:00Z",
-  "US500|MINUTE_15": "2026-12-02T11:30Z",
-  "GOLD|MINUTE_15": "2026-12-02T11:30Z",
-  "OIL_CRUDE|HOUR": "2026-12-02T10:00Z"
+  "GOLD|HOUR": "2026-12-02T11:00Z",
+  "DE40|HOUR": "2026-12-02T11:00Z",
+  "US500|HOUR": "2026-12-02T11:00Z",
+  "NATURALGAS|HOUR": "2026-12-02T11:00Z",
+  "US100|HOUR": "2026-12-02T11:00Z",
+  "US30|HOUR": "2026-12-02T11:00Z",
+  "US500|MINUTE_15": "2026-12-02T11:45Z",
+  "GOLD|MINUTE_15": "2026-12-02T11:45Z",
+  "OIL_CRUDE|HOUR": "2026-12-02T11:00Z"
  },
  "levier": {
   "INTEREST_RATES": 5,
@@ -105,5 +125,5 @@
  "positions": [],
  "fermes": [],
  "recrues": 14,
- "maj": "2026-12-02T11:59:23Z"
+ "maj": "2026-12-02T12:00:24Z"
 }
