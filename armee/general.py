@@ -113,6 +113,7 @@ def tour():
                               "solde": solde.get("balance")}
             noter(f"Début du test de 7 jours avec {solde.get('balance')} {devise}.")
 
+        disponible = float(solde.get("available") or 0)
         positions = api.positions()
         ouverts = {p["market"]["epic"]: p for p in positions}
         etat["positions"] = [{
@@ -172,6 +173,24 @@ def tour():
                 distance = max(R.STOP_ATR * c["atr"], dmin * 1.1)
                 valeur_point = conversion(api, marche, devise, cache)
                 taille, mini = taille_pour_risque(marche, distance, valeur_point)
+                # Marge : avec ~90 € et le levier x10, on ne peut pas ouvrir n'importe quelle taille.
+                # Sinon Capital.com refuse l'ordre (RC_NOT_ENOUGH_MARGIN). On réduit la taille pour tenir
+                # dans 90 % de l'argent disponible : la perte au stop est alors PLUS PETITE que 5 €.
+                inst = marche["instrument"]
+                facteur = float(inst.get("marginFactor") or 0) / 100 if inst.get("marginFactorUnit", "PERCENTAGE") == "PERCENTAGE" else 0
+                if not facteur:
+                    facteur = 1 / R.LEVIER
+                facteur = max(facteur, 1 / R.LEVIER)   # le levier x10 du compte impose au moins 10 % de marge
+                marge_unite = prix * valeur_point * facteur
+                if taille > 0 and marge_unite > 0 and taille * marge_unite > 0.9 * disponible:
+                    pas = float((marche["dealingRules"].get("minSizeIncrement") or {}).get("value") or mini)
+                    reduite = math.floor(0.9 * disponible / marge_unite / pas + 1e-9) * pas
+                    reduite = round(reduite, max(0, -int(math.floor(math.log10(pas)))) if pas < 1 else 0)
+                    if reduite < mini:
+                        noter(texte + f" ignoré : pas assez de marge (il faudrait {mini * marge_unite:.2f} € "
+                                      f"pour la plus petite taille, {disponible:.2f} € disponibles).")
+                        continue
+                    taille = reduite
                 if taille <= 0:
                     noter(texte + f" ignoré : la plus petite taille ({mini}) risquerait "
                                   f"{mini * distance * valeur_point:.2f} €, plus que {R.RISQUE_EUR:.0f} €.")
@@ -190,10 +209,11 @@ def tour():
                 })
                 if statut == "ACCEPTED":
                     ouverts[epic] = rep
+                    disponible -= taille * marge_unite
                     noter(texte + f" : ORDRE PASSÉ, taille {taille}, risque {risque} €, "
                                   f"objectif +{round(risque * c['objectif_r'], 2)} €.")
                 else:
-                    noter(texte + f" : ordre refusé ({rep.get('reason') or statut}).")
+                    noter(texte + f" : ordre refusé ({rep.get('reason') or rep.get('rejectReason') or statut}).")
             except Exception as e:
                 noter(texte + f" : erreur ({str(e)[:150]})")
 
