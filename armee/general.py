@@ -231,6 +231,7 @@ def tour():
         api.deconnexion()
     del ordres[300:]
     etat["recrues"] = len(recrues)
+    etat["depots"] = R.DEPOTS
     etat["maj"] = maintenant().strftime("%Y-%m-%dT%H:%M:%SZ")
     ETAT.parent.mkdir(parents=True, exist_ok=True)
     ETAT.write_text(json.dumps(etat, indent=1, ensure_ascii=False))

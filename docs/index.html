@@ -43,7 +43,7 @@ td.n{font-family:var(--mono);text-align:right}
 
   <div class="grille">
     <div class="carte"><div class="l">Solde du compte démo</div><div class="v" id="solde">–</div></div>
-    <div class="carte"><div class="l">Encaissé depuis le départ</div><div class="v" id="encaisse">–</div></div>
+    <div class="carte"><div class="l">Encaissé depuis le départ (hors dépôts)</div><div class="v" id="encaisse">–</div><div class="note" id="depots"></div></div>
     <div class="carte"><div class="l">En cours (positions ouvertes)</div><div class="v" id="latent">–</div></div>
     <div class="carte"><div class="l">Test de 7 jours</div><div class="v" id="jour">–</div><div class="barre"><i id="avance" style="width:0"></i></div></div>
   </div>
@@ -93,8 +93,11 @@ async function charger(){
     ? `Compte DÉMO Capital.com · 5 € max par trade · levier x10 · mis à jour ${heure(e.maj)}`
     : "Le général n'a pas encore fait son premier tour.";
   document.getElementById("solde").textContent = c.solde != null ? Number(c.solde).toFixed(2) + " €" : "–";
-  const enc = c.solde != null && d.solde != null ? c.solde - d.solde : null;
+  // Capital.com : le solde inclut déjà le latent. Argent encaissé = solde - latent, moins les dépôts faits à la main.
+  const depots = (e.depots || []).reduce((a, x) => a + x.euros, 0);
+  const enc = c.solde != null && d.solde != null ? (c.solde - (c.latent || 0)) - d.solde - depots : null;
   const s1 = document.getElementById("encaisse"); s1.textContent = eur(enc); s1.className = "v " + cl(enc);
+  document.getElementById("depots").textContent = depots ? `Dépôts retirés du calcul : ${eur(depots)}` : "";
   const s2 = document.getElementById("latent"); s2.textContent = eur(c.latent); s2.className = "v " + cl(c.latent);
   if(d.date){
     const j = Math.min(7, Math.max(0, (Date.now() - new Date(d.date)) / 864e5));
