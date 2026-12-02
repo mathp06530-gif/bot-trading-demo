@@ -33,7 +33,7 @@ LIQUIDITE_MIN = 100_000
 VOLUME_MIN = 500_000
 AGE_MIN_H = 24
 # Monnaies « non meme » à ignorer (stablecoins, SOL, grosses cryptos)
-EXCLUS = {"SOL", "WSOL", "USDC", "USDT", "JUP", "JTO", "RAY", "PYTH", "BTC", "ETH", "WBTC", "CBBTC", "JITOSOL", "MSOL"}
+EXCLUS = {"SOL", "WSOL", "USDC", "USDT", "JUP", "JTO", "RAY", "PYTH", "BTC", "ETH", "WETH", "WBTC", "CBBTC", "JITOSOL", "MSOL"}
 
 # --- SECTION RÉEL (MoonX) ----------------------------------------------------------------------------
 # Double verrou : aucun ordre réel tant que MOONX_REEL ne vaut pas "oui" ET que les outils d'ordre MoonX
