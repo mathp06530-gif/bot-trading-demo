@@ -1,6 +1,14 @@
 {
  "journal": [
   {
+   "date": "2026-12-02T17:30Z",
+   "message": "Tendance (retour sur EMA 20) sur GOLD (MINUTE_15) : achat ignoré, position déjà ouverte sur ce marché."
+  },
+  {
+   "date": "2026-12-02T17:30Z",
+   "message": "Tendance (retour sur EMA 20) sur US500 (MINUTE_15) : achat ignoré : pas assez de marge (il faudrait 6.84 € pour la plus petite taille, 0.54 € disponibles)."
+  },
+  {
    "date": "2026-12-02T17:00Z",
    "message": "Tendance (retour sur EMA 20) sur US500 (HOUR) : achat ignoré : pas assez de marge (il faudrait 6.84 € pour la plus petite taille, 1.09 € disponibles)."
   },
@@ -222,8 +230,8 @@
   "NATURALGAS|HOUR": "2026-12-02T16:00Z",
   "US100|HOUR": "2026-12-02T16:00Z",
   "US30|HOUR": "2026-12-02T16:00Z",
-  "US500|MINUTE_15": "2026-12-02T17:00Z",
-  "GOLD|MINUTE_15": "2026-12-02T17:00Z",
+  "US500|MINUTE_15": "2026-12-02T17:15Z",
+  "GOLD|MINUTE_15": "2026-12-02T17:15Z",
   "OIL_CRUDE|HOUR": "2026-12-02T16:00Z"
  },
  "levier": {
@@ -237,9 +245,9 @@
  },
  "levier_regle_le": "2026-12-02",
  "compte": {
-  "solde": 95.51,
-  "latent": -2.78,
-  "disponible": 0.25,
+  "solde": 95.78,
+  "latent": -2.51,
+  "disponible": 0.54,
   "devise": "EUR"
  },
  "depart": {
@@ -255,7 +263,7 @@
    "prix_entree": 27384.1,
    "stop": 27199.62,
    "objectif": 27753.07,
-   "latent": 0.02,
+   "latent": 0.05,
    "ouverte_le": "2026-12-02T17:00:23.910",
    "deal_id": "00000000-784c-2eb0-049f-c46d0015549e",
    "soldat": "tendance"
@@ -268,7 +276,7 @@
    "prix_entree": 25818.0,
    "stop": 25907.1,
    "objectif": 25639.81,
-   "latent": 0.0684,
+   "latent": 0.0764,
    "ouverte_le": "2026-12-02T15:00:24.807",
    "deal_id": "00000000-784a-e6df-049f-c46d0015549e",
    "soldat": "rebond"
@@ -294,7 +302,7 @@
    "prix_entree": 3.3188,
    "stop": 3.4284,
    "objectif": 3.2092,
-   "latent": -2.33,
+   "latent": -2.1,
    "ouverte_le": "2026-12-02T13:00:24.253",
    "deal_id": "00000000-7849-518b-049f-c46d0015549e",
    "soldat": "supertrend"
@@ -309,7 +317,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-02T17:29:23Z",
+ "maj": "2026-12-02T17:30:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
