@@ -66,3 +66,25 @@ Acheter ou vendre donne à peu près les mêmes chances : c'est une loterie sur 
 4. Ce qui reste à faire : ne jamais engager tout le compte dans ce type de pari. N'y mettre qu'une petite part qu'on accepte de perdre, et laisser le reste aux pistes du labo, qui ont une petite avance réelle.
 
 Note : dans ce banc, la ligne « capture du financement » ne compte pas le financement reçu, elle est donc sous-estimée. Le vrai chiffre est dans RAPPORT_CRYPTO.md.
+
+---
+
+# Partie 4 : compte financé à 10 k (« prop firm ») (2/12/2026)
+
+Aucune page publique de MoonX ni de BYDFi ne décrit un programme de compte financé. Le lien a été demandé à Mathis.
+On a donc simulé un challenge type 2026 (FundedFX) : 85 $, objectif +8 % en 30 jours, perte max 4 % par jour et 8 % au total, 80 % des gains pour le trader, paiement toutes les 2 semaines.
+Méthodes testées : BTC, ETH et SOL de 2021 à 2026, frais MoonX. Tableau : RAPPORT_PROP.md.
+
+**C'est la première structure où les chiffres deviennent positifs, même sans avance réelle.** La perte est limitée au prix du challenge (85 $), alors que le gain ne l'est pas :
+| Façon de jouer | Au moins 1 paiement | Paiement moyen | Coût moyen avant 1 paiement | Gain moyen par essai |
+|---|---|---|---|---|
+| 1 trade par jour, stop 2 %, objectif 4 %, 2 % risqués (SOL) | 23,8 % | 1 306 $ | 357 $ | +226 $ |
+| Même chose sur ETH | 22,5 % | 924 $ | 378 $ | +123 $ |
+| Supertrend 15 min, 1 % risqué (ETH) | 20,9 % | 1 005 $ | 407 $ | +125 $ |
+| Scalping 5 min (pile ou face), toutes mises | 0 % | - | - | -85 $ |
+
+Les limites, honnêtement :
+1. Ce résultat vient des règles (perte plafonnée), pas d'un vrai talent. On paie environ 4 à 5 challenges avant un premier paiement.
+2. Les frais simulés sont ceux de MoonX. Une société de comptes financés facture souvent plus cher sur la crypto (spread, commission), ce qui réduit ces chiffres.
+3. D'autres règles (gain max par jour, interdiction des « paris », bots interdits) peuvent faire annuler un paiement. Dans la réalité, environ 7 % des participants touchent un paiement.
+4. **Il faut avoir 18 ans et passer la vérification d'identité à son propre nom. Le compte d'un parent est interdit** (« tiers »).
