@@ -3012,12 +3012,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-02T02:45:24Z",
+ "derniere_execution": "2026-12-02T02:46:24Z",
  "historique": [
-  {
-   "date": "2026-11-30T00:28:25Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-30T00:29:24Z",
    "valeur": 92.63
@@ -15013,15 +15009,19 @@
   {
    "date": "2026-12-02T02:45:24Z",
    "valeur": 91.05
+  },
+  {
+   "date": "2026-12-02T02:46:24Z",
+   "valeur": 90.91
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 91.05,
+  "solde": 90.91,
   "depot": 90.81,
-  "resultat_latent": 0.24,
-  "disponible": 84.41
+  "resultat_latent": 0.1,
+  "disponible": 84.26
  },
  "positions": [
   {
@@ -15030,7 +15030,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3572.75,
-   "resultat": -0.2,
+   "resultat": -0.27,
    "ouverte_le": "2026-12-02T02:14:24.250",
    "id": "00000000-7814-2b4c-049f-c46d0015549e",
    "stop": 3608.46,
@@ -15044,7 +15044,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3607.49,
-   "resultat": 0.44,
+   "resultat": 0.37,
    "ouverte_le": "2026-12-01T21:10:23.530",
    "id": "00000000-7811-fecb-049f-c46d0015549e",
    "stop": 3610.66,
@@ -15912,7 +15912,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T21:10:23Z",
    "statut": "ouvert",
-   "resultat": 0.44,
+   "resultat": 0.37,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15940,7 +15940,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-02T02:14:24Z",
    "statut": "ouvert",
-   "resultat": -0.2,
+   "resultat": -0.27,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15970,7 +15970,7 @@
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
   "2026-12-01": 91.01,
-  "2026-12-02": 91.05
+  "2026-12-02": 90.91
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -16122,7 +16122,7 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3583.535,
+    "prix": 3586.305,
     "action": "Position conservée",
     "empilement": "2 position(s) ouverte(s) sur ce marché (maximum 2)"
    }
@@ -16853,9 +16853,9 @@
   "rapide-GOLD": [
    1796179500,
    3583.64,
-   3584.3,
-   3583.2,
-   3583.53
+   3586.39,
+   3582.59,
+   3586.3
   ]
  },
  "nettoyage": "2026-11-26"
