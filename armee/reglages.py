@@ -38,3 +38,9 @@ TRADES_MIN_CONTROLE = 10
 # Début du test de 7 jours (heure de Paris le 02/12/2026).
 DEBUT_TEST = "2026-12-02"
 FIN_TEST = "2026-12-09"
+
+# Argent ajouté ou retiré à la main sur le compte démo : ce n'est PAS un gain ni une perte de l'armée.
+# La page de suivi le retire du résultat. Ajouter une ligne à chaque nouveau dépôt.
+DEPOTS = [
+    {"date": "2026-12-02T13:45Z", "euros": 9.47, "note": "Compte démo remis à 100 € par Mathis"},
+]
