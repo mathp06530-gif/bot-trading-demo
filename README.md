@@ -14,4 +14,5 @@ Repartie de zéro le 02/12/2026. L'ancien code (bot, IA, Élan crypto…) est en
   impose plus pour le stop garanti), objectif à 1 à 3 fois le stop, levier x10 (ou le maximum autorisé),
   5 positions max, une par marché.
 - **Réglages** : `armee/reglages.py`.
+- **Soldat memecoins** (`memecoins/soldat.py`, toutes les 2 min) : trading FICTIF de memecoins Solana sur les prix publics GeckoTerminal. Aucun argent réel.
 - **Tout arrêter** : onglet Actions > « Armée - en direct » > « ... » > Disable workflow.

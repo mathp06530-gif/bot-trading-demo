@@ -60,6 +60,12 @@ td.n{font-family:var(--mono);text-align:right}
   <h2>Journal du général</h2>
   <div class="tab journal" id="journal"></div>
 
+  <h2>Soldat memecoins (FICTIF, aucun argent réel)</h2>
+  <div class="grille" id="meme-chiffres"></div>
+  <div class="tab" id="meme-positions" style="margin-top:10px"></div>
+  <div class="tab" id="meme-fermes" style="margin-top:10px"></div>
+  <div class="note">Memecoins Solana tendance (prix publics GeckoTerminal, les mêmes pools que MoonX). 100 € fictifs, 5 € de risque par trade, stop 1,5 ATR, objectif 2 fois le stop, 1 % de frais comptés. Si le prix saute le stop, la perte est comptée au vrai prix.</div>
+
   <h2>Les recrues (soldats qui ont réussi l'entraînement)</h2>
   <div class="grille" id="backtest"></div>
   <div class="tab" id="recrues" style="margin-top:10px"></div>
@@ -128,6 +134,26 @@ async function charger(){
     ? `Entraînement du ${heure(t.date)} : chaque soldat est choisi sur 70 % de l'historique puis contrôlé sur les 30 % les plus récents, jamais vus. Résultats après spread, stop compté en premier si stop et objectif sont touchés dans la même bougie.`
     : "";
 }
+async function chargerMeme(){
+  const m = await lire("armee/memecoins.json");
+  if(!m.maj){ document.getElementById("meme-chiffres").innerHTML = `<div class="carte"><div class="l">Statut</div><div class="v">En attente</div></div>`; return; }
+  const f = m.fermes || [];
+  document.getElementById("meme-chiffres").innerHTML = [
+    ["Capital fictif", Number(m.capital).toFixed(2) + " €", ""],
+    ["Encaissé", eur(m.encaisse), cl(m.encaisse)],
+    ["En cours", eur(m.latent), cl(m.latent)],
+    ["Trades gagnants", `${m.gagnants} / ${f.length}`, ""],
+  ].map(([l, v, k]) => `<div class="carte"><div class="l">${l}</div><div class="v ${k}">${v}</div></div>`).join("");
+  table("meme-positions", ["Memecoin","Ouvert","Mise","Stop","En cours"],
+    (m.positions || []).map(p => [`<td><a href="${p.lien}" target="_blank" rel="noopener" style="color:inherit">${p.nom}</a></td>`, `<td>${heure(p.ouvert_le)}</td>`,
+      `<td class="n">${p.mise.toFixed(2)} €</td>`, `<td class="n neg">-${p.stop_pct} %</td>`, `<td class="n ${cl(p.latent)}">${eur(p.latent)}</td>`]),
+    "Aucun achat fictif en cours : le soldat attend un bon signal.");
+  table("meme-fermes", ["Fermé","Memecoin","Sortie","Résultat"],
+    f.slice(0, 30).map(x => [`<td>${heure(x.ferme_le)}</td>`, `<td>${x.nom}</td>`, `<td>${x.sortie == "objectif" ? "Objectif" : "Stop"}</td>`,
+      `<td class="n ${cl(x.euros)}">${eur(x.euros)}</td>`]),
+    "Aucun trade fictif fermé pour l'instant.");
+}
+chargerMeme(); setInterval(chargerMeme, 60000);
 charger(); setInterval(charger, 60000);
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
