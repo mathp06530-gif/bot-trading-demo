@@ -52,6 +52,7 @@ jobs:
         with:
           path: donnees_binance
           key: labo-binance-v1-${{ github.run_id }}
+      - run: python -u labo_heure/prop.py donnees_binance labo_heure/RAPPORT_PROP.md labo_heure/resultats_prop.json
       - run: python -u labo_heure/doubler.py donnees_binance labo_heure/RAPPORT_DOUBLER.md labo_heure/resultats_doubler.json
       - run: python -u labo_heure/crypto.py donnees_binance labo_heure/RAPPORT_CRYPTO.md labo_heure/resultats_crypto.json
       - run: python -u labo_heure/labo.py donnees_heure labo_heure/RAPPORT.md labo_heure/resultats.json
