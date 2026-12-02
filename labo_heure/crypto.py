@@ -228,6 +228,45 @@ def flux(d, k=2.0, suivre=True):
     return out
 
 
+def meneur_btc(d, btc, k=3.0, nb=12):
+    """Le BTC mène les autres cryptos de quelques minutes (lead-lag documenté) : bougie 5 min du BTC > k écarts-types
+    alors que la crypto a bougé moins de la moitié -> on achète/vend la crypto à la bougie suivante, 1 h."""
+    rb = (btc.close / btc.open - 1).reindex(d.index)
+    ra = d.close / d.open - 1
+    zb = (rb / rb.rolling(288).std().shift(1)).to_numpy()
+    za = (ra / ra.rolling(288).std().shift(1)).to_numpy()
+    out, libre = [], 0
+    for i in range(len(d) - 1):
+        if i < libre or not np.isfinite(zb[i]) or abs(zb[i]) <= k or not np.isfinite(za[i]):
+            continue
+        if za[i] * np.sign(zb[i]) > abs(zb[i]) / 2:
+            continue
+        out.append((d.index[i + 1], int(np.sign(zb[i])), 0.0))
+        libre = i + 1 + nb
+    return out
+
+
+def trou_cme(d):
+    """Rumeur de traders « le trou du CME se referme » : le CME ferme le vendredi 16 h Chicago et rouvre le dimanche
+    17 h. À la réouverture, si le prix s'est éloigné de > 1 % du prix du vendredi, on joue le retour pendant 1 h."""
+    ch = d.index.tz_convert("America/Chicago")
+    c = pd.Series(d.close.to_numpy(), index=d.index)
+    out = []
+    for t in d.index[(ch.dayofweek == 6) & (ch.hour == 17) & (ch.minute == 0)]:
+        ven = t - pd.Timedelta(hours=49, minutes=5)
+        if ven not in c.index or t not in c.index:
+            continue
+        ecart = d.open[t] / c[ven] - 1
+        if abs(ecart) > 0.01:
+            out.append((t, -1 if ecart > 0 else 1, 0.0))
+    return out
+
+
+def echeance_deribit(d, sens):
+    """Échéance des options Deribit, chaque vendredi 8 h UTC : l'heure APRÈS l'échéance (le prix « libéré »)."""
+    return [(t, sens, 0.0) for t in d.index[(d.index.dayofweek == 4) & (d.index.hour == 8) & (d.index.minute == 0)]]
+
+
 def heure_fixe(d, h, m, s):
     return [(t, s, 0.0) for t in a_heure(d, h, m)]
 
@@ -241,6 +280,7 @@ def ouverture_us(d):
 def principal():
     dossier, rapport, sortie = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
     res = []
+    btc = bougies(dossier, "BTCUSDT")
     for s in SYMBOLES:
         d = bougies(dossier, s)
         if d is None:
@@ -256,6 +296,10 @@ def principal():
             ("2c. Excès 5 min > 6 écarts-types : retour 1 h", exces(d, 6.0), 12),
             ("3. Heure avant le financement, contre le côté qui paie", avant_financement(d, f), 12),
             ("3b. Capture du financement extrême (côté qui reçoit, 1 h)", capture_financement(d, f), 12),
+            ("3c. Capture financement, seuil 1,5 é.-t. (robustesse)", capture_financement(d, f, 1.5), 12),
+            ("3d. Capture financement, seuil 3 é.-t. (robustesse)", capture_financement(d, f, 3.0), 12),
+            ("3e. Capture financement, 10 min seulement", capture_financement(d, f), 2),
+            ("3f. Capture financement : part du PRIX seul (sans le financement reçu)", [(t, s_, 0.0) for t, s_, _ in capture_financement(d, f)], 12),
             ("4. 22 h-23 h UTC achat", heure_fixe(d, 22, 0, 1), 12),
             ("6. Shen 2022 : 16h30-17h NY suit le début de journée", shen(d, "onfh"), 6),
             ("6b. Shen 2022 : 16h30-17h NY contre 16h-16h30", shen(d, "slh"), 6),
@@ -264,13 +308,23 @@ def principal():
             ("7b. Flux acheteurs extrême 1 h : RETOUR 1 h", flux(d, suivre=False), 12),
             ("7c. Flux très extrême (> 3 é.-t.) : on SUIT 1 h", flux(d, 3.0), 12),
         ]
-        # 5 : sens choisi sur la 1re période seulement
+        if s != "BTCUSDT" and btc is not None:
+            pistes.append(("8. Le BTC mène : la crypto suit un gros mouvement du BTC, 1 h", meneur_btc(d, btc), 12))
+            pistes.append(("8b. Le BTC mène : version 15 min", meneur_btc(d, btc, nb=3), 3))
+        pistes.append(("9. Trou du CME (dimanche soir) : retour 1 h", trou_cme(d), 12))
+        # 5 et 10 : sens choisi sur la 1re période seulement
         ent = ouverture_us(d)
         tr0 = trades(d, ent, 12)
         p1 = tr0[tr0.t < pd.Timestamp("2023-01-01", tz="UTC")]
         sens = 1 if len(p1) and p1.brut_pb.mean() > 0 else -1
         pistes.append((f"5. Ouverture Wall Street 1 h ({'achat' if sens > 0 else 'vente'}, choisi avant 2023)",
                        [(t, sens, 0.0) for t, _, _ in ent], 12))
+        ent = echeance_deribit(d, 1)
+        tr0 = trades(d, ent, 12)
+        p1 = tr0[tr0.t < pd.Timestamp("2023-01-01", tz="UTC")]
+        sens = 1 if len(p1) and p1.brut_pb.mean() > 0 else -1
+        pistes.append((f"10. Heure après l'échéance Deribit vendredi 8 h ({'achat' if sens > 0 else 'vente'}, choisi avant 2023)",
+                       echeance_deribit(d, sens), 12))
         for nom, ent, nb in pistes:
             tr = trades(d, ent, nb)
             r = resume(tr, hasard(d, tr, nb))
