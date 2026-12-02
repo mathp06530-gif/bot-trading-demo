@@ -133,9 +133,9 @@
  },
  "levier_regle_le": "2026-12-02",
  "compte": {
-  "solde": 99.13,
-  "latent": -0.87,
-  "disponible": 83.54,
+  "solde": 98.91,
+  "latent": -1.09,
+  "disponible": 83.29,
   "devise": "EUR"
  },
  "depart": {
@@ -151,7 +151,7 @@
    "prix_entree": 3.3188,
    "stop": 3.4284,
    "objectif": 3.2092,
-   "latent": -0.87,
+   "latent": -1.09,
    "ouverte_le": "2026-12-02T13:00:24.253",
    "deal_id": "00000000-7849-518b-049f-c46d0015549e",
    "soldat": "supertrend"
@@ -159,5 +159,12 @@
  ],
  "fermes": [],
  "recrues": 14,
- "maj": "2026-12-02T13:45:22Z"
+ "maj": "2026-12-02T13:46:23Z",
+ "depots": [
+  {
+   "date": "2026-12-02T13:45Z",
+   "euros": 9.47,
+   "note": "Compte démo remis à 100 € par Mathis"
+  }
+ ]
 }
