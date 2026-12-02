@@ -2977,12 +2977,8 @@
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-02T00:00:23Z",
+ "derniere_execution": "2026-12-02T00:01:23Z",
  "historique": [
-  {
-   "date": "2026-11-29T21:40:25Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T21:41:24Z",
    "valeur": 92.63
@@ -14978,15 +14974,19 @@
   {
    "date": "2026-12-02T00:00:23Z",
    "valeur": 91.02
+  },
+  {
+   "date": "2026-12-02T00:01:23Z",
+   "valeur": 90.9
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 91.02,
+  "solde": 90.9,
   "depot": 90.81,
-  "resultat_latent": 0.21,
-  "disponible": 87.69
+  "resultat_latent": 0.09,
+  "disponible": 87.56
  },
  "positions": [
   {
@@ -14995,7 +14995,7 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3607.49,
-   "resultat": 0.19,
+   "resultat": 0.09,
    "ouverte_le": "2026-12-01T21:10:23.530",
    "id": "00000000-7811-fecb-049f-c46d0015549e",
    "stop": 3631.47,
@@ -15863,7 +15863,7 @@
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T21:10:23Z",
    "statut": "ouvert",
-   "resultat": 0.19,
+   "resultat": 0.09,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15893,7 +15893,7 @@
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
   "2026-12-01": 91.01,
-  "2026-12-02": 91.02
+  "2026-12-02": 90.9
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -16002,24 +16002,24 @@
   "GOLD": {
    "nom": "Gold",
    "tendance": null,
-   "prix": 3596.51,
+   "prix": 3599.52,
    "plus_haut_20": 3704.67,
-   "plus_bas_20": 3552.16,
-   "ema200": 3858.71,
+   "plus_bas_20": 3557.69,
+   "ema200": 3856.09,
    "action": "Aucune action",
-   "atr": 39.81,
+   "atr": 38.83,
    "empilement": "position 2/3 possible quand le prix aura avancé de 182.82 de plus dans le bon sens",
    "dernier_refus": "cassure trop ancienne (depuis le 2026-11-11 12:00)"
   },
   "SILVER": {
    "nom": "Silver",
    "tendance": null,
-   "prix": 42.959,
+   "prix": 43.048500000000004,
    "plus_haut_20": 45.01,
    "plus_bas_20": 41.28,
-   "ema200": 49.05,
+   "ema200": 48.99,
    "action": "Aucune action",
-   "atr": 0.88,
+   "atr": 0.85,
    "empilement": "position 2/3 possible quand le prix aura avancé de 3.75 de plus dans le bon sens",
    "dernier_refus": "cassure trop ancienne (depuis le 2026-11-12 08:00)"
   }
@@ -16044,9 +16044,9 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3595.515,
-    "action": "Stop suiveur déplacé",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 23.52 de plus dans le bon sens"
+    "prix": 3602.335,
+    "action": "Position conservée",
+    "empilement": "position 2/2 possible quand le prix aura avancé de 30.83 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
@@ -16755,25 +16755,25 @@
  "cassure_garde": {},
  "graph_live": {
   "cassure_4h-GOLD": [
-   1796155200,
-   3617.01,
-   3620.15,
-   3596.4,
-   3596.51
+   1796169600,
+   3595.34,
+   3599.86,
+   3595.23,
+   3599.52
   ],
   "cassure_4h-SILVER": [
-   1796155200,
-   43.36,
-   43.44,
-   42.96,
-   42.96
+   1796169600,
+   42.94,
+   43.06,
+   42.94,
+   43.05
   ],
   "rapide-GOLD": [
    1796169600,
    3595.34,
-   3596.07,
+   3602.85,
    3595.23,
-   3595.51
+   3602.34
   ]
  },
  "nettoyage": "2026-11-26"
