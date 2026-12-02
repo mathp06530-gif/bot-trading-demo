@@ -1,0 +1,48 @@
+{
+ "journal": [
+  {
+   "date": "2026-12-02T07:55Z",
+   "message": "Début du test de 7 jours avec 90.53 EUR."
+  },
+  {
+   "date": "2026-12-02T07:55Z",
+   "message": "Levier réglé : interest_rates x5, shares x5, currencies x10, indices x10, bonds x5, cryptocurrencies x2, commodities x10"
+  }
+ ],
+ "ordres": [],
+ "derniere_bougie": {
+  "GOLD|HOUR": "2026-12-02T06:00Z",
+  "DE40|HOUR": "2026-12-02T06:00Z",
+  "US500|HOUR": "2026-12-02T06:00Z",
+  "NATURALGAS|HOUR": "2026-12-02T06:00Z",
+  "US100|HOUR": "2026-12-02T06:00Z",
+  "US30|HOUR": "2026-12-02T06:00Z",
+  "US500|MINUTE_15": "2026-12-02T07:30Z",
+  "GOLD|MINUTE_15": "2026-12-02T07:30Z",
+  "OIL_CRUDE|HOUR": "2026-12-02T06:00Z"
+ },
+ "levier": {
+  "INTEREST_RATES": 5,
+  "SHARES": 5,
+  "CURRENCIES": 10,
+  "INDICES": 10,
+  "BONDS": 5,
+  "CRYPTOCURRENCIES": 2,
+  "COMMODITIES": 10
+ },
+ "levier_regle_le": "2026-12-02",
+ "compte": {
+  "solde": 90.53,
+  "latent": 0.0,
+  "disponible": 90.53,
+  "devise": "EUR"
+ },
+ "depart": {
+  "date": "2026-12-02T07:55:51Z",
+  "solde": 90.53
+ },
+ "positions": [],
+ "fermes": [],
+ "recrues": 14,
+ "maj": "2026-12-02T07:55:53Z"
+}
