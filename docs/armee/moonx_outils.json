@@ -1,4 +1,906 @@
 {
- "date": "2026-12-02T13:31Z",
- "statut": "initialize -> 401 : {\"jsonrpc\":\"2.0\",\"id\":null,\"error\":{\"code\":-32001,\"message\":\"Unauthorized: sign in to connect. Add the MoonX connector and approve the access when your assistant asks, or use a connector URL ending with ?token=<your MoonX MCP token> — generate one under Account & Security → AI Assistant (MCP).\"}}"
+ "date": "2026-12-02T13:32Z",
+ "serveur": {
+  "name": "MoonX MCP",
+  "version": "1.0.0"
+ },
+ "outils": [
+  {
+   "nom": "get_account_overview",
+   "description": "Get the signed-in user account snapshot: spot wallet balances, futures (USDT margin) balances, and the forex/CFD wallet summary (balance, equity, used margin, free margin, margin level). An account on the Unified Balance (one USDT balance across the three wallets) also gets unifiedBalance.availableFor — what an order in each wallet can use; the open_* tools fund it automatically.",
+   "parametres": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "get_price",
+   "description": "Get the current market price for a symbol. Accepts a forex/CFD pair (e.g. \"EURUSD\", \"XAUUSD\", \"NAS100\", \"SPX500\", \"USOIL\") or a crypto/futures symbol or token address (e.g. \"BTC\", \"ETH\").",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "symbol": {
+      "type": "string",
+      "description": "FX/CFD pair id (EURUSD, XAUUSD, NAS100…), crypto symbol, or token address."
+     }
+    },
+    "required": [
+     "symbol"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "get_candles",
+   "description": "Fetch recent OHLCV candlestick (chart) data — the raw bars behind the trading chart — for a crypto/futures symbol (e.g. \"BTC\", \"ETH\", \"SOL\") or a forex/CFD pair (e.g. \"EURUSD\", \"XAUUSD\"). Returns the most recent candles at the requested timeframe, oldest→newest. Use it to inspect price action, highs/lows, or as input before deeper analysis; for computed indicator readings use get_technical_indicators instead.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "symbol": {
+      "type": "string",
+      "description": "Crypto symbol (BTC, ETH…) or FX/CFD pair (EURUSD, XAUUSD, NAS100, USOIL…)."
+     },
+     "interval": {
+      "type": "string",
+      "enum": [
+       "1m",
+       "5m",
+       "15m",
+       "30m",
+       "1h",
+       "2h",
+       "4h",
+       "6h",
+       "8h",
+       "12h",
+       "1d",
+       "1w"
+      ],
+      "description": "Candle timeframe. Default \"1h\". (Forex/CFD does not support 6h/8h/12h.)"
+     },
+     "limit": {
+      "type": "number",
+      "description": "Number of candles, 1-500 (default 100)."
+     }
+    },
+    "required": [
+     "symbol"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "get_technical_indicators",
+   "description": "Compute the 10 most-used technical indicators on a symbol at a given timeframe, WITH human-readable signals — RSI, MACD, SMA (20/50/200), EMA (20/50/200), Bollinger Bands, Stochastic, ATR, ADX (+DI/-DI), CCI and Williams %R. Answers questions like \"is BTC RSI oversold on the 4h?\", \"did MACD just cross bullish on ETH 1h?\", or \"is gold trending on the daily?\". Each indicator reports its value(s) plus a signal (overbought/oversold, bullish/bearish crossover, trend strength/direction, price-vs-MA). ",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "symbol": {
+      "type": "string",
+      "description": "Crypto symbol (BTC, ETH…) or FX/CFD pair (EURUSD, XAUUSD, NAS100, USOIL…)."
+     },
+     "interval": {
+      "type": "string",
+      "enum": [
+       "1m",
+       "5m",
+       "15m",
+       "30m",
+       "1h",
+       "2h",
+       "4h",
+       "6h",
+       "8h",
+       "12h",
+       "1d",
+       "1w"
+      ],
+      "description": "Chart timeframe. Default \"4h\". (Forex/CFD does not support 6h/8h/12h.)"
+     },
+     "indicators": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "rsi",
+        "macd",
+        "sma",
+        "ema",
+        "bollinger",
+        "stochastic",
+        "atr",
+        "adx",
+        "cci",
+        "williamsr"
+       ]
+      },
+      "description": "Optional subset to compute. Omit for all 10."
+     }
+    },
+    "required": [
+     "symbol"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "list_forex_positions",
+   "description": "List the user's OPEN forex/CFD positions (fx_positions, status open).",
+   "parametres": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "list_forex_orders",
+   "description": "List the user's PENDING forex/CFD limit orders.",
+   "parametres": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "get_forex_trade_history",
+   "description": "List the user's CLOSED forex/CFD trades, most recent first. Page with `offset` for a history longer than `limit`.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "limit": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 200,
+      "default": 50,
+      "description": "Max rows (1-200, default 50)."
+     },
+     "offset": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0,
+      "description": "Rows to skip before this page, for reading a history longer than 200. Newest first, so offset 200 is the 201st-newest trade onward. No maximum is declared on purpose: the end of the history is an empty page, not a cap."
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "list_futures_positions",
+   "description": "List the user's OPEN futures/leverage positions — INCLUDING 1000x \"degen\" positions. By default returns both regular futures and 1000x; pass mode to narrow to one (\"futures\" up to token cap, or \"degen\" up to 1000x).",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "mode": {
+      "type": "string",
+      "enum": [
+       "futures",
+       "degen"
+      ]
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "list_futures_orders",
+   "description": "List the user's OPEN futures limit orders.",
+   "parametres": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "get_futures_trade_history",
+   "description": "List the user's CLOSED futures trades, most recent first — INCLUDING 1000x \"degen\" trades by default. A position closed in one go is one row (status \"closed\" or \"liquidated\"). Each PARTIAL close is a row of its own (status \"partially_closed\", with the positionId it came off): the size that left, its exit price and its realised pnl. The position's own row, once it closes, covers only what was still open then — add its partial closes to get the whole round trip. Page with `offset` for a history lo",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "limit": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 200,
+      "default": 50,
+      "description": "Max rows (1-200, default 50)."
+     },
+     "offset": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0,
+      "description": "Rows to skip before this page, for reading a history longer than 200. Newest first, so offset 200 is the 201st-newest trade onward. The end of the history is an empty page, not an error."
+     },
+     "mode": {
+      "type": "string",
+      "enum": [
+       "futures",
+       "degen"
+      ]
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "get_futures_summary",
+   "description": "Get the user's aggregate futures trading summary (totals, PnL, win rate, exposure).",
+   "parametres": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "open_futures_position",
+   "description": "Open a MARKET futures / perpetual position — i.e. BUY / LONG or SELL / SHORT a crypto with leverage. Use this whenever the user wants to trade, buy, sell, long, short, or open a position on a coin (e.g. \"open a BTC long\", \"go short ETH 10x\", \"buy bitcoin futures\", \"1000x SOL\"). Supports up to 1000x in \"degen\" mode (min 5 USDT margin) and cross OR isolated margin (marginMode). Margin is drawn from the FUTURES wallet — brought in from spot / forex automatically for an account on the Unified Balanc",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "symbol": {
+      "type": "string",
+      "description": "Crypto symbol, e.g. \"BTC\". Provide this OR tokenAddress."
+     },
+     "tokenAddress": {
+      "type": "string",
+      "description": "Token address. Provide this OR symbol."
+     },
+     "side": {
+      "type": "string",
+      "enum": [
+       "long",
+       "short"
+      ]
+     },
+     "marginUsdt": {
+      "type": "number",
+      "description": "Margin to commit, in USDT."
+     },
+     "leverage": {
+      "type": "number",
+      "description": "Leverage 1-1000."
+     },
+     "mode": {
+      "type": "string",
+      "enum": [
+       "futures",
+       "degen"
+      ],
+      "description": "Default \"futures\". \"degen\" allows up to 1000x."
+     },
+     "marginMode": {
+      "type": "string",
+      "enum": [
+       "cross",
+       "isolated"
+      ],
+      "description": "Margin mode. Default \"cross\"."
+     },
+     "takeProfitPrice": {
+      "type": "number",
+      "description": "Optional take-profit trigger price. Ignored for 1000x/\"degen\" (unsupported)."
+     },
+     "stopLossPrice": {
+      "type": "number",
+      "description": "Optional stop-loss trigger price. Ignored for 1000x/\"degen\" (unsupported)."
+     }
+    },
+    "required": [
+     "side",
+     "marginUsdt",
+     "leverage"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "open_futures_limit_order",
+   "description": "Place a LIMIT futures / perpetual order — BUY / LONG or SELL / SHORT a crypto with leverage, to open LATER when the market reaches your target price. Use this whenever the user wants a pending / limit entry rather than filling now (e.g. \"long BTC 10x if it dips to 60000\", \"short ETH limit at 4000\", \"buy SOL when it hits 150\"). The margin is locked from the FUTURES wallet immediately — brought in automatically for an account on the Unified Balance, otherwise it must already be there — and the pos",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "symbol": {
+      "type": "string",
+      "description": "Crypto symbol, e.g. \"BTC\". Provide this OR tokenAddress."
+     },
+     "tokenAddress": {
+      "type": "string",
+      "description": "Token address. Provide this OR symbol."
+     },
+     "side": {
+      "type": "string",
+      "enum": [
+       "long",
+       "short"
+      ]
+     },
+     "marginUsdt": {
+      "type": "number",
+      "description": "Margin to lock, in USDT."
+     },
+     "leverage": {
+      "type": "number",
+      "description": "Leverage 1-1000 (capped at the token max)."
+     },
+     "limitPrice": {
+      "type": "number",
+      "description": "Trigger price the order fills at."
+     },
+     "marginMode": {
+      "type": "string",
+      "enum": [
+       "cross",
+       "isolated"
+      ],
+      "description": "Margin mode. Default \"cross\"."
+     }
+    },
+    "required": [
+     "side",
+     "marginUsdt",
+     "leverage",
+     "limitPrice"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "close_futures_position",
+   "description": "Close (fully or partially) one of the user's open futures positions by positionId — i.e. exit, sell out, cut, or take profit on a long or short.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "positionId": {
+      "type": "string"
+     },
+     "percentage": {
+      "type": "number",
+      "description": "Percent to close, 1-100 (default 100)."
+     }
+    },
+    "required": [
+     "positionId"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "close_all_futures_positions",
+   "description": "Close ALL of the user's open futures positions — INCLUDING 1000x \"degen\" — unless a mode filter is given.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "mode": {
+      "type": "string",
+      "enum": [
+       "futures",
+       "degen"
+      ]
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "cancel_futures_order",
+   "description": "Cancel one of the user's open futures limit orders by orderId.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "orderId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "orderId"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "open_forex_position",
+   "description": "Open a MARKET forex/CFD position — BUY / LONG or SELL / SHORT a pair. Use this when the user wants to trade, buy, sell, long or short forex, metals or indices (e.g. \"long EURUSD\", \"short gold\", \"buy XAUUSD 1 lot\"). The server verifies live price, applies the pair's configured leverage, and settles margin+fees exactly like the trading UI. Margin and fee come from the FX wallet — brought in automatically for an account on the Unified Balance, otherwise they must already be there. Provide pairId, s",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "pairId": {
+      "type": "string",
+      "description": "e.g. \"EURUSD\", \"XAUUSD\", \"NAS100\", \"SPX500\", \"USOIL\", \"COPPER\"."
+     },
+     "side": {
+      "type": "string",
+      "enum": [
+       "buy",
+       "sell"
+      ]
+     },
+     "lots": {
+      "type": "number",
+      "description": "Position size in lots (> 0)."
+     },
+     "takeProfit": {
+      "type": "number",
+      "description": "Optional take-profit price."
+     },
+     "stopLoss": {
+      "type": "number",
+      "description": "Optional stop-loss price."
+     }
+    },
+    "required": [
+     "pairId",
+     "side",
+     "lots"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "open_forex_limit_order",
+   "description": "Place a PENDING forex/CFD LIMIT (or STOP) order — BUY / LONG or SELL / SHORT a pair, to open LATER when price reaches your target. Use this whenever the user wants a pending forex/metals entry rather than filling now (e.g. \"buy EURUSD limit at 1.0800\", \"short gold stop at 2300\", \"sell XAUUSD when it hits 2400\"). The server applies the pair's configured leverage, locks margin from the FX wallet immediately (brought in automatically for an account on the Unified Balance, otherwise it must already ",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "pairId": {
+      "type": "string",
+      "description": "e.g. \"EURUSD\", \"XAUUSD\", \"NAS100\", \"SPX500\", \"USOIL\", \"COPPER\"."
+     },
+     "side": {
+      "type": "string",
+      "enum": [
+       "buy",
+       "sell"
+      ]
+     },
+     "lots": {
+      "type": "number",
+      "description": "Position size in lots (> 0)."
+     },
+     "limitPrice": {
+      "type": "number",
+      "description": "Trigger price the order fills at."
+     },
+     "type": {
+      "type": "string",
+      "enum": [
+       "limit",
+       "stop"
+      ],
+      "description": "Order type. Default \"limit\"."
+     },
+     "takeProfit": {
+      "type": "number",
+      "description": "Optional take-profit price."
+     },
+     "stopLoss": {
+      "type": "number",
+      "description": "Optional stop-loss price."
+     }
+    },
+    "required": [
+     "pairId",
+     "side",
+     "lots",
+     "limitPrice"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "close_forex_position",
+   "description": "Close one of the user's open forex/CFD positions by positionId — i.e. exit or sell out a pair (server recomputes PnL at market).",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "positionId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "positionId"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "cancel_forex_order",
+   "description": "Cancel one of the user's pending forex/CFD limit orders by orderId.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "orderId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "orderId"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "set_forex_tp_sl",
+   "description": "Set or update take-profit and/or stop-loss on an OPEN forex/CFD position. Give an ABSOLUTE price (takeProfit / stopLoss) OR a PERCENT (takeProfitGainPercent / stopLossLossPercent, ROI on margin) — with percent the server computes the price from entry, side and leverage, so you do NOT need the entry price. Only the fields you pass are changed. (Note: forex uses very high leverage, so a given ROI% maps to a small price move.)",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "positionId": {
+      "type": "string"
+     },
+     "takeProfit": {
+      "type": "number",
+      "description": "Absolute take-profit price. Use this OR takeProfitGainPercent."
+     },
+     "takeProfitGainPercent": {
+      "type": "number",
+      "description": "Set TP at this profit % (ROI on margin, e.g. 50 = \"+50%\"). Server computes the price."
+     },
+     "stopLoss": {
+      "type": "number",
+      "description": "Absolute stop-loss price. Use this OR stopLossLossPercent."
+     },
+     "stopLossLossPercent": {
+      "type": "number",
+      "description": "Set SL when loss reaches this % (ROI on margin, e.g. 30 = \"-30%\"). Server computes the price."
+     }
+    },
+    "required": [
+     "positionId"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "clear_forex_tp_sl",
+   "description": "Remove the take-profit and/or stop-loss from one of the user's open forex/CFD positions.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "positionId": {
+      "type": "string"
+     },
+     "which": {
+      "type": "string",
+      "enum": [
+       "tp",
+       "sl",
+       "both"
+      ],
+      "description": "Default \"both\"."
+     }
+    },
+    "required": [
+     "positionId"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "set_futures_tp_sl",
+   "description": "Set or update take-profit and/or stop-loss on an OPEN regular-futures position. You can give an ABSOLUTE price (takeProfitPrice / stopLossPrice) OR a PERCENT (takeProfitGainPercent / stopLossLossPercent) — e.g. \"50% TP\" → takeProfitGainPercent:50. With percent you do NOT need the entry price: the server computes the trigger from the position's entry, side and leverage. Only the sides you pass are changed. NOTE: TP/SL is NOT supported for 1000x (\"degen\") positions (matching the platform) — those ",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "positionId": {
+      "type": "string"
+     },
+     "takeProfitPrice": {
+      "type": "number",
+      "description": "Absolute TP trigger price. Use this OR takeProfitGainPercent."
+     },
+     "takeProfitGainPercent": {
+      "type": "number",
+      "description": "Set TP at this PROFIT % — i.e. ROI on your margin (e.g. 50 means \"+50% profit\", what \"50% TP\" means). The server computes the price from your entry, side and leverage; you do NOT need the entry price."
+     },
+     "stopLossPrice": {
+      "type": "number",
+      "description": "Absolute SL trigger price. Use this OR stopLossLossPercent."
+     },
+     "stopLossLossPercent": {
+      "type": "number",
+      "description": "Set SL when the LOSS reaches this % (ROI on margin, e.g. 30 means \"-30%\"). Server computes the price."
+     },
+     "takeProfitCloseFraction": {
+      "type": "number",
+      "description": "Portion of the position to close when TP hits, 1-100 (default 100 = full)."
+     },
+     "stopLossCloseFraction": {
+      "type": "number",
+      "description": "Portion to close when SL hits, 1-100 (default 100 = full)."
+     }
+    },
+    "required": [
+     "positionId"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "clear_futures_tp_sl",
+   "description": "Remove the take-profit and/or stop-loss orders from one of the user's open futures positions.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "positionId": {
+      "type": "string"
+     },
+     "which": {
+      "type": "string",
+      "enum": [
+       "tp",
+       "sl",
+       "both"
+      ],
+      "description": "Default \"both\"."
+     }
+    },
+    "required": [
+     "positionId"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "list_futures_tp_sl_orders",
+   "description": "List the user's futures take-profit / stop-loss orders. By default only the ACTIVE ones — every order still waiting to fire. Pass status \"triggered\" or \"cancelled\" for history, or \"all\" for every status; those come newest first and page with `limit` and `offset`.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string",
+      "enum": [
+       "active",
+       "triggered",
+       "cancelled",
+       "all"
+      ],
+      "default": "active",
+      "description": "\"active\" (default): every order still waiting to fire, never cut. \"triggered\", \"cancelled\" or \"all\": history, newest first, one page of it."
+     },
+     "limit": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 200,
+      "default": 50,
+      "description": "Max rows of history (1-200, default 50). Not applied to \"active\"."
+     },
+     "offset": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0,
+      "description": "Rows of history to skip before this page. The end of the history is an empty page, not an error."
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "list_forex_copyable_traders",
+   "description": "List traders the user can copy for FOREX/CFD, each with stats (win rate, PnL, volume) and whether the user is already copying them. Use a trader's `_id` with start_forex_copy.",
+   "parametres": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "list_futures_copyable_traders",
+   "description": "List traders the user can copy for FUTURES, each with stats (win rate, PnL, volume) and whether the user is already copying them. Use a trader's `_id` with start_futures_copy.",
+   "parametres": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "list_my_copy_relations",
+   "description": "List who the user is currently copying, for both forex and futures.",
+   "parametres": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "start_forex_copy",
+   "description": "Start copying a FOREX/CFD trader (by their `_id` from list_forex_copyable_traders). Configure how their trades are mirrored.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "traderId": {
+      "type": "string",
+      "description": "The trader's `_id` from list_forex_copyable_traders."
+     },
+     "lotMode": {
+      "type": "string",
+      "enum": [
+       "fixed",
+       "same",
+       "proportional"
+      ],
+      "description": "How to size copied trades."
+     },
+     "copyLots": {
+      "type": "number",
+      "description": "Lots per copied trade (for fixed mode), 0.01-100."
+     },
+     "maxLotsPerCopy": {
+      "type": "number",
+      "description": "Cap on lots per copied trade, 0.01-100."
+     },
+     "copyTP": {
+      "type": "boolean",
+      "description": "Mirror the trader's take-profit."
+     },
+     "copySL": {
+      "type": "boolean",
+      "description": "Mirror the trader's stop-loss."
+     },
+     "copyOnlyOpenPositions": {
+      "type": "boolean",
+      "description": "Only copy positions opened from now on."
+     },
+     "allowedCategories": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "forex",
+        "metals",
+        "indices",
+        "energy",
+        "crypto"
+       ]
+      },
+      "description": "Restrict which instrument categories are copied."
+     }
+    },
+    "required": [
+     "traderId"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "start_futures_copy",
+   "description": "Start copying a FUTURES trader (by their `_id` from list_futures_copyable_traders). `copyAmount` (USDT allocated per copied trade) is required.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "traderId": {
+      "type": "string",
+      "description": "The trader's `_id` from list_futures_copyable_traders."
+     },
+     "copyAmount": {
+      "type": "number",
+      "description": "USDT allocated per copied trade (at least 1)."
+     },
+     "leverage": {
+      "description": "A number (1-1000) or \"same\" to mirror the trader."
+     },
+     "marginType": {
+      "type": "string",
+      "enum": [
+       "cross",
+       "isolated",
+       "same"
+      ],
+      "description": "Default \"isolated\"."
+     },
+     "copyOnlyOpenPositions": {
+      "type": "boolean",
+      "description": "Only copy positions opened from now on."
+     }
+    },
+    "required": [
+     "traderId",
+     "copyAmount"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "stop_forex_copy",
+   "description": "Stop copying a FOREX/CFD trader (by their `_id`).",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "traderId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "traderId"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "stop_futures_copy",
+   "description": "Stop copying a FUTURES trader (by their `_id`).",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "traderId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "traderId"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "get_deposit_options",
+   "description": "Show how the user can add funds (deposit / buy crypto) right now — the same methods the buy-crypto page offers: whether card, Apple Pay, Google Pay and bank transfer are available and which provider takes each (OpenPay or Stripe), their minimum/maximum, fee % and currencies, whether MoonPay is available, and the buy-crypto page URL. Use this when the user wants to deposit, or when a trade failed for insufficient balance.",
+   "parametres": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "create_deposit_link",
+   "description": "Create a payment LINK the user opens to deposit by card, Apple Pay, Google Pay or bank transfer — whichever get_deposit_options says is available. Card and Apple Pay go through OpenPay's secure checkout while it is offered (5 to 10,000 USD/EUR; Stripe otherwise: min 20, max per payment as get_deposit_options lists it by currency), Google Pay and bank transfer through Stripe. The MoonX wallet is credited in USDT automatically once payment completes. This does NOT move money itself — the user pays",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "amount": {
+      "type": "number",
+      "description": "Amount to pay (see get_deposit_options for the bounds)."
+     },
+     "currency": {
+      "type": "string",
+      "enum": [
+       "EUR",
+       "USD",
+       "GBP",
+       "CHF"
+      ],
+      "description": "Default EUR."
+     },
+     "paymentMethod": {
+      "type": "string",
+      "enum": [
+       "card",
+       "apple_pay",
+       "google_pay",
+       "bank_transfer"
+      ],
+      "description": "Default card. bank_transfer (EUR, GBP or USD only): the link shows the user bank details to send a transfer to, and the wallet is credited when the money arrives, usually 1–2 business days later."
+     }
+    },
+    "required": [
+     "amount"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "nom": "create_moonpay_deposit_link",
+   "description": "Create a MoonPay onramp LINK the user opens to deposit with MoonPay (card/bank, region-dependent; minimum $20). Mirrors the website's MoonPay flow exactly. The MoonX wallet is credited automatically once the purchase completes. This does NOT move money itself — the user pays on MoonPay's secure page.",
+   "parametres": {
+    "type": "object",
+    "properties": {
+     "amount": {
+      "type": "number",
+      "description": "Fiat amount to spend (minimum 20)."
+     },
+     "currency": {
+      "type": "string",
+      "description": "Fiat currency, default \"USD\"."
+     },
+     "cryptoCurrency": {
+      "type": "string",
+      "description": "Crypto to receive, default \"USDC\"."
+     }
+    },
+    "required": [
+     "amount"
+    ],
+    "additionalProperties": false
+   }
+  }
+ ],
+ "statut": "Connecté : 35 outils disponibles."
 }
