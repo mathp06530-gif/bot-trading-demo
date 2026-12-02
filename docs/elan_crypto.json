@@ -29,13 +29,19 @@
    "type": "fermeture",
    "marche": "ETHUSD",
    "texte": "Position fermée par le stop garanti (≈ -0.55 €)."
+  },
+  {
+   "date": "2026-12-02T01:09:38Z",
+   "type": "analyse",
+   "marche": "SOLUSD",
+   "texte": "Signal ignoré : spread trop cher par rapport au stop."
   }
  ],
  "depuis": "2026-11-26T15:49:17Z",
  "nom": "Élan crypto 4 h (bot à part, expérimental)",
  "risque_pct": 1.0,
  "actif": true,
- "dernier_tour": "2026-12-01T23:13:55Z",
+ "dernier_tour": "2026-12-02T01:09:38Z",
  "deals": {},
  "ordres": [
   {
@@ -60,10 +66,10 @@
    "nom": "Ethereum",
    "n": 50,
    "sens": -1,
-   "prix": 1687.675,
-   "atr": 33.23118,
-   "sma200": 1943.2296500000002,
-   "bougie": "2026-12-01 16:00:00+00:00",
+   "prix": 1661.645,
+   "atr": 33.78681,
+   "sma200": 1939.70565,
+   "bougie": "2026-12-01 20:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   },
@@ -71,32 +77,32 @@
    "nom": "Litecoin",
    "n": 50,
    "sens": 1,
-   "prix": 43.145,
-   "atr": 0.86349,
-   "sma200": 47.65605000000001,
-   "bougie": "2026-12-01 16:00:00+00:00",
+   "prix": 42.81,
+   "atr": 0.86967,
+   "sma200": 47.577175,
+   "bougie": "2026-12-01 20:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   },
   "SOLUSD": {
    "nom": "Solana",
    "n": 50,
-   "sens": 1,
-   "prix": 73.635,
-   "atr": 1.43045,
-   "sma200": 80.114552,
-   "bougie": "2026-12-01 16:00:00+00:00",
+   "sens": -1,
+   "prix": 72.4025,
+   "atr": 1.45328,
+   "sma200": 79.96363950000001,
+   "bougie": "2026-12-01 20:00:00+00:00",
    "regle": "Élan 50 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
-   "action": "En attente d'un signal"
+   "action": "Spread trop cher"
   },
   "XRPUSD": {
    "nom": "XRP",
    "n": 200,
    "sens": -1,
-   "prix": 0.95706,
-   "atr": 0.01644,
-   "sma200": 1.053797875,
-   "bougie": "2026-12-01 16:00:00+00:00",
+   "prix": 0.94642,
+   "atr": 0.01668,
+   "sma200": 1.051984825,
+   "bougie": "2026-12-01 20:00:00+00:00",
    "regle": "Élan 200 bougies de 4 h dans le sens de la moyenne 200, stop garanti 1.5 ATR",
    "action": "En attente d'un signal"
   }
@@ -144,6 +150,6 @@
  "signaux_utilises": {
   "LTCUSD": "2026-11-27 12:00:00+00:00",
   "ETHUSD": "2026-11-29 20:00:00+00:00",
-  "SOLUSD": "2026-11-30 16:00:00+00:00"
+  "SOLUSD": "2026-12-01 20:00:00+00:00"
  }
 }
