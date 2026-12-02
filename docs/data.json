@@ -2981,15 +2981,18 @@
    "marche": "GOLD",
    "texte": "[Rapide] Stop suiveur déplacé de 3631.47 à 3624.44 pour garder le gain.",
    "strategie": "rapide"
+  },
+  {
+   "date": "2026-12-02T00:46:23Z",
+   "type": "stop",
+   "marche": "GOLD",
+   "texte": "[Rapide] Stop suiveur déplacé de 3624.44 à 3620.40 pour garder le gain.",
+   "strategie": "rapide"
   }
  ],
  "statut": "ok",
- "derniere_execution": "2026-12-02T00:45:23Z",
+ "derniere_execution": "2026-12-02T00:46:23Z",
  "historique": [
-  {
-   "date": "2026-11-29T22:25:25Z",
-   "valeur": 92.63
-  },
   {
    "date": "2026-11-29T22:26:24Z",
    "valeur": 92.63
@@ -14985,15 +14988,19 @@
   {
    "date": "2026-12-02T00:45:23Z",
    "valeur": 91.19
+  },
+  {
+   "date": "2026-12-02T00:46:23Z",
+   "valeur": 91.22
   }
  ],
  "compte": {
   "nom": "Account",
   "devise": "EUR",
-  "solde": 91.19,
+  "solde": 91.22,
   "depot": 90.81,
-  "resultat_latent": 0.38,
-  "disponible": 87.87
+  "resultat_latent": 0.41,
+  "disponible": 87.9
  },
  "positions": [
   {
@@ -15002,10 +15009,10 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3607.49,
-   "resultat": 0.38,
+   "resultat": 0.4,
    "ouverte_le": "2026-12-01T21:10:23.530",
    "id": "00000000-7811-fecb-049f-c46d0015549e",
-   "stop": 3624.44,
+   "stop": 3620.4,
    "stop_garanti": true,
    "objectif": null,
    "strategie": "rapide"
@@ -15865,12 +15872,12 @@
    "sens": "SELL",
    "taille": 0.02,
    "prix_entree": 3607.49,
-   "stop": 3624.44,
+   "stop": 3620.4,
    "objectif": null,
    "stop_garanti": true,
    "ouvert_le": "2026-12-01T21:10:23Z",
    "statut": "ouvert",
-   "resultat": 0.38,
+   "resultat": 0.4,
    "ferme_le": null,
    "prix_sortie": null,
    "motif_sortie": null,
@@ -15900,7 +15907,7 @@
   "2026-11-29": 92.63,
   "2026-11-30": 92.33,
   "2026-12-01": 91.01,
-  "2026-12-02": 91.19
+  "2026-12-02": 91.22
  },
  "entrees": {
   "tendance_mois:GOLD": "2026-11-19 00:00:00+00:00",
@@ -16051,9 +16058,9 @@
      "tendance_1h": "SELL",
      "tendance_4h": "SELL"
     },
-    "prix": 3586.5600000000004,
-    "action": "Position conservée",
-    "empilement": "position 2/2 possible quand le prix aura avancé de 14.67 de plus dans le bon sens"
+    "prix": 3584.555,
+    "action": "Stop suiveur déplacé",
+    "empilement": "position 2/2 possible quand le prix aura avancé de 12.53 de plus dans le bon sens"
    }
   },
   "tendance": "SELL",
@@ -16779,8 +16786,8 @@
    1796172300,
    3585.64,
    3587.01,
-   3585.62,
-   3586.56
+   3583.7,
+   3584.55
   ]
  },
  "nettoyage": "2026-11-26"
