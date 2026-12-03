@@ -497,9 +497,9 @@
  },
  "levier_regle_le": "2026-12-03",
  "compte": {
-  "solde": 102.28,
-  "latent": 8.14,
-  "disponible": 27.67,
+  "solde": 102.73,
+  "latent": 8.76,
+  "disponible": 33.25,
   "devise": "EUR"
  },
  "depart": {
@@ -515,23 +515,10 @@
    "prix_entree": 3710.93,
    "stop": 3679.19,
    "objectif": 3806.16,
-   "latent": 7.62,
+   "latent": 7.94,
    "ouverte_le": "2026-12-03T10:00:23.948",
    "deal_id": "00000000-7854-4369-049f-c46d0015549e",
    "soldat": "elan"
-  },
-  {
-   "marche": "DE40",
-   "nom": "Germany 40",
-   "sens": "SELL",
-   "taille": 0.002,
-   "prix_entree": 25743.5,
-   "stop": 25825.0,
-   "objectif": 25499.0,
-   "latent": -0.1328,
-   "ouverte_le": "2026-12-03T13:00:24.519",
-   "deal_id": "00000000-7856-4664-049f-c46d0015549e",
-   "soldat": "supertrend"
   },
   {
    "marche": "US100",
@@ -541,13 +528,19 @@
    "prix_entree": 27460.4,
    "stop": 27239.53,
    "objectif": 27902.14,
-   "latent": 0.61,
+   "latent": 0.8,
    "ouverte_le": "2026-12-03T15:00:25.117",
    "deal_id": "00000000-7895-f19d-049f-c46d0015549e",
    "soldat": "tendance"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-03T16:03:05.370",
+   "marche": "DE40",
+   "type": "TRADE",
+   "euros": -0.16
+  },
   {
    "date": "2026-12-03T15:07:26.924",
    "marche": "US30",
@@ -646,7 +639,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-03T16:02:24Z",
+ "maj": "2026-12-03T16:03:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
