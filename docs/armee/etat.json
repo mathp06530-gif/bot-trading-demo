@@ -369,9 +369,9 @@
  },
  "levier_regle_le": "2026-12-03",
  "compte": {
-  "solde": 96.41,
-  "latent": 6.62,
-  "disponible": 19.55,
+  "solde": 96.48,
+  "latent": -1.72,
+  "disponible": 84.64,
   "devise": "EUR"
  },
  "depart": {
@@ -380,19 +380,6 @@
  },
  "positions": [
   {
-   "marche": "GOLD",
-   "nom": "Gold",
-   "sens": "BUY",
-   "taille": 0.19,
-   "prix_entree": 3647.9,
-   "stop": 3631.97,
-   "objectif": 3695.69,
-   "latent": 8.16,
-   "ouverte_le": "2026-12-02T15:45:23.918",
-   "deal_id": "00000000-784b-87ff-049f-c46d0015549e",
-   "soldat": "tendance"
-  },
-  {
    "marche": "OIL_CRUDE",
    "nom": "Crude Oil Spot",
    "sens": "BUY",
@@ -400,13 +387,19 @@
    "prix_entree": 86.479,
    "stop": 85.049,
    "objectif": 90.759,
-   "latent": -1.59,
+   "latent": -1.71,
    "ouverte_le": "2026-12-02T20:00:25.129",
    "deal_id": "00000000-784d-68fa-049f-c46d0015549e",
    "soldat": "tendance"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-03T09:57:32.525",
+   "marche": "GOLD",
+   "type": "TRADE",
+   "euros": 8.41
+  },
   {
    "date": "2026-12-03T09:56:59.874",
    "marche": "US500",
@@ -475,7 +468,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-03T09:57:23Z",
+ "maj": "2026-12-03T09:58:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
