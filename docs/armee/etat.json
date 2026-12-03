@@ -280,15 +280,15 @@
   }
  ],
  "derniere_bougie": {
-  "GOLD|HOUR": "2026-12-02T23:00Z",
-  "DE40|HOUR": "2026-12-02T23:00Z",
-  "US500|HOUR": "2026-12-02T23:00Z",
-  "NATURALGAS|HOUR": "2026-12-02T23:00Z",
-  "US100|HOUR": "2026-12-02T23:00Z",
-  "US30|HOUR": "2026-12-02T23:00Z",
-  "US500|MINUTE_15": "2026-12-03T00:30Z",
-  "GOLD|MINUTE_15": "2026-12-03T00:30Z",
-  "OIL_CRUDE|HOUR": "2026-12-02T23:00Z"
+  "GOLD|HOUR": "2026-12-03T00:00Z",
+  "DE40|HOUR": "2026-12-03T00:00Z",
+  "US500|HOUR": "2026-12-03T00:00Z",
+  "NATURALGAS|HOUR": "2026-12-03T00:00Z",
+  "US100|HOUR": "2026-12-03T00:00Z",
+  "US30|HOUR": "2026-12-03T00:00Z",
+  "US500|MINUTE_15": "2026-12-03T00:45Z",
+  "GOLD|MINUTE_15": "2026-12-03T00:45Z",
+  "OIL_CRUDE|HOUR": "2026-12-03T00:00Z"
  },
  "levier": {
   "INTEREST_RATES": 5,
@@ -301,9 +301,9 @@
  },
  "levier_regle_le": "2026-12-03",
  "compte": {
-  "solde": 89.01,
-  "latent": -1.2,
-  "disponible": 2.62,
+  "solde": 89.49,
+  "latent": -0.72,
+  "disponible": 3.05,
   "devise": "EUR"
  },
  "depart": {
@@ -319,7 +319,7 @@
    "prix_entree": 25818.0,
    "stop": 25907.1,
    "objectif": 25639.81,
-   "latent": 0.0704,
+   "latent": 0.0804,
    "ouverte_le": "2026-12-02T15:00:24.807",
    "deal_id": "00000000-784a-e6df-049f-c46d0015549e",
    "soldat": "rebond"
@@ -332,7 +332,7 @@
    "prix_entree": 3647.9,
    "stop": 3631.97,
    "objectif": 3695.69,
-   "latent": -1.44,
+   "latent": -1.14,
    "ouverte_le": "2026-12-02T15:45:23.918",
    "deal_id": "00000000-784b-87ff-049f-c46d0015549e",
    "soldat": "tendance"
@@ -345,7 +345,7 @@
    "prix_entree": 86.479,
    "stop": 85.049,
    "objectif": 90.759,
-   "latent": 0.18,
+   "latent": 0.4,
    "ouverte_le": "2026-12-02T20:00:25.129",
    "deal_id": "00000000-784d-68fa-049f-c46d0015549e",
    "soldat": "tendance"
@@ -402,7 +402,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-03T00:59:24Z",
+ "maj": "2026-12-03T01:00:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
