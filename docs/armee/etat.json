@@ -577,9 +577,9 @@
  },
  "levier_regle_le": "2026-12-03",
  "compte": {
-  "solde": 100.45,
-  "latent": 4.56,
-  "disponible": -0.5,
+  "solde": 100.41,
+  "latent": 4.61,
+  "disponible": -0.54,
   "devise": "EUR"
  },
  "depart": {
@@ -654,6 +654,12 @@
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-03T22:02:10.473",
+   "marche": "GOLD",
+   "type": "SWAP",
+   "euros": -0.09
+  },
   {
    "date": "2026-12-03T22:00:48.025",
    "marche": "US500",
@@ -764,7 +770,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-03T22:01:25Z",
+ "maj": "2026-12-03T22:02:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
