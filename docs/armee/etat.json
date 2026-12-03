@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-03T00:00Z",
+   "message": "Levier réglé : interest_rates x5, shares x5, currencies x10, indices x10, bonds x5, cryptocurrencies x2, commodities x10"
+  },
+  {
    "date": "2026-12-02T21:00Z",
    "message": "Cassure 20 bougies sur DE40 (HOUR) : achat ignoré, position déjà ouverte sur ce marché."
   },
@@ -276,15 +280,15 @@
   }
  ],
  "derniere_bougie": {
-  "GOLD|HOUR": "2026-12-02T21:00Z",
-  "DE40|HOUR": "2026-12-02T22:00Z",
-  "US500|HOUR": "2026-12-02T22:00Z",
-  "NATURALGAS|HOUR": "2026-12-02T21:00Z",
-  "US100|HOUR": "2026-12-02T22:00Z",
-  "US30|HOUR": "2026-12-02T22:00Z",
-  "US500|MINUTE_15": "2026-12-02T23:30Z",
-  "GOLD|MINUTE_15": "2026-12-02T23:30Z",
-  "OIL_CRUDE|HOUR": "2026-12-02T21:00Z"
+  "GOLD|HOUR": "2026-12-02T23:00Z",
+  "DE40|HOUR": "2026-12-02T23:00Z",
+  "US500|HOUR": "2026-12-02T23:00Z",
+  "NATURALGAS|HOUR": "2026-12-02T23:00Z",
+  "US100|HOUR": "2026-12-02T23:00Z",
+  "US30|HOUR": "2026-12-02T23:00Z",
+  "US500|MINUTE_15": "2026-12-02T23:45Z",
+  "GOLD|MINUTE_15": "2026-12-02T23:45Z",
+  "OIL_CRUDE|HOUR": "2026-12-02T23:00Z"
  },
  "levier": {
   "INTEREST_RATES": 5,
@@ -295,11 +299,11 @@
   "CRYPTOCURRENCIES": 2,
   "COMMODITIES": 10
  },
- "levier_regle_le": "2026-12-02",
+ "levier_regle_le": "2026-12-03",
  "compte": {
-  "solde": 89.46,
-  "latent": -0.75,
-  "disponible": 3.12,
+  "solde": 89.53,
+  "latent": -0.68,
+  "disponible": 3.18,
   "devise": "EUR"
  },
  "depart": {
@@ -315,7 +319,7 @@
    "prix_entree": 25818.0,
    "stop": 25907.1,
    "objectif": 25639.81,
-   "latent": 0.1996,
+   "latent": 0.2036,
    "ouverte_le": "2026-12-02T15:00:24.807",
    "deal_id": "00000000-784a-e6df-049f-c46d0015549e",
    "soldat": "rebond"
@@ -328,7 +332,7 @@
    "prix_entree": 3647.9,
    "stop": 3631.97,
    "objectif": 3695.69,
-   "latent": -1,
+   "latent": -1.1,
    "ouverte_le": "2026-12-02T15:45:23.918",
    "deal_id": "00000000-784b-87ff-049f-c46d0015549e",
    "soldat": "tendance"
@@ -341,7 +345,7 @@
    "prix_entree": 86.479,
    "stop": 85.049,
    "objectif": 90.759,
-   "latent": 0.03,
+   "latent": 0.04,
    "ouverte_le": "2026-12-02T20:00:25.129",
    "deal_id": "00000000-784d-68fa-049f-c46d0015549e",
    "soldat": "tendance"
@@ -398,7 +402,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-02T23:59:23Z",
+ "maj": "2026-12-03T00:00:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
