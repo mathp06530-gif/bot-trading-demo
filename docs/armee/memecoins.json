@@ -14,10 +14,10 @@
    "jeton": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
    "mise": 100.0,
    "stop_pct": 3.09,
-   "latent": -1.61,
+   "latent": -1.56,
    "lien": "https://www.geckoterminal.com/solana/pools/AHNN6JmvaGG6XUoSg7sEr38gRYDB2jTbUvqXVuqaRHpq",
    "reel": null,
-   "prix_actuel": 137.94583271846668
+   "prix_actuel": 138.02577929364003
   },
   {
    "pool": "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg",
@@ -32,7 +32,21 @@
    "latent": -0.48,
    "lien": "https://www.geckoterminal.com/solana/pools/Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg",
    "reel": null,
-   "prix_actuel": 0.040022101700816264
+   "prix_actuel": 0.0400206999787979
+  },
+  {
+   "pool": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+   "nom": "ZEC / USDC",
+   "ouvert_le": "2026-12-03T18:41Z",
+   "prix_entree": 913.8803694041179,
+   "stop": 891.3739535549263,
+   "objectif": 958.8932011025012,
+   "jeton": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "mise": 100.0,
+   "stop_pct": 2.46,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+   "reel": null
   }
  ],
  "fermes": [
@@ -286,6 +300,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-03T18:41Z",
+   "message": "ACHAT FICTIF ZEC / USDC : mise 100.0 €, stop -2.5 %, objectif +4.9 %."
+  },
+  {
    "date": "2026-12-03T17:34Z",
    "message": "QI / SOL : OBJECTIF atteint, +12.17 €."
   },
@@ -414,7 +432,7 @@
   "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i": "1796221200",
   "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC": "1796321100",
   "CsioJDbZethDNdy6M6HV5ECeowF8zm7BFvTBcb7FZeCt": "1796309700",
-  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1796322600",
+  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1796322900",
   "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv": "1796227200",
   "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe": "1796256000",
   "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1796321100",
@@ -453,9 +471,9 @@
  },
  "capital": 100.63,
  "encaisse": 0.63,
- "latent": -2.09,
+ "latent": -2.04,
  "gagnants": 5,
- "maj": "2026-12-03T18:39:09Z",
+ "maj": "2026-12-03T18:41:18Z",
  "reel": {
   "actif": false,
   "branche": true,
