@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-03T18:30Z",
+   "message": "Tendance (retour sur EMA 20) sur GOLD (MINUTE_15) : achat ignoré, position déjà ouverte sur ce marché."
+  },
+  {
    "date": "2026-12-03T18:00Z",
    "message": "Tendance (retour sur EMA 20) sur OIL_CRUDE (HOUR) : vente ignoré : pas assez de marge (il faudrait 7.83 € pour la plus petite taille, 6.79 € disponibles)."
   },
@@ -530,8 +534,8 @@
   "NATURALGAS|HOUR": "2026-12-03T17:00Z",
   "US100|HOUR": "2026-12-03T17:00Z",
   "US30|HOUR": "2026-12-03T17:00Z",
-  "US500|MINUTE_15": "2026-12-03T18:00Z",
-  "GOLD|MINUTE_15": "2026-12-03T18:00Z",
+  "US500|MINUTE_15": "2026-12-03T18:15Z",
+  "GOLD|MINUTE_15": "2026-12-03T18:15Z",
   "OIL_CRUDE|HOUR": "2026-12-03T17:00Z"
  },
  "levier": {
@@ -545,9 +549,9 @@
  },
  "levier_regle_le": "2026-12-03",
  "compte": {
-  "solde": 101.58,
-  "latent": 7.61,
-  "disponible": 7.12,
+  "solde": 102.33,
+  "latent": 8.36,
+  "disponible": 7.8,
   "devise": "EUR"
  },
  "depart": {
@@ -563,7 +567,7 @@
    "prix_entree": 3710.93,
    "stop": 3679.19,
    "objectif": 3806.16,
-   "latent": 5.54,
+   "latent": 5.96,
    "ouverte_le": "2026-12-03T10:00:23.948",
    "deal_id": "00000000-7854-4369-049f-c46d0015549e",
    "soldat": "elan"
@@ -576,7 +580,7 @@
    "prix_entree": 3.4532,
    "stop": 3.33929,
    "objectif": 3.56711,
-   "latent": 1.58,
+   "latent": 1.78,
    "ouverte_le": "2026-12-03T17:00:24.237",
    "deal_id": "00000000-7897-5033-049f-c46d0015549e",
    "soldat": "supertrend"
@@ -589,7 +593,7 @@
    "prix_entree": 51087.2,
    "stop": 50893.43,
    "objectif": 51474.73,
-   "latent": -0.02,
+   "latent": 0.01,
    "ouverte_le": "2026-12-03T17:00:24.981",
    "deal_id": "00000000-7897-5049-049f-c46d0015549e",
    "soldat": "supertrend"
@@ -602,7 +606,7 @@
    "prix_entree": 27460.4,
    "stop": 27239.53,
    "objectif": 27902.14,
-   "latent": 0.52,
+   "latent": 0.58,
    "ouverte_le": "2026-12-03T15:00:25.117",
    "deal_id": "00000000-7895-f19d-049f-c46d0015549e",
    "soldat": "tendance"
@@ -713,7 +717,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-03T18:29:24Z",
+ "maj": "2026-12-03T18:30:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
