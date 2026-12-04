@@ -107,12 +107,12 @@ async function charger(){
   table("positions", ["Marché","Sens","Soldat","Entrée","Stop","Objectif","En cours"],
     (e.positions || []).map(p => [`<td>${p.nom || p.marche}</td>`, `<td>${p.sens == "BUY" ? "Achat" : "Vente"}</td>`,
       `<td>${soldats[p.soldat] || "?"}</td>`, `<td class="n">${p.prix_entree}</td>`, `<td class="n neg">${p.stop ?? "–"}</td>`,
-      `<td class="n pos">${p.objectif ?? "–"}</td>`, `<td class="n ${cl(p.latent)}">${eur(p.latent)}</td>`]),
+      `<td class="n pos">${p.objectif ?? "suiveur"}</td>`, `<td class="n ${cl(p.latent)}">${eur(p.latent)}</td>`]),
     "Aucune position ouverte : les soldats attendent un bon signal.");
   table("ordres", ["Date","Marché","Soldat","Graphique","Sens","Risque","Gain visé","Statut"],
     (e.ordres || []).slice(0, 30).map(o => [`<td>${heure(o.date)}</td>`, `<td>${o.marche}</td>`, `<td>${soldats[o.soldat] || o.soldat}</td>`,
       `<td>${unite(o.unite)}</td>`, `<td>${o.sens == "BUY" ? "Achat" : "Vente"}</td>`, `<td class="n neg">-${(o.risque_eur||0).toFixed(2)} €</td>`,
-      `<td class="n pos">+${(o.gain_vise_eur||0).toFixed(2)} €</td>`, `<td class="${o.statut == "ACCEPTED" ? "pos" : "att"}">${o.statut == "ACCEPTED" ? "Passé" : (o.raison || o.statut)}</td>`]),
+      (o.gain_vise_eur == null ? `<td class="n">suiveur</td>` : `<td class="n pos">+${o.gain_vise_eur.toFixed(2)} €</td>`), `<td class="${o.statut == "ACCEPTED" ? "pos" : "att"}">${o.statut == "ACCEPTED" ? "Passé" : (o.raison || o.statut)}</td>`]),
     "Aucun ordre pour l'instant.");
   const fermes = (e.fermes || []).filter(f => f.type == "TRADE");
   const total = fermes.reduce((a, f) => a + f.euros, 0);

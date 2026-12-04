@@ -131,9 +131,12 @@ class CapitalDemo:
         except Exception:
             return round(prix * 0.05, _decimales(prix))
 
-    def modifier_stop(self, deal_id: str, niveau: float, garanti: bool = True):
-        """Déplace le stop d'une position ouverte (stop suiveur géré par le bot)."""
+    def modifier_stop(self, deal_id: str, niveau: float, garanti: bool = True, objectif: float | None = None):
+        """Déplace le stop d'une position ouverte (stop suiveur géré par le bot). L'objectif existant est renvoyé
+        tel quel pour ne pas l'effacer."""
         corps = {"stopLevel": round(niveau, _decimales(niveau))}
+        if objectif:
+            corps["profitLevel"] = objectif
         if garanti:
             corps["guaranteedStop"] = True
         ref = self._requete("PUT", f"/positions/{deal_id}", json=corps).get("dealReference")

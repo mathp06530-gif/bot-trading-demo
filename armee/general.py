@@ -77,6 +77,37 @@ def taille_pour_risque(marche, distance, valeur_point):
     return taille if taille >= mini else 0.0, mini
 
 
+def sans_objectif():
+    return str(R.SANS_OBJECTIF).strip().lower() in ("oui", "1", "true", "vrai")
+
+
+def stop_suiveur(position, distance, df, unite, prix, dmin):
+    """Nouveau niveau de stop (ou None) : dès que le meilleur gain atteint SUIVEUR_APRES_R fois le risque,
+    le stop suit le meilleur prix à SUIVEUR_DISTANCE_R fois le risque. Comme dans le labo (armee/sorties.py),
+    le meilleur prix vient des bougies FERMÉES depuis l'ouverture, et le stop ne fait que monter.
+    Il reste à la distance minimale du stop garanti par rapport au prix du moment."""
+    if R.SUIVEUR_APRES_R <= 0 or not distance or distance <= 0 or df is None or df.empty:
+        return None
+    pos = position["position"]
+    sens = 1 if pos["direction"] == "BUY" else -1
+    entree = float(pos["level"])
+    ouverte = pd.to_datetime(pos.get("createdDateUTC"), utc=True)
+    bougies = df[df["date"] + timedelta(minutes=R.MINUTES[unite]) > ouverte]
+    if bougies.empty:
+        return None
+    meilleur_prix = bougies["h"].max() if sens > 0 else bougies["l"].min()
+    meilleur_r = sens * (meilleur_prix - entree) / distance
+    if meilleur_r < R.SUIVEUR_APRES_R:
+        return None
+    cible = entree + sens * (meilleur_r - R.SUIVEUR_DISTANCE_R) * distance
+    limite = prix - sens * dmin * 1.05
+    cible = min(cible, limite) if sens > 0 else max(cible, limite)
+    actuel = pos.get("stopLevel")
+    if actuel is not None and sens * (cible - float(actuel)) <= distance * 0.02:
+        return None          # pas de progrès suffisant : on ne dérange pas Capital.com pour rien
+    return cible
+
+
 def tour():
     etat = lire(ETAT, {})
     entrainement = lire(ENTRAINEMENT, {})
@@ -84,6 +115,7 @@ def tour():
     journal = etat.setdefault("journal", [])
     ordres = etat.setdefault("ordres", [])
     vues = etat.setdefault("derniere_bougie", {})
+    suivi = etat.setdefault("suivi", {})   # deal_id -> distance du stop de départ (= 1 R)
 
     def noter(msg):
         journal.insert(0, {"date": maintenant().strftime("%Y-%m-%dT%H:%MZ"), "message": msg})
@@ -125,6 +157,15 @@ def tour():
             "soldat": next((o["soldat"] for o in ordres if o.get("deal_id") == p["position"]["dealId"]), None),
         } for p in positions]
 
+        # distance de départ (1 R) de chaque position, notée la première fois qu'on la voit
+        for p in positions:
+            d_id, pos = p["position"]["dealId"], p["position"]
+            if d_id not in suivi and pos.get("stopLevel") is not None:
+                suivi[d_id] = abs(float(pos["level"]) - float(pos["stopLevel"]))
+        for d_id in list(suivi):
+            if d_id not in {p["position"]["dealId"] for p in positions}:
+                del suivi[d_id]
+
         # --- Les recrues lisent les graphiques ---
         candidats = []
         par_graphique = {}
@@ -143,6 +184,28 @@ def tour():
             if vues.get(cle) == derniere:
                 continue        # bougie déjà analysée
             vues[cle] = derniere
+            # Stop suiveur des positions ouvertes sur ce graphique (à la fermeture de chaque bougie)
+            for p in positions:
+                if p["market"]["epic"] != epic:
+                    continue
+                o = next((o for o in ordres if o.get("deal_id") == p["position"]["dealId"]), None)
+                if not o or o.get("unite") != unite:
+                    continue
+                try:
+                    m = api.marche(epic)
+                    snap = m["snapshot"]
+                    prix_now = (float(snap["bid"]) + float(snap["offer"])) / 2
+                    regle = m["dealingRules"]["minGuaranteedStopDistance"]
+                    dmin = float(regle["value"]) * (prix_now / 100 if regle.get("unit") == "PERCENTAGE" else 1)
+                    cible = stop_suiveur(p, suivi.get(p["position"]["dealId"]), df, unite, prix_now, dmin)
+                    if cible is not None:
+                        retour = api.modifier_stop(p["position"]["dealId"], cible,
+                                                garanti=bool(p["position"].get("guaranteedStop")),
+                                                objectif=p["position"].get("profitLevel"))
+                        noter(f"{NOMS.get(o['soldat'], o['soldat'])} sur {epic} : stop suiveur remonté à "
+                              f"{round(cible, 5)} ({retour.get('dealStatus', 'envoyé')}).")
+                except Exception as e:
+                    noter(f"{epic} : stop suiveur non modifié ({str(e)[:120]})")
             for r in liste:
                 s = int(SOLDATS[r["soldat"]](df[["o", "h", "l", "c"]]).iloc[-1])
                 if s:
@@ -195,7 +258,7 @@ def tour():
                     noter(texte + f" ignoré : la plus petite taille ({mini}) risquerait "
                                   f"{mini * distance * valeur_point:.2f} €, plus que {R.RISQUE_EUR:.0f} €.")
                     continue
-                objectif = c["objectif_r"] * distance
+                objectif = None if sans_objectif() else c["objectif_r"] * distance
                 rep = api.ouvrir(epic, c["sens"], taille, prix=prix, stop_distance=distance, objectif_distance=objectif)
                 statut = rep.get("dealStatus")
                 deal_id = (rep.get("affectedDeals") or [{}])[0].get("dealId") or rep.get("dealId")
@@ -204,14 +267,18 @@ def tour():
                     "date": maintenant().strftime("%Y-%m-%dT%H:%MZ"), "marche": epic, "unite": c["unite"],
                     "soldat": c["soldat"], "sens": c["sens"], "taille": taille, "prix": rep.get("level", prix),
                     "stop": rep.get("stopLevel"), "objectif": rep.get("profitLevel"), "risque_eur": risque,
-                    "gain_vise_eur": round(risque * c["objectif_r"], 2), "statut": statut, "deal_id": deal_id,
+                    "gain_vise_eur": None if objectif is None else round(risque * c["objectif_r"], 2),
+                    "statut": statut, "deal_id": deal_id, "distance": distance,
                     "raison": rep.get("reason") or rep.get("rejectReason"),
                 })
                 if statut == "ACCEPTED":
                     ouverts[epic] = rep
                     disponible -= taille * marge_unite
-                    noter(texte + f" : ORDRE PASSÉ, taille {taille}, risque {risque} €, "
-                                  f"objectif +{round(risque * c['objectif_r'], 2)} €.")
+                    if deal_id:
+                        suivi[deal_id] = distance
+                    sortie = (f"pas d'objectif fixe, stop suiveur après +{R.SUIVEUR_APRES_R:g} R" if objectif is None
+                              else f"objectif +{round(risque * c['objectif_r'], 2)} €")
+                    noter(texte + f" : ORDRE PASSÉ, taille {taille}, risque {risque} €, {sortie}.")
                 else:
                     noter(texte + f" : ordre refusé ({rep.get('reason') or rep.get('rejectReason') or statut}).")
             except Exception as e:

@@ -44,3 +44,11 @@ FIN_TEST = "2026-12-09"
 DEPOTS = [
     {"date": "2026-12-02T13:45Z", "euros": 9.47, "note": "Compte démo remis à 100 € par Mathis"},
 ]
+
+# Sorties (labo armee/sorties.py, 04/12/2026) : plus d'objectif fixe, un stop suiveur protège les gains.
+# Dès que le trade a gagné +2 fois le risque, le stop suit le meilleur prix à 2 fois le risque de distance
+# (il ne fait que monter). Testé sur l'historique : mieux que l'objectif fixe sur l'entraînement ET le contrôle.
+# Pour revenir à l'ancienne règle : SANS_OBJECTIF="non" et SUIVEUR_APRES_R=0.
+SANS_OBJECTIF = _env("SANS_OBJECTIF", "oui")
+SUIVEUR_APRES_R = _env("SUIVEUR_APRES_R", 2.0)
+SUIVEUR_DISTANCE_R = _env("SUIVEUR_DISTANCE_R", 2.0)
