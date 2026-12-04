@@ -601,9 +601,9 @@
  },
  "levier_regle_le": "2026-12-04",
  "compte": {
-  "solde": 95.78,
-  "latent": 1.07,
-  "disponible": 12.19,
+  "solde": 95.46,
+  "latent": 0.75,
+  "disponible": 11.91,
   "devise": "EUR"
  },
  "depart": {
@@ -619,7 +619,7 @@
    "prix_entree": 3710.93,
    "stop": 3679.19,
    "objectif": 3806.16,
-   "latent": -0.38,
+   "latent": -0.64,
    "ouverte_le": "2026-12-03T10:00:23.948",
    "deal_id": "00000000-7854-4369-049f-c46d0015549e",
    "soldat": "elan"
@@ -632,7 +632,7 @@
    "prix_entree": 51087.2,
    "stop": 50893.43,
    "objectif": 51474.73,
-   "latent": -0.09,
+   "latent": -0.13,
    "ouverte_le": "2026-12-03T17:00:24.981",
    "deal_id": "00000000-7897-5049-049f-c46d0015549e",
    "soldat": "supertrend"
@@ -798,7 +798,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-04T02:43:24Z",
+ "maj": "2026-12-04T02:44:25Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
