@@ -601,9 +601,9 @@
  },
  "levier_regle_le": "2026-12-04",
  "compte": {
-  "solde": 96.55,
-  "latent": 1.0,
-  "disponible": 2.81,
+  "solde": 96.08,
+  "latent": 1.37,
+  "disponible": 12.47,
   "devise": "EUR"
  },
  "depart": {
@@ -612,19 +612,6 @@
  },
  "positions": [
   {
-   "marche": "US100",
-   "nom": "US Tech 100",
-   "sens": "BUY",
-   "taille": 0.004,
-   "prix_entree": 27460.4,
-   "stop": 27239.53,
-   "objectif": 27902.14,
-   "latent": -0.7,
-   "ouverte_le": "2026-12-03T15:00:25.117",
-   "deal_id": "00000000-7895-f19d-049f-c46d0015549e",
-   "soldat": "tendance"
-  },
-  {
    "marche": "GOLD",
    "nom": "Gold",
    "sens": "BUY",
@@ -632,7 +619,7 @@
    "prix_entree": 3710.93,
    "stop": 3679.19,
    "objectif": 3806.16,
-   "latent": 0.23,
+   "latent": -0.05,
    "ouverte_le": "2026-12-03T10:00:23.948",
    "deal_id": "00000000-7854-4369-049f-c46d0015549e",
    "soldat": "elan"
@@ -645,7 +632,7 @@
    "prix_entree": 51087.2,
    "stop": 50893.43,
    "objectif": 51474.73,
-   "latent": -0.04,
+   "latent": -0.08,
    "ouverte_le": "2026-12-03T17:00:24.981",
    "deal_id": "00000000-7897-5049-049f-c46d0015549e",
    "soldat": "supertrend"
@@ -658,13 +645,19 @@
    "prix_entree": 3.4532,
    "stop": 3.33929,
    "objectif": 3.56711,
-   "latent": 1.52,
+   "latent": 1.5,
    "ouverte_le": "2026-12-03T17:00:24.237",
    "deal_id": "00000000-7897-5033-049f-c46d0015549e",
    "soldat": "supertrend"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-04T02:37:54.188",
+   "marche": "US100",
+   "type": "TRADE",
+   "euros": -0.82
+  },
   {
    "date": "2026-12-04T02:28:11.804",
    "marche": "US500",
@@ -805,7 +798,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-04T02:37:24Z",
+ "maj": "2026-12-04T02:38:25Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
