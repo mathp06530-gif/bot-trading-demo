@@ -51,6 +51,14 @@ REGLES = {
     "entrée +1 R puis garde 50 % +2 R": {"be": 1.0, "garde": (2.0, 0.5)},
     "sans objectif, garde 50 % après +1,5 R": {"tp": "aucun", "garde": (1.5, 0.5)},
     "sans objectif, suiveur 1,5 R après +1,5 R": {"tp": "aucun", "suiveur": (1.5, 1.5)},
+    # Voisins de la règle gagnante (vérifier qu'elle ne gagne pas par chance) :
+    "sans objectif, suiveur 1 R après +1 R": {"tp": "aucun", "suiveur": (1.0, 1.0)},
+    "sans objectif, suiveur 1,25 R après +1,25 R": {"tp": "aucun", "suiveur": (1.25, 1.25)},
+    "sans objectif, suiveur 1,5 R après +1 R": {"tp": "aucun", "suiveur": (1.0, 1.5)},
+    "sans objectif, suiveur 1,5 R après +2 R": {"tp": "aucun", "suiveur": (2.0, 1.5)},
+    "sans objectif, suiveur 2 R après +2 R": {"tp": "aucun", "suiveur": (2.0, 2.0)},
+    "sans objectif, suiveur 2 R après +1,5 R": {"tp": "aucun", "suiveur": (1.5, 2.0)},
+    "objectif max 5 R, suiveur 1,5 R après +1,5 R": {"tp": 5.0, "suiveur": (1.5, 1.5)},
 }
 
 
