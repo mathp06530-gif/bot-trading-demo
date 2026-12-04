@@ -1,0 +1,48 @@
+name: Armée - labo des sorties (protéger les gains ?)
+
+# Rejoue les recrues sur l'historique Capital.com avec plusieurs règles de sortie
+# et écrit docs/armee/sorties.json. Lancé à la main ou à chaque modification du labo.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-nr48sx]
+    paths: ["armee/sorties.py", ".github/workflows/sorties.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sorties-${{ github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  labo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tester les règles de sortie
+        env:
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_PASSWORD: ${{ secrets.CAPITAL_PASSWORD }}
+        run: python -m armee.sorties
+      - name: Enregistrer les résultats
+        run: |
+          git config user.name "armee-de-bots"
+          git config user.email "armee-de-bots@users.noreply.github.com"
+          cp docs/armee/sorties.json /tmp/sorties.json
+          for essai in 1 2 3 4 5; do
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard "origin/$GITHUB_REF_NAME"
+            cp /tmp/sorties.json docs/armee/sorties.json
+            git add docs/armee/sorties.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "Labo des sorties $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((RANDOM % 5 + 2))
+          done
+          exit 1
