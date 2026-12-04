@@ -1,6 +1,14 @@
 {
  "journal": [
   {
+   "date": "2026-12-04T12:00Z",
+   "message": "Cassure 20 bougies sur DE40 (HOUR) : achat ignoré, position déjà ouverte sur ce marché."
+  },
+  {
+   "date": "2026-12-04T12:00Z",
+   "message": "Supertrend sur DE40 (HOUR) : achat : ORDRE PASSÉ, taille 0.022, risque 2.0 €, pas d'objectif fixe, stop suiveur après +2 R."
+  },
+  {
    "date": "2026-12-04T09:01Z",
    "message": "Tendance (retour sur EMA 20) sur US500 (MINUTE_15) : vente : ORDRE PASSÉ, taille 0.08, risque 1.11 €, objectif +3.33 €."
   },
@@ -234,6 +242,23 @@
   }
  ],
  "ordres": [
+  {
+   "date": "2026-12-04T12:00Z",
+   "marche": "DE40",
+   "unite": "HOUR",
+   "soldat": "supertrend",
+   "sens": "BUY",
+   "taille": 0.022,
+   "prix": 25964.3,
+   "stop": null,
+   "objectif": null,
+   "risque_eur": 2.0,
+   "gain_vise_eur": null,
+   "statut": "ACCEPTED",
+   "deal_id": "00000000-789f-aef1-049f-c46d0015549e",
+   "distance": 90.82126194613005,
+   "raison": null
+  },
   {
    "date": "2026-12-04T09:01Z",
    "marche": "US500",
@@ -620,15 +645,15 @@
   }
  ],
  "derniere_bougie": {
-  "GOLD|HOUR": "2026-12-04T10:00Z",
-  "DE40|HOUR": "2026-12-04T10:00Z",
-  "US500|HOUR": "2026-12-04T10:00Z",
-  "NATURALGAS|HOUR": "2026-12-04T10:00Z",
-  "US100|HOUR": "2026-12-04T10:00Z",
-  "US30|HOUR": "2026-12-04T10:00Z",
-  "US500|MINUTE_15": "2026-12-04T11:30Z",
-  "GOLD|MINUTE_15": "2026-12-04T11:30Z",
-  "OIL_CRUDE|HOUR": "2026-12-04T10:00Z"
+  "GOLD|HOUR": "2026-12-04T11:00Z",
+  "DE40|HOUR": "2026-12-04T11:00Z",
+  "US500|HOUR": "2026-12-04T11:00Z",
+  "NATURALGAS|HOUR": "2026-12-04T11:00Z",
+  "US100|HOUR": "2026-12-04T11:00Z",
+  "US30|HOUR": "2026-12-04T11:00Z",
+  "US500|MINUTE_15": "2026-12-04T11:45Z",
+  "GOLD|MINUTE_15": "2026-12-04T11:45Z",
+  "OIL_CRUDE|HOUR": "2026-12-04T11:00Z"
  },
  "levier": {
   "INTEREST_RATES": 5,
@@ -641,9 +666,9 @@
  },
  "levier_regle_le": "2026-12-04",
  "compte": {
-  "solde": 87.43,
-  "latent": -0.51,
-  "disponible": 64.43,
+  "solde": 87.62,
+  "latent": -0.32,
+  "disponible": 64.59,
   "devise": "EUR"
  },
  "depart": {
@@ -659,7 +684,7 @@
    "prix_entree": 27162.5,
    "stop": 27399.02,
    "objectif": 26452.95,
-   "latent": 0.14,
+   "latent": 0.12,
    "ouverte_le": "2026-12-04T03:00:25.631",
    "deal_id": "00000000-789c-25f2-049f-c46d0015549e",
    "soldat": "supertrend"
@@ -672,7 +697,7 @@
    "prix_entree": 3.4532,
    "stop": 3.33929,
    "objectif": 3.56711,
-   "latent": -0.65,
+   "latent": -0.43,
    "ouverte_le": "2026-12-03T17:00:24.237",
    "deal_id": "00000000-7897-5033-049f-c46d0015549e",
    "soldat": "supertrend"
@@ -843,7 +868,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-04T11:59:22Z",
+ "maj": "2026-12-04T12:00:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -853,6 +878,7 @@
  ],
  "suivi": {
   "00000000-789c-25f2-049f-c46d0015549e": 236.52000000000044,
-  "00000000-7897-5033-049f-c46d0015549e": 0.11390999999999973
+  "00000000-7897-5033-049f-c46d0015549e": 0.11390999999999973,
+  "00000000-789f-aef1-049f-c46d0015549e": 90.82126194613005
  }
 }
