@@ -14,10 +14,10 @@
    "jeton": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
    "mise": 100.0,
    "stop_pct": 2.14,
-   "latent": 3.56,
+   "latent": 4.14,
    "lien": "https://www.geckoterminal.com/solana/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
    "reel": null,
-   "prix_actuel": 833.1456540708813
+   "prix_actuel": 837.8439094097753
   },
   {
    "pool": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
@@ -29,10 +29,24 @@
    "jeton": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
    "mise": 100.0,
    "stop_pct": 2.26,
-   "latent": 3.5,
+   "latent": 4.11,
    "lien": "https://www.geckoterminal.com/solana/pools/GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
    "reel": null,
-   "prix_actuel": 832.886283407567
+   "prix_actuel": 837.7695274396553
+  },
+  {
+   "pool": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+   "nom": "KMNO / USDC",
+   "ouvert_le": "2026-12-05T20:12Z",
+   "prix_entree": 0.019542427203852693,
+   "stop": 0.019306955467903678,
+   "objectif": 0.02001337067575072,
+   "jeton": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+   "mise": 100.0,
+   "stop_pct": 1.2,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+   "reel": null
   }
  ],
  "fermes": [
@@ -761,6 +775,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-05T20:12Z",
+   "message": "ACHAT FICTIF KMNO / USDC : mise 100.0 €, stop -1.2 %, objectif +2.4 %."
+  },
+  {
    "date": "2026-12-05T18:34Z",
    "message": "Pois / SOL : OBJECTIF atteint, +8.20 €."
   },
@@ -1092,7 +1110,7 @@
   "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1796489700",
   "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv": "1796227200",
   "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe": "1796497800",
-  "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1796500500",
+  "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1796501100",
   "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": "1796496900",
   "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": "1796500500",
   "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1796489700",
@@ -1169,9 +1187,9 @@
  },
  "capital": 37.05,
  "encaisse": -62.95,
- "latent": 7.06,
+ "latent": 8.25,
  "gagnants": 11,
- "maj": "2026-12-05T20:10:13Z",
+ "maj": "2026-12-05T20:12:18Z",
  "reel": {
   "actif": false,
   "branche": true,
