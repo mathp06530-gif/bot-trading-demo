@@ -14,11 +14,13 @@
    "jeton": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "mise": 96.79,
    "stop_pct": 4.17,
-   "latent": 2.04,
+   "latent": 2.75,
    "lien": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
    "reel": null,
-   "prix_actuel": 0.008640390513248015
-  },
+   "prix_actuel": 0.00870232420223333
+  }
+ ],
+ "fermes": [
   {
    "pool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
    "nom": "USELESS / SOL",
@@ -29,13 +31,15 @@
    "jeton": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
    "mise": 100.0,
    "stop_pct": 2.46,
-   "latent": 4.36,
+   "latent": 5.23,
    "lien": "https://www.geckoterminal.com/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
    "reel": null,
-   "prix_actuel": 0.07404264556962677
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.07466116661221496,
+   "sortie": "objectif",
+   "prix_sortie": 0.07466116661221496,
+   "euros": 4.23,
+   "ferme_le": "2026-12-05T14:15Z"
+  },
   {
    "pool": "3h9GhSUzozu2eRQ9MCLCeHWYshywm4mqbzPtz2h1zGMF",
    "nom": "SPCX / SOL",
@@ -685,6 +689,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-05T14:15Z",
+   "message": "USELESS / SOL : OBJECTIF atteint, +4.23 €."
+  },
+  {
    "date": "2026-12-05T13:40Z",
    "message": "ACHAT FICTIF USELESS / SOL : mise 100.0 €, stop -2.5 %, objectif +4.9 %."
   },
@@ -1057,11 +1065,11 @@
   "38rXq2BuwdNcfnwydw6S2srpNK9N4gVzf39f69suPMsF": "1796475600",
   "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo": "1796475600"
  },
- "capital": 10.49,
- "encaisse": -89.51,
- "latent": 6.4,
- "gagnants": 7,
- "maj": "2026-12-05T14:13:50Z",
+ "capital": 14.72,
+ "encaisse": -85.28,
+ "latent": 2.75,
+ "gagnants": 8,
+ "maj": "2026-12-05T14:15:52Z",
  "reel": {
   "actif": false,
   "branche": true,
