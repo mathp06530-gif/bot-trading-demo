@@ -774,31 +774,23 @@
  },
  "levier_regle_le": "2026-12-05",
  "compte": {
-  "solde": 999.68,
-  "latent": -0.28,
-  "disponible": 965.61,
+  "solde": 999.7,
+  "latent": 0.0,
+  "disponible": 999.7,
   "devise": "EUR"
  },
  "depart": {
   "date": "2026-12-02T07:55:51Z",
   "solde": 90.53
  },
- "positions": [
-  {
-   "marche": "BTCUSD",
-   "nom": "Bitcoin/USD",
-   "sens": "BUY",
-   "taille": 0.0017,
-   "prix_entree": 43366.3,
-   "stop": 41908.35,
-   "objectif": 43754.4,
-   "latent": -0.3,
-   "ouverte_le": "2026-12-05T20:24:58.140",
-   "deal_id": "00000000-78e8-62ab-04a3-8b320015549e",
-   "soldat": null
-  }
- ],
+ "positions": [],
  "fermes": [
+  {
+   "date": "2026-12-05T20:31:38.228",
+   "marche": "BTCUSD",
+   "type": "TRADE",
+   "euros": -0.26
+  },
   {
    "date": "2026-12-05T20:24:16.023",
    "marche": "BTCUSD",
@@ -807,7 +799,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-05T20:31:23Z",
+ "maj": "2026-12-05T20:32:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -815,7 +807,5 @@
    "note": "Compte démo remis à 100 € par Mathis"
   }
  ],
- "suivi": {
-  "00000000-78e8-62ab-04a3-8b320015549e": 1457.9500000000044
- }
+ "suivi": {}
 }
