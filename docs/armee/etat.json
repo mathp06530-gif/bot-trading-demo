@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-06T00:00Z",
+   "message": "Levier réglé : interest_rates x5, shares x5, currencies x10, indices x10, bonds x5, cryptocurrencies x2, commodities x10"
+  },
+  {
    "date": "2026-12-05T00:00Z",
    "message": "Levier réglé : interest_rates x5, shares x5, currencies x10, indices x10, bonds x5, cryptocurrencies x2, commodities x10"
   },
@@ -772,7 +776,7 @@
   "CRYPTOCURRENCIES": 2,
   "COMMODITIES": 10
  },
- "levier_regle_le": "2026-12-05",
+ "levier_regle_le": "2026-12-06",
  "compte": {
   "solde": 1000.0,
   "latent": 0.0,
@@ -799,7 +803,7 @@
   }
  ],
  "recrues": 14,
- "maj": "2026-12-05T23:59:23Z",
+ "maj": "2026-12-06T00:00:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
