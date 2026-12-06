@@ -5,21 +5,6 @@
  },
  "positions": [
   {
-   "pool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
-   "nom": "TRUMP / USDC",
-   "ouvert_le": "2026-12-06T06:31Z",
-   "prix_entree": 0.7320496829650623,
-   "stop": 0.7269527539937012,
-   "objectif": 0.7422435409077848,
-   "jeton": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-   "mise": 100.0,
-   "stop_pct": 0.7,
-   "latent": 1.18,
-   "lien": "https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
-   "reel": null,
-   "prix_actuel": 0.7407232638192344
-  },
-  {
    "pool": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
    "nom": "SPCX / USDC",
    "ouvert_le": "2026-12-06T07:36Z",
@@ -29,13 +14,32 @@
    "jeton": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
    "mise": 100.0,
    "stop_pct": 1.28,
-   "latent": -0.53,
+   "latent": -0.57,
    "lien": "https://www.geckoterminal.com/solana/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
    "reel": null,
-   "prix_actuel": 131.94822575114912
+   "prix_actuel": 131.88715782177792
   }
  ],
  "fermes": [
+  {
+   "pool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+   "nom": "TRUMP / USDC",
+   "ouvert_le": "2026-12-06T06:31Z",
+   "prix_entree": 0.7320496829650623,
+   "stop": 0.7269527539937012,
+   "objectif": 0.7422435409077848,
+   "jeton": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "mise": 100.0,
+   "stop_pct": 0.7,
+   "latent": 1.62,
+   "lien": "https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+   "reel": null,
+   "prix_actuel": 0.743878723063426,
+   "sortie": "objectif",
+   "prix_sortie": 0.743878723063426,
+   "euros": 0.62,
+   "ferme_le": "2026-12-06T07:42Z"
+  },
   {
    "pool": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
    "nom": "KMNO / USDC",
@@ -856,6 +860,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-06T07:42Z",
+   "message": "TRUMP / USDC : OBJECTIF atteint, +0.62 €."
+  },
+  {
    "date": "2026-12-06T07:36Z",
    "message": "ACHAT FICTIF SPCX / USDC : mise 100.0 €, stop -1.3 %, objectif +2.6 %."
   },
@@ -1224,13 +1232,13 @@
   "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i": "1796221200",
   "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC": "1796475600",
   "CsioJDbZethDNdy6M6HV5ECeowF8zm7BFvTBcb7FZeCt": "1796478900",
-  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1796542200",
+  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1796542500",
   "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv": "1796227200",
   "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe": "1796514900",
   "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1796538900",
   "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": "1796542500",
   "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": "1796542200",
-  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1796542200",
+  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1796542500",
   "6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL": "1796227200",
   "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777": "1796238900",
   "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": "1796478000",
@@ -1308,11 +1316,11 @@
   "AqqQuXtFzNHrJ8vWfemRipANptDvviB42C3gf3nR3z9J": "1796522100",
   "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k": "1796536800"
  },
- "capital": 40.97,
- "encaisse": -59.03,
- "latent": 0.65,
- "gagnants": 14,
- "maj": "2026-12-06T07:40:19Z",
+ "capital": 41.59,
+ "encaisse": -58.41,
+ "latent": -0.57,
+ "gagnants": 15,
+ "maj": "2026-12-06T07:43:31Z",
  "reel": {
   "actif": false,
   "branche": true,
