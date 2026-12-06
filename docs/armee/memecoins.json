@@ -14,10 +14,10 @@
    "jeton": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
    "mise": 100.0,
    "stop_pct": 1.28,
-   "latent": 0.64,
+   "latent": 0.95,
    "lien": "https://www.geckoterminal.com/solana/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
    "reel": null,
-   "prix_actuel": 133.49159486277824
+   "prix_actuel": 133.91355722975976
   },
   {
    "pool": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
@@ -29,8 +29,23 @@
    "jeton": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
    "mise": 100.0,
    "stop_pct": 1.05,
-   "latent": 0.0,
+   "latent": -0.1,
    "lien": "https://www.geckoterminal.com/solana/pools/3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+   "reel": null,
+   "prix_actuel": 0.019313504055568857
+  },
+  {
+   "pool": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+   "nom": "Fartcoin / SOL",
+   "ouvert_le": "2026-12-06T18:06Z",
+   "prix_entree": 0.06019959707053662,
+   "stop": 0.059542738622719804,
+   "objectif": 0.06151331396617024,
+   "jeton": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+   "mise": 100.0,
+   "stop_pct": 1.09,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
    "reel": null
   }
  ],
@@ -912,6 +927,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-06T18:06Z",
+   "message": "ACHAT FICTIF Fartcoin / SOL : mise 100.0 €, stop -1.1 %, objectif +2.2 %."
+  },
+  {
    "date": "2026-12-06T18:02Z",
    "message": "ACHAT FICTIF KMNO / USDC : mise 100.0 €, stop -1.0 %, objectif +2.1 %."
   },
@@ -1310,7 +1329,7 @@
   "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1796579700",
   "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": "1796565300",
   "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": "1796542200",
-  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1796579700",
+  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1796580000",
   "6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL": "1796227200",
   "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777": "1796238900",
   "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": "1796478000",
@@ -1337,14 +1356,14 @@
   "ApoSSiAFFxLYtRoDxCQsm8aagxeaqDARSG3F8ksNneze": "1796563800",
   "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy": "1796464500",
   "ForWDAgkpGS5CnvDN8YBuEcDFtKtuhiu7CDm4bpn15TZ": "1796542200",
-  "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg": "1796579700",
+  "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg": "1796580000",
   "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS": "1796320200",
   "6a3m2EgFFKfsFuQtP4LJJXPcAe3TQYXNyHUjjZpUxYgd": "1796473800",
   "G4G5SzkbLFMhoSgHiQNeyJFt75sSDsL1rD8LVyT5xZbU": "1796327700",
   "8NpTDy3JyNNhBrakbPn8Tu8P83kkYA82oKeUehh1ne4H": "1796327700",
   "31KrYUDzgEQhEgr1JSNVfHAknWACcF97CtUaU8enKQsy": "1796528400",
   "57JmG2uos4wGFtBuerGS2azHEPBBnp8FJRgeLmnx8uXV": "1796334900",
-  "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw": "1796545200",
+  "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw": "1796580000",
   "8HLazC9JupCbmQViNXmZCaQAHZ5opSk2YHH1Yim5SLaQ": "1796344500",
   "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL": "1796575800",
   "4n9rkpKkPUGFquBh6UXqNYbaCNyBcFq9VwNbutwGX5d6": "1796549700",
@@ -1392,9 +1411,9 @@
  },
  "capital": 52.9,
  "encaisse": -47.1,
- "latent": 0.64,
+ "latent": 0.85,
  "gagnants": 17,
- "maj": "2026-12-06T18:03:51Z",
+ "maj": "2026-12-06T18:06:05Z",
  "reel": {
   "actif": false,
   "branche": true,
