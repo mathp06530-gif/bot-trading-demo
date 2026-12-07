@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-07T08:15Z",
+   "message": "Tendance (retour sur EMA 20) sur GOLD (MINUTE_15) : achat ignoré, position déjà ouverte sur ce marché."
+  },
+  {
    "date": "2026-12-07T07:30Z",
    "message": "Tendance (retour sur EMA 20) sur GOLD (MINUTE_15) : achat ignoré, position déjà ouverte sur ce marché."
   },
@@ -888,10 +892,10 @@
   "NATURALGAS|HOUR": "2026-12-07T07:00Z",
   "US100|HOUR": "2026-12-07T07:00Z",
   "US30|HOUR": "2026-12-07T07:00Z",
-  "US500|MINUTE_15": "2026-12-07T07:45Z",
-  "GOLD|MINUTE_15": "2026-12-07T07:45Z",
+  "US500|MINUTE_15": "2026-12-07T08:00Z",
+  "GOLD|MINUTE_15": "2026-12-07T08:00Z",
   "OIL_CRUDE|HOUR": "2026-12-07T07:00Z",
-  "US100|MINUTE_15": "2026-12-07T07:45Z",
+  "US100|MINUTE_15": "2026-12-07T08:00Z",
   "SILVER|HOUR": "2026-12-07T07:00Z"
  },
  "levier": {
@@ -905,9 +909,9 @@
  },
  "levier_regle_le": "2026-12-07",
  "compte": {
-  "solde": 1012.65,
-  "latent": 4.4,
-  "disponible": 685.96,
+  "solde": 1013.69,
+  "latent": 5.44,
+  "disponible": 686.94,
   "devise": "EUR"
  },
  "depart": {
@@ -936,7 +940,7 @@
    "prix_entree": 3771.54,
    "stop": 3755.25,
    "objectif": null,
-   "latent": 4.02,
+   "latent": 5.11,
    "ouverte_le": "2026-12-07T06:15:24.809",
    "deal_id": "00000000-7921-dada-04a3-8b320015549e",
    "soldat": "tendance"
@@ -949,7 +953,7 @@
    "prix_entree": 7287.9,
    "stop": 7309.97,
    "objectif": null,
-   "latent": 0.22,
+   "latent": 0.2,
    "ouverte_le": "2026-12-07T02:30:24.059",
    "deal_id": "00000000-7920-d4ca-04a3-8b320015549e",
    "soldat": "tendance"
@@ -988,7 +992,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-07T08:14:23Z",
+ "maj": "2026-12-07T08:15:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
