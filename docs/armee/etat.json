@@ -888,10 +888,10 @@
   "NATURALGAS|HOUR": "2026-12-07T06:00Z",
   "US100|HOUR": "2026-12-07T06:00Z",
   "US30|HOUR": "2026-12-07T06:00Z",
-  "US500|MINUTE_15": "2026-12-07T07:15Z",
-  "GOLD|MINUTE_15": "2026-12-07T07:15Z",
+  "US500|MINUTE_15": "2026-12-07T07:30Z",
+  "GOLD|MINUTE_15": "2026-12-07T07:30Z",
   "OIL_CRUDE|HOUR": "2026-12-07T06:00Z",
-  "US100|MINUTE_15": "2026-12-07T07:15Z",
+  "US100|MINUTE_15": "2026-12-07T07:30Z",
   "SILVER|HOUR": "2026-12-07T06:00Z"
  },
  "levier": {
@@ -905,9 +905,9 @@
  },
  "levier_regle_le": "2026-12-07",
  "compte": {
-  "solde": 1008.06,
-  "latent": -5.36,
-  "disponible": 554.55,
+  "solde": 1006.98,
+  "latent": -1.27,
+  "disponible": 680.22,
   "devise": "EUR"
  },
  "depart": {
@@ -923,7 +923,7 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": -0.19,
+   "latent": -0.56,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
@@ -936,23 +936,10 @@
    "prix_entree": 3771.54,
    "stop": 3755.25,
    "objectif": null,
-   "latent": -0.72,
+   "latent": -0.56,
    "ouverte_le": "2026-12-07T06:15:24.809",
    "deal_id": "00000000-7921-dada-04a3-8b320015549e",
    "soldat": "tendance"
-  },
-  {
-   "marche": "DE40",
-   "nom": "Germany 40",
-   "sens": "SELL",
-   "taille": 0.049,
-   "prix_entree": 25742.0,
-   "stop": 25842.41,
-   "objectif": null,
-   "latent": -4.704,
-   "ouverte_le": "2026-12-07T02:00:25.030",
-   "deal_id": "00000000-7920-a2b0-04a3-8b320015549e",
-   "soldat": "supertrend"
   },
   {
    "marche": "US500",
@@ -962,13 +949,19 @@
    "prix_entree": 7287.9,
    "stop": 7309.97,
    "objectif": null,
-   "latent": 0.24,
+   "latent": -0.24,
    "ouverte_le": "2026-12-07T02:30:24.059",
    "deal_id": "00000000-7920-d4ca-04a3-8b320015549e",
    "soldat": "tendance"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-07T07:44:43.229",
+   "marche": "DE40",
+   "type": "TRADE",
+   "euros": -4.92
+  },
   {
    "date": "2026-12-07T02:11:06.909",
    "marche": "US500",
@@ -995,7 +988,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-07T07:44:23Z",
+ "maj": "2026-12-07T07:45:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -1005,7 +998,6 @@
  ],
  "suivi": {
   "00000000-7920-1c34-04a3-8b320015549e": 266.68122383602974,
-  "00000000-7920-a2b0-04a3-8b320015549e": 100.40891859404269,
   "00000000-7920-d4ca-04a3-8b320015549e": 22.068331785509525,
   "00000000-7921-dada-04a3-8b320015549e": 16.291652816838376
  }
