@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-07T00:30Z",
+   "message": "Tendance (retour sur EMA 20) sur US500 (MINUTE_15) : vente : ORDRE PASSÉ, taille 0.25, risque 4.88 €, pas d'objectif fixe, stop suiveur après +2 R."
+  },
+  {
    "date": "2026-12-07T00:00Z",
    "message": "Levier réglé : interest_rates x5, shares x5, currencies x10, indices x10, bonds x5, cryptocurrencies x2, commodities x10"
   },
@@ -290,6 +294,23 @@
   }
  ],
  "ordres": [
+  {
+   "date": "2026-12-07T00:30Z",
+   "marche": "US500",
+   "unite": "MINUTE_15",
+   "soldat": "tendance",
+   "sens": "SELL",
+   "taille": 0.25,
+   "prix": 7300.8,
+   "stop": null,
+   "objectif": null,
+   "risque_eur": 4.88,
+   "gain_vise_eur": null,
+   "statut": "ACCEPTED",
+   "deal_id": "00000000-791f-d4c9-04a3-8b320015549e",
+   "distance": 21.140202922896542,
+   "raison": null
+  },
   {
    "date": "2026-12-04T20:00Z",
    "marche": "OIL_CRUDE",
@@ -767,10 +788,10 @@
   "NATURALGAS|HOUR": "2026-12-06T23:00Z",
   "US100|HOUR": "2026-12-06T23:00Z",
   "US30|HOUR": "2026-12-06T23:00Z",
-  "US500|MINUTE_15": "2026-12-07T00:00Z",
-  "GOLD|MINUTE_15": "2026-12-07T00:00Z",
+  "US500|MINUTE_15": "2026-12-07T00:15Z",
+  "GOLD|MINUTE_15": "2026-12-07T00:15Z",
   "OIL_CRUDE|HOUR": "2026-12-06T23:00Z",
-  "US100|MINUTE_15": "2026-12-07T00:00Z",
+  "US100|MINUTE_15": "2026-12-07T00:15Z",
   "SILVER|HOUR": "2026-12-06T23:00Z"
  },
  "levier": {
@@ -784,9 +805,9 @@
  },
  "levier_regle_le": "2026-12-07",
  "compte": {
-  "solde": 1002.5,
-  "latent": 2.5,
-  "disponible": 720.19,
+  "solde": 1001.86,
+  "latent": 1.86,
+  "disponible": 719.88,
   "devise": "EUR"
  },
  "depart": {
@@ -802,7 +823,7 @@
    "prix_entree": 46226.0,
    "stop": 45520.64,
    "objectif": 47284.04,
-   "latent": 2.51,
+   "latent": 1.86,
    "ouverte_le": "2026-12-06T23:15:25.470",
    "deal_id": "00000000-791f-5339-04a3-8b320015549e",
    "soldat": null
@@ -823,7 +844,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-07T00:29:23Z",
+ "maj": "2026-12-07T00:30:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -832,6 +853,7 @@
   }
  ],
  "suivi": {
-  "00000000-791f-5339-04a3-8b320015549e": 705.3600000000006
+  "00000000-791f-5339-04a3-8b320015549e": 705.3600000000006,
+  "00000000-791f-d4c9-04a3-8b320015549e": 21.140202922896542
  }
 }
