@@ -1059,9 +1059,9 @@
  },
  "levier_regle_le": "2026-12-07",
  "compte": {
-  "solde": 1001.26,
-  "latent": 19.39,
-  "disponible": 633.35,
+  "solde": 1000.22,
+  "latent": 18.35,
+  "disponible": 632.21,
   "devise": "EUR"
  },
  "depart": {
@@ -1077,7 +1077,7 @@
    "prix_entree": 82.245,
    "stop": 83.605,
    "objectif": null,
-   "latent": 0,
+   "latent": -0.04,
    "ouverte_le": "2026-12-07T13:00:24.646",
    "deal_id": "00000000-7924-7a0f-04a3-8b320015549e",
    "soldat": "elan"
@@ -1090,7 +1090,7 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": 6.26,
+   "latent": 6.05,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1103,7 +1103,7 @@
    "prix_entree": 3786.52,
    "stop": 3753.8,
    "objectif": null,
-   "latent": -4.33,
+   "latent": -4.48,
    "ouverte_le": "2026-12-07T15:00:24.812",
    "deal_id": "00000000-7925-b17a-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1114,9 +1114,9 @@
    "sens": "SELL",
    "taille": 0.35,
    "prix_entree": 7280.5,
-   "stop": 7263.75,
+   "stop": 7255.35,
    "objectif": null,
-   "latent": 17.59,
+   "latent": 16.79,
    "ouverte_le": "2026-12-07T12:15:24.205",
    "deal_id": "00000000-7924-277f-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1185,7 +1185,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-07T16:00:24Z",
+ "maj": "2026-12-07T16:01:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
