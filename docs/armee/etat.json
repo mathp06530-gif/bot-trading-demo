@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-07T10:15Z",
+   "message": "Tendance (retour sur EMA 20) sur GOLD (MINUTE_15) : achat ignoré, position déjà ouverte sur ce marché."
+  },
+  {
    "date": "2026-12-07T10:00Z",
    "message": "Supertrend sur DE40 (HOUR) : achat : ORDRE PASSÉ, taille 0.046, risque 4.9 €, pas d'objectif fixe, stop suiveur après +2 R."
   },
@@ -913,10 +917,10 @@
   "NATURALGAS|HOUR": "2026-12-07T09:00Z",
   "US100|HOUR": "2026-12-07T09:00Z",
   "US30|HOUR": "2026-12-07T09:00Z",
-  "US500|MINUTE_15": "2026-12-07T09:45Z",
-  "GOLD|MINUTE_15": "2026-12-07T09:45Z",
+  "US500|MINUTE_15": "2026-12-07T10:00Z",
+  "GOLD|MINUTE_15": "2026-12-07T10:00Z",
   "OIL_CRUDE|HOUR": "2026-12-07T09:00Z",
-  "US100|MINUTE_15": "2026-12-07T09:45Z",
+  "US100|MINUTE_15": "2026-12-07T10:00Z",
   "SILVER|HOUR": "2026-12-07T09:00Z"
  },
  "levier": {
@@ -930,9 +934,9 @@
  },
  "levier_regle_le": "2026-12-07",
  "compte": {
-  "solde": 1005.77,
-  "latent": 2.72,
-  "disponible": 721.59,
+  "solde": 1006.2,
+  "latent": 3.15,
+  "disponible": 721.95,
   "devise": "EUR"
  },
  "depart": {
@@ -948,7 +952,7 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": -0.3,
+   "latent": -0.34,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
@@ -961,7 +965,7 @@
    "prix_entree": 3771.54,
    "stop": 3755.25,
    "objectif": null,
-   "latent": 2.89,
+   "latent": 3.11,
    "ouverte_le": "2026-12-07T06:15:24.809",
    "deal_id": "00000000-7921-dada-04a3-8b320015549e",
    "soldat": "tendance"
@@ -974,7 +978,7 @@
    "prix_entree": 25901.0,
    "stop": 25794.46,
    "objectif": null,
-   "latent": 0.1334,
+   "latent": 0.3404,
    "ouverte_le": "2026-12-07T10:00:23.898",
    "deal_id": "00000000-7923-5328-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -1019,7 +1023,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-07T10:14:23Z",
+ "maj": "2026-12-07T10:15:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
