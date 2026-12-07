@@ -909,9 +909,9 @@
  },
  "levier_regle_le": "2026-12-07",
  "compte": {
-  "solde": 1006.77,
-  "latent": -1.48,
-  "disponible": 679.67,
+  "solde": 1006.1,
+  "latent": 3.05,
+  "disponible": 840.91,
   "devise": "EUR"
  },
  "depart": {
@@ -927,7 +927,7 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": -2.11,
+   "latent": -2.19,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
@@ -940,26 +940,19 @@
    "prix_entree": 3771.54,
    "stop": 3755.25,
    "objectif": null,
-   "latent": 5.17,
+   "latent": 5.29,
    "ouverte_le": "2026-12-07T06:15:24.809",
    "deal_id": "00000000-7921-dada-04a3-8b320015549e",
-   "soldat": "tendance"
-  },
-  {
-   "marche": "US500",
-   "nom": "US 500",
-   "sens": "SELL",
-   "taille": 0.24,
-   "prix_entree": 7287.9,
-   "stop": 7309.97,
-   "objectif": null,
-   "latent": -4.67,
-   "ouverte_le": "2026-12-07T02:30:24.059",
-   "deal_id": "00000000-7920-d4ca-04a3-8b320015549e",
    "soldat": "tendance"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-07T09:24:28.221",
+   "marche": "US500",
+   "type": "TRADE",
+   "euros": -4.88
+  },
   {
    "date": "2026-12-07T07:44:43.229",
    "marche": "DE40",
@@ -992,7 +985,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-07T09:24:23Z",
+ "maj": "2026-12-07T09:25:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -1002,7 +995,6 @@
  ],
  "suivi": {
   "00000000-7920-1c34-04a3-8b320015549e": 266.68122383602974,
-  "00000000-7920-d4ca-04a3-8b320015549e": 22.068331785509525,
   "00000000-7921-dada-04a3-8b320015549e": 16.291652816838376
  }
 }
