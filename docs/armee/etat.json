@@ -855,9 +855,9 @@
  },
  "levier_regle_le": "2026-12-07",
  "compte": {
-  "solde": 1007.08,
-  "latent": 7.08,
-  "disponible": 505.53,
+  "solde": 1012.13,
+  "latent": -0.75,
+  "disponible": 667.06,
   "devise": "EUR"
  },
  "depart": {
@@ -866,19 +866,6 @@
  },
  "positions": [
   {
-   "marche": "BTCUSD",
-   "nom": "Bitcoin/USD",
-   "sens": "BUY",
-   "taille": 0.0131,
-   "prix_entree": 46226.0,
-   "stop": 45520.64,
-   "objectif": 47284.04,
-   "latent": 4.21,
-   "ouverte_le": "2026-12-06T23:15:25.470",
-   "deal_id": "00000000-791f-5339-04a3-8b320015549e",
-   "soldat": null
-  },
-  {
    "marche": "US100",
    "nom": "US Tech 100",
    "sens": "SELL",
@@ -886,7 +873,7 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": -1.01,
+   "latent": -1.94,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
@@ -899,13 +886,32 @@
    "prix_entree": 7300.8,
    "stop": 7296.98,
    "objectif": null,
-   "latent": 3.9,
+   "latent": 2.19,
    "ouverte_le": "2026-12-07T00:30:24.359",
    "deal_id": "00000000-791f-d4c9-04a3-8b320015549e",
    "soldat": "tendance"
+  },
+  {
+   "marche": "DE40",
+   "nom": "Germany 40",
+   "sens": "SELL",
+   "taille": 0.049,
+   "prix_entree": 25742.0,
+   "stop": 25842.41,
+   "objectif": null,
+   "latent": -0.98,
+   "ouverte_le": "2026-12-07T02:00:25.030",
+   "deal_id": "00000000-7920-a2b0-04a3-8b320015549e",
+   "soldat": "supertrend"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-07T02:01:20.260",
+   "marche": "BTCUSD",
+   "type": "TRADE",
+   "euros": 12.88
+  },
   {
    "date": "2026-12-05T20:31:38.228",
    "marche": "BTCUSD",
@@ -920,7 +926,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-07T02:00:25Z",
+ "maj": "2026-12-07T02:01:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -929,7 +935,6 @@
   }
  ],
  "suivi": {
-  "00000000-791f-5339-04a3-8b320015549e": 705.3600000000006,
   "00000000-791f-d4c9-04a3-8b320015549e": 21.140202922896542,
   "00000000-7920-1c34-04a3-8b320015549e": 266.68122383602974,
   "00000000-7920-a2b0-04a3-8b320015549e": 100.40891859404269
