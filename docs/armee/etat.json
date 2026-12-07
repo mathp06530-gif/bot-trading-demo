@@ -1085,17 +1085,17 @@
   }
  ],
  "derniere_bougie": {
-  "GOLD|HOUR": "2026-12-07T19:00Z",
-  "DE40|HOUR": "2026-12-07T19:00Z",
-  "US500|HOUR": "2026-12-07T19:00Z",
-  "NATURALGAS|HOUR": "2026-12-07T19:00Z",
-  "US100|HOUR": "2026-12-07T19:00Z",
-  "US30|HOUR": "2026-12-07T19:00Z",
-  "US500|MINUTE_15": "2026-12-07T20:30Z",
-  "GOLD|MINUTE_15": "2026-12-07T20:30Z",
-  "OIL_CRUDE|HOUR": "2026-12-07T19:00Z",
-  "US100|MINUTE_15": "2026-12-07T20:30Z",
-  "SILVER|HOUR": "2026-12-07T19:00Z"
+  "GOLD|HOUR": "2026-12-07T20:00Z",
+  "DE40|HOUR": "2026-12-07T20:00Z",
+  "US500|HOUR": "2026-12-07T20:00Z",
+  "NATURALGAS|HOUR": "2026-12-07T20:00Z",
+  "US100|HOUR": "2026-12-07T20:00Z",
+  "US30|HOUR": "2026-12-07T20:00Z",
+  "US500|MINUTE_15": "2026-12-07T20:45Z",
+  "GOLD|MINUTE_15": "2026-12-07T20:45Z",
+  "OIL_CRUDE|HOUR": "2026-12-07T20:00Z",
+  "US100|MINUTE_15": "2026-12-07T20:45Z",
+  "SILVER|HOUR": "2026-12-07T20:00Z"
  },
  "levier": {
   "INTEREST_RATES": 5,
@@ -1108,9 +1108,9 @@
  },
  "levier_regle_le": "2026-12-07",
  "compte": {
-  "solde": 1003.23,
-  "latent": 31.72,
-  "disponible": 691.81,
+  "solde": 1004.54,
+  "latent": 33.08,
+  "disponible": 693.24,
   "devise": "EUR"
  },
  "depart": {
@@ -1126,7 +1126,7 @@
    "prix_entree": 82.245,
    "stop": 83.605,
    "objectif": null,
-   "latent": 6.07,
+   "latent": 6.27,
    "ouverte_le": "2026-12-07T13:00:24.646",
    "deal_id": "00000000-7924-7a0f-04a3-8b320015549e",
    "soldat": "elan"
@@ -1139,7 +1139,7 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": 6.12,
+   "latent": 6.61,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1152,7 +1152,7 @@
    "prix_entree": 7280.5,
    "stop": 7231.05,
    "objectif": null,
-   "latent": 19.35,
+   "latent": 20.25,
    "ouverte_le": "2026-12-07T12:15:24.205",
    "deal_id": "00000000-7924-277f-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1233,7 +1233,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-07T20:59:24Z",
+ "maj": "2026-12-07T21:00:25Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
