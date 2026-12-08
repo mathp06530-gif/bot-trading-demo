@@ -1439,7 +1439,7 @@
  "levier_regle_le": "2026-12-08",
  "compte": {
   "solde": 946.59,
-  "latent": 0.24,
+  "latent": 0.26,
   "disponible": 721.15,
   "devise": "EUR"
  },
@@ -1502,6 +1502,18 @@
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-08T22:01:54.560",
+   "marche": "NATURALGAS",
+   "type": "SWAP",
+   "euros": -0.02
+  },
+  {
+   "date": "2026-12-08T22:01:43.159",
+   "marche": "US100",
+   "type": "SWAP",
+   "euros": 0.0
+  },
   {
    "date": "2026-12-08T21:01:29.402",
    "marche": "GOLD",
@@ -1648,7 +1660,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-08T22:01:24Z",
+ "maj": "2026-12-08T22:02:25Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
