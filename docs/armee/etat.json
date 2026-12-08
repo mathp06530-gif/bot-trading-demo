@@ -1434,9 +1434,9 @@
  },
  "levier_regle_le": "2026-12-08",
  "compte": {
-  "solde": 950.36,
-  "latent": 0.63,
-  "disponible": 789.6,
+  "solde": 950.42,
+  "latent": 0.69,
+  "disponible": 658.66,
   "devise": "EUR"
  },
  "depart": {
@@ -1452,7 +1452,7 @@
    "prix_entree": 3.371,
    "stop": 3.25984,
    "objectif": null,
-   "latent": -0.18,
+   "latent": -0.27,
    "ouverte_le": "2026-12-08T09:00:26.596",
    "deal_id": "00000000-792c-1250-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -1465,7 +1465,7 @@
    "prix_entree": 3786.9,
    "stop": 3759.36,
    "objectif": null,
-   "latent": -4.37,
+   "latent": -4.26,
    "ouverte_le": "2026-12-08T15:00:25.230",
    "deal_id": "00000000-79c8-1c12-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1478,10 +1478,23 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": 2.12,
+   "latent": 2.13,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
+  },
+  {
+   "marche": "US30",
+   "nom": "US Wall Street 30",
+   "sens": "BUY",
+   "taille": 0.028,
+   "prix_entree": 50738.2,
+   "stop": 50547.9,
+   "objectif": null,
+   "latent": -0.21,
+   "ouverte_le": "2026-12-08T20:00:26.708",
+   "deal_id": "00000000-79ca-0324-04a3-8b320015549e",
+   "soldat": "supertrend"
   },
   {
    "marche": "OIL_CRUDE",
@@ -1491,7 +1504,7 @@
    "prix_entree": 82.245,
    "stop": 83.605,
    "objectif": null,
-   "latent": 3.16,
+   "latent": 3.23,
    "ouverte_le": "2026-12-07T13:00:24.646",
    "deal_id": "00000000-7924-7a0f-04a3-8b320015549e",
    "soldat": "elan"
@@ -1638,7 +1651,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-08T20:00:27Z",
+ "maj": "2026-12-08T20:01:25Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
