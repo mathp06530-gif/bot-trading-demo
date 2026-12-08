@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-08T13:30Z",
+   "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : vente ignoré, position déjà ouverte sur ce marché."
+  },
+  {
    "date": "2026-12-08T11:30Z",
    "message": "Tendance (retour sur EMA 20) sur US500 (MINUTE_15) : achat ignoré, déjà 5 positions ouvertes."
   },
@@ -1293,10 +1297,10 @@
   "NATURALGAS|HOUR": "2026-12-08T12:00Z",
   "US100|HOUR": "2026-12-08T12:00Z",
   "US30|HOUR": "2026-12-08T12:00Z",
-  "US500|MINUTE_15": "2026-12-08T13:00Z",
-  "GOLD|MINUTE_15": "2026-12-08T13:00Z",
+  "US500|MINUTE_15": "2026-12-08T13:15Z",
+  "GOLD|MINUTE_15": "2026-12-08T13:15Z",
   "OIL_CRUDE|HOUR": "2026-12-08T12:00Z",
-  "US100|MINUTE_15": "2026-12-08T13:00Z",
+  "US100|MINUTE_15": "2026-12-08T13:15Z",
   "SILVER|HOUR": "2026-12-08T12:00Z"
  },
  "levier": {
@@ -1310,9 +1314,9 @@
  },
  "levier_regle_le": "2026-12-08",
  "compte": {
-  "solde": 964.8,
-  "latent": -0.87,
-  "disponible": 836.56,
+  "solde": 964.0,
+  "latent": 3.45,
+  "disponible": 869.21,
   "devise": "EUR"
  },
  "depart": {
@@ -1328,23 +1332,10 @@
    "prix_entree": 3.371,
    "stop": 3.25984,
    "objectif": null,
-   "latent": -1.01,
+   "latent": -1.69,
    "ouverte_le": "2026-12-08T09:00:26.596",
    "deal_id": "00000000-792c-1250-04a3-8b320015549e",
    "soldat": "supertrend"
-  },
-  {
-   "marche": "SILVER",
-   "nom": "Silver",
-   "sens": "BUY",
-   "taille": 8.0,
-   "prix_entree": 45.734,
-   "stop": 45.054,
-   "objectif": null,
-   "latent": -4.79,
-   "ouverte_le": "2026-12-08T02:00:26.031",
-   "deal_id": "00000000-792a-3aae-04a3-8b320015549e",
-   "soldat": "elan"
   },
   {
    "marche": "US100",
@@ -1354,7 +1345,7 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": 3.5,
+   "latent": 3.6,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1367,13 +1358,19 @@
    "prix_entree": 82.245,
    "stop": 83.605,
    "objectif": null,
-   "latent": 1.45,
+   "latent": 1.54,
    "ouverte_le": "2026-12-07T13:00:24.646",
    "deal_id": "00000000-7924-7a0f-04a3-8b320015549e",
    "soldat": "elan"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-08T13:29:37.981",
+   "marche": "SILVER",
+   "type": "TRADE",
+   "euros": -5.02
+  },
   {
    "date": "2026-12-08T12:48:50.271",
    "marche": "GOLD",
@@ -1496,7 +1493,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-08T13:29:23Z",
+ "maj": "2026-12-08T13:30:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -1507,7 +1504,6 @@
  "suivi": {
   "00000000-7920-1c34-04a3-8b320015549e": 266.68122383602974,
   "00000000-7924-7a0f-04a3-8b320015549e": 1.3570425000000002,
-  "00000000-792a-3aae-04a3-8b320015549e": 0.6763142293141646,
   "00000000-792c-1250-04a3-8b320015549e": 0.11116050000000001
  }
 }
