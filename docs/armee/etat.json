@@ -1434,9 +1434,9 @@
  },
  "levier_regle_le": "2026-12-08",
  "compte": {
-  "solde": 949.84,
-  "latent": 0.11,
-  "disponible": 658.0,
+  "solde": 950.0,
+  "latent": 0.27,
+  "disponible": 658.13,
   "devise": "EUR"
  },
  "depart": {
@@ -1465,7 +1465,7 @@
    "prix_entree": 3786.9,
    "stop": 3759.36,
    "objectif": null,
-   "latent": -3.83,
+   "latent": -3.71,
    "ouverte_le": "2026-12-08T15:00:25.230",
    "deal_id": "00000000-79c8-1c12-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1478,7 +1478,7 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": 1.45,
+   "latent": 1.34,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1491,7 +1491,7 @@
    "prix_entree": 50738.2,
    "stop": 50547.9,
    "objectif": null,
-   "latent": -0.17,
+   "latent": 0.05,
    "ouverte_le": "2026-12-08T20:00:26.708",
    "deal_id": "00000000-79ca-0324-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -1651,7 +1651,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-08T20:15:24Z",
+ "maj": "2026-12-08T20:16:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
