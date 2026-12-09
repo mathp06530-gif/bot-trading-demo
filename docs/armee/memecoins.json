@@ -14,10 +14,24 @@
    "jeton": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
    "mise": 100.0,
    "stop_pct": 0.78,
-   "latent": 0.17,
+   "latent": 0.19,
    "lien": "https://www.geckoterminal.com/solana/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
    "reel": null,
-   "prix_actuel": 1.002357079069775
+   "prix_actuel": 1.0026404651957124
+  },
+  {
+   "pool": "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
+   "nom": "VINE / SOL",
+   "ouvert_le": "2026-12-09T17:00Z",
+   "prix_entree": 0.007243197165920479,
+   "stop": 0.007121098150858165,
+   "objectif": 0.0074873951960451055,
+   "jeton": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+   "mise": 100.0,
+   "stop_pct": 1.69,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
+   "reel": null
   }
  ],
  "fermes": [
@@ -1411,6 +1425,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-09T17:00Z",
+   "message": "ACHAT FICTIF VINE / SOL : mise 100.0 €, stop -1.7 %, objectif +3.4 %."
+  },
+  {
    "date": "2026-12-09T16:44Z",
    "message": "CLAUDIA / SOL : stop touché, -6.74 €."
   },
@@ -2065,7 +2083,7 @@
   "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX": "1796749200",
   "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1": "1796513400",
   "7gkB2D1SqhUYgKrSpDU5cma4tK9efijHouYituABdJcG": "1796387100",
-  "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9": "1796829900",
+  "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9": "1796835300",
   "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF": "1796400000",
   "GhDZwoGGFveRbwbJtAWBNj3n4bPtXi3gAFyUqz5bx3Uc": "1796436300",
   "J3b6dvheS2Y1cbMtVz5TCWXNegSjJDbUKxdUVDPoqmS7": "1796673300",
@@ -2117,9 +2135,9 @@
  },
  "capital": -9.03,
  "encaisse": -109.03,
- "latent": 0.17,
+ "latent": 0.19,
  "gagnants": 25,
- "maj": "2026-12-09T16:57:16Z",
+ "maj": "2026-12-09T17:00:31Z",
  "reel": {
   "actif": false,
   "branche": true,
