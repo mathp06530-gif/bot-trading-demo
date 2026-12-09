@@ -1450,10 +1450,10 @@
   "NATURALGAS|HOUR": "2026-12-08T23:00Z",
   "US100|HOUR": "2026-12-08T23:00Z",
   "US30|HOUR": "2026-12-08T23:00Z",
-  "US500|MINUTE_15": "2026-12-09T00:00Z",
-  "GOLD|MINUTE_15": "2026-12-09T00:00Z",
+  "US500|MINUTE_15": "2026-12-09T00:15Z",
+  "GOLD|MINUTE_15": "2026-12-09T00:15Z",
   "OIL_CRUDE|HOUR": "2026-12-08T23:00Z",
-  "US100|MINUTE_15": "2026-12-09T00:00Z",
+  "US100|MINUTE_15": "2026-12-09T00:15Z",
   "SILVER|HOUR": "2026-12-08T23:00Z"
  },
  "levier": {
@@ -1467,9 +1467,9 @@
  },
  "levier_regle_le": "2026-12-09",
  "compte": {
-  "solde": 940.88,
-  "latent": 0.44,
-  "disponible": 715.59,
+  "solde": 940.9,
+  "latent": 0.46,
+  "disponible": 715.61,
   "devise": "EUR"
  },
  "depart": {
@@ -1511,7 +1511,7 @@
    "prix_entree": 50738.2,
    "stop": 50547.9,
    "objectif": null,
-   "latent": -3.37,
+   "latent": -3.32,
    "ouverte_le": "2026-12-08T20:00:26.708",
    "deal_id": "00000000-79ca-0324-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -1707,7 +1707,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-09T00:29:25Z",
+ "maj": "2026-12-09T00:30:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
