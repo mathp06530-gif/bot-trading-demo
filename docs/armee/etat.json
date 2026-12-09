@@ -1805,9 +1805,9 @@
  },
  "levier_regle_le": "2026-12-09",
  "compte": {
-  "solde": 902.24,
-  "latent": -0.16,
-  "disponible": 687.3,
+  "solde": 902.12,
+  "latent": -0.13,
+  "disponible": 687.18,
   "devise": "EUR"
  },
  "depart": {
@@ -1882,6 +1882,18 @@
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-09T22:01:58.587",
+   "marche": "US500",
+   "type": "SWAP",
+   "euros": -0.15
+  },
+  {
+   "date": "2026-12-09T22:01:29.693",
+   "marche": "US100",
+   "type": "SWAP",
+   "euros": 0.0
+  },
   {
    "date": "2026-12-09T22:01:18.286",
    "marche": "NATURALGAS",
@@ -2118,7 +2130,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-09T22:01:24Z",
+ "maj": "2026-12-09T22:02:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
