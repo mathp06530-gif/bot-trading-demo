@@ -14,11 +14,13 @@
    "jeton": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
    "mise": 100.0,
    "stop_pct": 0.78,
-   "latent": 0.23,
+   "latent": 0.19,
    "lien": "https://www.geckoterminal.com/solana/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
    "reel": null,
-   "prix_actuel": 1.002968379884228
-  },
+   "prix_actuel": 1.002567343412593
+  }
+ ],
+ "fermes": [
   {
    "pool": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
    "nom": "STONK / SOL",
@@ -29,13 +31,15 @@
    "jeton": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
    "mise": 100.0,
    "stop_pct": 1.62,
-   "latent": -0.25,
+   "latent": -1.86,
    "lien": "https://www.geckoterminal.com/solana/pools/AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
    "reel": null,
-   "prix_actuel": 0.05493553554126701
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.05404717495638942,
+   "sortie": "stop",
+   "prix_sortie": 0.05404717495638942,
+   "euros": -2.86,
+   "ferme_le": "2026-12-09T05:54Z"
+  },
   {
    "pool": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
    "nom": "ZEC / SOL",
@@ -1331,6 +1335,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-09T05:54Z",
+   "message": "STONK / SOL : stop touché, -2.86 €."
+  },
+  {
    "date": "2026-12-09T05:45Z",
    "message": "ACHAT FICTIF STONK / SOL : mise 100.0 €, stop -1.6 %, objectif +3.2 %."
   },
@@ -1996,13 +2004,13 @@
   "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN": "1796788800",
   "Q4bbgbn7KZ7jYa5YQ1BGo4UE7LzPF5KyUToJqEihsFq": "1796792400",
   "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ": "1796791500",
-  "6AwiVfbCrPLjSwGeFm4ACRbbHAf1nbXNVTssbk6yChFk": "1796795100"
+  "6AwiVfbCrPLjSwGeFm4ACRbbHAf1nbXNVTssbk6yChFk": "1796795400"
  },
- "capital": 6.0,
- "encaisse": -94.0,
- "latent": -0.02,
+ "capital": 3.14,
+ "encaisse": -96.86,
+ "latent": 0.19,
  "gagnants": 24,
- "maj": "2026-12-09T05:52:05Z",
+ "maj": "2026-12-09T05:55:19Z",
  "reel": {
   "actif": false,
   "branche": true,
