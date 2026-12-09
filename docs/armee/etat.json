@@ -1806,7 +1806,7 @@
  "levier_regle_le": "2026-12-09",
  "compte": {
   "solde": 902.12,
-  "latent": -0.13,
+  "latent": -0.01,
   "disponible": 687.18,
   "devise": "EUR"
  },
@@ -1882,6 +1882,18 @@
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-09T22:02:38.846",
+   "marche": "GOLD",
+   "type": "SWAP",
+   "euros": -0.09
+  },
+  {
+   "date": "2026-12-09T22:02:35.811",
+   "marche": "OIL_CRUDE",
+   "type": "SWAP",
+   "euros": -0.03
+  },
   {
    "date": "2026-12-09T22:01:58.587",
    "marche": "US500",
@@ -2130,7 +2142,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-09T22:02:23Z",
+ "maj": "2026-12-09T22:03:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
