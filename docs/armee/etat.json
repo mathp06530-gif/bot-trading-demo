@@ -1,6 +1,18 @@
 {
  "journal": [
   {
+   "date": "2026-12-09T08:00Z",
+   "message": "Élan (MACD + EMA 200) sur SILVER (HOUR) : achat : ORDRE PASSÉ, taille 8.7, risque 4.97 €, pas d'objectif fixe, stop suiveur après +2 R."
+  },
+  {
+   "date": "2026-12-09T08:00Z",
+   "message": "Tendance (retour sur EMA 20) sur GOLD (HOUR) : achat ignoré, position déjà ouverte sur ce marché."
+  },
+  {
+   "date": "2026-12-09T08:00Z",
+   "message": "Élan (MACD + EMA 200) sur GOLD (HOUR) : achat : ORDRE PASSÉ, taille 0.2, risque 4.87 €, pas d'objectif fixe, stop suiveur après +2 R."
+  },
+  {
    "date": "2026-12-09T06:30Z",
    "message": "Tendance (retour sur EMA 20) sur US500 (MINUTE_15) : vente : ORDRE PASSÉ, taille 0.53, risque 4.99 €, pas d'objectif fixe, stop suiveur après +2 R."
   },
@@ -626,6 +638,40 @@
   }
  ],
  "ordres": [
+  {
+   "date": "2026-12-09T08:00Z",
+   "marche": "SILVER",
+   "unite": "HOUR",
+   "soldat": "elan",
+   "sens": "BUY",
+   "taille": 8.7,
+   "prix": 45.288,
+   "stop": null,
+   "objectif": null,
+   "risque_eur": 4.97,
+   "gain_vise_eur": null,
+   "statut": "ACCEPTED",
+   "deal_id": "00000000-79ce-03c3-04a3-8b320015549e",
+   "distance": 0.621050529021244,
+   "raison": null
+  },
+  {
+   "date": "2026-12-09T08:00Z",
+   "marche": "GOLD",
+   "unite": "HOUR",
+   "soldat": "elan",
+   "sens": "BUY",
+   "taille": 0.2,
+   "prix": 3768.47,
+   "stop": null,
+   "objectif": null,
+   "risque_eur": 4.87,
+   "gain_vise_eur": null,
+   "statut": "ACCEPTED",
+   "deal_id": "00000000-79ce-03b1-04a3-8b320015549e",
+   "distance": 26.463587138223566,
+   "raison": null
+  },
   {
    "date": "2026-12-09T06:30Z",
    "marche": "US500",
@@ -1556,17 +1602,17 @@
   }
  ],
  "derniere_bougie": {
-  "GOLD|HOUR": "2026-12-09T06:00Z",
-  "DE40|HOUR": "2026-12-09T06:00Z",
-  "US500|HOUR": "2026-12-09T06:00Z",
-  "NATURALGAS|HOUR": "2026-12-09T06:00Z",
-  "US100|HOUR": "2026-12-09T06:00Z",
-  "US30|HOUR": "2026-12-09T06:00Z",
-  "US500|MINUTE_15": "2026-12-09T07:30Z",
-  "GOLD|MINUTE_15": "2026-12-09T07:30Z",
-  "OIL_CRUDE|HOUR": "2026-12-09T06:00Z",
-  "US100|MINUTE_15": "2026-12-09T07:30Z",
-  "SILVER|HOUR": "2026-12-09T06:00Z"
+  "GOLD|HOUR": "2026-12-09T07:00Z",
+  "DE40|HOUR": "2026-12-09T07:00Z",
+  "US500|HOUR": "2026-12-09T07:00Z",
+  "NATURALGAS|HOUR": "2026-12-09T07:00Z",
+  "US100|HOUR": "2026-12-09T07:00Z",
+  "US30|HOUR": "2026-12-09T07:00Z",
+  "US500|MINUTE_15": "2026-12-09T07:45Z",
+  "GOLD|MINUTE_15": "2026-12-09T07:45Z",
+  "OIL_CRUDE|HOUR": "2026-12-09T07:00Z",
+  "US100|MINUTE_15": "2026-12-09T07:45Z",
+  "SILVER|HOUR": "2026-12-09T07:00Z"
  },
  "levier": {
   "INTEREST_RATES": 5,
@@ -1579,9 +1625,9 @@
  },
  "levier_regle_le": "2026-12-09",
  "compte": {
-  "solde": 925.95,
-  "latent": 3.73,
-  "disponible": 831.53,
+  "solde": 926.44,
+  "latent": 4.22,
+  "disponible": 832.01,
   "devise": "EUR"
  },
  "depart": {
@@ -1597,7 +1643,7 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": 5.76,
+   "latent": 6.04,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1610,7 +1656,7 @@
    "prix_entree": 3.371,
    "stop": 3.25984,
    "objectif": null,
-   "latent": -2.61,
+   "latent": -2.39,
    "ouverte_le": "2026-12-08T09:00:26.596",
    "deal_id": "00000000-792c-1250-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -1623,7 +1669,7 @@
    "prix_entree": 82.245,
    "stop": 83.605,
    "objectif": null,
-   "latent": 0.6,
+   "latent": 0.54,
    "ouverte_le": "2026-12-07T13:00:24.646",
    "deal_id": "00000000-7924-7a0f-04a3-8b320015549e",
    "soldat": "elan"
@@ -1836,7 +1882,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-09T07:59:25Z",
+ "maj": "2026-12-09T08:00:27Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -1847,6 +1893,8 @@
  "suivi": {
   "00000000-7920-1c34-04a3-8b320015549e": 266.68122383602974,
   "00000000-7924-7a0f-04a3-8b320015549e": 1.3570425000000002,
-  "00000000-792c-1250-04a3-8b320015549e": 0.11116050000000001
+  "00000000-792c-1250-04a3-8b320015549e": 0.11116050000000001,
+  "00000000-79ce-03b1-04a3-8b320015549e": 26.463587138223566,
+  "00000000-79ce-03c3-04a3-8b320015549e": 0.621050529021244
  }
 }
