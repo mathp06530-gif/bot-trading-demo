@@ -1512,9 +1512,9 @@
  },
  "levier_regle_le": "2026-12-09",
  "compte": {
-  "solde": 944.45,
-  "latent": 1.13,
-  "disponible": 719.76,
+  "solde": 944.06,
+  "latent": 5.9,
+  "disponible": 849.95,
   "devise": "EUR"
  },
  "depart": {
@@ -1549,19 +1549,6 @@
    "soldat": "supertrend"
   },
   {
-   "marche": "US30",
-   "nom": "US Wall Street 30",
-   "sens": "BUY",
-   "taille": 0.028,
-   "prix_entree": 50738.2,
-   "stop": 50547.9,
-   "objectif": null,
-   "latent": -4.71,
-   "ouverte_le": "2026-12-08T20:00:26.708",
-   "deal_id": "00000000-79ca-0324-04a3-8b320015549e",
-   "soldat": "supertrend"
-  },
-  {
    "marche": "OIL_CRUDE",
    "nom": "Crude Oil Spot",
    "sens": "SELL",
@@ -1569,13 +1556,19 @@
    "prix_entree": 82.245,
    "stop": 83.605,
    "objectif": null,
-   "latent": 1.89,
+   "latent": 1.98,
    "ouverte_le": "2026-12-07T13:00:24.646",
    "deal_id": "00000000-7924-7a0f-04a3-8b320015549e",
    "soldat": "elan"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-09T03:40:54.183",
+   "marche": "US30",
+   "type": "TRADE",
+   "euros": -4.9
+  },
   {
    "date": "2026-12-09T03:01:56.209",
    "marche": "GOLD",
@@ -1758,7 +1751,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-09T03:40:24Z",
+ "maj": "2026-12-09T03:41:25Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -1769,7 +1762,6 @@
  "suivi": {
   "00000000-7920-1c34-04a3-8b320015549e": 266.68122383602974,
   "00000000-7924-7a0f-04a3-8b320015549e": 1.3570425000000002,
-  "00000000-792c-1250-04a3-8b320015549e": 0.11116050000000001,
-  "00000000-79ca-0324-04a3-8b320015549e": 190.3045518075
+  "00000000-792c-1250-04a3-8b320015549e": 0.11116050000000001
  }
 }
