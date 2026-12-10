@@ -1809,9 +1809,9 @@
  },
  "levier_regle_le": "2026-12-10",
  "compte": {
-  "solde": 899.55,
-  "latent": -2.58,
-  "disponible": 685.57,
+  "solde": 899.23,
+  "latent": 2.01,
+  "disponible": 737.89,
   "devise": "EUR"
  },
  "depart": {
@@ -1820,19 +1820,6 @@
  },
  "positions": [
   {
-   "marche": "GOLD",
-   "nom": "Gold",
-   "sens": "BUY",
-   "taille": 0.15,
-   "prix_entree": 3832.6,
-   "stop": 3798.12,
-   "objectif": null,
-   "latent": -4.53,
-   "ouverte_le": "2026-12-09T20:45:25.161",
-   "deal_id": "00000000-79f7-9424-04a3-8b320015549e",
-   "soldat": "tendance"
-  },
-  {
    "marche": "US100",
    "nom": "US Tech 100",
    "sens": "SELL",
@@ -1840,7 +1827,7 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": 1.22,
+   "latent": 1.74,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1853,7 +1840,7 @@
    "prix_entree": 7283.3,
    "stop": 7231.6,
    "objectif": null,
-   "latent": -4.03,
+   "latent": -4.49,
    "ouverte_le": "2026-12-09T21:45:24.724",
    "deal_id": "00000000-79f8-3e07-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1866,7 +1853,7 @@
    "prix_entree": 3.371,
    "stop": 3.25984,
    "objectif": null,
-   "latent": 1.12,
+   "latent": 1.08,
    "ouverte_le": "2026-12-08T09:00:26.596",
    "deal_id": "00000000-792c-1250-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -1879,13 +1866,19 @@
    "prix_entree": 82.245,
    "stop": 83.605,
    "objectif": null,
-   "latent": 3.62,
+   "latent": 3.7,
    "ouverte_le": "2026-12-07T13:00:24.646",
    "deal_id": "00000000-7924-7a0f-04a3-8b320015549e",
    "soldat": "elan"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-10T01:13:26.303",
+   "marche": "GOLD",
+   "type": "TRADE",
+   "euros": -4.75
+  },
   {
    "date": "2026-12-09T22:02:38.846",
    "marche": "GOLD",
@@ -2146,7 +2139,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-10T01:13:23Z",
+ "maj": "2026-12-10T01:14:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -2158,7 +2151,6 @@
   "00000000-7920-1c34-04a3-8b320015549e": 266.68122383602974,
   "00000000-7924-7a0f-04a3-8b320015549e": 1.3570425000000002,
   "00000000-792c-1250-04a3-8b320015549e": 0.11116050000000001,
-  "00000000-79f7-9424-04a3-8b320015549e": 34.48046823454874,
   "00000000-79f8-3e07-04a3-8b320015549e": 51.700477203995426
  }
 }
