@@ -14,10 +14,10 @@
    "jeton": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
    "mise": 100.0,
    "stop_pct": 0.78,
-   "latent": -0.35,
+   "latent": -0.04,
    "lien": "https://www.geckoterminal.com/solana/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
    "reel": null,
-   "prix_actuel": 0.997150110325318
+   "prix_actuel": 1.0002975415841537
   },
   {
    "pool": "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
@@ -29,11 +29,13 @@
    "jeton": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
    "mise": 100.0,
    "stop_pct": 1.88,
-   "latent": -1.31,
+   "latent": -1.44,
    "lien": "https://www.geckoterminal.com/solana/pools/58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
    "reel": null,
-   "prix_actuel": 0.006982445766973056
-  },
+   "prix_actuel": 0.006973199962982099
+  }
+ ],
+ "fermes": [
   {
    "pool": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
    "nom": "ZEC / USDC",
@@ -44,13 +46,15 @@
    "jeton": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
    "mise": 100.0,
    "stop_pct": 0.97,
-   "latent": -0.72,
+   "latent": -0.99,
    "lien": "https://www.geckoterminal.com/solana/pools/GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
    "reel": null,
-   "prix_actuel": 786.6779082717911
-  }
- ],
- "fermes": [
+   "prix_actuel": 784.567569086222,
+   "sortie": "stop",
+   "prix_sortie": 784.567569086222,
+   "euros": -1.99,
+   "ferme_le": "2026-12-10T14:06Z"
+  },
   {
    "pool": "3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq",
    "nom": "jellyjelly / SOL",
@@ -1498,6 +1502,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-10T14:06Z",
+   "message": "ZEC / USDC : stop touché, -1.99 €."
+  },
+  {
    "date": "2026-12-10T11:02Z",
    "message": "ACHAT FICTIF ZEC / USDC : mise 100.0 €, stop -1.0 %, objectif +1.9 %."
   },
@@ -2092,14 +2100,10 @@
   {
    "date": "2026-12-02T16:05Z",
    "message": "ACHAT FICTIF STONK / USDC : mise 100.0 €, stop -2.7 %, objectif +5.5 %."
-  },
-  {
-   "date": "2026-12-02T15:14Z",
-   "message": "mihao / SOL : stop touché, -4.19 €."
   }
  ],
  "derniere_bougie": {
-  "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr": "1796899500",
+  "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr": "1796911200",
   "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9": "1796874900",
   "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX": "1796896500",
   "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8": "1796825700",
@@ -2114,13 +2118,13 @@
   "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i": "1796221200",
   "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC": "1796744400",
   "CsioJDbZethDNdy6M6HV5ECeowF8zm7BFvTBcb7FZeCt": "1796670000",
-  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1796900100",
+  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1796911200",
   "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv": "1796227200",
   "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe": "1796856900",
-  "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1796896500",
+  "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1796911200",
   "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": "1796828100",
   "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": "1796892900",
-  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1796900100",
+  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1796911200",
   "6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL": "1796227200",
   "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777": "1796238900",
   "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": "1796478000",
@@ -2128,7 +2132,7 @@
   "3h9GhSUzozu2eRQ9MCLCeHWYshywm4mqbzPtz2h1zGMF": "1796891700",
   "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers": "1796239500",
   "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49": "1796317200",
-  "ASAxmEaTT1HFe3mVC3zbKDE4tuB28W7732XQrEMBM5W2": "1796899500",
+  "ASAxmEaTT1HFe3mVC3zbKDE4tuB28W7732XQrEMBM5W2": "1796911200",
   "AHNN6JmvaGG6XUoSg7sEr38gRYDB2jTbUvqXVuqaRHpq": "1796892900",
   "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama": "1796475900",
   "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391": "1796263200",
@@ -2143,13 +2147,13 @@
   "CN5L4sc6NJEHYGcLX2Rdz9qk4FgTdphJVLWgjNGGovYQ": "1796608500",
   "AG1EhPjsBrkxQWkViuLXF6pQnHwfr9f9sdNneeoykcEJ": "1796302800",
   "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71": "1796433300",
-  "ArisQNcbjXPJD7RgPRvysatX3xcfHPTbcTkfD8kDoZ9i": "1796849100",
+  "ArisQNcbjXPJD7RgPRvysatX3xcfHPTbcTkfD8kDoZ9i": "1796911200",
   "ApoSSiAFFxLYtRoDxCQsm8aagxeaqDARSG3F8ksNneze": "1796563800",
   "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy": "1796464500",
   "ForWDAgkpGS5CnvDN8YBuEcDFtKtuhiu7CDm4bpn15TZ": "1796666700",
   "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg": "1796737500",
   "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS": "1796320200",
-  "6a3m2EgFFKfsFuQtP4LJJXPcAe3TQYXNyHUjjZpUxYgd": "1796896500",
+  "6a3m2EgFFKfsFuQtP4LJJXPcAe3TQYXNyHUjjZpUxYgd": "1796911200",
   "G4G5SzkbLFMhoSgHiQNeyJFt75sSDsL1rD8LVyT5xZbU": "1796327700",
   "8NpTDy3JyNNhBrakbPn8Tu8P83kkYA82oKeUehh1ne4H": "1796327700",
   "31KrYUDzgEQhEgr1JSNVfHAknWACcF97CtUaU8enKQsy": "1796659200",
@@ -2159,7 +2163,7 @@
   "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL": "1796678100",
   "4n9rkpKkPUGFquBh6UXqNYbaCNyBcFq9VwNbutwGX5d6": "1796549700",
   "BX46tros75c1U3yJTWMbiMA5PhxmC2W9wwycCPaJ89oR": "1796434200",
-  "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb": "1796850900",
+  "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb": "1796911200",
   "ABrbDSKbDZRvn4oByMksSTQLmc5JZZ7c7U2zx1Lkmq1w": "1796443800",
   "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX": "1796749200",
   "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1": "1796513400",
@@ -2215,14 +2219,15 @@
   "DPAU7wDyMXDgNAfzQYMfyNqmTjzcoRsSPA2LeGH71hgi": "1796869500",
   "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B": "1796841900",
   "13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5": "1796850000",
-  "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD": "1796899500",
-  "29Q9uChzZqWShQsefZPkrFM31w947aPvSg4FHi6LnLKk": "1796892600"
+  "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD": "1796911200",
+  "29Q9uChzZqWShQsefZPkrFM31w947aPvSg4FHi6LnLKk": "1796892600",
+  "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo": "1796911200"
  },
- "capital": -22.23,
- "encaisse": -122.23,
- "latent": -2.38,
+ "capital": -24.22,
+ "encaisse": -124.22,
+ "latent": -1.48,
  "gagnants": 25,
- "maj": "2026-12-10T14:04:28Z",
+ "maj": "2026-12-10T14:08:18Z",
  "reel": {
   "actif": false,
   "branche": true,
