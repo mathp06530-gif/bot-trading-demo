@@ -1908,10 +1908,10 @@
   "NATURALGAS|HOUR": "2026-12-10T15:00Z",
   "US100|HOUR": "2026-12-10T15:00Z",
   "US30|HOUR": "2026-12-10T15:00Z",
-  "US500|MINUTE_15": "2026-12-10T15:45Z",
-  "GOLD|MINUTE_15": "2026-12-10T15:45Z",
+  "US500|MINUTE_15": "2026-12-10T16:00Z",
+  "GOLD|MINUTE_15": "2026-12-10T16:00Z",
   "OIL_CRUDE|HOUR": "2026-12-10T15:00Z",
-  "US100|MINUTE_15": "2026-12-10T15:45Z",
+  "US100|MINUTE_15": "2026-12-10T16:00Z",
   "SILVER|HOUR": "2026-12-10T15:00Z"
  },
  "levier": {
@@ -1925,9 +1925,9 @@
  },
  "levier_regle_le": "2026-12-10",
  "compte": {
-  "solde": 914.52,
-  "latent": 32.57,
-  "disponible": 742.42,
+  "solde": 914.65,
+  "latent": 32.7,
+  "disponible": 742.55,
   "devise": "EUR"
  },
  "depart": {
@@ -1943,7 +1943,7 @@
    "prix_entree": 3.371,
    "stop": 3.44468,
    "objectif": null,
-   "latent": 11.91,
+   "latent": 12.05,
    "ouverte_le": "2026-12-08T09:00:26.596",
    "deal_id": "00000000-792c-1250-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -1956,7 +1956,7 @@
    "prix_entree": 26791.9,
    "stop": 27058.58,
    "objectif": null,
-   "latent": 7.23,
+   "latent": 7.34,
    "ouverte_le": "2026-12-07T01:00:25.262",
    "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1969,7 +1969,7 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 0.25,
+   "latent": 0.28,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
@@ -1982,7 +1982,7 @@
    "prix_entree": 50309.1,
    "stop": 50651.37,
    "objectif": null,
-   "latent": 8.95,
+   "latent": 8.89,
    "ouverte_le": "2026-12-10T02:00:24.556",
    "deal_id": "00000000-79fa-7431-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -1995,7 +1995,7 @@
    "prix_entree": 82.245,
    "stop": 83.605,
    "objectif": null,
-   "latent": 4.1,
+   "latent": 4.14,
    "ouverte_le": "2026-12-07T13:00:24.646",
    "deal_id": "00000000-7924-7a0f-04a3-8b320015549e",
    "soldat": "elan"
@@ -2286,7 +2286,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-10T16:14:24Z",
+ "maj": "2026-12-10T16:15:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
