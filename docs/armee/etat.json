@@ -1925,9 +1925,9 @@
  },
  "levier_regle_le": "2026-12-11",
  "compte": {
-  "solde": 947.75,
-  "latent": 61.15,
-  "disponible": 778.58,
+  "solde": 947.14,
+  "latent": 48.91,
+  "disponible": 826.38,
   "devise": "EUR"
  },
  "depart": {
@@ -1943,7 +1943,7 @@
    "prix_entree": 3.371,
    "stop": 3.53268,
    "objectif": null,
-   "latent": 14.09,
+   "latent": 14.06,
    "ouverte_le": "2026-12-08T09:00:26.596",
    "deal_id": "00000000-792c-1250-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -1962,19 +1962,6 @@
    "soldat": "tendance"
   },
   {
-   "marche": "US100",
-   "nom": "US Tech 100",
-   "sens": "SELL",
-   "taille": 0.02,
-   "prix_entree": 26791.9,
-   "stop": 26156.76,
-   "objectif": null,
-   "latent": 11.96,
-   "ouverte_le": "2026-12-07T01:00:25.262",
-   "deal_id": "00000000-7920-1c34-04a3-8b320015549e",
-   "soldat": "tendance"
-  },
-  {
    "marche": "US30",
    "nom": "US Wall Street 30",
    "sens": "SELL",
@@ -1982,7 +1969,7 @@
    "prix_entree": 50309.1,
    "stop": 49504.74,
    "objectif": null,
-   "latent": 14.5,
+   "latent": 14.37,
    "ouverte_le": "2026-12-10T02:00:24.556",
    "deal_id": "00000000-79fa-7431-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -1995,13 +1982,19 @@
    "prix_entree": 82.245,
    "stop": 79.17,
    "objectif": null,
-   "latent": 19.97,
+   "latent": 20.0,
    "ouverte_le": "2026-12-07T13:00:24.646",
    "deal_id": "00000000-7924-7a0f-04a3-8b320015549e",
    "soldat": "elan"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-11T11:50:49.949",
+   "marche": "US100",
+   "type": "TRADE",
+   "euros": 11.73
+  },
   {
    "date": "2026-12-10T22:02:24.570",
    "marche": "OIL_CRUDE",
@@ -2316,7 +2309,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-11T11:50:24Z",
+ "maj": "2026-12-11T11:51:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -2325,7 +2318,6 @@
   }
  ],
  "suivi": {
-  "00000000-7920-1c34-04a3-8b320015549e": 266.68122383602974,
   "00000000-7924-7a0f-04a3-8b320015549e": 1.3570425000000002,
   "00000000-792c-1250-04a3-8b320015549e": 0.11116050000000001,
   "00000000-79fa-7431-04a3-8b320015549e": 342.2681604671631,
