@@ -14,10 +14,10 @@
    "jeton": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
    "mise": 100.0,
    "stop_pct": 1.11,
-   "latent": 1.34,
+   "latent": 1.01,
    "lien": "https://www.geckoterminal.com/solana/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
    "reel": null,
-   "prix_actuel": 138.64938261620205
+   "prix_actuel": 138.1960792200849
   },
   {
    "pool": "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
@@ -29,11 +29,13 @@
    "jeton": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
    "mise": 100.0,
    "stop_pct": 0.88,
-   "latent": -0.19,
+   "latent": -0.43,
    "lien": "https://www.geckoterminal.com/solana/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
    "reel": null,
-   "prix_actuel": 1.0000020576397075
-  },
+   "prix_actuel": 0.9976257847143531
+  }
+ ],
+ "fermes": [
   {
    "pool": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
    "nom": "KMNO / USDC",
@@ -44,13 +46,15 @@
    "jeton": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
    "mise": 100.0,
    "stop_pct": 1.0,
-   "latent": -0.81,
+   "latent": -1.04,
    "lien": "https://www.geckoterminal.com/solana/pools/3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
    "reel": null,
-   "prix_actuel": 0.017904842254388174
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.01786329419246234,
+   "sortie": "stop",
+   "prix_sortie": 0.01786329419246234,
+   "euros": -2.04,
+   "ferme_le": "2026-12-11T14:11Z"
+  },
   {
    "pool": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
    "nom": "ACT / SOL",
@@ -1726,6 +1730,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-11T14:11Z",
+   "message": "KMNO / USDC : stop touché, -2.04 €."
+  },
+  {
    "date": "2026-12-11T13:20Z",
    "message": "ACHAT FICTIF KMNO / USDC : mise 100.0 €, stop -1.0 %, objectif +2.0 %."
   },
@@ -2320,16 +2328,12 @@
   {
    "date": "2026-12-03T20:19Z",
    "message": "ACHAT FICTIF mihao / SOL : mise 100.0 €, stop -3.7 %, objectif +7.4 %."
-  },
-  {
-   "date": "2026-12-03T20:03Z",
-   "message": "STRK / USDC : stop touché, -5.05 €."
   }
  ],
  "derniere_bougie": {
   "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr": "1796984700",
   "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9": "1796961900",
-  "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX": "1796994600",
+  "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX": "1796997900",
   "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8": "1796940300",
   "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF": "1796217000",
   "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz": "1796352300",
@@ -2345,10 +2349,10 @@
   "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1796962200",
   "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv": "1796227200",
   "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe": "1796976900",
-  "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1796994900",
+  "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1796997900",
   "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": "1796911800",
   "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": "1796959500",
-  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1796994600",
+  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1796997900",
   "6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL": "1796227200",
   "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777": "1796238900",
   "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": "1796478000",
@@ -2452,15 +2456,15 @@
   "ANCx141SujgVdbKz9NTEH8F38qWsnyyXsVju64aU3qLB": "1796939400",
   "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct": "1796977500",
   "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR": "1796974800",
-  "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq": "1796994900",
-  "AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss": "1796994900",
+  "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq": "1796997900",
+  "AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss": "1796997900",
   "HNPsPeDXAPN5keviUiJjzpGfATPNZb5PKpxtg1ex6kLp": "1796984400"
  },
- "capital": -46.23,
- "encaisse": -146.23,
- "latent": 0.34,
+ "capital": -48.27,
+ "encaisse": -148.27,
+ "latent": 0.58,
  "gagnants": 26,
- "maj": "2026-12-11T14:09:25Z",
+ "maj": "2026-12-11T14:12:19Z",
  "reel": {
   "actif": false,
   "branche": true,
