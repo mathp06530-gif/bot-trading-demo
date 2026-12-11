@@ -1959,9 +1959,9 @@
  },
  "levier_regle_le": "2026-12-11",
  "compte": {
-  "solde": 942.23,
-  "latent": 37.09,
-  "disponible": 704.99,
+  "solde": 941.85,
+  "latent": 41.8,
+  "disponible": 787.7,
   "devise": "EUR"
  },
  "depart": {
@@ -1970,19 +1970,6 @@
  },
  "positions": [
   {
-   "marche": "DE40",
-   "nom": "Germany 40",
-   "sens": "BUY",
-   "taille": 0.033,
-   "prix_entree": 25242.1,
-   "stop": 25092.97,
-   "objectif": null,
-   "latent": -4.5474,
-   "ouverte_le": "2026-12-11T12:00:25.112",
-   "deal_id": "00000000-7a74-b29f-04a3-8b320015549e",
-   "soldat": "supertrend"
-  },
-  {
    "marche": "US100",
    "nom": "US Tech 100",
    "sens": "BUY",
@@ -1990,7 +1977,7 @@
    "prix_entree": 26153.6,
    "stop": 25897.63,
    "objectif": null,
-   "latent": -1.56,
+   "latent": -1.84,
    "ouverte_le": "2026-12-11T12:00:26.107",
    "deal_id": "00000000-7a74-b2c6-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -2003,7 +1990,7 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 1.31,
+   "latent": 1.42,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
@@ -2016,7 +2003,7 @@
    "prix_entree": 50309.1,
    "stop": 49504.74,
    "objectif": null,
-   "latent": 16.07,
+   "latent": 16.59,
    "ouverte_le": "2026-12-10T02:00:24.556",
    "deal_id": "00000000-79fa-7431-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -2029,13 +2016,19 @@
    "prix_entree": 82.245,
    "stop": 78.23,
    "objectif": null,
-   "latent": 25.71,
+   "latent": 25.64,
    "ouverte_le": "2026-12-07T13:00:24.646",
    "deal_id": "00000000-7924-7a0f-04a3-8b320015549e",
    "soldat": "elan"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-11T15:07:53.060",
+   "marche": "DE40",
+   "type": "TRADE",
+   "euros": -4.92
+  },
   {
    "date": "2026-12-11T11:56:50.703",
    "marche": "NATURALGAS",
@@ -2362,7 +2355,7 @@
   }
  ],
  "recrues": 16,
- "maj": "2026-12-11T15:07:25Z",
+ "maj": "2026-12-11T15:08:25Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -2374,7 +2367,6 @@
   "00000000-7924-7a0f-04a3-8b320015549e": 1.3570425000000002,
   "00000000-79fa-7431-04a3-8b320015549e": 342.2681604671631,
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
-  "00000000-7a74-b29f-04a3-8b320015549e": 149.13294802493772,
   "00000000-7a74-b2c6-04a3-8b320015549e": 255.97028239886333
  }
 }
