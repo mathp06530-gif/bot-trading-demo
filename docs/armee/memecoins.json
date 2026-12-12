@@ -14,10 +14,10 @@
    "jeton": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
    "mise": 100.0,
    "stop_pct": 0.88,
-   "latent": -0.26,
+   "latent": -0.19,
    "lien": "https://www.geckoterminal.com/solana/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
    "reel": null,
-   "prix_actuel": 0.9993169211239264
+   "prix_actuel": 0.9999677871108387
   },
   {
    "pool": "CsioJDbZethDNdy6M6HV5ECeowF8zm7BFvTBcb7FZeCt",
@@ -29,11 +29,13 @@
    "jeton": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
    "mise": 100.0,
    "stop_pct": 0.78,
-   "latent": 0.91,
+   "latent": 1.14,
    "lien": "https://www.geckoterminal.com/solana/pools/CsioJDbZethDNdy6M6HV5ECeowF8zm7BFvTBcb7FZeCt",
    "reel": null,
-   "prix_actuel": 144.151172268082
-  },
+   "prix_actuel": 144.468037554499
+  }
+ ],
+ "fermes": [
   {
    "pool": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
    "nom": "PENGUIN / SOL",
@@ -44,13 +46,15 @@
    "jeton": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
    "mise": 100.0,
    "stop_pct": 3.8,
-   "latent": -3.5,
+   "latent": -6.28,
    "lien": "https://www.geckoterminal.com/solana/pools/DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
    "reel": null,
-   "prix_actuel": 0.0005584089520298346
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.0005423350815443047,
+   "sortie": "stop",
+   "prix_sortie": 0.0005423350815443047,
+   "euros": -7.28,
+   "ferme_le": "2026-12-12T06:09Z"
+  },
   {
    "pool": "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct",
    "nom": "OPENAI / USDC",
@@ -1916,6 +1920,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-12T06:09Z",
+   "message": "PENGUIN / SOL : stop touché, -7.28 €."
+  },
+  {
    "date": "2026-12-12T05:20Z",
    "message": "ACHAT FICTIF PENGUIN / SOL : mise 100.0 €, stop -3.8 %, objectif +7.6 %."
   },
@@ -2510,10 +2518,6 @@
   {
    "date": "2026-12-04T20:12Z",
    "message": "ACHAT FICTIF QI / SOL : mise 55.39 €, stop -8.0 %, objectif +16.1 %."
-  },
-  {
-   "date": "2026-12-04T16:55Z",
-   "message": "Pois / SOL : stop touché, -5.98 €."
   }
  ],
  "derniere_bougie": {
@@ -2640,19 +2644,19 @@
   "9uSc8XrFbKJBcFpcsNXaWJ4vu6YYDUVf8cQTsJJ8u5Wd": "1796929800",
   "cC5kYKLWpD1nmCwvb8YGtZjqNuyAbe58b8HeuZiAuJV": "1796940000",
   "ANCx141SujgVdbKz9NTEH8F38qWsnyyXsVju64aU3qLB": "1796939400",
-  "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct": "1797052200",
+  "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct": "1797055200",
   "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR": "1796974800",
-  "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq": "1797052200",
+  "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq": "1797055200",
   "AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss": "1797025800",
   "HNPsPeDXAPN5keviUiJjzpGfATPNZb5PKpxtg1ex6kLp": "1797002700",
-  "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE": "1797051000",
-  "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS": "1797052500"
+  "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE": "1797055200",
+  "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS": "1797055500"
  },
- "capital": -32.02,
- "encaisse": -132.02,
- "latent": -2.85,
+ "capital": -39.3,
+ "encaisse": -139.3,
+ "latent": 0.95,
  "gagnants": 33,
- "maj": "2026-12-12T06:07:01Z",
+ "maj": "2026-12-12T06:10:14Z",
  "reel": {
   "actif": false,
   "branche": true,
