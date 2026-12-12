@@ -14,10 +14,24 @@
    "jeton": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
    "mise": 100.0,
    "stop_pct": 0.88,
-   "latent": -0.32,
+   "latent": -0.09,
    "lien": "https://www.geckoterminal.com/solana/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
    "reel": null,
-   "prix_actuel": 0.9987162811351722
+   "prix_actuel": 1.0009678801114563
+  },
+  {
+   "pool": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+   "nom": "STONK / SOL",
+   "ouvert_le": "2026-12-12T19:38Z",
+   "prix_entree": 0.06063457317332484,
+   "stop": 0.05964719534638835,
+   "objectif": 0.06260932882719782,
+   "jeton": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   "mise": 100.0,
+   "stop_pct": 1.63,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+   "reel": null
   }
  ],
  "fermes": [
@@ -1962,6 +1976,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-12T19:38Z",
+   "message": "ACHAT FICTIF STONK / SOL : mise 100.0 €, stop -1.6 %, objectif +3.3 %."
+  },
+  {
    "date": "2026-12-12T17:19Z",
    "message": "Punch / SOL : stop touché, -5.07 €."
   },
@@ -2556,10 +2574,6 @@
   {
    "date": "2026-12-05T04:42Z",
    "message": "ACHAT FICTIF SI / NVDAx : mise 75.55 €, stop -5.6 %, objectif +11.2 %."
-  },
-  {
-   "date": "2026-12-05T02:48Z",
-   "message": "ACHAT FICTIF QI / SOL : mise 56.98 €, stop -7.8 %, objectif +15.6 %."
   }
  ],
  "derniere_bougie": {
@@ -2588,7 +2602,7 @@
   "6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL": "1796227200",
   "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777": "1796238900",
   "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": "1796478000",
-  "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg": "1797101400",
+  "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg": "1797103800",
   "3h9GhSUzozu2eRQ9MCLCeHWYshywm4mqbzPtz2h1zGMF": "1797019500",
   "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers": "1796239500",
   "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49": "1796317200",
@@ -2702,9 +2716,9 @@
  },
  "capital": -50.44,
  "encaisse": -150.44,
- "latent": -0.32,
+ "latent": -0.09,
  "gagnants": 34,
- "maj": "2026-12-12T19:36:26Z",
+ "maj": "2026-12-12T19:39:12Z",
  "reel": {
   "actif": false,
   "branche": true,
