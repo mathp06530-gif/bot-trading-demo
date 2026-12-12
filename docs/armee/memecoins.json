@@ -14,10 +14,10 @@
    "jeton": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
    "mise": 100.0,
    "stop_pct": 0.88,
-   "latent": -0.03,
+   "latent": -0.1,
    "lien": "https://www.geckoterminal.com/solana/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
    "reel": null,
-   "prix_actuel": 1.0016329879433548
+   "prix_actuel": 1.0008917403782644
   },
   {
    "pool": "CsioJDbZethDNdy6M6HV5ECeowF8zm7BFvTBcb7FZeCt",
@@ -29,11 +29,13 @@
    "jeton": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
    "mise": 100.0,
    "stop_pct": 0.78,
-   "latent": 1.22,
+   "latent": 1.24,
    "lien": "https://www.geckoterminal.com/solana/pools/CsioJDbZethDNdy6M6HV5ECeowF8zm7BFvTBcb7FZeCt",
    "reel": null,
-   "prix_actuel": 144.583210036597
-  },
+   "prix_actuel": 144.612221487517
+  }
+ ],
+ "fermes": [
   {
    "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
    "nom": "Punch / SOL",
@@ -44,13 +46,15 @@
    "jeton": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
    "mise": 65.55,
    "stop_pct": 6.63,
-   "latent": -3.9,
+   "latent": -6.09,
    "lien": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
    "reel": null,
-   "prix_actuel": 0.0024698851517828305
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.0023820277903474794,
+   "sortie": "stop",
+   "prix_sortie": 0.0023820277903474794,
+   "euros": -6.75,
+   "ferme_le": "2026-12-12T09:08Z"
+  },
   {
    "pool": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
    "nom": "PENGUIN / SOL",
@@ -1935,6 +1939,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-12T09:08Z",
+   "message": "Punch / SOL : stop touché, -6.75 €."
+  },
+  {
    "date": "2026-12-12T07:36Z",
    "message": "ACHAT FICTIF Punch / SOL : mise 65.55 €, stop -6.6 %, objectif +13.3 %."
   },
@@ -2529,10 +2537,6 @@
   {
    "date": "2026-12-04T21:03Z",
    "message": "QI / SOL : stop touché, -9.72 €."
-  },
-  {
-   "date": "2026-12-04T20:35Z",
-   "message": "ACHAT FICTIF ZEC / USDC : mise 100.0 €, stop -2.3 %, objectif +4.6 %."
   }
  ],
  "derniere_bougie": {
@@ -2557,7 +2561,7 @@
   "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1797042600",
   "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": "1796911800",
   "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": "1797043200",
-  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1797059100",
+  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1797066000",
   "6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL": "1796227200",
   "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777": "1796238900",
   "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": "1796478000",
@@ -2654,25 +2658,26 @@
   "13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5": "1797003000",
   "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD": "1796939700",
   "29Q9uChzZqWShQsefZPkrFM31w947aPvSg4FHi6LnLKk": "1796939700",
-  "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo": "1797034500",
+  "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo": "1797066000",
   "4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1": "1796918400",
   "9uSc8XrFbKJBcFpcsNXaWJ4vu6YYDUVf8cQTsJJ8u5Wd": "1796929800",
   "cC5kYKLWpD1nmCwvb8YGtZjqNuyAbe58b8HeuZiAuJV": "1796940000",
   "ANCx141SujgVdbKz9NTEH8F38qWsnyyXsVju64aU3qLB": "1796939400",
   "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct": "1797057000",
   "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR": "1796974800",
-  "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq": "1797060600",
+  "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq": "1797066000",
   "AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss": "1797025800",
   "HNPsPeDXAPN5keviUiJjzpGfATPNZb5PKpxtg1ex6kLp": "1797002700",
   "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE": "1797058200",
   "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS": "1797058500",
-  "A8VhhAW1csun1CSdoeRYH8giZu8ZU8h4Swdj9cbjVGuP": "1797060300"
+  "A8VhhAW1csun1CSdoeRYH8giZu8ZU8h4Swdj9cbjVGuP": "1797066000",
+  "CFbnEbxiy5VB2d9cBz5dGKGAbuS9uP9NwoNvdrYHpYpz": "1797066000"
  },
- "capital": -39.3,
- "encaisse": -139.3,
- "latent": -2.71,
+ "capital": -46.05,
+ "encaisse": -146.05,
+ "latent": 1.14,
  "gagnants": 33,
- "maj": "2026-12-12T09:06:32Z",
+ "maj": "2026-12-12T09:09:17Z",
  "reel": {
   "actif": false,
   "branche": true,
