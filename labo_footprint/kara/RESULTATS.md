@@ -3,8 +3,8 @@
 Règles relevées dans les vidéos (fichier `recherches/kara-footprint-regles.md` du projet), testées telles quelles.
 
 ## Données et réglages
-- aggTrades du perpétuel BTCUSDT Binance, **mars + septembre de 2020 à 2026** (14 mois, 7,8 Go, 646 M de transactions).
-- Barres **range de 10 cases**, case = 0,00625 % du prix (= **50 $ / 5 $ à 80 k$**, comme Kara ; ajusté au prix pour comparer les années). 2,7 M de barres.
+- aggTrades du perpétuel BTCUSDT Binance, **mars + septembre de 2020 à 2026** (14 mois, 7,8 Go, 606 M de transactions).
+- Barres **range de 10 cases**, case = 0,00625 % du prix (= **50 $ / 5 $ à 80 k$**, comme Kara ; ajusté au prix pour comparer les années). 2,6 M de barres.
 - bid × ask par case. Imbalance en **diagonale 3:1**, empilement **3 prix**, volume minimum automatique = médiane des 500 barres précédentes.
 - 1 position à la fois, durée max 4 h. Si stop et objectif sont touchés dans la même barre, on compte le stop (prudent).
 - Choix des réglages sur **2020-2022**, jugement sur **2023-2026**. Contrôle **barres mélangées** (même footprint, ordre au hasard).
