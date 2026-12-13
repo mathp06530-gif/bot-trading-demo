@@ -1,0 +1,77 @@
+{
+ "N1 appr seuil -0.1%/j H3": {
+  "n": 1562,
+  "moy": 1.02,
+  "gagnants": 48
+ },
+ "N1 appr seuil -0.1%/j H7": {
+  "n": 658,
+  "moy": 2.23,
+  "gagnants": 48
+ },
+ "N1 appr seuil -0.3%/j H3": {
+  "n": 485,
+  "moy": 2.45,
+  "gagnants": 46
+ },
+ "N1 appr seuil -0.3%/j H7": {
+  "n": 195,
+  "moy": 0.76,
+  "gagnants": 40
+ },
+ "N1 appr seuil -0.6%/j H3": {
+  "n": 196,
+  "moy": 2.12,
+  "gagnants": 43
+ },
+ "N1 appr seuil -0.6%/j H7": {
+  "n": 69,
+  "moy": -1.11,
+  "gagnants": 41
+ },
+ "N1 HORS ÉCHANTILLON": {
+  "seuil": -0.003,
+  "H": 3,
+  "n": 2673,
+  "moy": 0.29,
+  "mediane": -2.19,
+  "gagnants": 41,
+  "par_an": {
+   "2023": [
+    269,
+    1.34
+   ],
+   "2024": [
+    274,
+    0.31
+   ],
+   "2025": [
+    1047,
+    1.15
+   ],
+   "2026": [
+    1083,
+    -0.8
+   ]
+  },
+  "controle_hasard_moy": -0.17
+ },
+ "N2 appr 7j momentum": 4.2,
+ "N2 appr 7j retour": -73.3,
+ "N2 appr 28j momentum": 42.5,
+ "N2 appr 28j retour": -80.7,
+ "N2 HORS ÉCHANTILLON": {
+  "look": 28,
+  "sens": "momentum",
+  "an": -24.7,
+  "maxdd": -90.3,
+  "mois_pos": 40,
+  "par_an": {
+   "2023": 68.7,
+   "2024": -2.6,
+   "2025": -71.1,
+   "2026": -31.0
+  },
+  "controle_hasard": -22.1
+ }
+}

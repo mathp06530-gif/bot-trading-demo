@@ -1,0 +1,217 @@
+{
+ "BTC": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "coinbase",
+   "kraken"
+  ],
+  "minutes": 1000,
+  "ecart_median": 0.062,
+  "ecart_p99": 0.095,
+  "minutes_au_dessus_0_25": 0.0,
+  "minutes_au_dessus_0_5": 0.0,
+  "usdt_seul_ecart_median": 0.01,
+  "usdt_seul_minutes_>0_25": 0.0
+ },
+ "ETH": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "coinbase",
+   "kraken"
+  ],
+  "minutes": 1000,
+  "ecart_median": 0.059,
+  "ecart_p99": 0.1,
+  "minutes_au_dessus_0_25": 0.0,
+  "minutes_au_dessus_0_5": 0.0,
+  "usdt_seul_ecart_median": 0.01,
+  "usdt_seul_minutes_>0_25": 0.0
+ },
+ "SOL": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "coinbase",
+   "kraken"
+  ],
+  "minutes": 1000,
+  "ecart_median": 0.069,
+  "ecart_p99": 0.122,
+  "minutes_au_dessus_0_25": 0.0,
+  "minutes_au_dessus_0_5": 0.0,
+  "usdt_seul_ecart_median": 0.017,
+  "usdt_seul_minutes_>0_25": 0.0
+ },
+ "XRP": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "coinbase",
+   "kraken"
+  ],
+  "minutes": 1000,
+  "ecart_median": 0.06,
+  "ecart_p99": 0.164,
+  "minutes_au_dessus_0_25": 0.0,
+  "minutes_au_dessus_0_5": 0.0,
+  "usdt_seul_ecart_median": 0.025,
+  "usdt_seul_minutes_>0_25": 0.0
+ },
+ "DOGE": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "coinbase",
+   "kraken"
+  ],
+  "minutes": 1000,
+  "ecart_median": 0.063,
+  "ecart_p99": 0.239,
+  "minutes_au_dessus_0_25": 0.9,
+  "minutes_au_dessus_0_5": 0.0,
+  "usdt_seul_ecart_median": 0.021,
+  "usdt_seul_minutes_>0_25": 0.2
+ },
+ "PEPE": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "coinbase",
+   "kraken"
+  ],
+  "minutes": 1000,
+  "ecart_median": 0.176,
+  "ecart_p99": 0.443,
+  "minutes_au_dessus_0_25": 28.5,
+  "minutes_au_dessus_0_5": 0.7,
+  "usdt_seul_ecart_median": 0.139,
+  "usdt_seul_minutes_>0_25": 8.5
+ },
+ "WIF": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "coinbase",
+   "kraken"
+  ],
+  "minutes": 1000,
+  "ecart_median": 0.176,
+  "ecart_p99": 0.691,
+  "minutes_au_dessus_0_25": 33.0,
+  "minutes_au_dessus_0_5": 5.8,
+  "usdt_seul_ecart_median": 0.088,
+  "usdt_seul_minutes_>0_25": 4.0
+ },
+ "LINK": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "coinbase",
+   "kraken"
+  ],
+  "minutes": 1000,
+  "ecart_median": 0.069,
+  "ecart_p99": 0.219,
+  "minutes_au_dessus_0_25": 0.8,
+  "minutes_au_dessus_0_5": 0.0,
+  "usdt_seul_ecart_median": 0.037,
+  "usdt_seul_minutes_>0_25": 0.0
+ },
+ "SUI": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "coinbase",
+   "kraken"
+  ],
+  "minutes": 1000,
+  "ecart_median": 0.068,
+  "ecart_p99": 0.241,
+  "minutes_au_dessus_0_25": 0.7,
+  "minutes_au_dessus_0_5": 0.0,
+  "usdt_seul_ecart_median": 0.034,
+  "usdt_seul_minutes_>0_25": 0.0
+ },
+ "FLOKI": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "coinbase",
+   "kraken"
+  ],
+  "minutes": 999,
+  "ecart_median": 0.214,
+  "ecart_p99": 0.701,
+  "minutes_au_dessus_0_25": 41.94,
+  "minutes_au_dessus_0_5": 10.21,
+  "usdt_seul_ecart_median": 0.149,
+  "usdt_seul_minutes_>0_25": 21.82
+ },
+ "BONK": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "coinbase",
+   "kraken"
+  ],
+  "minutes": 1000,
+  "ecart_median": 0.324,
+  "ecart_p99": 0.693,
+  "minutes_au_dessus_0_25": 73.9,
+  "minutes_au_dessus_0_5": 21.4,
+  "usdt_seul_ecart_median": 0.276,
+  "usdt_seul_minutes_>0_25": 64.5
+ },
+ "TRX": {
+  "plateformes": [
+   "binance",
+   "okx",
+   "kucoin",
+   "gate",
+   "mexc",
+   "kraken"
+  ],
+  "minutes": 1000,
+  "ecart_median": 0.076,
+  "ecart_p99": 0.142,
+  "minutes_au_dessus_0_25": 0.0,
+  "minutes_au_dessus_0_5": 0.0,
+  "usdt_seul_ecart_median": 0.036,
+  "usdt_seul_minutes_>0_25": 0.0
+ }
+}
