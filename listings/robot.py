@@ -168,6 +168,7 @@ def tour():
               "backtest": {"A": "50 annonces 2020-26 : médiane +2,9 %, 62 % gagnants (entrée +5 min, sortie +60 min)",
                            "B": "68 listings 2020-26 : +6,9 %/trade, 71 % gagnants ; 2023-26 jamais vu +5,6 %"}})
     e["journal"] = J[:200]
+    FICHIER.parent.mkdir(parents=True, exist_ok=True)
     FICHIER.write_text(json.dumps(e, ensure_ascii=False, indent=1))
     print(f"{e['maj']} annonces {e['source_annonces']} A {len(e['a_ouverts'])} B {len(e['b_ouverts'])} attente {len(e['b_attente'])} capital {e['capital']}")
 
