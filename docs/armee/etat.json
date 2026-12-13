@@ -1977,9 +1977,9 @@
  },
  "levier_regle_le": "2026-12-13",
  "compte": {
-  "solde": 948.68,
-  "latent": 42.87,
-  "disponible": 793.56,
+  "solde": 948.55,
+  "latent": 42.86,
+  "disponible": 793.43,
   "devise": "EUR"
  },
  "depart": {
@@ -1987,19 +1987,6 @@
   "solde": 90.53
  },
  "positions": [
-  {
-   "marche": "US100",
-   "nom": "US Tech 100",
-   "sens": "BUY",
-   "taille": 0.021,
-   "prix_entree": 26153.6,
-   "stop": 25897.63,
-   "objectif": null,
-   "latent": 3.31,
-   "ouverte_le": "2026-12-11T12:00:26.107",
-   "deal_id": "00000000-7a74-b2c6-04a3-8b320015549e",
-   "soldat": "supertrend"
-  },
   {
    "marche": "GOLD",
    "nom": "Gold",
@@ -2012,6 +1999,19 @@
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
+  },
+  {
+   "marche": "US100",
+   "nom": "US Tech 100",
+   "sens": "BUY",
+   "taille": 0.021,
+   "prix_entree": 26153.6,
+   "stop": 25897.63,
+   "objectif": null,
+   "latent": 3.31,
+   "ouverte_le": "2026-12-11T12:00:26.107",
+   "deal_id": "00000000-7a74-b2c6-04a3-8b320015549e",
+   "soldat": "supertrend"
   },
   {
    "marche": "US30",
@@ -2041,6 +2041,12 @@
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-13T22:00:51.190",
+   "marche": "US100",
+   "type": "SWAP",
+   "euros": -0.12
+  },
   {
    "date": "2026-12-12T22:02:19.962",
    "marche": "US100",
@@ -2397,7 +2403,7 @@
   }
  ],
  "recrues": 11,
- "maj": "2026-12-13T22:00:23Z",
+ "maj": "2026-12-13T22:01:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
