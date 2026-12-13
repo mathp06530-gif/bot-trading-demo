@@ -45,3 +45,9 @@ Par année (2022-26) : +0,14 / −0,30 / +1,59 / +0,68 / +0,98 %. Sortie à 60 m
 Limite : 07/2022 → 03/2023 Binance a mis le BTC sans frais (volumes gonflés), ça brouille le delta sur cette période.
 
 Relancer : `python3 charge.py <dossier_zips> btc1m.pkl` puis `delta2.py vrai|melange`, `controle.py`, `horizons.py`.
+
+## Test du retard d'entrée (13/12, `retard.py`) avant le passage en direct
+
+Absorption 4 h, sortie 240 min, 2022-2026 jamais vu, après frais taker :
+entrée sans retard +0,52 %/trade, 1 min +0,63 %, 2 min +0,52 %, 5 min +0,32 %, 10 min +0,12 %.
+Les seuils voisins (4,5 et 5,5) restent positifs aussi. Le robot direct tourne chaque minute (`absorption/`).

@@ -1,0 +1,66 @@
+name: Absorption 4 h - test direct SANS ORDRES (bitcoin)
+
+# Piste du labo footprint (labo_footprint/RESULTATS.md). Lit les bougies 1 min publiques de Binance,
+# calcule l'absorption 4 h chaque minute et note des trades FICTIFS. Aucun ordre, aucune clé.
+# Pour arrêter : onglet Actions > « Absorption 4 h » > « ... » > Disable workflow.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-nnmoe4]
+    paths: ["absorption/**", ".github/workflows/absorption.yml"]
+  schedule:
+    - cron: "23,53 * * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: absorption-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Essai (branche de travail, un seul tour, rien enregistré)
+        if: github.ref_name != 'main'
+        run: |
+          python -m absorption.robot
+          head -c 400 docs/absorption/etat.json
+      - name: Tourner en continu (environ 5 h 45, un tour par minute)
+        if: github.ref_name == 'main'
+        run: |
+          git config user.name "armee-de-bots"
+          git config user.email "armee-de-bots@users.noreply.github.com"
+          fin=$(( $(date +%s) + 345 * 60 ))
+          while [ "$(date +%s)" -lt "$fin" ]; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python -m absorption.robot || echo "Tour en erreur, on réessaie à la minute suivante."
+            cp docs/absorption/etat.json /tmp/absorption.json 2>/dev/null || true
+            for essai in 1 2 3; do
+              [ -f /tmp/absorption.json ] || break
+              git add docs/absorption/etat.json
+              git diff --cached --quiet && break
+              git commit -qm "Tour absorption $(date -u +%Y-%m-%dT%H:%MZ)"
+              git push -q origin HEAD:main && break
+              sleep $((RANDOM % 5 + 2))
+              git fetch -q origin main && git reset -q --hard origin/main && cp /tmp/absorption.json docs/absorption/etat.json
+            done
+            rm -f /tmp/absorption.json
+            maintenant=$(date +%s)
+            attente=$(( 60 - (maintenant - 5) % 60 ))
+            [ $(( maintenant + attente )) -ge "$fin" ] && break
+            sleep "$attente"
+          done
+      - name: Se relancer pour la suite
+        if: ${{ !cancelled() && github.ref_name == 'main' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run absorption.yml --ref main -R "$GITHUB_REPOSITORY"
