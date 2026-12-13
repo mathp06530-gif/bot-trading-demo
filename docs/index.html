@@ -72,6 +72,13 @@ td.n{font-family:var(--mono);text-align:right}
   <div class="tab journal" id="abs-journal" style="margin-top:10px"></div>
   <div class="note">Piste du labo footprint : acheteurs (ou vendeurs) agressifs sur 4 h mais le prix ne suit pas. Jauge ≥ +5 : achat fictif ; ≤ −5 : vente fictive ; sortie 4 h plus tard ; 0,10 % de frais comptés ; 100 € fictifs. Backtest : 2017-21 98 trades, 65 %, +0,73 %/trade ; 2022-26 jamais vu 60 trades, 58 %, +0,52 %/trade. Environ 1 trade par mois : il faut plusieurs mois pour juger. Aucun ordre envoyé.</div>
 
+  <h2>Nouveaux listings Binance (test direct SANS ORDRES)</h2>
+  <div class="grille" id="lst-chiffres"></div>
+  <div class="tab" id="lst-ouverts" style="margin-top:10px"></div>
+  <div class="tab" id="lst-fermes" style="margin-top:10px"></div>
+  <div class="tab journal" id="lst-journal" style="margin-top:10px"></div>
+  <div class="note">Labo x2 du 13/12. A : dès l'annonce « Binance Will List », achat fictif sur OKX/Gate/KuCoin (si l'annonce a moins de 5 min), revente 60 min après, 100 €, 1 % de frais (backtest 50 annonces : médiane +2,9 %, 62 % gagnants). B : 1 jour après l'ouverture du nouveau marché sur Binance, vente fictive tenue 30 jours, stop si le prix double, 100 € par trade, 3 max (backtest 68 listings : +6,9 %/trade, 71 % gagnants ; 2023-26 +5,6 %). 300 € fictifs, aucun ordre. Environ 1 à 2 listings par mois : juger après plusieurs mois.</div>
+
   <h2>Réel MoonX (section à part)</h2>
   <div class="carte" id="reel"><div class="l">Statut</div><div class="v att" style="font-size:16px">Désactivé</div></div>
 
@@ -194,6 +201,28 @@ async function chargerAbs(){
   document.getElementById("abs-journal").innerHTML = (a.journal || []).slice(0, 10).map(x => `<div>${x}</div>`).join("")
     || `<div class="vide">Mis à jour ${heure(a.maj)} : le robot surveille, pas encore de signal.</div>`;
 }
+async function chargerListings(){
+  const a = await lire("listings/etat.json");
+  if(!a.maj){ document.getElementById("lst-chiffres").innerHTML = `<div class="carte"><div class="l">Statut</div><div class="v">En attente</div></div>`; return; }
+  const f = a.fermes || [], ouv = [...(a.a_ouverts || []).map(p => ({...p, piste:"A achat annonce"})), ...(a.b_ouverts || []).map(p => ({...p, piste:"B vente listing"}))];
+  document.getElementById("lst-chiffres").innerHTML = [
+    ["Capital fictif", Number(a.capital).toFixed(2) + " €", cl(a.capital - 300)],
+    ["En cours", eur(a.latent_eur), cl(a.latent_eur)],
+    ["Trades gagnants", `${a.gagnants} / ${a.trades}`, ""],
+    ["Annonces Binance", a.source_annonces == "OK" ? "Lues" : "Bloquées", a.source_annonces == "OK" ? "pos" : "neg"],
+    ["Marchés à vendre bientôt", String((a.b_attente || []).length), ""],
+  ].map(([l, v, k]) => `<div class="carte"><div class="l">${l}</div><div class="v ${k}">${v}</div></div>`).join("");
+  table("lst-ouverts", ["Piste","Token","Entrée","Prix entrée","En cours"],
+    ouv.map(p => [`<td>${p.piste}</td>`, `<td>${p.tok}</td>`, `<td>${heure(p.entree)}</td>`, `<td class="n">${Number(p.prix_entree).toPrecision(5)}</td>`,
+      `<td class="n ${cl(p.latent_pct)}">${p.latent_pct == null ? "–" : (p.latent_pct > 0 ? "+" : "") + p.latent_pct.toFixed(2) + " %"}</td>`]),
+    "Aucune position fictive : le robot attend la prochaine annonce de listing.");
+  table("lst-fermes", ["Sortie","Piste","Token","Résultat"],
+    f.slice(0, 30).map(x => [`<td>${heure(x.sortie)}</td>`, `<td>${x.piste}</td>`, `<td>${x.tok}</td>`, `<td class="n ${cl(x.euros)}">${eur(x.euros)} (${x.net_pct > 0 ? "+" : ""}${x.net_pct.toFixed(1)} %)</td>`]),
+    "Aucun trade fictif fermé pour l'instant.");
+  document.getElementById("lst-journal").innerHTML = (a.journal || []).slice(0, 10).map(x => `<div>${x}</div>`).join("")
+    || `<div class="vide">Mis à jour ${heure(a.maj)} : le robot lit les annonces Binance chaque minute.</div>`;
+}
+chargerListings(); setInterval(chargerListings, 60000);
 chargerAbs(); setInterval(chargerAbs, 60000);
 chargerReel(); setInterval(chargerReel, 60000);
 chargerMeme(); setInterval(chargerMeme, 60000);

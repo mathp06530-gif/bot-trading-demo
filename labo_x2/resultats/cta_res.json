@@ -1,0 +1,79 @@
+{
+ "2000-2009": {
+  "label": "2000-2009",
+  "cagr": 5.41,
+  "vol": 16.8,
+  "sharpe": 0.32,
+  "maxdd": -36.7,
+  "mois_pos": 47.5,
+  "meilleur_mois": 25.3,
+  "pire_mois": -10.0
+ },
+ "2010-2016": {
+  "label": "2010-2016",
+  "cagr": -5.62,
+  "vol": 16.7,
+  "sharpe": -0.34,
+  "maxdd": -52.1,
+  "mois_pos": 41.7,
+  "meilleur_mois": 16.2,
+  "pire_mois": -12.0
+ },
+ "2017-2021": {
+  "label": "2017-2021",
+  "cagr": 0.52,
+  "vol": 18.3,
+  "sharpe": 0.03,
+  "maxdd": -38.9,
+  "mois_pos": 43.3,
+  "meilleur_mois": 16.6,
+  "pire_mois": -12.5
+ },
+ "2022-2026": {
+  "label": "2022-2026",
+  "cagr": -4.25,
+  "vol": 20.1,
+  "sharpe": -0.21,
+  "maxdd": -47.1,
+  "mois_pos": 50.0,
+  "meilleur_mois": 19.5,
+  "pire_mois": -14.0
+ },
+ "tout": {
+  "label": "2000-2026",
+  "cagr": -0.25,
+  "vol": 17.7,
+  "sharpe": -0.01,
+  "maxdd": -63.4,
+  "mois_pos": 45.7,
+  "meilleur_mois": 25.3,
+  "pire_mois": -14.0
+ },
+ "crypto_seule_2018-26": {
+  "label": "crypto",
+  "cagr": 10.11,
+  "vol": 20.1,
+  "sharpe": 0.5,
+  "maxdd": -42.4,
+  "mois_pos": 48.0,
+  "meilleur_mois": 23.7,
+  "pire_mois": -18.8
+ },
+ "hors_crypto": {
+  "label": "hors crypto",
+  "cagr": -3.25,
+  "vol": 16.6,
+  "sharpe": -0.2,
+  "maxdd": -80.4,
+  "mois_pos": 42.6,
+  "meilleur_mois": 25.3,
+  "pire_mois": -12.9
+ },
+ "prix_melanges_sharpe": [
+  -0.63,
+  -1.03,
+  -0.68,
+  -0.94,
+  -0.76
+ ]
+}

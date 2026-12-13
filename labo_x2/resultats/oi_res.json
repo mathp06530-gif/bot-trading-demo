@@ -1,0 +1,380 @@
+{
+ "BTCUSDT 4h H1 OI monte fort + prix monte -> vendre": {
+  "appr_n": 201,
+  "appr_moy": -0.31,
+  "test_n": 133,
+  "test_moy": 0.016,
+  "test_gagnants": 51.1,
+  "melange_moy": -0.103,
+  "melange_p95": -0.001
+ },
+ "BTCUSDT 4h H2 OI chute fort (liquidations) -> acheter si prix baisse": {
+  "appr_n": 223,
+  "appr_moy": -0.017,
+  "test_n": 147,
+  "test_moy": -0.216,
+  "test_gagnants": 45.6,
+  "melange_moy": -0.099,
+  "melange_p95": 0.072
+ },
+ "BTCUSDT 4h H3 trop de comptes acheteurs -> vendre": {
+  "appr_n": 249,
+  "appr_moy": 0.071,
+  "test_n": 351,
+  "test_moy": 0.122,
+  "test_gagnants": 50.1,
+  "melange_moy": -0.092,
+  "melange_p95": -0.007
+ },
+ "BTCUSDT 4h H3b trop de comptes vendeurs -> acheter": {
+  "appr_n": 252,
+  "appr_moy": 0.043,
+  "test_n": 782,
+  "test_moy": -0.027,
+  "test_gagnants": 44.0,
+  "melange_moy": -0.093,
+  "melange_p95": -0.042
+ },
+ "BTCUSDT 4h H4 gros traders acheteurs -> acheter": {
+  "appr_n": 144,
+  "appr_moy": -0.07,
+  "test_n": 3886,
+  "test_moy": -0.111,
+  "test_gagnants": 43.2,
+  "melange_moy": -0.092,
+  "melange_p95": -0.071
+ },
+ "BTCUSDT 4h H5 volume agressif acheteur -> suivre": {
+  "appr_n": 307,
+  "appr_moy": -0.068,
+  "test_n": 837,
+  "test_moy": -0.108,
+  "test_gagnants": 40.9,
+  "melange_moy": -0.102,
+  "melange_p95": -0.042
+ },
+ "BTCUSDT 4h H5b volume agressif acheteur -> contre": {
+  "appr_n": 307,
+  "appr_moy": -0.132,
+  "test_n": 837,
+  "test_moy": -0.092,
+  "test_gagnants": 40.9,
+  "melange_moy": -0.098,
+  "melange_p95": -0.034
+ },
+ "BTCUSDT 24h H1 OI monte fort + prix monte -> vendre": {
+  "appr_n": 67,
+  "appr_moy": -0.756,
+  "test_n": 54,
+  "test_moy": 0.218,
+  "test_gagnants": 50.0,
+  "melange_moy": -0.207,
+  "melange_p95": 0.226
+ },
+ "BTCUSDT 24h H2 OI chute fort (liquidations) -> acheter si prix baisse": {
+  "appr_n": 169,
+  "appr_moy": -0.128,
+  "test_n": 119,
+  "test_moy": 0.417,
+  "test_gagnants": 58.0,
+  "melange_moy": 0.008,
+  "melange_p95": 0.361
+ },
+ "BTCUSDT 24h H3 trop de comptes acheteurs -> vendre": {
+  "appr_n": 61,
+  "appr_moy": 0.851,
+  "test_n": 79,
+  "test_moy": 1.018,
+  "test_gagnants": 57.0,
+  "melange_moy": -0.0,
+  "melange_p95": 0.405
+ },
+ "BTCUSDT 24h H3b trop de comptes vendeurs -> acheter": {
+  "appr_n": 62,
+  "appr_moy": 0.757,
+  "test_n": 152,
+  "test_moy": 0.324,
+  "test_gagnants": 53.3,
+  "melange_moy": -0.1,
+  "melange_p95": 0.286
+ },
+ "BTCUSDT 24h H4 gros traders acheteurs -> acheter": {
+  "appr_n": 30,
+  "appr_moy": 0.239,
+  "test_n": 672,
+  "test_moy": -0.163,
+  "test_gagnants": 47.0,
+  "melange_moy": -0.103,
+  "melange_p95": 0.042
+ },
+ "BTCUSDT 24h H5 volume agressif acheteur -> suivre": {
+  "appr_n": 178,
+  "appr_moy": 0.104,
+  "test_n": 473,
+  "test_moy": -0.098,
+  "test_gagnants": 48.6,
+  "melange_moy": -0.101,
+  "melange_p95": 0.072
+ },
+ "BTCUSDT 24h H5b volume agressif acheteur -> contre": {
+  "appr_n": 178,
+  "appr_moy": -0.304,
+  "test_n": 473,
+  "test_moy": -0.102,
+  "test_gagnants": 44.8,
+  "melange_moy": -0.099,
+  "melange_p95": 0.118
+ },
+ "ETHUSDT 4h H1 OI monte fort + prix monte -> vendre": {
+  "appr_n": 193,
+  "appr_moy": -0.198,
+  "test_n": 146,
+  "test_moy": -0.273,
+  "test_gagnants": 49.3,
+  "melange_moy": -0.119,
+  "melange_p95": 0.004
+ },
+ "ETHUSDT 4h H2 OI chute fort (liquidations) -> acheter si prix baisse": {
+  "appr_n": 239,
+  "appr_moy": -0.095,
+  "test_n": 172,
+  "test_moy": -0.111,
+  "test_gagnants": 48.8,
+  "melange_moy": -0.134,
+  "melange_p95": 0.021
+ },
+ "ETHUSDT 4h H3 trop de comptes acheteurs -> vendre": {
+  "appr_n": 250,
+  "appr_moy": 0.077,
+  "test_n": 3528,
+  "test_moy": -0.063,
+  "test_gagnants": 43.3,
+  "melange_moy": -0.1,
+  "melange_p95": -0.062
+ },
+ "ETHUSDT 4h H3b trop de comptes vendeurs -> acheter": {
+  "appr_n": 240,
+  "appr_moy": 0.153,
+  "test_n": 0,
+  "test_moy": NaN,
+  "test_gagnants": NaN,
+  "melange_moy": NaN,
+  "melange_p95": NaN
+ },
+ "ETHUSDT 4h H4 gros traders acheteurs -> acheter": {
+  "appr_n": 134,
+  "appr_moy": -0.1,
+  "test_n": 4756,
+  "test_moy": -0.111,
+  "test_gagnants": 46.2,
+  "melange_moy": -0.096,
+  "melange_p95": -0.076
+ },
+ "ETHUSDT 4h H5 volume agressif acheteur -> suivre": {
+  "appr_n": 319,
+  "appr_moy": -0.113,
+  "test_n": 765,
+  "test_moy": -0.077,
+  "test_gagnants": 44.2,
+  "melange_moy": -0.118,
+  "melange_p95": -0.03
+ },
+ "ETHUSDT 4h H5b volume agressif acheteur -> contre": {
+  "appr_n": 319,
+  "appr_moy": -0.087,
+  "test_n": 765,
+  "test_moy": -0.123,
+  "test_gagnants": 43.8,
+  "melange_moy": -0.082,
+  "melange_p95": -0.021
+ },
+ "ETHUSDT 24h H1 OI monte fort + prix monte -> vendre": {
+  "appr_n": 63,
+  "appr_moy": -0.611,
+  "test_n": 56,
+  "test_moy": -0.455,
+  "test_gagnants": 46.4,
+  "melange_moy": -0.235,
+  "melange_p95": 0.689
+ },
+ "ETHUSDT 24h H2 OI chute fort (liquidations) -> acheter si prix baisse": {
+  "appr_n": 189,
+  "appr_moy": -0.197,
+  "test_n": 143,
+  "test_moy": -0.031,
+  "test_gagnants": 50.3,
+  "melange_moy": -0.029,
+  "melange_p95": 0.32
+ },
+ "ETHUSDT 24h H3 trop de comptes acheteurs -> vendre": {
+  "appr_n": 67,
+  "appr_moy": 0.375,
+  "test_n": 663,
+  "test_moy": 0.032,
+  "test_gagnants": 45.9,
+  "melange_moy": -0.084,
+  "melange_p95": 0.185
+ },
+ "ETHUSDT 24h H3b trop de comptes vendeurs -> acheter": {
+  "appr_n": 53,
+  "appr_moy": 1.085,
+  "test_n": 0,
+  "test_moy": NaN,
+  "test_gagnants": NaN,
+  "melange_moy": NaN,
+  "melange_p95": NaN
+ },
+ "ETHUSDT 24h H4 gros traders acheteurs -> acheter": {
+  "appr_n": 24,
+  "appr_moy": -0.167,
+  "test_n": 816,
+  "test_moy": -0.172,
+  "test_gagnants": 48.3,
+  "melange_moy": -0.1,
+  "melange_p95": 0.032
+ },
+ "ETHUSDT 24h H5 volume agressif acheteur -> suivre": {
+  "appr_n": 196,
+  "appr_moy": -0.012,
+  "test_n": 450,
+  "test_moy": -0.242,
+  "test_gagnants": 49.3,
+  "melange_moy": -0.094,
+  "melange_p95": 0.113
+ },
+ "ETHUSDT 24h H5b volume agressif acheteur -> contre": {
+  "appr_n": 196,
+  "appr_moy": -0.188,
+  "test_n": 450,
+  "test_moy": 0.042,
+  "test_gagnants": 46.7,
+  "melange_moy": -0.106,
+  "melange_p95": 0.082
+ },
+ "SOLUSDT 4h H1 OI monte fort + prix monte -> vendre": {
+  "appr_n": 174,
+  "appr_moy": -0.349,
+  "test_n": 71,
+  "test_moy": 0.087,
+  "test_gagnants": 53.5,
+  "melange_moy": -0.099,
+  "melange_p95": 0.133
+ },
+ "SOLUSDT 4h H2 OI chute fort (liquidations) -> acheter si prix baisse": {
+  "appr_n": 245,
+  "appr_moy": 0.067,
+  "test_n": 71,
+  "test_moy": -0.018,
+  "test_gagnants": 46.5,
+  "melange_moy": 0.038,
+  "melange_p95": 0.5
+ },
+ "SOLUSDT 4h H3 trop de comptes acheteurs -> vendre": {
+  "appr_n": 242,
+  "appr_moy": 0.255,
+  "test_n": 73,
+  "test_moy": 0.157,
+  "test_gagnants": 45.2,
+  "melange_moy": -0.087,
+  "melange_p95": 0.172
+ },
+ "SOLUSDT 4h H3b trop de comptes vendeurs -> acheter": {
+  "appr_n": 240,
+  "appr_moy": 0.536,
+  "test_n": 49,
+  "test_moy": 0.07,
+  "test_gagnants": 53.1,
+  "melange_moy": -0.006,
+  "melange_p95": 0.353
+ },
+ "SOLUSDT 4h H4 gros traders acheteurs -> acheter": {
+  "appr_n": 138,
+  "appr_moy": -0.088,
+  "test_n": 4972,
+  "test_moy": -0.104,
+  "test_gagnants": 46.7,
+  "melange_moy": -0.095,
+  "melange_p95": -0.031
+ },
+ "SOLUSDT 4h H5 volume agressif acheteur -> suivre": {
+  "appr_n": 338,
+  "appr_moy": 0.06,
+  "test_n": 1143,
+  "test_moy": -0.153,
+  "test_gagnants": 43.8,
+  "melange_moy": -0.098,
+  "melange_p95": -0.04
+ },
+ "SOLUSDT 4h H5b volume agressif acheteur -> contre": {
+  "appr_n": 338,
+  "appr_moy": -0.26,
+  "test_n": 1143,
+  "test_moy": -0.047,
+  "test_gagnants": 47.2,
+  "melange_moy": -0.102,
+  "melange_p95": -0.055
+ },
+ "SOLUSDT 24h H1 OI monte fort + prix monte -> vendre": {
+  "appr_n": 56,
+  "appr_moy": -1.845,
+  "test_n": 29,
+  "test_moy": 0.177,
+  "test_gagnants": 55.2,
+  "melange_moy": 0.05,
+  "melange_p95": 1.923
+ },
+ "SOLUSDT 24h H2 OI chute fort (liquidations) -> acheter si prix baisse": {
+  "appr_n": 180,
+  "appr_moy": 0.506,
+  "test_n": 64,
+  "test_moy": 0.259,
+  "test_gagnants": 45.3,
+  "melange_moy": 0.163,
+  "melange_p95": 1.017
+ },
+ "SOLUSDT 24h H3 trop de comptes acheteurs -> vendre": {
+  "appr_n": 56,
+  "appr_moy": 1.373,
+  "test_n": 28,
+  "test_moy": -0.006,
+  "test_gagnants": 50.0,
+  "melange_moy": -0.11,
+  "melange_p95": 0.86
+ },
+ "SOLUSDT 24h H3b trop de comptes vendeurs -> acheter": {
+  "appr_n": 52,
+  "appr_moy": 3.665,
+  "test_n": 11,
+  "test_moy": 0.24,
+  "test_gagnants": 54.5,
+  "melange_moy": 0.054,
+  "melange_p95": 1.412
+ },
+ "SOLUSDT 24h H4 gros traders acheteurs -> acheter": {
+  "appr_n": 28,
+  "appr_moy": 0.366,
+  "test_n": 858,
+  "test_moy": -0.088,
+  "test_gagnants": 47.4,
+  "melange_moy": -0.044,
+  "melange_p95": 0.232
+ },
+ "SOLUSDT 24h H5 volume agressif acheteur -> suivre": {
+  "appr_n": 205,
+  "appr_moy": 0.163,
+  "test_n": 576,
+  "test_moy": -0.108,
+  "test_gagnants": 48.1,
+  "melange_moy": 0.013,
+  "melange_p95": 0.309
+ },
+ "SOLUSDT 24h H5b volume agressif acheteur -> contre": {
+  "appr_n": 205,
+  "appr_moy": -0.363,
+  "test_n": 576,
+  "test_moy": -0.092,
+  "test_gagnants": 49.8,
+  "melange_moy": -0.213,
+  "melange_p95": 0.087
+ }
+}
