@@ -1,0 +1,161 @@
+{
+ "titre": "Trading Rush - Test de la stratégie Golden Cross (Croix Dorée) 200 fois",
+ "resume": "L'auteur teste la stratégie classique de la Golden Cross (croisement SMA 50 au-dessus de la SMA 200) sur l'or (XAU/USD) en unité de temps 30 minutes. Il évalue la stratégie séparément sur un marché en très forte tendance haussière (filtré via EMA 9 sur l'unité journalière 1D) et sur un marché sans tendance/haché. Les résultats montrent un excellent taux de réussite de 76,92 % en tendance forte mais avec une fréquence de signaux extrêmement rare (seulement 78 trades en 20 ans), et un taux médiocre de 38 % en marché haché.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Marché très haussier : 76,92 % de victoires sur 78 trades (60 gagnés / 18 perdus), ratio R:R de 1:1,5, profit de +72 % avec 1 % de risque par trade. Marché haché/mauvais : 38 % de victoires sur 100 trades (38 gagnés / 62 perdus), perte de -5 % avec 1 % de risque par trade. Test précédent en marché moyen : 42 % de victoires sur 100 trades.",
+ "notes": {
+  "regles_exactes": [
+   "00:20 - La Golden Cross est composée de deux moyennes mobiles simples : SMA 50 et SMA 200.",
+   "00:27 - Signal d'achat (Golden Cross) : la SMA 50 croise au-dessus de la SMA 200.",
+   "00:35 - Confirmation d'achat : le prix de clôture doit être situé au-dessus des deux moyennes mobiles au moment du croisement.",
+   "00:40 - Stop loss pour un achat : placé en dessous du niveau du croisement (Golden Cross).",
+   "00:43 - Objectif de profit : fixé à 1,5 fois la distance du stop loss (Ratio Risque/Rendement 1:1,5).",
+   "00:46 - Signal de vente (Death Cross) : la SMA 50 croise en dessous de la SMA 200, le prix sous les deux SMA, stop loss au-dessus du croisement.",
+   "01:36 - Filtre de tendance journalier (1D) : ajout d'une EMA 9 sur le graphique 1D. Si le prix reste nettement au-dessus de cette EMA 9, le marché est considéré en tendance forte haussière. Sinon, il est considéré comme marché haché/mauvais."
+  ],
+  "reglages": [
+   "SMA rapide : 50 périodes",
+   "SMA lente : 200 périodes",
+   "Filtre de tendance supérieure : EMA 9 périodes sur graphique 1D (journalier)",
+   "Ratio Risque / Rendement : 1:1.5"
+  ],
+  "marches_et_unites": [
+   "Marché : Gold Spot / U.S. Dollar (XAU/USD)",
+   "Unité de temps d'entrée : 30 minutes",
+   "Unité de temps de filtre de tendance : 1 jour (1D)"
+  ],
+  "gestion_du_risque": [
+   "Risque par trade : 1 % du capital",
+   "R:R fixe de 1:1.5 (Stop loss = 1R, Take profit = 1.5R)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas acheter si le prix de clôture est en dessous de l'une des deux moyennes mobiles (SMA 50 ou SMA 200) lors du croisement.",
+   "L'auteur recommande d'éviter de trader cette stratégie en marché de range ou sans tendance claire."
+  ],
+  "exemples_montres": [
+   "Graphiques de backtest montrant l'enchaînement de victoires et de pertes selon les conditions de marché avec l'application Trading Rush BackTester."
+  ],
+  "erreurs_a_eviter": [
+   "Utiliser la Golden Cross en unité 30m sans filtrer le contexte global : produit trop peu d'opportunités ou génère des pertes en range.",
+   "Compter uniquement sur la stratégie pour faire fructifier un compte rapidement, car le nombre d'opportunités est extrêmement faible (78 trades en 20 ans)."
+  ],
+  "conseils_generaux": [
+   "Une stratégie avec un taux de réussite plus faible mais avec une fréquence de trades plus élevée rapporte souvent beaucoup plus sur la durée.",
+   "Toujours tester les stratégies sous différents régimes de marché (tendance forte vs range)."
+  ],
+  "idees_a_tester": [
+   "Tester la Golden Cross sur des unités de temps plus courtes pour augmenter la fréquence des trades.",
+   "Combiner la Golden Cross avec un filtre de confirmation de momentum (RSI ou MACD)."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Golden Cross 50/200 SMA",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "sma",
+     "n": 200,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'unité de temps exacte est le 30 minutes (non disponible dans la liste standard, 1h choisi). Le filtre de tendance 1D avec l'EMA 9 ainsi que le niveau exact du stop loss 'en dessous du croisement' nécessitent une appréciation visuelle ou du multi-timeframe non exprimable directement dans les conditions simples."
+  }
+ ],
+ "video_id": "m_vjGoT5cJs",
+ "titre_youtube": "I TESTED Golden Cross Strategy 200 TIMES... here's what happened!",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.7-flash",
+ "lu_le": "2026-12-14T21:41Z"
+}

@@ -1,0 +1,139 @@
+{
+ "titre": "Test et règles de la stratégie des Canaux de Donchian (Donchian Channels)",
+ "resume": "La vidéo présente une stratégie de suivi de tendance utilisant l'indicateur des Canaux de Donchian combiné à une EMA 200. L'auteur effectue un backtest sur 200 trades (100 en marché à forte tendance et 100 en marché hésitant/range) pour démontrer l'efficacité de l'indicateur en tendance et ses limites en marché latéral.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Marché très favorable : 60% de win rate sur 100 trades (profit +50%). Marché très défavorable : 30% de win rate sur 100 trades. Ratio Risque/Rendement fixe de 1:1.5. Risque de 1% du capital par trade.",
+ "notes": {
+  "regles_exactes": [
+   "03:03 - Filtre de tendance : Utiliser l'EMA 200 pour déterminer la direction du marché à long terme.",
+   "03:07 - Signal d'achat : Si le prix est au-dessus de l'EMA 200, chercher uniquement des opportunités d'achat.",
+   "03:13 - Condition préalable d'achat : La bande inférieure du Canal de Donchian doit avoir récemment baissé (attestant d'un pullback / repli du prix).",
+   "03:20 - Déclencheur d'achat : Acheter à la fermeture de la bougie lorsque la bande supérieure du Canal de Donchian repart à la hausse.",
+   "04:02 - Signal de vente : Si le prix est en dessous de l'EMA 200, chercher uniquement des opportunités de vente.",
+   "04:12 - Condition préalable de vente : La bande supérieure du Canal de Donchian doit avoir récemment augmenté (attestant d'un retracement haussier).",
+   "04:21 - Déclencheur de vente : Vendre à la fermeture de la bougie lorsque la bande inférieure du Canal de Donchian repart à la baisse.",
+   "02:48 - Stop Loss Achat : Placé juste en dessous de la bande inférieure des Canaux de Donchian.",
+   "04:28 - Stop Loss Vente : Placé juste au-dessus de la bande supérieure des Canaux de Donchian.",
+   "02:55 - Objectif de Profit (Take Profit) : Placé à 1,5 fois la distance du Stop Loss (Ratio R:R de 1.5)."
+  ],
+  "reglages": [
+   "Canaux de Donchian : Période par défaut (20 périodes)",
+   "EMA : 200 périodes",
+   "EMA complémentaire pour sélection de marché : 9 périodes (sur graphique journalier)",
+   "Ratio risque / récompense : 1.5"
+  ],
+  "marches_et_unites": [
+   "XAU/USD (Gold / US Dollar)",
+   "Unité de temps de trading : 30 minutes (30m)",
+   "Unité de temps d'analyse contextuelle : 1 jour (1D)"
+  ],
+  "gestion_du_risque": [
+   "Risque fixe de 1% du capital par trade",
+   "Ratio Risque/Récompense (RR) de 1:1.5",
+   "Stop Loss dynamique positionné selon les bandes du Donchian Channel"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre d'achat si la bande inférieure n'a pas montré de repli récent (évite d'acheter tout en haut d'une impulsion sans pullback).",
+   "Éviter de trader avec cette stratégie lorsque le marché est en range / sans tendance claire autour de l'EMA (le taux de réussite chute à 30%)."
+  ],
+  "exemples_montres": [
+   "02:40 - Exemple de trade long gagnant déclenché après un plat du Donchian supérieur et un repli du Donchian inférieur.",
+   "04:02 - Exemple de trade short gagnant en tendance baissière sous l'EMA 200.",
+   "05:30 - Backtest de 100 trades en marché à forte tendance haussière (Winrate 60%).",
+   "07:15 - Backtest de 100 trades en marché indécis/bruité (Winrate 30%)."
+  ],
+  "erreurs_a_eviter": [
+   "Entrer en position d'achat quand la bande supérieure monte sans qu'il n'y ait eu au préalable de baisse de la bande inférieure (absence de pullback).",
+   "Trader la stratégie dans un marché en range sans tendance affirmée."
+  ],
+  "conseils_generaux": [
+   "Savoir identifier les phases de tendance forte vs les phases de consolidation avant d'appliquer une stratégie de suivi de tendance.",
+   "L'indicateur Donchian Channel permet à la fois de repérer les reprises d'impulsion et de placer un Stop Loss objectif."
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie des Canaux de Donchian combinée avec un filtre de volatilité (ex: ADX ou ATR) pour éliminer les faux signaux en marché latéral."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Donchian Channels + 200 EMA Trend Strategy",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 20
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La condition visuelle exigeant que la bande opposée ait régressé récemment (pour valider le pullback) est difficilement modélisable en une seule instruction simple sans historique de creux/sommets de bande."
+  }
+ ],
+ "video_id": "UKUTDpjFq1k",
+ "titre_youtube": "I TESTED Donchian Channels Strategy 200 TIMES (High Win Rate?)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-14T21:46Z"
+}

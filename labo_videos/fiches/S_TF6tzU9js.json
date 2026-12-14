@@ -1,0 +1,137 @@
+{
+ "titre": "Test de la stratégie Vortex Indicator par Trading Rush",
+ "resume": "La vidéo teste une stratégie de trading basée sur les croisements de l'indicateur Vortex (VI+ et VI-), filtrée par la moyenne mobile 200 EMA et avec un stop loss placé sur le Parabolic SAR. L'auteur réalise 200 tests sur du Gold (30 min) : 100 trades dans un marché très haussier/favorable (64% de réussites) et 100 trades dans un marché indécis/défavorable (37% de réussites).",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades testés au total sur XAU/USD (30 min) avec un ratio risque/récompense de 1:1,5. Marché extrêmement favorable : 64% de réussites (+60% de gain). Marché extrêmement défavorable : 37% de réussites (-7,5% de perte). Précédent test en marché tendance classique : 46% de réussites (+15% de gain).",
+ "notes": {
+  "regles_exactes": [
+   "01:01 - Signal d'achat : lorsque la ligne VI+ (bleue) croise au-dessus de la ligne VI- (rouge). Entrée à la fermeture de la bougie.",
+   "01:18 - Stop Loss Achat : placé juste en dessous du point du Parabolic SAR.",
+   "01:25 - Objectif de profit Achat/Vente : réglé à 1,5 fois la distance du Stop Loss (Ratio Risk:Reward de 1:1,5).",
+   "01:46 - Filtre de tendance Achat : le prix doit être au-dessus de la moyenne mobile exponentielle 200 EMA.",
+   "01:58 - Signal de vente : lorsque la ligne VI- (rouge) croise au-dessus de la ligne VI+ (bleue) ET que le prix est sous la 200 EMA.",
+   "02:11 - Stop Loss Vente : placé juste au-dessus du point du Parabolic SAR."
+  ],
+  "reglages": [
+   "Vortex Indicator : paramétrage par défaut (VI+ et VI-).",
+   "200 EMA : Moyenne mobile exponentielle sur 200 périodes.",
+   "Parabolic SAR : paramétrage par défaut.",
+   "Filtre de marché (pour le backtest) : 9 EMA sur l'unité de temps journalière (1D) pour définir si le marché est fortement tendanciel (au-dessus) ou indécis/range (en dessous/autour)."
+  ],
+  "marches_et_unites": [
+   "XAU/USD (Gold Spot / US Dollar)",
+   "Unité de temps d'entrée : 30 minutes (30m)",
+   "Unité de temps de filtrage de marché global : 1 jour (1D)"
+  ],
+  "gestion_du_risque": [
+   "Risque par trade : 1% du capital sans intérêts composés.",
+   "Ratio Risque / Récompense : 1 : 1,5.",
+   "Stop Loss dynamique basé sur l'indicateur Parabolic SAR."
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre d'achats si le prix est en dessous de la 200 EMA.",
+   "Ne pas prendre de ventes si le prix est au-dessus de la 200 EMA.",
+   "Éviter les marchés en range / chahutés où l'indicateur Vortex génère de faux signaux répétitifs."
+  ],
+  "exemples_montres": [
+   "01:17 - Exemple d'achat sur Gold 30m : croisement VI+ au-dessus de VI-, prix au-dessus de la 200 EMA, Stop sous le point Parabolic SAR, objectif atteint à R:R 1.5.",
+   "01:58 - Exemple de vente sur Gold 30m : croisement VI- au-dessus de VI+, prix sous la 200 EMA, Stop au-dessus du Parabolic SAR, objectif atteint à R:R 1.5."
+  ],
+  "erreurs_a_eviter": [
+   "Prendre des croisements du Vortex sans filtre de tendance (risque de sur-trader contre la tendance majeure).",
+   "Utiliser l'indicateur Vortex dans un marché latéral où il génère beaucoup de signaux spammés/parasites."
+  ],
+  "conseils_generaux": [
+   "Le ratio 1,5:1 est idéal pour les stratégies de suivi de tendance selon les statistiques globales de la chaîne.",
+   "Combiner un indicateur de croisement rapide avec un filtre de tendance long terme (200 EMA) élimine la majorité des mauvais signaux."
+  ],
+  "idees_a_tester": [
+   "Tester le Vortex avec un filtre de volatilité (ex: ADX ou ATR) pour éliminer les périodes de Spam."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Vortex Indicator + 200 EMA + Parabolic SAR",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "vortex_plus",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "vortex_minus",
+      "n": 14,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "vortex_minus",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "vortex_plus",
+      "n": 14,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "parabolic_sar",
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Les indicateurs Vortex (VI+/VI-) et Parabolic SAR ne figurant pas dans la liste stricte des identifiants JSON autorisés, ils sont décrits sous les nom 'vortex_plus', 'vortex_minus' et 'parabolic_sar'."
+  }
+ ],
+ "video_id": "S_TF6tzU9js",
+ "titre_youtube": "I took 200 Trades with Vortex Indicator (Win Rate?)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-14T21:47Z"
+}
