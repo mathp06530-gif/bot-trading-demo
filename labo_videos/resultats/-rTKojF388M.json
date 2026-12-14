@@ -1,0 +1,157 @@
+[
+ {
+  "video_id": "-rTKojF388M",
+  "titre": "Best TESTED Trading Data in 10 mins",
+  "n": 0,
+  "nom": "Trading Rush - MACD Pullback Strategy",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Trading Rush - MACD Pullback Strategy",
+   "marches_montres": [
+    "Actions",
+    "Forex"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "fidelite": 3,
+   "manque": "Le filtre exact définissant la tendance haussière globale (ex. EMA 200 souvent utilisée sur la chaîne) n'est pas spécifié de manière chiffrée dans ce résumé, et le calcul précis de la distance du stop intégrant l'ATR n'est pas entièrement formalisable sans variable intermédiaire."
+  },
+  "resultat": {
+   "unite": "1d",
+   "developpement_2018_2022": {
+    "trades": 155,
+    "moy_pct": 1.216,
+    "gagnants_pct": 45.8,
+    "total_R": 20.4
+   },
+   "examen_2023_2026": {
+    "trades": 134,
+    "moy_pct": 1.114,
+    "gagnants_pct": 47.0,
+    "total_R": 20.5
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 834,
+    "moy_pct": -0.049,
+    "gagnants_pct": 38.7,
+    "total_R": -43.9
+   },
+   "marches_positifs_dev": 3,
+   "marches_positifs_examen": 3,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 39,
+      "moy_pct": -0.055,
+      "gagnants_pct": 43.6,
+      "total_R": 2.9
+     },
+     "examen": {
+      "trades": 21,
+      "moy_pct": 1.946,
+      "gagnants_pct": 52.4,
+      "total_R": 7.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 34,
+      "moy_pct": -1.373,
+      "gagnants_pct": 32.4,
+      "total_R": -7.0
+     },
+     "examen": {
+      "trades": 31,
+      "moy_pct": -0.129,
+      "gagnants_pct": 41.9,
+      "total_R": 1.0
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 18,
+      "moy_pct": 0.465,
+      "gagnants_pct": 44.4,
+      "total_R": 1.9
+     },
+     "examen": {
+      "trades": 26,
+      "moy_pct": 4.589,
+      "gagnants_pct": 57.7,
+      "total_R": 9.8
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 30,
+      "moy_pct": 2.655,
+      "gagnants_pct": 53.3,
+      "total_R": 9.6
+     },
+     "examen": {
+      "trades": 20,
+      "moy_pct": 1.177,
+      "gagnants_pct": 50.0,
+      "total_R": 5.6
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 34,
+      "moy_pct": 4.388,
+      "gagnants_pct": 55.9,
+      "total_R": 12.9
+     },
+     "examen": {
+      "trades": 36,
+      "moy_pct": -0.845,
+      "gagnants_pct": 38.9,
+      "total_R": -3.0
+     }
+    }
+   },
+   "verdict": "CONFIRMÉE"
+  }
+ }
+]
