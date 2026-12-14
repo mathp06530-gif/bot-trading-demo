@@ -1,0 +1,50 @@
+{
+ "titre": "Faut-il tracer des résistances sur le marché des actions ? (Test sur 200 trades)",
+ "resume": "L'auteur teste la validité des zones de résistance sur les indices boursiers majeurs (S&P 500, DAX, etc.) en unité journalière sur 200 occurrences. Les résultats montrent un taux de réussite de seulement 50,5 % pour les rebonds sur résistance, à peine supérieur à une vente à découvert aléatoire (44,5 %), alors que suivre la tendance haussière offre plus de 60 % de réussite. En conclusion, sur les actions en unités de temps élevées, il est préférable de viser au-dessus des résistances plutôt que d'anticiper un retournement baissier.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Rebond sur résistance : 50,50 % de win rate (101 gagnés, 99 perdus sur 200 tests). Vente aléatoire en tendance haussière : 44,50 % (89 gagnés, 111 perdus sur 200 tests). Achat avec stratégie de tendance : environ 60 % de win rate. Pas de frais précisés.",
+ "notes": {
+  "regles_exactes": [
+   "01:35 : Identification d'une résistance via un indicateur personnalisé si le prix subit un retournement baissier supérieur à 10 %.",
+   "01:53 : Test du retour du prix sur la zone de résistance : trade perdant si le cours traverse directement sans réagir, trade gagnant si le prix range ou chute à nouveau depuis le niveau.",
+   "07:48 : Nouvelle règle adoptée par l'auteur : placer les objectifs de profit (TP) AU-DESSUS des résistances en tendance haussière journalière au lieu de clôturer en dessous."
+  ],
+  "reglages": [
+   "Seuil de retournement pour tracer une résistance majeure : 10 %",
+   "Échantillon de test : 200 zones de résistance testées",
+   "Échantillon de comparaison aléatoire : 200 trades vendeurs aléatoires"
+  ],
+  "marches_et_unites": [
+   "Indices boursiers : S&P 500, DAX, Nifty 50, Nikkei 225, CAC 40",
+   "Unité de temps principale : Daily (1D)",
+   "Unités mentionnées : 1m, 5m, 30m, 1h, 2h, 4h, 1D"
+  ],
+  "gestion_du_risque": [
+   "07:02 : Ne pas couper les gains ou placer un TP conservateur juste sous une résistance sur les actions quotidiennes, car le marché a une probabilité beaucoup plus forte de casser la résistance à la hausse."
+  ],
+  "filtres_et_exceptions": [
+   "08:09 : Ne pas shorter les résistances sur les actions en tendance de fond haussière, sauf si le marché est en range prolongé sans direction claire.",
+   "08:15 : Les résistances restent valables sur les petites unités de temps ou sur les marchés sans biais haussier structurel permanent (ex. Forex)."
+  ],
+  "exemples_montres": [
+   "S&P 500 (1D) : plusieurs exemples de cassures nettes de résistances historiques où le marché continue de monter sans pullback significatif."
+  ],
+  "erreurs_a_eviter": [
+   "Erreur classique : Placer son take-profit juste sous la résistance précédente par peur d'un retournement, privant le trader des gros gains permis par la tendance de fond du marché actions.",
+   "Penser qu'un taux de 50 % sur une résistance est un bon signal, alors qu'en tendance haussière acheter au hasard offre déjà 55 % de succès."
+  ],
+  "conseils_generaux": [
+   "La tendance haussière structurelle du marché actions devient de plus en plus nette à mesure que l'unité de temps augmente.",
+   "Toujours comparer le taux de réussite d'une stratégie technique avec le taux de réussite d'entrées aléatoires sur le même biais directionnel pour juger de sa vraie valeur ajoutée."
+  ],
+  "idees_a_tester": [
+   "Tester systématiquement le placement du TP au-dessus du plus haut récent plutôt qu'en dessous pour les stratégies de suivi de tendance sur le S&P 500 en Daily."
+  ]
+ },
+ "strategies": [],
+ "video_id": "1n6wAQFnU-4",
+ "titre_youtube": "Why You Should NEVER Sell at this Resistance (TESTED 200 TIMES)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.8-flash",
+ "lu_le": "2026-12-14T20:59Z"
+}
