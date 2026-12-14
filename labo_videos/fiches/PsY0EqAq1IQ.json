@@ -1,0 +1,126 @@
+{
+ "titre": "The Only Trading Bot Strategy That Works",
+ "resume": "L'auteur teste une stratégie d'Opening Range Breakout (ORB) automatisable pour bot de trading sur les indices boursiers (SPY, QQQ, NIFTY, NI225). La stratégie consiste à entrer à la cassure du plus haut ou du plus bas de la première bougie de la session, sans take profit fixe, et à clôturer la position 30 à 60 minutes avant la fin de journée. Bien que rentable sur les actions grâce aux journées directionnelles explosives, elle échoue sur le Forex et les cryptos en raison de l'absence d'ouverture avec gap, et subit de forts drawdowns.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Testé sur plus de 1000 trades par actif (SPY, QQQ, NI225, NIFTY). SPY 30-min ORB : 1281 trades, 45.0% win rate, +258.5% de rendement total, -15.0% max drawdown. QQQ 5-min ORB : 1287 trades, 30.1% win rate, +252.4% return, -26.2% max drawdown. NI225 5-min ORB : 1570 trades, 40.2% win rate, +1882.8% return. Risque de 1% par trade.",
+ "notes": {
+  "regles_exactes": [
+   "01:28 - Étape 1 : Attendre la formation complète de la toute première bougie dès l'ouverture du marché boursier (Opening Range).",
+   "01:42 - Étape 2 : Attendre que le prix sorte de l'amplitude totale de la première bougie.",
+   "02:02 - Achat dès que le prix casse au-dessus du plus haut de la première bougie. Stop loss placé sous le plus bas de la première bougie.",
+   "02:08 - Vente à découvert (Short) dès que le prix casse sous le plus bas de la première bougie. Stop loss placé au-dessus du plus haut de la première bougie.",
+   "02:14 - Étape 3 : Sortir de position avant la clôture du marché, environ 30 minutes à 1 heure avant la fermeture de session.",
+   "02:21 - Aucun objectif de profit (pas de Take Profit fixe) car il s'agit d'un day trade visant à capturer tout le mouvement de la journée."
+  ],
+  "reglages": [
+   "Unités de temps testées : 5 minutes, 15 minutes, 30 minutes",
+   "Ouverture de session boursière (première bougie)",
+   "Sortie : 30 à 60 minutes avant la clôture journalière",
+   "Risque par trade : 1% du compte"
+  ],
+  "marches_et_unites": [
+   "Marchés adaptés : Indices boursiers / Actions (SPY, QQQ, Nikkei 225, Nifty 50)",
+   "Marchés inadaptés : Forex (EUR/USD, USD/JPY, EUR/JPY), Crypto (BTC/USD)",
+   "Unités de temps : 5m, 15m, 30m"
+  ],
+  "gestion_du_risque": [
+   "Risque par trade fixé à 1% du capital",
+   "Stop loss au niveau de l'opposé de la première bougie de la session",
+   "Aucun Take Profit (R:R libre) pour laisser courir les gains",
+   "Drawdown constaté très élevé (environ 30% à 50% selon les tests)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne fonctionne pas sur les marchés ouverts 24h/24 comme le Forex ou le Bitcoin, car ils n'ont pas de gap ni de pic de volume directionnel à l'ouverture",
+   "Ne pas utiliser d'indicateurs de tendance, l'entrée est systématique chaque jour"
+  ],
+  "exemples_montres": [
+   "Tableaux comparatifs sur SPY, QQQ, NI225, NIFTY montrant des résultats positifs",
+   "Tableaux sur EURUSD, USDJPY, BTCUSD montrant des résultats négatifs",
+   "Comparaison avec un pile ou face (entrées aléatoires) à 03:58 montrant des gains similaires dus à la sortie en fin de journée lors des crashs ou grosses hausses"
+  ],
+  "conseils_generaux": [
+   "L'auteur ne trade pas cette stratégie manuellement car elle dépend de gros mouvements rares (chance de volatilité) pour compenser de nombreuses petites pertes.",
+   "Le taux de réussite est faible (25% à 45%), ce qui demande une forte tolérance psychologique aux séries de pertes.",
+   "Pour réduire le drawdown important, il faudrait réduire le risque par trade en dessous de 1%."
+  ],
+  "idees_a_tester": [
+   "Tester l'ORB 15 minutes sur SPY et QQQ avec fermeture systématique à 15h30 (30 min avant clôture NYSE).",
+   "Tester l'impact d'un trailing stop plutôt que d'une simple sortie en fin de journée."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Opening Range Breakout (ORB) Intraday",
+   "marches_montres": [
+    "SPY",
+    "QQQ",
+    "NI225",
+    "NIFTY"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 1,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 1,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [
+    {
+     "a": {
+      "ind": "heure",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 15.5
+    }
+   ],
+   "sortie_vente": [
+    {
+     "a": {
+      "ind": "heure",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 15.5
+    }
+   ],
+   "duree_max_bougies": 26,
+   "fidelite": 4,
+   "manque": "La condition exacte de l'identification de la bougie n°1 dépend de l'heure d'ouverture spécifique de la bourse concernée (ex: 9h30 pour les marchés US). Le stop loss est fixé au niveau opposé de la première bougie de la journée."
+  }
+ ],
+ "video_id": "PsY0EqAq1IQ",
+ "titre_youtube": "The ONLY trading bot strategy that worked in 10 years (+1000 trades)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.8-flash",
+ "lu_le": "2026-12-14T09:38Z"
+}
