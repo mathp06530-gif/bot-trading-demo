@@ -1,0 +1,87 @@
+=== A. Flux agresseurs (déséquilibre 5 min, z > 3) : + = SUITE, - = retournement attendu ===
+A BTC flux z>3 (suite)                     |  1min app  +0.23 ex  +0.20 (1313) |  5min app  -0.19 ex  +0.14 (1313) | 15min app  +0.12 ex  +1.49 (1313) | 60min app  -1.32 ex  +2.37 (1313)
+A ETH flux z>3 (suite)                     |  1min app  -0.31 ex  -0.03 (1595) |  5min app  -1.47 ex  +0.25 (1595) | 15min app  -0.35 ex  +1.81 (1595) | 60min app  -2.49 ex  +3.87 (1595)
+A SOL flux z>3 (suite)                     |  1min app  -0.46 ex  -0.42 (1951) |  5min app  -2.55 ex  -0.66 (1951) | 15min app  +0.24 ex  -0.61 (1951) | 60min app  +1.23 ex  -4.60 (1951)
+A XRP flux z>3 (suite)                     |  1min app  -0.27 ex  -0.24 (3036) |  5min app  -2.31 ex  -0.24 (3036) | 15min app  -1.83 ex  -0.32 (3036) | 60min app  +1.00 ex  +1.32 (3036)
+A DOGE flux z>3 (suite)                    |  1min app  -0.54 ex  -0.57 (2942) |  5min app  -0.71 ex  -0.16 (2942) | 15min app  -1.86 ex  +1.86 (2942) | 60min app  -2.23 ex  +2.54 (2942)
+A ADA flux z>3 (suite)                     |  1min app  +0.12 ex  -0.18 (3057) |  5min app  -1.30 ex  -0.97 (3057) | 15min app  -0.24 ex  -1.60 (3057) | 60min app  -0.22 ex  -3.78 (3057)
+A BNB flux z>3 (suite)                     |  1min app  -0.57 ex  +0.07 (1580) |  5min app  -2.24 ex  +0.23 (1580) | 15min app  -2.20 ex  -0.00 (1580) | 60min app  -2.14 ex  -1.41 (1580)
+A LINK flux z>3 (suite)                    |  1min app  +0.24 ex  -0.07 (2816) |  5min app  -1.41 ex  -0.54 (2816) | 15min app  -3.89 ex  -0.73 (2816) | 60min app -11.25 ex  -2.96 (2816)
+A AVAX flux z>3 (suite)                    |  1min app  -0.46 ex  -0.15 (2411) |  5min app  -0.15 ex  +0.41 (2411) | 15min app  -0.22 ex  +2.33 (2411) | 60min app  -3.34 ex  +1.43 (2411)
+A LTC flux z>3 (suite)                     |  1min app  -1.41 ex  -0.10 (1983) |  5min app  -2.86 ex  +0.19 (1983) | 15min app  -5.49 ex  +2.25 (1983) | 60min app  -7.25 ex  +4.11 (1983)
+=== B. BTC entraîne les autres : BTC 1 min > 4 écarts-types, l'autre < moitié ===
+B ETH rattrape BTC                         |  1min app  +5.16 ex  +2.11 (799) |  5min app  +8.22 ex  +0.98 (799) | 15min app +10.90 ex  +3.44 (799) | 60min app +10.69 ex  +5.66 (799)
+B SOL rattrape BTC                         |  1min app  +2.96 ex  +4.20 (871) |  5min app  +1.06 ex  +6.37 (871) | 15min app  +3.19 ex  +7.43 (871) | 60min app  +3.44 ex  +3.78 (871)
+B XRP rattrape BTC                         |  1min app  +2.67 ex  +2.25 (1616) |  5min app  +2.23 ex  +6.43 (1616) | 15min app  +5.27 ex +10.07 (1616) | 60min app  +4.17 ex +11.99 (1616)
+B DOGE rattrape BTC                        |  1min app  +3.05 ex  +4.99 (871) |  5min app  +1.71 ex +11.83 (871) | 15min app  +4.04 ex +27.87 (871) | 60min app  +4.99 ex +29.12 (871)
+B ADA rattrape BTC                         |  1min app  +4.43 ex  +2.46 (1004) |  5min app  +4.79 ex  +7.22 (1004) | 15min app  +4.94 ex +18.31 (1004) | 60min app  +6.11 ex +28.49 (1004)
+B BNB rattrape BTC                         |  1min app  +2.15 ex  +0.43 (2585) |  5min app  -0.64 ex  +1.38 (2585) | 15min app  +3.25 ex  +1.81 (2585) | 60min app  +2.64 ex  +2.00 (2585)
+B LINK rattrape BTC                        |  1min app  +1.96 ex  +1.85 (953) |  5min app  +2.19 ex  +8.60 (953) | 15min app  +3.38 ex +14.63 (953) | 60min app  +4.48 ex +19.87 (953)
+B AVAX rattrape BTC                        |  1min app  +2.78 ex  +2.27 (953) |  5min app  +5.30 ex +16.92 (953) | 15min app  +6.95 ex +26.09 (953) | 60min app +11.78 ex +28.73 (953)
+B LTC rattrape BTC                         |  1min app  +0.80 ex  +1.84 (1825) |  5min app  -0.17 ex  +6.01 (1825) | 15min app  +4.15 ex  +6.93 (1825) | 60min app  +7.64 ex  +9.93 (1825)
+=== C. Minute du financement (achat 5 min avant 00/08/16 h UTC, signe = sens des 55 min d'avant) ===
+C BTC suite avant financement              |  1min app  -0.20 ex  -0.04 (3195) |  5min app  +0.52 ex  -0.50 (3194) | 15min app  +0.65 ex  +0.06 (3194) | 60min app  -0.27 ex  +0.16 (3194)
+C BTC retournement après financement       |  1min app  -0.10 ex  -0.13 (3192) |  5min app  +0.34 ex  -0.19 (3192) | 15min app  +0.79 ex  -0.41 (3192) | 60min app  +0.95 ex  +0.09 (3192)
+C ETH suite avant financement              |  1min app  -0.07 ex  -0.18 (3193) |  5min app  +0.61 ex  -0.84 (3192) | 15min app  +1.50 ex  +0.07 (3192) | 60min app  +0.56 ex  +1.25 (3192)
+C ETH retournement après financement       |  1min app  -0.28 ex  -0.08 (3195) |  5min app  +0.27 ex  +0.24 (3195) | 15min app  +0.73 ex  -0.00 (3195) | 60min app  +0.42 ex  -1.66 (3195)
+C SOL suite avant financement              |  1min app  -0.23 ex  +0.11 (3180) |  5min app  -1.08 ex  -0.30 (3179) | 15min app  -2.49 ex  +0.52 (3179) | 60min app  -1.76 ex  +1.37 (3179)
+C SOL retournement après financement       |  1min app  +1.01 ex  +0.14 (3177) |  5min app  +2.92 ex  +0.49 (3177) | 15min app  +3.25 ex  -0.50 (3177) | 60min app  +2.15 ex  -0.57 (3177)
+C XRP suite avant financement              |  1min app  -0.38 ex  -0.20 (3169) |  5min app  -0.31 ex  -0.73 (3168) | 15min app  +1.02 ex  -0.69 (3168) | 60min app  +1.41 ex  +0.99 (3168)
+C XRP retournement après financement       |  1min app  +0.77 ex  -0.04 (3170) |  5min app  +1.27 ex  -0.17 (3170) | 15min app  +0.32 ex  -0.17 (3170) | 60min app  -1.31 ex  -2.01 (3170)
+C DOGE suite avant financement             |  1min app  -0.31 ex  -0.01 (3182) |  5min app  -0.83 ex  -0.87 (3181) | 15min app  -1.20 ex  +0.75 (3181) | 60min app  -1.91 ex  +1.25 (3181)
+C DOGE retournement après financement      |  1min app  +1.32 ex  -0.10 (3168) |  5min app  +1.64 ex  +0.23 (3168) | 15min app  +3.41 ex  -0.94 (3168) | 60min app  +4.05 ex  -1.88 (3168)
+C ADA suite avant financement              |  1min app  -0.19 ex  -0.20 (3133) |  5min app  -0.65 ex  +0.60 (3132) | 15min app  +1.27 ex  +1.23 (3132) | 60min app  -1.13 ex  +1.08 (3132)
+C ADA retournement après financement       |  1min app  +0.10 ex  +0.12 (3129) |  5min app  +0.58 ex  +0.46 (3129) | 15min app  +1.32 ex  -0.55 (3129) | 60min app  +2.29 ex  -0.29 (3129)
+C BNB suite avant financement              |  1min app  +0.13 ex  -0.05 (3187) |  5min app  +0.49 ex  -0.66 (3186) | 15min app  -0.13 ex  -0.63 (3186) | 60min app  -0.94 ex  +0.58 (3186)
+C BNB retournement après financement       |  1min app  +0.10 ex  -0.28 (3189) |  5min app  +1.11 ex  -0.04 (3189) | 15min app  +0.84 ex  -0.82 (3189) | 60min app  +1.24 ex  -1.44 (3189)
+C LINK suite avant financement             |  1min app  -0.05 ex  +0.01 (3177) |  5min app  +1.17 ex  -0.26 (3176) | 15min app  +0.81 ex  +0.21 (3176) | 60min app  -6.89 ex  +0.77 (3176)
+C LINK retournement après financement      |  1min app  +0.33 ex  -0.07 (3173) |  5min app  +1.11 ex  +0.27 (3173) | 15min app  +2.39 ex  -0.13 (3173) | 60min app  +6.68 ex  +0.15 (3173)
+C AVAX suite avant financement             |  1min app  +0.13 ex  -0.00 (3172) |  5min app  +0.62 ex  +0.74 (3171) | 15min app  +2.46 ex  +0.85 (3171) | 60min app  -5.10 ex  +0.29 (3171)
+C AVAX retournement après financement      |  1min app  +0.73 ex  +0.12 (3180) |  5min app  +1.12 ex  +0.90 (3180) | 15min app  +3.26 ex  +0.11 (3180) | 60min app  +7.27 ex  -0.59 (3180)
+C LTC suite avant financement              |  1min app  -0.48 ex  -0.10 (3157) |  5min app  -0.21 ex  -0.67 (3156) | 15min app  -0.29 ex  -0.10 (3156) | 60min app  -3.21 ex  -0.46 (3156)
+C LTC retournement après financement       |  1min app  -0.04 ex  -0.45 (3148) |  5min app  +1.87 ex  +0.10 (3148) | 15min app  +2.46 ex  -0.64 (3148) | 60min app  +4.96 ex  -0.80 (3148)
+=== D. Minute de l'heure : meilleure minute choisie sur l'apprentissage, jugée à l'examen (1 min) ===
+D BTC   minute 59 sens +1 : app +0.46 pb, examen +0.00 pb
+D ETH   minute 59 sens +1 : app +0.74 pb, examen -0.11 pb
+D SOL   minute 44 sens +1 : app +1.07 pb, examen -0.08 pb
+D XRP   minute 59 sens +1 : app +0.90 pb, examen -0.17 pb
+D DOGE  minute 59 sens +1 : app +1.13 pb, examen -0.06 pb
+D ADA   minute 59 sens +1 : app +0.95 pb, examen +0.27 pb
+D BNB   minute 59 sens +1 : app +0.95 pb, examen +0.19 pb
+D LINK  minute 59 sens +1 : app +1.20 pb, examen +0.03 pb
+D AVAX  minute 59 sens +1 : app +1.25 pb, examen +0.08 pb
+D LTC   minute 59 sens +1 : app +0.91 pb, examen -0.07 pb
+=== E. Grosse bougie 1 min (> 6 écarts-types) : retournement ===
+E BTC retournement après choc              |  1min app  +0.47 ex  +3.05 (2381) |  5min app  +2.82 ex  +1.75 (2381) | 15min app  +3.22 ex  +1.69 (2381) | 60min app  +4.14 ex  +0.34 (2381)
+E ETH retournement après choc              |  1min app  +1.80 ex  +3.66 (2697) |  5min app  +6.55 ex  +2.41 (2697) | 15min app +10.52 ex  -0.08 (2697) | 60min app +10.57 ex  +0.14 (2697)
+E SOL retournement après choc              |  1min app  +2.42 ex  +3.42 (1842) |  5min app +13.64 ex  +3.12 (1842) | 15min app +15.32 ex  +7.58 (1842) | 60min app +24.81 ex  +8.64 (1842)
+E XRP retournement après choc              |  1min app  -1.61 ex  -0.68 (2468) |  5min app  +1.81 ex  -2.21 (2468) | 15min app  +2.31 ex  -2.99 (2468) | 60min app +19.92 ex  -3.82 (2468)
+E DOGE retournement après choc             |  1min app  -3.56 ex  +2.28 (2200) |  5min app  -1.11 ex  -1.14 (2200) | 15min app  +4.04 ex  +4.50 (2200) | 60min app  +9.61 ex  +5.12 (2200)
+E ADA retournement après choc              |  1min app  +2.39 ex  -5.34 (1735) |  5min app  +9.35 ex -11.42 (1735) | 15min app +13.48 ex  -5.80 (1735) | 60min app +23.36 ex -10.15 (1735)
+E BNB retournement après choc              |  1min app  -0.06 ex  -0.65 (2134) |  5min app  +3.40 ex  -0.33 (2134) | 15min app  +4.48 ex  +0.35 (2134) | 60min app  +4.54 ex  +5.09 (2134)
+E LINK retournement après choc             |  1min app  -4.89 ex  -2.50 (1803) |  5min app  -1.96 ex -10.78 (1803) | 15min app  +3.38 ex  -8.96 (1803) | 60min app  +8.00 ex  -3.36 (1803)
+E AVAX retournement après choc             |  1min app  -2.25 ex  -4.71 (1832) |  5min app  +8.19 ex  -1.16 (1832) | 15min app +14.88 ex  +2.43 (1832) | 60min app +37.78 ex  +4.99 (1832)
+E LTC retournement après choc              |  1min app  -2.17 ex  -0.65 (1933) |  5min app  +0.79 ex  -0.40 (1933) | 15min app  -0.89 ex  -3.33 (1933) | 60min app +12.44 ex  +1.09 (1933)
+
+Cas où brut > 4 pb à l'apprentissage ET à l'examen (barre des ordres limite) :
+  B ETH rattrape BTC 60 min : app +10.69 ex +5.66
+  B XRP rattrape BTC 15 min : app +5.27 ex +10.07
+  B XRP rattrape BTC 60 min : app +4.17 ex +11.99
+  B DOGE rattrape BTC 15 min : app +4.04 ex +27.87
+  B DOGE rattrape BTC 60 min : app +4.99 ex +29.12
+  B ADA rattrape BTC 5 min : app +4.79 ex +7.22
+  B ADA rattrape BTC 15 min : app +4.94 ex +18.31
+  B ADA rattrape BTC 60 min : app +6.11 ex +28.49
+  B LINK rattrape BTC 60 min : app +4.48 ex +19.87
+  B AVAX rattrape BTC 5 min : app +5.30 ex +16.92
+  B AVAX rattrape BTC 15 min : app +6.95 ex +26.09
+  B AVAX rattrape BTC 60 min : app +11.78 ex +28.73
+  B LTC rattrape BTC 15 min : app +4.15 ex +6.93
+  B LTC rattrape BTC 60 min : app +7.64 ex +9.93
+  E SOL retournement après choc 15 min : app +15.32 ex +7.58
+  E SOL retournement après choc 60 min : app +24.81 ex +8.64
+  E DOGE retournement après choc 15 min : app +4.04 ex +4.50
+  E DOGE retournement après choc 60 min : app +9.61 ex +5.12
+  E BNB retournement après choc 60 min : app +4.54 ex +5.09
+  E AVAX retournement après choc 60 min : app +37.78 ex +4.99
+Cas où brut > 12 pb aux deux (barre des ordres au marché) :
