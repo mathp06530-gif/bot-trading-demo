@@ -1,0 +1,210 @@
+[
+ {
+  "video_id": "2NI44nAh3co",
+  "titre": "BEST Bitcoin Trading Strategy EVER with PROOF tested 100 TIMES",
+  "n": 0,
+  "nom": "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
+   "marches_montres": [
+    "BTCUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": null
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 543,
+    "moy_pct": 0.564,
+    "gagnants_pct": 44.6,
+    "total_R": 46.1
+   },
+   "examen_2023_2026": {
+    "trades": 452,
+    "moy_pct": 0.17,
+    "gagnants_pct": 42.5,
+    "total_R": 5.6
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 2780,
+    "moy_pct": -0.374,
+    "gagnants_pct": 38.4,
+    "total_R": -180.7
+   },
+   "marches_positifs_dev": 4,
+   "marches_positifs_examen": 3,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 118,
+      "moy_pct": 0.045,
+      "gagnants_pct": 41.5,
+      "total_R": 0.2
+     },
+     "examen": {
+      "trades": 86,
+      "moy_pct": -0.102,
+      "gagnants_pct": 39.5,
+      "total_R": -6.4
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 127,
+      "moy_pct": 0.312,
+      "gagnants_pct": 46.5,
+      "total_R": 16.6
+     },
+     "examen": {
+      "trades": 104,
+      "moy_pct": 0.47,
+      "gagnants_pct": 50.0,
+      "total_R": 21.0
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 59,
+      "moy_pct": 1.848,
+      "gagnants_pct": 44.1,
+      "total_R": 5.0
+     },
+     "examen": {
+      "trades": 92,
+      "moy_pct": 0.118,
+      "gagnants_pct": 40.2,
+      "total_R": -2.2
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 123,
+      "moy_pct": 1.293,
+      "gagnants_pct": 46.3,
+      "total_R": 16.2
+     },
+     "examen": {
+      "trades": 84,
+      "moy_pct": -0.332,
+      "gagnants_pct": 38.1,
+      "total_R": -8.6
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 116,
+      "moy_pct": -0.057,
+      "gagnants_pct": 44.0,
+      "total_R": 8.2
+     },
+     "examen": {
+      "trades": 86,
+      "moy_pct": 0.625,
+      "gagnants_pct": 43.0,
+      "total_R": 1.9
+     }
+    }
+   },
+   "verdict": "CONFIRMÉE"
+  }
+ }
+]

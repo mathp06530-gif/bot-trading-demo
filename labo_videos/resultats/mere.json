@@ -1,3 +1,130 @@
 {
- "texte": "1 règle(s) tiennent en développement pour l'instant : il en faut au moins 2 pour fabriquer la stratégie mère. Elle se construira toute seule quand les vidéos arriveront."
+ "choix": {
+  "unite": "4h",
+  "regles": [
+   "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
+   "Donchian Channels + 200 EMA Trend Strategy"
+  ],
+  "k": 1,
+  "chef": "Donchian Channels + 200 EMA Trend Strategy",
+  "dev": {
+   "trades": 351,
+   "moy_pct": 2.553,
+   "gagnants_pct": 47.9,
+   "total_R": 66.4
+  },
+  "examen": {
+   "trades": 277,
+   "moy_pct": -0.191,
+   "gagnants_pct": 40.8,
+   "total_R": 0.7
+  }
+ },
+ "essais": [
+  {
+   "unite": "1d",
+   "regles": [
+    "Trading Rush - MACD Pullback Strategy",
+    "Trading Rush 200 MA + MACD Trend Following"
+   ],
+   "k": 1,
+   "chef": "Trading Rush - MACD Pullback Strategy",
+   "dev": {
+    "trades": 155,
+    "moy_pct": 1.216,
+    "gagnants_pct": 45.8,
+    "total_R": 20.4
+   },
+   "examen": {
+    "trades": 134,
+    "moy_pct": 1.114,
+    "gagnants_pct": 47.0,
+    "total_R": 20.5
+   }
+  },
+  {
+   "unite": "1d",
+   "regles": [
+    "Trading Rush - MACD Pullback Strategy",
+    "Trading Rush 200 MA + MACD Trend Following"
+   ],
+   "k": 2,
+   "chef": "Trading Rush - MACD Pullback Strategy",
+   "dev": {
+    "trades": 35,
+    "moy_pct": -1.402,
+    "gagnants_pct": 40.0,
+    "total_R": -0.3
+   },
+   "examen": {
+    "trades": 54,
+    "moy_pct": -1.648,
+    "gagnants_pct": 35.2,
+    "total_R": -7.3
+   }
+  },
+  {
+   "unite": "4h",
+   "regles": [
+    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
+    "Donchian Channels + 200 EMA Trend Strategy"
+   ],
+   "k": 1,
+   "chef": "Donchian Channels + 200 EMA Trend Strategy",
+   "dev": {
+    "trades": 351,
+    "moy_pct": 2.553,
+    "gagnants_pct": 47.9,
+    "total_R": 66.4
+   },
+   "examen": {
+    "trades": 277,
+    "moy_pct": -0.191,
+    "gagnants_pct": 40.8,
+    "total_R": 0.7
+   }
+  },
+  {
+   "unite": "4h",
+   "regles": [
+    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
+    "Donchian Channels + 200 EMA Trend Strategy"
+   ],
+   "k": 2,
+   "chef": "Donchian Channels + 200 EMA Trend Strategy",
+   "dev": {
+    "trades": 6,
+    "moy_pct": 6.917,
+    "gagnants_pct": 50.0,
+    "total_R": 1.4
+   },
+   "examen": {
+    "trades": 6,
+    "moy_pct": -4.848,
+    "gagnants_pct": 16.7,
+    "total_R": -3.6
+   }
+  },
+  {
+   "unite": "1h",
+   "regles": [
+    "Golden Cross 50/200 SMA"
+   ],
+   "k": 1,
+   "chef": "Golden Cross 50/200 SMA",
+   "dev": {
+    "trades": 839,
+    "moy_pct": 0.252,
+    "gagnants_pct": 42.3,
+    "total_R": -16.9
+   },
+   "examen": {
+    "trades": 867,
+    "moy_pct": 0.172,
+    "gagnants_pct": 43.0,
+    "total_R": -22.4
+   }
+  }
+ ],
+ "texte": "Choisie sur le développement : unité 4h, entrer quand au moins 1 règle(s) sur 2 sont d'accord (MACD + 200 EMA Bitcoin Trend Pullback Strategy, Donchian Channels + 200 EMA Trend Strategy) ; stop/objectif de « Donchian Channels + 200 EMA Trend Strategy ».\n\n- Développement : 351 trades, 2.553 % par trade, 47.9 % gagnants\n- **Examen 2023-2026 (jamais vu)** : 277 trades, -0.191 % par trade, 40.8 % gagnants → NE TIENT PAS"
 }

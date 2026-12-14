@@ -1,0 +1,172 @@
+[
+ {
+  "video_id": "zd15MyNmVsA",
+  "titre": "I took 200 Trades with Faster RSI... but this happened (Win Rate?)",
+  "n": 0,
+  "nom": "Connors RSI (CRSI) + EMA 200",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Connors RSI (CRSI) + EMA 200",
+   "marches_montres": [
+    "Gold Spot / US Dollar (XAUUSD)"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 3,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 10
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 3,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 90
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le Connors RSI est une formule spécifique combinant RSI, Streak RSI et Rate of Change (ROC), représenté ici de manière simplifiée par l'indicateur RSI."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 679,
+    "moy_pct": -0.179,
+    "gagnants_pct": 37.8,
+    "total_R": -71.8
+   },
+   "examen_2023_2026": {
+    "trades": 652,
+    "moy_pct": -0.155,
+    "gagnants_pct": 38.0,
+    "total_R": -88.5
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 4452,
+    "moy_pct": -0.115,
+    "gagnants_pct": 38.8,
+    "total_R": -354.4
+   },
+   "marches_positifs_dev": 3,
+   "marches_positifs_examen": 1,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 173,
+      "moy_pct": -0.467,
+      "gagnants_pct": 34.1,
+      "total_R": -37.3
+     },
+     "examen": {
+      "trades": 128,
+      "moy_pct": -0.217,
+      "gagnants_pct": 34.4,
+      "total_R": -31.5
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 151,
+      "moy_pct": 0.132,
+      "gagnants_pct": 39.7,
+      "total_R": -8.1
+     },
+     "examen": {
+      "trades": 139,
+      "moy_pct": -0.042,
+      "gagnants_pct": 41.7,
+      "total_R": -5.5
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 63,
+      "moy_pct": 0.028,
+      "gagnants_pct": 38.1,
+      "total_R": -4.9
+     },
+     "examen": {
+      "trades": 134,
+      "moy_pct": -0.478,
+      "gagnants_pct": 35.1,
+      "total_R": -25.5
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 159,
+      "moy_pct": 0.037,
+      "gagnants_pct": 41.5,
+      "total_R": -2.3
+     },
+     "examen": {
+      "trades": 122,
+      "moy_pct": -0.12,
+      "gagnants_pct": 36.1,
+      "total_R": -25.2
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 133,
+      "moy_pct": -0.513,
+      "gagnants_pct": 36.1,
+      "total_R": -19.2
+     },
+     "examen": {
+      "trades": 129,
+      "moy_pct": 0.088,
+      "gagnants_pct": 42.6,
+      "total_R": -0.8
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

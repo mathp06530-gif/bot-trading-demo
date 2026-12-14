@@ -1,0 +1,91 @@
+[
+ {
+  "video_id": "S_TF6tzU9js",
+  "titre": "I took 200 Trades with Vortex Indicator (Win Rate?)",
+  "n": 0,
+  "nom": "Vortex Indicator + 200 EMA + Parabolic SAR",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Vortex Indicator + 200 EMA + Parabolic SAR",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "vortex_plus",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "vortex_minus",
+      "n": 14,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "vortex_minus",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "vortex_plus",
+      "n": 14,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "parabolic_sar",
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Les indicateurs Vortex (VI+/VI-) et Parabolic SAR ne figurant pas dans la liste stricte des identifiants JSON autorisés, ils sont décrits sous les nom 'vortex_plus', 'vortex_minus' et 'parabolic_sar'."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : vortex_plus"
+  }
+ }
+]

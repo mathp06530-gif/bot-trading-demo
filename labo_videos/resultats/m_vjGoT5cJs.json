@@ -1,0 +1,208 @@
+[
+ {
+  "video_id": "m_vjGoT5cJs",
+  "titre": "I TESTED Golden Cross Strategy 200 TIMES... here's what happened!",
+  "n": 0,
+  "nom": "Golden Cross 50/200 SMA",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Golden Cross 50/200 SMA",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "sma",
+     "n": 200,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'unité de temps exacte est le 30 minutes (non disponible dans la liste standard, 1h choisi). Le filtre de tendance 1D avec l'EMA 9 ainsi que le niveau exact du stop loss 'en dessous du croisement' nécessitent une appréciation visuelle ou du multi-timeframe non exprimable directement dans les conditions simples."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 839,
+    "moy_pct": 0.252,
+    "gagnants_pct": 42.3,
+    "total_R": -16.9
+   },
+   "examen_2023_2026": {
+    "trades": 867,
+    "moy_pct": 0.172,
+    "gagnants_pct": 43.0,
+    "total_R": -22.4
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 4855,
+    "moy_pct": -0.173,
+    "gagnants_pct": 38.4,
+    "total_R": -451.2
+   },
+   "marches_positifs_dev": 3,
+   "marches_positifs_examen": 3,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 202,
+      "moy_pct": -0.269,
+      "gagnants_pct": 41.1,
+      "total_R": -13.0
+     },
+     "examen": {
+      "trades": 186,
+      "moy_pct": -0.117,
+      "gagnants_pct": 40.3,
+      "total_R": -19.3
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 209,
+      "moy_pct": 0.425,
+      "gagnants_pct": 42.1,
+      "total_R": -4.3
+     },
+     "examen": {
+      "trades": 184,
+      "moy_pct": -0.192,
+      "gagnants_pct": 37.0,
+      "total_R": -33.8
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 92,
+      "moy_pct": 1.505,
+      "gagnants_pct": 44.6,
+      "total_R": 7.2
+     },
+     "examen": {
+      "trades": 162,
+      "moy_pct": 0.869,
+      "gagnants_pct": 48.8,
+      "total_R": 26.4
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 199,
+      "moy_pct": 0.303,
+      "gagnants_pct": 46.2,
+      "total_R": 12.4
+     },
+     "examen": {
+      "trades": 165,
+      "moy_pct": 0.243,
+      "gagnants_pct": 45.5,
+      "total_R": -2.2
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 137,
+      "moy_pct": -0.16,
+      "gagnants_pct": 37.2,
+      "total_R": -19.2
+     },
+     "examen": {
+      "trades": 170,
+      "moy_pct": 0.148,
+      "gagnants_pct": 44.7,
+      "total_R": 6.5
+     }
+    }
+   },
+   "verdict": "CONFIRMÉE"
+  }
+ }
+]

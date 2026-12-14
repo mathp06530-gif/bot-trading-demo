@@ -1,0 +1,172 @@
+[
+ {
+  "video_id": "6o6mwZ0rPaY",
+  "titre": "Why 30% Win Rate Makes MORE Money Than 90% (TESTED 100 TIMES)",
+  "n": 0,
+  "nom": "Trading Rush 200 MA + MACD Trend Following",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Trading Rush 200 MA + MACD Trend Following",
+   "marches_montres": [
+    "S&P 500",
+    "EUR/USD",
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 2.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Aucune règle de vente à découvert n'est présentée, la stratégie est exclusivement testée à l'achat en tendance haussière."
+  },
+  "resultat": {
+   "unite": "1d",
+   "developpement_2018_2022": {
+    "trades": 33,
+    "moy_pct": 0.173,
+    "gagnants_pct": 45.5,
+    "total_R": 4.3
+   },
+   "examen_2023_2026": {
+    "trades": 60,
+    "moy_pct": -2.422,
+    "gagnants_pct": 31.7,
+    "total_R": -13.2
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 256,
+    "moy_pct": -0.86,
+    "gagnants_pct": 38.7,
+    "total_R": -10.6
+   },
+   "marches_positifs_dev": 3,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 5,
+      "moy_pct": 2.57,
+      "gagnants_pct": 60.0,
+      "total_R": 2.4
+     },
+     "examen": {
+      "trades": 13,
+      "moy_pct": -1.97,
+      "gagnants_pct": 30.8,
+      "total_R": -3.2
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 7,
+      "moy_pct": 0.147,
+      "gagnants_pct": 42.9,
+      "total_R": 0.5
+     },
+     "examen": {
+      "trades": 16,
+      "moy_pct": -2.168,
+      "gagnants_pct": 31.2,
+      "total_R": -3.7
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 5,
+      "moy_pct": -14.302,
+      "gagnants_pct": 20.0,
+      "total_R": -2.5
+     },
+     "examen": {
+      "trades": 7,
+      "moy_pct": -2.903,
+      "gagnants_pct": 28.6,
+      "total_R": -2.1
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 10,
+      "moy_pct": -1.622,
+      "gagnants_pct": 40.0,
+      "total_R": -0.1
+     },
+     "examen": {
+      "trades": 8,
+      "moy_pct": -1.576,
+      "gagnants_pct": 37.5,
+      "total_R": -0.6
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 6,
+      "moy_pct": 13.261,
+      "gagnants_pct": 66.7,
+      "total_R": 4.0
+     },
+     "examen": {
+      "trades": 16,
+      "moy_pct": -3.255,
+      "gagnants_pct": 31.2,
+      "total_R": -3.7
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

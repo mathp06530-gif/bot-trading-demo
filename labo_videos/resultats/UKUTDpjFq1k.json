@@ -1,0 +1,180 @@
+[
+ {
+  "video_id": "UKUTDpjFq1k",
+  "titre": "I TESTED Donchian Channels Strategy 200 TIMES (High Win Rate?)",
+  "n": 0,
+  "nom": "Donchian Channels + 200 EMA Trend Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Donchian Channels + 200 EMA Trend Strategy",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 20
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La condition visuelle exigeant que la bande opposée ait régressé récemment (pour valider le pullback) est difficilement modélisable en une seule instruction simple sans historique de creux/sommets de bande."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 330,
+    "moy_pct": 2.407,
+    "gagnants_pct": 47.6,
+    "total_R": 60.2
+   },
+   "examen_2023_2026": {
+    "trades": 273,
+    "moy_pct": -0.633,
+    "gagnants_pct": 39.6,
+    "total_R": -7.4
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 2161,
+    "moy_pct": 0.048,
+    "gagnants_pct": 40.5,
+    "total_R": -3.6
+   },
+   "marches_positifs_dev": 4,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 65,
+      "moy_pct": 4.012,
+      "gagnants_pct": 55.4,
+      "total_R": 24.4
+     },
+     "examen": {
+      "trades": 49,
+      "moy_pct": -0.259,
+      "gagnants_pct": 42.9,
+      "total_R": 1.8
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 74,
+      "moy_pct": 1.733,
+      "gagnants_pct": 44.6,
+      "total_R": 8.0
+     },
+     "examen": {
+      "trades": 45,
+      "moy_pct": 0.847,
+      "gagnants_pct": 40.0,
+      "total_R": -1.2
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 51,
+      "moy_pct": 7.82,
+      "gagnants_pct": 51.0,
+      "total_R": 13.8
+     },
+     "examen": {
+      "trades": 60,
+      "moy_pct": 1.822,
+      "gagnants_pct": 50.0,
+      "total_R": 15.4
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 75,
+      "moy_pct": 1.264,
+      "gagnants_pct": 48.0,
+      "total_R": 14.5
+     },
+     "examen": {
+      "trades": 60,
+      "moy_pct": -1.763,
+      "gagnants_pct": 36.7,
+      "total_R": -5.1
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 65,
+      "moy_pct": -1.361,
+      "gagnants_pct": 40.0,
+      "total_R": -0.4
+     },
+     "examen": {
+      "trades": 59,
+      "moy_pct": -3.422,
+      "gagnants_pct": 28.8,
+      "total_R": -18.2
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]
