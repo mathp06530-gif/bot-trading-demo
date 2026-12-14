@@ -34,11 +34,13 @@ jobs:
         run: python -m labo_videos.regarder --test
       - name: Regarder les vidéos pas encore lues (quota gratuit ~8 h/jour)
         run: python -m labo_videos.regarder ${{ github.ref_name == 'main' && '60' || '2' }}
+      - name: Tester chaque stratégie + fabriquer la stratégie mère
+        run: python -m labo_videos.lancer
       - name: Enregistrer les fiches
         run: |
           git config user.name "labo-videos"
           git config user.email "labo-videos@users.noreply.github.com"
-          git add labo_videos/fiches labo_videos/resultats 2>/dev/null || true
+          git add labo_videos/fiches labo_videos/resultats labo_videos/RESULTATS.md labo_videos/NOTES.md 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -qm "Labo vidéos : nouvelles fiches $(date -u +%Y-%m-%dT%H:%MZ)"
           for essai in 1 2 3 4; do

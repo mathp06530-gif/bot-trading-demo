@@ -34,16 +34,18 @@ Format :
    "gestion_du_risque": ["taille de position, % risqué, stop, objectif, déplacement du stop, prises partielles"],
    "filtres_et_exceptions": ["quand NE PAS trader, cas particuliers, conditions de marché à éviter"],
    "exemples_montres": ["chaque trade montré : date si visible, marché, entrée, stop, sortie, gagné/perdu"],
+   "erreurs_a_eviter": ["chaque erreur, piège, mauvais setup ou faute de débutant cité, et comment l'éviter en règle précise"],
    "conseils_generaux": ["psychologie, discipline, erreurs à éviter"],
    "idees_a_tester": ["toute idée testable même vague, reformulée de façon précise"]
  },
  "strategies": [ {
    "nom": str,
-   "marches_montres": [str], "unite_de_temps": "15m"|"1h"|"4h"|"1d",
+   "marches_montres": [str], "unite_de_temps": "1m"|"5m"|"15m"|"1h"|"4h"|"1d",
    "achat": [CONDITION...], "vente": [CONDITION...],      // toutes les conditions doivent être vraies (ET)
    "stop": STOP, "objectif": OBJECTIF,
    "sortie_achat": [CONDITION...], "sortie_vente": [CONDITION...],   // sorties sur signal, [] si aucune
    "duree_max_bougies": int|null,
+   "levier_conseille": int|null,
    "fidelite": 1-5,   // 5 = les règles ci-dessus sont exactement celles de la vidéo
    "manque": "ce qui n'a pas pu être traduit (jugement visuel, figures, news...)"
  } ]
@@ -113,9 +115,10 @@ def main():
         sys.exit(0 if r.status_code == 200 else 1)
     maxi = int(next((a for a in sys.argv[1:] if a.isdigit()), "5"))
     videos = json.load(open(os.path.join(ICI, "videos.json")))
-    # D'abord les vidéos qui ont l'air d'enseigner une stratégie testée, puis tout le reste.
-    motif = re.compile(r"strateg|tested|indicator|macd|rsi|ema|moving average|scalp|setup|pattern", re.I)
-    videos.sort(key=lambda v: not motif.search(v["titre"]))
+    # D'abord scalping / crypto / levier, puis les stratégies testées, puis tout le reste.
+    motif = re.compile(r"scalp|crypto|bitcoin|btc|leverage|1 min|5 min|minute", re.I)
+    motif2 = re.compile(r"strateg|tested|indicator|macd|rsi|ema|moving average|setup|pattern|win rate", re.I)
+    videos.sort(key=lambda v: (not motif.search(v["titre"]), not motif2.search(v["titre"])))
     faites = 0
     for v in videos:
         chemin = os.path.join(ICI, "fiches", v["id"] + ".json")
