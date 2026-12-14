@@ -26,7 +26,17 @@ Format :
 {
  "titre": str, "resume": "2-3 phrases en français",
  "a_une_strategie": true/false,   // false si la vidéo ne donne pas de règles précises (motivation, mindset, vlog...)
- "statistiques_annoncees": "ce que l'auteur annonce (taux de réussite, nb de tests...) ou null",
+ "statistiques_annoncees": "ce que l'auteur annonce (taux de réussite, nb de tests, période, marché, frais compris ou non) ou null",
+ "notes": {   // LE PLUS DE NOTES POSSIBLE, en français, même si la vidéo n'a pas de stratégie complète
+   "regles_exactes": ["chaque règle dite ou montrée, mot pour mot si possible, avec l'instant (mm:ss)"],
+   "reglages": ["tous les réglages chiffrés : périodes, multiplicateurs, niveaux, heures, sessions"],
+   "marches_et_unites": ["marchés et unités de temps montrés ou conseillés"],
+   "gestion_du_risque": ["taille de position, % risqué, stop, objectif, déplacement du stop, prises partielles"],
+   "filtres_et_exceptions": ["quand NE PAS trader, cas particuliers, conditions de marché à éviter"],
+   "exemples_montres": ["chaque trade montré : date si visible, marché, entrée, stop, sortie, gagné/perdu"],
+   "conseils_generaux": ["psychologie, discipline, erreurs à éviter"],
+   "idees_a_tester": ["toute idée testable même vague, reformulée de façon précise"]
+ },
  "strategies": [ {
    "nom": str,
    "marches_montres": [str], "unite_de_temps": "15m"|"1h"|"4h"|"1d",
@@ -103,6 +113,9 @@ def main():
         sys.exit(0 if r.status_code == 200 else 1)
     maxi = int(next((a for a in sys.argv[1:] if a.isdigit()), "5"))
     videos = json.load(open(os.path.join(ICI, "videos.json")))
+    # D'abord les vidéos qui ont l'air d'enseigner une stratégie testée, puis tout le reste.
+    motif = re.compile(r"strateg|tested|indicator|macd|rsi|ema|moving average|scalp|setup|pattern", re.I)
+    videos.sort(key=lambda v: not motif.search(v["titre"]))
     faites = 0
     for v in videos:
         chemin = os.path.join(ICI, "fiches", v["id"] + ".json")

@@ -5,6 +5,8 @@ name: Labo vidéos - Gemini regarde, on teste (SANS ORDRES)
 # Aucun ordre, aucun PC, aucun quota Claude.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "5 1 * * *"   # chaque nuit, 2 h 05 heure de Paris
   push:
     branches: [claude/project-thread-eafh4g]
     paths: ["labo_videos/**", ".github/workflows/videos.yml"]
@@ -30,3 +32,16 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Vérifier la clé Gemini
         run: python -m labo_videos.regarder --test
+      - name: Regarder les vidéos pas encore lues (quota gratuit ~8 h/jour)
+        run: python -m labo_videos.regarder ${{ github.ref_name == 'main' && '60' || '2' }}
+      - name: Enregistrer les fiches
+        run: |
+          git config user.name "labo-videos"
+          git config user.email "labo-videos@users.noreply.github.com"
+          git add labo_videos/fiches labo_videos/resultats 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "Labo vidéos : nouvelles fiches $(date -u +%Y-%m-%dT%H:%MZ)"
+          for essai in 1 2 3 4; do
+            git pull -q --rebase origin "${{ github.ref_name }}" && git push -q origin HEAD:"${{ github.ref_name }}" && break
+            sleep $((essai * 5))
+          done
