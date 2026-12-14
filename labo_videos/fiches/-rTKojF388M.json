@@ -1,0 +1,112 @@
+{
+ "titre": "Trading Rush - 36 leçons et vérités apprises après 6 ans de backtesting",
+ "resume": "La chaîne Trading Rush résume 6 ans de tests intensifs et de stratégies à travers 36 points essentiels. La vidéo aborde les indicateurs les plus fiables (MACD pour les pullbacks, ATR pour le stop-loss), l'illusion des retracements de Fibonacci, l'importance du money management (compounding à 1% du solde actuel), ainsi que l'avantage du swing trading par rapport au day trading en raison des frais de courtage.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite autour de 60% pour la stratégie de pullback MACD en tendance ; cible de ratio risque/récompense de 1.5:1 recommandée.",
+ "notes": {
+  "regles_exactes": [
+   "00:26 - Règle MACD (Point 1) : Identifier une tendance haussière, attendre que les lignes du MACD passent sous le niveau zéro (pullback), puis attendre un croisement haussier du MACD sous zéro pour acheter.",
+   "00:51 - Règle ATR (Point 2) : Ajouter la valeur de l'ATR (période 14 montrée) à la distance du stop-loss pour éviter de se faire sortir prématurément par le bruit de marché.",
+   "03:20 - Règle Breakout (Point 9 et 10) : Les cassures de range échouent dans la majorité des cas ; ne trader les cassures de résistance que dans le sens d'une tendance haussière établie.",
+   "06:14 - Règle Ratio Risque/Rendement (Point 19) : Viser un objectif de profit égal à 1.5 fois le risque (RR 1.5) constitue le juste milieu entre taux de réussite et rentabilité.",
+   "07:10 - Règle Compounding (Point 23) : Risquer 1% du capital actuel (et non du capital initial) à chaque trade pour maximiser la croissance géométrique et réduire le risque de ruine.",
+   "08:12 - Règle Débutant (Point 26) : Ne risquer que 0.1% par trade (ou trader en compte démo) pendant la phase d'apprentissage pour éviter d'exploser son compte."
+  ],
+  "reglages": [
+   "MACD : 12, 26, 9 (visible à 00:26)",
+   "ATR : période 14 (visible à 00:57)",
+   "Ratio risque/récompense recommandé : 1.5:1",
+   "Risque par trade recommandé : 1% du solde courant (ou 0.1% pour les débutants)"
+  ],
+  "marches_et_unites": [
+   "Forex (sessions et heures d'ouverture importantes)",
+   "Actions (première heure de marché)",
+   "Unités de temps supérieures recommandées pour les actions et pour limiter le bruit"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss placé au-delà du swing low avec marge ajoutée via l'ATR 14",
+   "Take-profit fixé à 1.5 fois la distance du stop-loss",
+   "Calcul de taille de position basé sur 1% du capital actuel (méthode Turtle Traders)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les cassures de range horizontal (la majorité sont de fausses cassures)",
+   "Éviter les retracements de Fibonacci (les tests démontrent leur inefficacité statistique)",
+   "Ne pas accumuler trop d'indicateurs (la simplicité surpasse la complexité)",
+   "Éviter le trading à haute fréquence sur de très faibles unités de temps à cause des frais et du bruit aléatoire"
+  ],
+  "exemples_montres": [
+   "Exemple de croisement MACD sous le niveau zéro dans une tendance haussière (00:36 - 00:46)",
+   "Exemple d'application du buffer ATR sur le stop-loss (01:05)",
+   "Exemple de fausse cassure de range (03:20)"
+  ],
+  "conseils_generaux": [
+   "Un winrate fixe n'existe pas : un système tourne autour d'une moyenne (ex. 60%) et varie entre 50% et 70%.",
+   "Le swing trading est généralement plus accessible et rentable que le day trading car moins impacté par les commissions.",
+   "Le money management est le facteur n°1 expliquant pourquoi 90% des traders perdent de l'argent.",
+   "Les Smart Money Concepts (SMC) ne sont que des concepts classiques de Price Action renommés de façon complexe."
+  ],
+  "idees_a_tester": [
+   "Tester l'ajout d'une marge d'1x ATR sous le dernier plus bas pour le stop-loss au lieu d'un stop serré.",
+   "Tester le croisement haussier MACD (12, 26, 9) sous la ligne zéro uniquement lorsque le cours est au-dessus d'une moyenne mobile de tendance."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Trading Rush - MACD Pullback Strategy",
+   "marches_montres": [
+    "Actions",
+    "Forex"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "fidelite": 3,
+   "manque": "Le filtre exact définissant la tendance haussière globale (ex. EMA 200 souvent utilisée sur la chaîne) n'est pas spécifié de manière chiffrée dans ce résumé, et le calcul précis de la distance du stop intégrant l'ATR n'est pas entièrement formalisable sans variable intermédiaire."
+  }
+ ],
+ "video_id": "-rTKojF388M",
+ "titre_youtube": "Best TESTED Trading Data in 10 mins",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.8-flash",
+ "lu_le": "2026-12-14T09:40Z"
+}
