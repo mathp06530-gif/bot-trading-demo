@@ -64,7 +64,7 @@ OBJECTIF = {"type": "rr", "valeur": float} | {"type": "pct", "valeur": float} | 
 """
 
 
-def _post(url, corps, essais=5):
+def _post(url, corps, essais=3):
     for i in range(essais):
         r = requests.post(url, params={"key": CLE}, json=corps, timeout=600)
         if r.status_code in (429, 500, 503):
@@ -74,17 +74,18 @@ def _post(url, corps, essais=5):
     return r
 
 
-def modele():
-    """Le modèle « flash » gratuit le plus récent qui sait générer du texte."""
+def modeles():
+    """Les modèles « flash » gratuits, du plus récent au plus ancien : chacun a son propre quota gratuit,
+    donc quand l'un est épuisé pour la journée, on passe au suivant."""
     if os.environ.get("GEMINI_MODELE"):
-        return os.environ["GEMINI_MODELE"]
+        return [os.environ["GEMINI_MODELE"]]
     r = requests.get(f"{API}/models", params={"key": CLE, "pageSize": 200}, timeout=60)
     r.raise_for_status()
     noms = [m["name"] for m in r.json().get("models", [])
             if "generateContent" in m.get("supportedGenerationMethods", [])
-            and re.fullmatch(r"models/gemini-[\d.]+-flash", m["name"])]
-    noms.sort(key=lambda n: [int(x) for x in re.findall(r"\d+", n)])
-    return noms[-1] if noms else "models/gemini-2.5-flash"
+            and re.fullmatch(r"models/gemini-[\d.]+-flash(-lite)?", m["name"])]
+    noms.sort(key=lambda n: ([int(x) for x in re.findall(r"\d+", n)], "lite" not in n), reverse=True)
+    return noms or ["models/gemini-2.5-flash"]
 
 
 def regarder(video_id, nom_modele):
@@ -92,7 +93,8 @@ def regarder(video_id, nom_modele):
         "contents": [{"parts": [
             {"file_data": {"file_uri": f"https://www.youtube.com/watch?v={video_id}"}},
             {"text": CONSIGNE}]}],
-        "generationConfig": {"responseMimeType": "application/json", "temperature": 0},
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0,
+                             "mediaResolution": "MEDIA_RESOLUTION_LOW"},
     }
     r = _post(f"{API}/{nom_modele}:generateContent", corps)
     if r.status_code != 200:
@@ -107,12 +109,13 @@ def regarder(video_id, nom_modele):
 def main():
     if not CLE:
         sys.exit("Pas de clé : ajoute le secret GitHub GEMINI_API_KEY.")
-    nom = modele()
-    print("Modèle :", nom)
+    liste = modeles()
+    print("Modèles (dans l'ordre) :", ", ".join(liste))
+    nom = liste.pop(0)
     if "--test" in sys.argv:
         r = _post(f"{API}/{nom}:generateContent", {"contents": [{"parts": [{"text": "Réponds juste : OK"}]}]})
         print("Test de la clé :", r.status_code, r.text[:200].replace("\n", " "))
-        sys.exit(0 if r.status_code == 200 else 1)
+        sys.exit(0 if r.status_code in (200, 429) else 1)  # 429 = quota du jour épuisé, la clé marche quand même
     maxi = int(next((a for a in sys.argv[1:] if a.isdigit()), "5"))
     videos = json.load(open(os.path.join(ICI, "videos.json")))
     # D'abord scalping / crypto / levier, puis les stratégies testées, puis tout le reste.
@@ -130,6 +133,10 @@ def main():
             continue
         print("Regarde", v["id"], v["titre"])
         fiche = regarder(v["id"], nom)
+        while "erreur" in fiche and fiche["erreur"][:3] == "429" and liste:
+            print(f"  -> quota gratuit de {nom} épuisé, on passe au modèle suivant")
+            nom = liste.pop(0)
+            fiche = regarder(v["id"], nom)
         if "erreur" in fiche and fiche["erreur"][:3] in ("429", "500", "503"):
             print("  -> quota du jour atteint ou Google occupé : on reprendra au prochain passage.", fiche["erreur"][:150])
             break

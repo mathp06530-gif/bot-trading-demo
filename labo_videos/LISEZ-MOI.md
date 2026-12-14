@@ -14,6 +14,6 @@ Tout tourne seul sur GitHub : ni PC, ni quota Claude. Aucun ordre, rien acheté.
    choisie sur le développement seulement, puis un seul passage à l'examen.
 5. `lancer.py` écrit `RESULTATS.md` (tableau + stratégie mère) et `NOTES.md` (toutes les notes par thème).
 
-Workflow : `.github/workflows/videos.yml`, chaque nuit à 2 h 05 (Paris). Pour arrêter : Actions > Labo vidéos > Disable.
+Workflow : `.github/workflows/videos.yml`, chaque nuit à 9 h 30 (Paris). Pour arrêter : Actions > Labo vidéos > Disable.
 Limite connue : les règles « première bougie de la séance », figures de chandeliers ou jugement visuel ne se
 traduisent pas encore toutes ; Gemini le note dans le champ `manque` de chaque fiche.
