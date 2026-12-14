@@ -1,0 +1,173 @@
+[
+ {
+  "video_id": "PsY0EqAq1IQ",
+  "titre": "The ONLY trading bot strategy that worked in 10 years (+1000 trades)",
+  "n": 0,
+  "nom": "Opening Range Breakout (ORB) Intraday",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Opening Range Breakout (ORB) Intraday",
+   "marches_montres": [
+    "SPY",
+    "QQQ",
+    "NI225",
+    "NIFTY"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 1,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 1,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [
+    {
+     "a": {
+      "ind": "heure",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 15.5
+    }
+   ],
+   "sortie_vente": [
+    {
+     "a": {
+      "ind": "heure",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 15.5
+    }
+   ],
+   "duree_max_bougies": 26,
+   "fidelite": 4,
+   "manque": "La condition exacte de l'identification de la bougie n°1 dépend de l'heure d'ouverture spécifique de la bourse concernée (ex: 9h30 pour les marchés US). Le stop loss est fixé au niveau opposé de la première bougie de la journée."
+  },
+  "resultat": {
+   "unite": "15m",
+   "developpement_2018_2022": {
+    "trades": 140574,
+    "moy_pct": -0.1,
+    "gagnants_pct": 25.6,
+    "total_R": -99101.5
+   },
+   "examen_2023_2026": {
+    "trades": 128999,
+    "moy_pct": -0.103,
+    "gagnants_pct": 22.5,
+    "total_R": -937908.3
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 768966,
+    "moy_pct": -0.099,
+    "gagnants_pct": 24.3,
+    "total_R": -37064249686458.9
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 31800,
+      "moy_pct": -0.107,
+      "gagnants_pct": 22.4,
+      "total_R": -50164.1
+     },
+     "examen": {
+      "trades": 26331,
+      "moy_pct": -0.098,
+      "gagnants_pct": 19.9,
+      "total_R": -837849.6
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 32091,
+      "moy_pct": -0.094,
+      "gagnants_pct": 25.7,
+      "total_R": -19045.7
+     },
+     "examen": {
+      "trades": 25906,
+      "moy_pct": -0.094,
+      "gagnants_pct": 22.0,
+      "total_R": -46694.4
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 15356,
+      "moy_pct": -0.1,
+      "gagnants_pct": 29.8,
+      "total_R": -1037.2
+     },
+     "examen": {
+      "trades": 25635,
+      "moy_pct": -0.113,
+      "gagnants_pct": 26.1,
+      "total_R": -11907.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 31475,
+      "moy_pct": -0.097,
+      "gagnants_pct": 26.5,
+      "total_R": -15942.3
+     },
+     "examen": {
+      "trades": 25416,
+      "moy_pct": -0.103,
+      "gagnants_pct": 20.9,
+      "total_R": -25499.9
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 29852,
+      "moy_pct": -0.102,
+      "gagnants_pct": 25.8,
+      "total_R": -12912.2
+     },
+     "examen": {
+      "trades": 25711,
+      "moy_pct": -0.104,
+      "gagnants_pct": 23.8,
+      "total_R": -15957.4
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]
