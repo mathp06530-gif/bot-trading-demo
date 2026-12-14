@@ -14,11 +14,13 @@
    "jeton": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
    "mise": 100.0,
    "stop_pct": 0.88,
-   "latent": 0.01,
+   "latent": -0.07,
    "lien": "https://www.geckoterminal.com/solana/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
    "reel": null,
-   "prix_actuel": 1.0020089638362548
-  },
+   "prix_actuel": 1.0011772112343529
+  }
+ ],
+ "fermes": [
   {
    "pool": "FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
    "nom": "FRONTIER / SOL",
@@ -29,13 +31,15 @@
    "jeton": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
    "mise": 100.0,
    "stop_pct": 2.0,
-   "latent": -2.0,
+   "latent": -2.01,
    "lien": "https://www.geckoterminal.com/solana/pools/FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
    "reel": null,
-   "prix_actuel": 0.817113725689962
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.8170827936918109,
+   "sortie": "stop",
+   "prix_sortie": 0.8170827936918109,
+   "euros": -3.01,
+   "ferme_le": "2026-12-14T11:28Z"
+  },
   {
    "pool": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
    "nom": "PENGUIN / SOL",
@@ -2319,6 +2323,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-14T11:28Z",
+   "message": "FRONTIER / SOL : stop touché, -3.01 €."
+  },
+  {
    "date": "2026-12-14T11:04Z",
    "message": "PENGUIN / SOL : OBJECTIF atteint, +7.29 €."
   },
@@ -2913,10 +2921,6 @@
   {
    "date": "2026-12-06T18:02Z",
    "message": "ACHAT FICTIF KMNO / USDC : mise 100.0 €, stop -1.0 %, objectif +2.1 %."
-  },
-  {
-   "date": "2026-12-06T17:23Z",
-   "message": "QI / SOL : OBJECTIF atteint, +9.66 €."
   }
  ],
  "derniere_bougie": {
@@ -2945,7 +2949,7 @@
   "6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL": "1796227200",
   "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777": "1796238900",
   "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": "1796478000",
-  "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg": "1797246900",
+  "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg": "1797247500",
   "3h9GhSUzozu2eRQ9MCLCeHWYshywm4mqbzPtz2h1zGMF": "1797019500",
   "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers": "1796239500",
   "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49": "1796317200",
@@ -2983,7 +2987,7 @@
   "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb": "1797119700",
   "ABrbDSKbDZRvn4oByMksSTQLmc5JZZ7c7U2zx1Lkmq1w": "1796443800",
   "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX": "1797247200",
-  "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1": "1797246900",
+  "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1": "1797247200",
   "7gkB2D1SqhUYgKrSpDU5cma4tK9efijHouYituABdJcG": "1796387100",
   "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9": "1796896500",
   "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF": "1796400000",
@@ -3045,11 +3049,11 @@
   "ANCx141SujgVdbKz9NTEH8F38qWsnyyXsVju64aU3qLB": "1796939400",
   "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct": "1797198900",
   "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR": "1796974800",
-  "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq": "1797246900",
+  "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq": "1797247200",
   "AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss": "1797025800",
   "HNPsPeDXAPN5keviUiJjzpGfATPNZb5PKpxtg1ex6kLp": "1797002700",
   "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE": "1797112800",
-  "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS": "1797247200",
+  "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS": "1797247500",
   "A8VhhAW1csun1CSdoeRYH8giZu8ZU8h4Swdj9cbjVGuP": "1797082200",
   "CFbnEbxiy5VB2d9cBz5dGKGAbuS9uP9NwoNvdrYHpYpz": "1797092700",
   "5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC": "1797084600",
@@ -3062,14 +3066,14 @@
   "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2": "1797174000",
   "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1": "1797247200",
   "4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS": "1797247200",
-  "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4": "1797246900",
+  "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4": "1797247200",
   "45ssPkUQs1ssbeDqxD2mZrMdJYAXF7GyQyhS5xDXuWC5": "1797246000"
  },
- "capital": -26.72,
- "encaisse": -126.72,
- "latent": -1.99,
+ "capital": -29.73,
+ "encaisse": -129.73,
+ "latent": -0.07,
  "gagnants": 43,
- "maj": "2026-12-14T11:26:18Z",
+ "maj": "2026-12-14T11:30:23Z",
  "reel": {
   "actif": false,
   "branche": true,
