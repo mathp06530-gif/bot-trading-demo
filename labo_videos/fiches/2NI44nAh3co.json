@@ -1,0 +1,164 @@
+{
+ "titre": "Trading Rush - MACD Trading Strategy Tested 100 Times on Bitcoin",
+ "resume": "Trading Rush teste la stratégie MACD combinée à la moyenne mobile exponentielle 200 (EMA 200) sur 100 trades sur le Bitcoin (BTC/USD). La stratégie exploite les croisements du MACD sous/au-dessus de la ligne zéro dans le sens de la tendance de fond donnée par l'EMA 200. Sur 100 trades avec un ratio risque/rendement de 1:1,5, la stratégie atteint un taux de réussite de 62 %.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "62 % de réussite sur 100 trades récents sur Bitcoin (BTCUSD en 30m) avec un ratio risque/rendement de 1:1,5. 62 gagnants, 38 perdants, 9 gains d'affilée max, 3 pertes d'affilée max. Frais non explicitement décomptés.",
+ "notes": {
+  "regles_exactes": [
+   "02:14 - Achat : La ligne MACD croise au-dessus de la ligne de signal, sous la ligne zéro (MACD < 0).",
+   "02:21 - Achat : La bougie d'entrée doit clôturer au-dessus de la moyenne mobile exponentielle 200 (EMA 200).",
+   "02:26 - Vente : La ligne MACD croise en dessous de la ligne de signal, au-dessus de la ligne zéro (MACD > 0).",
+   "02:32 - Vente : La bougie d'entrée doit clôturer en dessous de l'EMA 200.",
+   "03:00 - Stop Loss Achat : Placé juste sous le pullback récent (dernier creux / swing low).",
+   "03:04 - Stop Loss Vente : Placé juste au-dessus du pullback récent (dernier sommet / swing high).",
+   "03:09 - Prise de profit : Cible fixée à 1,5 fois la distance du stop loss (Ratio Risque/Rendement 1:1,5)."
+  ],
+  "reglages": [
+   "EMA : 200 périodes",
+   "MACD : réglages par défaut (12 rapide, 26 lente, 9 signal)",
+   "Ligne zéro du MACD servant de filtre"
+  ],
+  "marches_et_unites": [
+   "Bitcoin (BTC/USD sur Bitstamp)",
+   "Unité de temps : 30 minutes (30m visible sur TradingView)"
+  ],
+  "gestion_du_risque": [
+   "Ratio Risque/Rendement fixé strictement à 1:1,5",
+   "Stop loss placé sur le swing high/swing low précédent",
+   "Pas de déplacement de stop ni de prise partielle mentionnés"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre de positions à contre-tendance par rapport à l'EMA 200.",
+   "Éviter les marchés en range horizontal prolongé et sans volatilité directionnelle (la stratégie a besoin de tendance et de momentum pour fonctionner)."
+  ],
+  "exemples_montres": [
+   "Multiples exemples d'achats après repli sous l'EMA 200 avec croisement sous zéro qui repartent à la hausse.",
+   "Multiples exemples de ventes en tendance baissière sous l'EMA 200 avec croisement au-dessus de zéro."
+  ],
+  "erreurs_a_eviter": [
+   "Prendre un signal d'achat si le croisement MACD a lieu au-dessus de la ligne zéro.",
+   "Prendre un signal de vente si le croisement MACD a lieu en dessous de la ligne zéro.",
+   "Trader la stratégie dans un marché sans tendance où le cours oscille autour de l'EMA 200."
+  ],
+  "conseils_generaux": [
+   "Le score de fiabilité d'une stratégie et la régularité de la courbe de gains sont plus importants que le simple taux de réussite brut.",
+   "Les stratégies de suivi de tendance performent mal lors des phases de consolidation latérale prolongées."
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie MACD + EMA 200 sur d'autres cryptomonnaies à forte liquidité (ETH, SOL).",
+   "Filtrer les ranges avec un indicateur de volatilité ou de force de tendance comme l'ADX."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
+   "marches_montres": [
+    "BTCUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": null
+  }
+ ],
+ "video_id": "2NI44nAh3co",
+ "titre_youtube": "BEST Bitcoin Trading Strategy EVER with PROOF tested 100 TIMES",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.8-flash",
+ "lu_le": "2026-12-14T20:53Z"
+}

@@ -1,0 +1,128 @@
+{
+ "titre": "Trading Rush - Why High Win Rate Strategy Sucks (Data Proves It)",
+ "resume": "L'auteur analyse l'impact du ratio risque/rendement et du taux de réussite sur la rentabilité à travers des centaines de backtests. Les données montrent que viser un taux de réussite très élevé avec de petits objectifs ou des stop loss trop larges conduit à une sous-performance et de forts drawdowns. Le ratio idéal recommandé pour les traders débutants se situe autour de 1.5:1, offrant un équilibre optimal entre profitabilité, drawdown et confort psychologique.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Backtests sur l'indice S&P 500 (1D, 2h, 30m, 5m), EUR/USD (1h) et EUR/JPY (30m). Sur 1D avec stop à 2x ATR et 1% de risque par trade : 0.25x R:R = 81.7% win rate (+4.09% profit) ; 1x R:R = 61% win rate (+52.24%) ; 1.5x R:R = 53.4% win rate (+85.77%) ; 5x R:R = 29.6% win rate (+184.10% profit mais 7-8 pertes consécutives possibles). Frais non précisés.",
+ "notes": {
+  "regles_exactes": [
+   "01:51 : La stratégie d'achat comporte trois étapes principales.",
+   "01:55 : Première étape : Le prix de clôture doit être au-dessus de la moyenne mobile à 200 périodes.",
+   "02:00 : Deuxième étape : L'indicateur MACD doit réaliser un croisement haussier (ligne MACD croisant au-dessus du signal) en dessous du niveau zéro.",
+   "02:05 : Troisième étape : Utiliser l'indicateur ATR pour fixer le stop loss (base testée à 2x ATR).",
+   "07:32 : La cible de profit optimale pour un débutant est à 1.5x le risque (R:R de 1.5:1), offrant environ 50-53% de taux de réussite."
+  ],
+  "reglages": [
+   "Moyenne mobile : 200 périodes (SMA 200 montrée sur le graphique)",
+   "MACD : paramètres standards par défaut (12, 26, 9)",
+   "ATR : période standard (14)",
+   "Stop Loss : 2x ATR",
+   "Take Profit : 1.5x le risque (ratio 1.5:1) recommandé comme compromis idéal"
+  ],
+  "marches_et_unites": [
+   "S&P 500 (1D, 2h, 30m, 5m)",
+   "EUR/USD (1h)",
+   "EUR/JPY (30m)"
+  ],
+  "gestion_du_risque": [
+   "Risque fixe de 1% du capital par trade",
+   "Stop Loss placé à 2x ATR sous le point d'entrée",
+   "Objectif de profit à 1.5x le stop loss (1.5:1) pour équilibrer drawdown et taux de gain"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas acheter si le cours est en dessous de la MA 200",
+   "Ne pas prendre de croisement MACD si celui-ci a lieu au-dessus de la ligne zéro",
+   "Éviter de viser de trop gros R:R (3x à 5x) sur de petites unités de temps ou des tendances de faible qualité"
+  ],
+  "exemples_montres": [
+   "01:51 : Exemple d'achat sur S&P 500 en daily au-dessus de la SMA 200 lors d'un croisement MACD sous 0, sortie gagnante sur le Take Profit."
+  ],
+  "erreurs_a_eviter": [
+   "Chasser un taux de victoire de 80-90% en réduisant drastiquement son objectif de gain : cela détruit l'espérance mathématique",
+   "Élargir son Stop Loss (ex: 10x ou 20x ATR) uniquement pour gonfler artificiellement son taux de réussite : cela expose à des drawdowns catastrophiques",
+   "Viser un R:R démesuré (5:1) en tant que débutant : le taux de gain tombe sous 30%, ce qui est émotionnellement ingérable (séries de 7 à 10 pertes d'affilée)"
+  ],
+  "conseils_generaux": [
+   "La tendance est votre alliée, particulièrement sur petit compte",
+   "Un taux de réussite faible ne signifie pas une stratégie non rentable, mais exige une discipline psychologique d'acier",
+   "Le ratio 1.5:1 est la zone idéale ('sweet spot') pour les débutants"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie 200 SMA + MACD avec un ratio 1.5:1 sur indices et devises en daily et 1h",
+   "Tester un trailing stop basé sur l'ATR au lieu d'un TP fixe lors des tendances fortes"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Trading Rush 200 MA + MACD Trend Following",
+   "marches_montres": [
+    "S&P 500",
+    "EUR/USD",
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 2.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Aucune règle de vente à découvert n'est présentée, la stratégie est exclusivement testée à l'achat en tendance haussière."
+  }
+ ],
+ "video_id": "6o6mwZ0rPaY",
+ "titre_youtube": "Why 30% Win Rate Makes MORE Money Than 90% (TESTED 100 TIMES)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.8-flash",
+ "lu_le": "2026-12-14T20:57Z"
+}

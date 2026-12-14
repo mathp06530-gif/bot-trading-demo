@@ -1,0 +1,60 @@
+{
+ "titre": "Pourquoi la règle des 1% de risque détruit le compte des débutants",
+ "resume": "Trading Rush démontre à l'aide d'une simulation de 10 000 bots effectuant 10 000 trades que la règle classique des 1% de risque par trade est inadaptée aux débutants sans avantage statistique (edge), entraînant plus de 70% de probabilité de subir un drawdown de 50%. L'auteur partage son expérience personnelle de destruction de compte par trading revanchard et préconise un risque strict de 0,1% par trade pour les débutants, avant de monter à 1% ou 2% uniquement une fois qu'un réel edge (+5%) est acquis.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Simulation Monte Carlo / bots : 10 000 bots prenant 10 000 trades chacun. Avec 0% d'edge et un R:R de 2:1 (winrate 33,3%), risquer 1% entraîne 71,8% de chance de perdre 50% du capital, et risquer 2% monte à 85,6%. Avec 0,1% de risque, la probabilité de drawdown de 50% chute à 0,0%. Avec un edge de +5%, le risque de drawdown à 1% de risque tombe à 0,1%.",
+ "notes": {
+  "regles_exactes": [
+   "00:06 : La règle classique des 1% de risque peut conduire à détruire son compte si l'on ne possède pas d'avantage statistique.",
+   "01:34 : Erreur du trader débutant qui double sa mise (risquer 50$ sur un compte de 100$) pour tenter de refaire ses pertes en un seul trade (revenge trading).",
+   "04:28 : Les 3 facteurs clés de l'espérance mathématique : 1) Le ratio Risque/Rendement (Reward to Risk). 2) Le taux de gain (Win Rate). 3) Le pourcentage de risque par trade.",
+   "05:53 : Règle préconisée pour les débutants : risquer au maximum 0,1% du capital par trade pendant la phase d'apprentissage.",
+   "06:21 : Augmenter le risque à 1% ou 2% uniquement lorsqu'on a suffisamment d'expérience et une stratégie démontrant au moins 5% d'avantage statistique au-delà du point mort."
+  ],
+  "reglages": [
+   "Risque par trade débutant : 0,1% du capital",
+   "Risque par trade professionnel avec edge : 1% à 2% du capital",
+   "Seuil de drawdown critique analysé : 50% du capital total",
+   "Edge statistique minimum requis pour passer à 1% de risque : +5% au-dessus du winrate de rentabilité (breakeven)"
+  ],
+  "marches_et_unites": [
+   "Applicable à tous les marchés (Forex, Actions, Crypto, Futures)",
+   "Unités de temps courtes mentionnées lors de l'anecdote personnelle, mais les calculs s'appliquent à toute unité de temps"
+  ],
+  "gestion_du_risque": [
+   "Pour un trader sans edge (win rate au seuil de rentabilité), risquer 1% par trade donne entre 60% et 80% de chances de diviser son compte par deux.",
+   "Risquer 2% ou plus sans edge amène plus de 85% à 90% de probabilité de perdre l'essentiel de son capital.",
+   "À 0,1% de risque par trade, le risque de ruine ou de drawdown majeur (50%) est ramené à quasiment 0,0%, permettant d'apprendre sans pression émotionnelle.",
+   "Ne jamais augmenter la taille de ses positions après une série de pertes pour essayer de se refaire rapidement."
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas utiliser les règles de risque des traders professionnels (1-2%) tant qu'on n'a pas validé statistiquement un edge sur un grand échantillon de trades."
+  ],
+  "exemples_montres": [
+   "00:43 : Compte initial de 150$. Perte de 50$ (33% du compte) en une série de trades consécutifs perdants en day trading.",
+   "01:34 : Trade revanchard risquant 50$ d'un coup sur un compte tombé à 100$, trade perdu en quelques minutes (compte à 50$).",
+   "02:44 : Dernier trade risquant les 50$ restants (tout ou rien), trade perdu en quelques minutes (compte à 0$, liquidation totale)."
+  ],
+  "erreurs_a_eviter": [
+   "Revenge trading : vouloir récupérer une perte rapidement en augmentant sa mise ou en forçant des trades hors stratégie.",
+   "Suivre aveuglément la règle des 1% de risque des 'gurus' quand on est débutant sans historique ni avantage avéré.",
+   "Risquer 2% à 5% par position, ce qui garantit mathématiquement de lourdes pertes en cas de série noire normale.",
+   "Paniquer après une perte normale et abandonner son plan de trading."
+  ],
+  "conseils_generaux": [
+   "La préservation du capital est la priorité absolue du débutant.",
+   "Le stress et les réactions physiques intenses (sueurs, palpitations) sont le symptôme d'un risque financier excessif par rapport au capital ou à la tolérance psychologique.",
+   "Même une excellente stratégie traverse des séries de pertes ; la taille de position doit permettre de traverser ces séries sans impacter le moral ou le capital."
+  ],
+  "idees_a_tester": [
+   "Simuler les courbes d'équité en réduisant le risque par trade de 1% à 0,1% ou 0,25% lors de la phase de test d'une nouvelle stratégie.",
+   "Calculer le Max Drawdown théorique d'une stratégie selon différentes tailles de risque (0,1%, 0,5%, 1%, 2%) via simulation Monte Carlo."
+  ]
+ },
+ "strategies": [],
+ "video_id": "AwLyX1ZbOhE",
+ "titre_youtube": "Why the 1% RULE will BLOW up your Small Trading Account (TESTED 10000 TIMES)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.8-flash",
+ "lu_le": "2026-12-14T20:56Z"
+}
