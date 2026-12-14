@@ -32,14 +32,36 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Vérifier la clé Gemini
         run: python -m labo_videos.regarder --test
-      - name: Regarder les vidéos pas encore lues (quota gratuit ~8 h/jour)
-        run: python -m labo_videos.regarder ${{ github.ref_name == 'main' && '60' || '2' }}
-      - name: Tester chaque stratégie + fabriquer la stratégie mère
-        run: python -m labo_videos.lancer
-      - name: Enregistrer les fiches
+      - name: Regarder les vidéos pas encore lues (quota gratuit ~8 h/jour), en enregistrant toutes les 3 vidéos
+        env:
+          PYTHONUNBUFFERED: "1"
         run: |
           git config user.name "labo-videos"
           git config user.email "labo-videos@users.noreply.github.com"
+          total=${{ github.ref_name == 'main' && '60' || '2' }}
+          debut=$(date +%s)
+          for tour in $(seq 1 $(( (total + 2) / 3 ))); do
+            reste=$(( 150 - ($(date +%s) - debut) / 60 ))
+            [ "$reste" -le 5 ] && break
+            avant=$(ls labo_videos/fiches/*.json 2>/dev/null | wc -l)
+            LIMITE_MINUTES=$reste python -m labo_videos.regarder 3 || true
+            apres=$(ls labo_videos/fiches/*.json 2>/dev/null | wc -l)
+            git add labo_videos/fiches
+            if ! git diff --cached --quiet; then
+              git commit -qm "Labo vidéos : nouvelles fiches $(date -u +%Y-%m-%dT%H:%MZ)"
+              for essai in 1 2 3 4 5; do
+                git pull -q --rebase origin "${{ github.ref_name }}" && git push -q origin HEAD:"${{ github.ref_name }}" && break
+                sleep $((essai * 5))
+              done
+            fi
+            [ "$apres" -le "$avant" ] && break   # quota atteint ou plus rien à regarder
+          done
+      - name: Tester chaque stratégie + fabriquer la stratégie mère
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python -m labo_videos.lancer
+      - name: Enregistrer les fiches
+        run: |
           git add labo_videos/fiches labo_videos/resultats labo_videos/RESULTATS.md labo_videos/NOTES.md 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -qm "Labo vidéos : nouvelles fiches $(date -u +%Y-%m-%dT%H:%MZ)"
