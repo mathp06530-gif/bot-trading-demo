@@ -120,7 +120,11 @@ def main():
     motif2 = re.compile(r"strateg|tested|indicator|macd|rsi|ema|moving average|setup|pattern|win rate", re.I)
     videos.sort(key=lambda v: (not motif.search(v["titre"]), not motif2.search(v["titre"])))
     faites = 0
+    fin = time.time() + 60 * float(os.environ.get("LIMITE_MINUTES", "150"))
     for v in videos:
+        if time.time() > fin:
+            print("Temps du tour écoulé : la suite au prochain passage.")
+            break
         chemin = os.path.join(ICI, "fiches", v["id"] + ".json")
         if os.path.exists(chemin) or faites >= maxi:
             continue
