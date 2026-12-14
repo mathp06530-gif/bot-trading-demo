@@ -1,0 +1,71 @@
+{
+ "titre": "Comment filtrer les mauvais marchés pour augmenter son taux de réussite (10 000 trades analysés)",
+ "resume": "À partir de l'analyse de 10 000 trades et 50 stratégies, la vidéo démontre que le taux de réussite dépend principalement des conditions de marché plutôt que des indicateurs magiques. L'auteur présente plusieurs méthodes et outils de filtrage (EMA 200 / TR EMA, détection de marchés hachés, alignement multi-unités de temps, action des prix et gestion rigoureuse) pour éviter les phases néfastes et améliorer significativement ses résultats.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "10 000 trades testés sur 50 stratégies. Conditions de marché défavorables : taux de réussite médian de 36 % (30-40 %). Conditions idéales : taux de réussite médian de 75,5 % (60-70 %). Filtre TR EMA : passage de 45 % à 50 % de win rate et doublement des gains. Filtre TR Choppy Market : gain d'environ 10 points de pourcentage de win rate (de 30 % à 41 %). Outil multi-timeframe (Trend Finder) : +10 points de pourcentage de win rate.",
+ "notes": {
+  "regles_exactes": [
+   "04:47 : Méthode 1 - Utiliser une EMA 200 sur le graphique. Dans une tendance saine et forte, le prix reste éloigné de l'EMA 200. Si le prix commence à traverser fréquemment l'EMA 200 ou colle à celle-ci, le marché est lent/en range : ne pas trader en suivi de tendance.",
+   "05:09 : Utiliser l'indicateur TR EMA : l'EMA devient verte lors des tendances fortes et devient noire ou disparaît lors des marchés plats/lents.",
+   "08:27 : Méthode 2 - Observation de l'alternance des couleurs de bougies. Tendance propre : succession de bougies vertes consécutives à la hausse avec très peu de rouge. Marché haché (choppy) : alternance constante de bougies rouges et vertes, même si la direction globale monte.",
+   "09:14 : Utiliser l'indicateur TR Choppy Market : la ligne monte lorsque le mouvement est propre et s'effondre vers zéro lors des phases hachées.",
+   "11:12 : Méthode 3 - Analyse multi-unités de temps (Trend Finder). Prendre un trade uniquement dans le sens de la tendance des unités de temps supérieures (par exemple vérifier le 30m, 1h, 2h, 4h avant de trader en 5m ou 15m) pour ne pas acheter un simple pullback haussier au sein d'une tendance baissière majeure.",
+   "14:20 : Méthode 4 - Épuisement de l'action des prix. Si dans une tendance haussière le prix échoue à dépasser le sommet précédent (rejet de résistance / double top potentiel), arrêter immédiatement de prendre de nouveaux achats.",
+   "16:04 : Méthode 5 - Suivi de la courbe de gains (Profit Graph). Si le taux de réussite chute de façon anormale par rapport au taux historique (ex: chute de 60 % attendu à 30 %), arrêter de trader le système tel quel et s'adapter au nouveau régime de marché.",
+   "20:28 : Méthode 6 - Utilisation d'une checklist pré-trade stricte (méthode du pilote d'avion) pour valider chaque condition (tendance, support/résistance, absence de marché choppy, risque/rendement, stop loss) avant toute entrée.",
+   "22:33 : Méthode 7 - Détection visuelle des anomalies de volatilité. Si les bougies deviennent subitement gigantesques avec des gaps et des mouvements chaotiques anormaux par rapport aux références historiques, suspendre les stratégies habituelles."
+  ],
+  "reglages": [
+   "EMA 200 périodes pour déterminer la force de la tendance et les phases de range",
+   "Unités de temps comparées pour le multi-timeframe : 5m, 15m, 30m, 1h, 2h, 4h, 1D",
+   "Risque par trade montré sur les graphiques de suivi : 2 % par trade"
+  ],
+  "marches_et_unites": [
+   "Forex (exemples affichés : EURUSD, EURJPY, USDJPY, GBPUSD, GBPJPY)",
+   "Marchés boursiers (actions)",
+   "Unités de temps montrées : 5m, 15m, 30m, 1h, 2h, 4h, 1D"
+  ],
+  "gestion_du_risque": [
+   "Risque fixe par position montré à 2 % du capital",
+   "Validation obligatoire du ratio risque/rendement avant d'entrer",
+   "Stop loss systématiquement défini avant d'entrer sur le marché"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader en suivi de tendance lorsque le prix oscille autour de la moyenne mobile 200",
+   "Ne pas entrer en tendance haussière si le prix n'arrive plus à former de plus hauts (perte de momentum sur résistance)",
+   "Ne pas trader à l'achat sur petite UT si les grandes UT (1h, 4h) sont en tendance baissière",
+   "Cesser le trading ou modifier la stratégie lors de pics de volatilité anormaux (krachs, annonces de guerre/news macroéconomiques brutales)",
+   "Éviter les marchés hachés identifiés par l'alternance rapide des couleurs de bougies"
+  ],
+  "exemples_montres": [
+   "Exemple d'une tendance haussière avec creux et sommets réguliers par rapport à une tendance haussière hachée (choppy) générant de faux signaux",
+   "Exemple d'un pullback haussier en 15m qui s'est avéré être une simple correction d'une tendance baissière majeure en 4h",
+   "Relevés de backtest comparant 100 trades avec et sans filtre TR EMA (win rate passant de 45 % à 50 %)",
+   "Relevés comparant des séries de trades avec et sans indicateur de marché haché (win rate passant de 30 % à 41 %)"
+  ],
+  "erreurs_a_eviter": [
+   "Penser qu'un taux de réussite dépend uniquement d'une stratégie ou d'un indicateur miracle alors qu'il dépend avant tout de la condition du marché",
+   "Trader chaque mouvement haussier sur petite unité de temps sans regarder la tendance de fond sur les unités supérieures",
+   "Continuer d'acheter aveuglément alors que les acheteurs montrent un épuisement visible sous une zone de résistance",
+   "Paniquer lorsque le marché va contre soi au lieu de suivre une procédure / checklist préétablie",
+   "Continuer à trader de la même manière lorsque la courbe de gains subit une baisse anormale indiquant un changement de régime de marché"
+  ],
+  "conseils_generaux": [
+   "Conserver une bibliothèque de captures d'écran de configurations idéales passées pour pouvoir repérer instantanément quand le marché actuel devient anormal ou haché",
+   "Tenir un journal rigoureux et tracer sa courbe de performance (equity curve) pour détecter les anomalies de comportement du marché",
+   "Agir comme un pilote de ligne : exécuter une checklist étape par étape avant d'appuyer sur le bouton d'entrée"
+  ],
+  "idees_a_tester": [
+   "Tester l'ajout d'une condition d'écart minimal entre le prix et l'EMA 200 pour valider un signal de suivi de tendance",
+   "Tester un filtre d'alignement de tendance : interdire tout achat en 5m/15m si la clôture est sous l'EMA 200 sur 1h et 4h",
+   "Tester un filtre de bougies consécutives : exiger au moins 2 ou 3 bougies de même couleur dans la direction du trade avant de valider le signal",
+   "Tester l'arrêt temporaire du trading (circuit breaker) si la performance sur les 20 derniers trades dévie de plus de 2 écarts-types sous la moyenne historique"
+  ]
+ },
+ "strategies": [],
+ "video_id": "L4VDtcIWG-E",
+ "titre_youtube": "10,000 Trades Proved Everything You Know About Win Rate Is Wrong",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.7-flash",
+ "lu_le": "2026-12-14T21:17Z"
+}
