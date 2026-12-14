@@ -84,6 +84,25 @@ déjà en robot papier (listings/). C'est le seul « trade rapide » mesuré pos
 
 Pas de robot papier lancé : rien n'a passé l'examen.
 
+## Tour 2 (14/12, demandes de Mathis : « il y a forcément d'autres scalpings », « et sur Coinbase ? », « bougies 15 min à 4 h pour moins de trades »)
+
+| Piste | Test | Résultat | Verdict |
+|---|---|---|---|
+| **Achat juste après l'ouverture d'une nouvelle paire Coinbase** (la crypto a déjà un perpétuel) | 170 ouvertures 2021-26 (API Coinbase), entrée au marché 1 min après la 1re cotation, sortie 15 min, frais + 10 pb de glissement par côté | 2021-23 : +0,40 %/trade (médiane -0,26 %) ; 2024-26 : **+0,99 %/trade**, médiane +0,32 %, 55 % gagnants ; sans les 5 meilleurs +0,40 % ; témoin (7 jours avant) -0,2 % ; 2025 : 67 ouvertures +1,1 % | **PROMETTEUR** → robot papier (piste C du robot listings) |
+| Achat après annonce de listing OKX | 38 annonces seulement (l'API ne remonte qu'à 2025) | 60 min : +0,5 %/trade, 55 % gagnants | trop peu d'historique, à revoir |
+| Achat à l'ouverture Upbit (Corée) | 172 ouvertures 2021-26 | la hausse a lieu AVANT (+1,1 % dans l'heure d'avant) ; achat 60 min : médiane -5 % | rejeté |
+| Vente à l'ouverture Upbit | mêmes 172 | moyenne +0,6 à +1,2 % mais médiane négative, 47 % gagnants (montagnes russes) | rejeté |
+| Chiffres US (emploi, inflation, Fed) : suivre ou contrer la bougie de 8 h 30 / 14 h | 6 cryptos, 108 réglages | 1/108 positif, moins que la minute témoin sans annonce | rejeté |
+| Rebonds limite avec frais MEXC (0 % maker, 0,02 % taker) | 1/5/15 min, 19 440 réglages | 1 min : 0 ; 5 et 15 min : aucun réglage tous marchés positif à l'examen | rejeté : même SANS frais, la sélection adverse fait perdre |
+| Cassure de volatilité Larry Williams (1 trade/jour) | 10 cryptos, k 0,3-1 | -17 à -24 pb/trade | rejeté |
+| Momentum 1re demi-heure → dernière (Wen et al. 2022) | 10 cryptos | -12 à -16 pb | rejeté (disparu) |
+| **Cassure de canal 4 h (Donchian 100, stop 2-3 ATR, sortie canal 50)** | 15 min/30 min/1 h/4 h, 96 réglages | 4 h N=100 : examen 2024-26 **+0,4 à +0,5 %/trade** sur 10 cryptos ensemble (prix mélangés -0,4 à -1 %) ; 20 % de gagnants, 2025 négatif ; 15 min-1 h : rien | tient, mais c'est du suivi de tendance de plusieurs jours (pas du scalping) et c'est déjà ce que fait le bot « Élan crypto » 4 h |
+| Sniping de memecoins au lancement | études + notre robot papier memecoins | Solidus Labs (2025) : ~98 % des jetons pump.fun = arnaques/pump & dump ; les « snipers » gagnants sont surtout les créateurs eux-mêmes (Pine Analytics) ; notre soldat memecoins papier : 100 € → -22 € en 12 jours (41 gagnants / 115) | rejeté |
+
+Effet du levier sur la cassure 4 h : stop médian à 4,8 % du prix, donc **x25 = liquidation avant le stop** (ruine 100 %). Pour risquer 2 % du compte par trade, il faut un levier effectif de ~x0,4 : médiane après 1 an ≈ 96 €, 19 % de chances de doubler, 52 % de finir perdant.
+
+Conclusion du tour 2 : une seule piste rapide nouvelle à suivre, **l'ouverture Coinbase** (scalp de 15 min, ~4 à 6 occasions par mois en 2025). Elle passe en robot papier, sans ordre, pour la confirmer en direct.
+
 ## Fichiers
 
 - `telecharger.py` : bougies 1 min Binance → .npz
@@ -92,6 +111,9 @@ Pas de robot papier lancé : rien n'a passé l'examen.
 - `suiveur_btc.py`, `choc.py` : vrais backtests des deux pistes les plus prometteuses
 - `ecart.py` : écart achat/vente réel (market making)
 - `levier.py` : Monte Carlo du levier x1/x5/x25
+- `lent.py`, `analyse_lent.py`, `levier_lent.py` : bougies 15 min à 4 h (cassure de canal, Larry Williams, momentum du jour)
+- `macro.py` : chiffres US
+- `evenements/` : collecte des ouvertures OKX/Coinbase/Upbit (`collecte.py`, `ev_*.json`) et backtest (`etude.py`, `SENS=-1` pour la vente)
 - `resultats/` : sorties brutes
 
 Lancer : `python telecharger.py DONNEES && python labo.py DONNEES RES 1` (puis 5, 15) `&& python analyse.py RES`.

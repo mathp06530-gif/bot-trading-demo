@@ -15,12 +15,13 @@ Famille testée (toutes les recettes « scalping 1 min » publiées s'y ramènen
 Frais : maker 0,02 %, taker 0,055 % par côté (BYDFi/MoonX perpétuels), glissement stop
 1 pb (BTC/ETH) ou 3 pb (autres).
 """
-import sys, json, itertools
+import sys, json, itertools, os
 import numpy as np
 from numba import njit
 from pathlib import Path
 
-MAKER, TAKER, EPS = 0.0002, 0.00055, 0.0001
+# Frais : MoonX/BYDFi par défaut ; FRAIS_MAKER / FRAIS_TAKER pour une autre plateforme (ex. MEXC 0 / 0,0002)
+MAKER = float(os.environ.get("FRAIS_MAKER", 0.0002)); TAKER = float(os.environ.get("FRAIS_TAKER", 0.00055)); EPS = 0.0001
 CRYPTOS = ["BTC", "ETH", "SOL", "XRP", "DOGE", "ADA", "BNB", "LINK", "AVAX", "LTC"]
 COUPURE = 1704067200          # 1/1/2024 : avant = apprentissage, après = examen
 
@@ -47,7 +48,7 @@ def ema(c, n):
         e = a * c[i] + (1 - a) * e; out[i] = e
     return out
 
-@njit(cache=True)
+@njit(cache=False)   # pas de cache : les frais sont des constantes figées à la compilation
 def simule(t, o, h, l, c, m, sd, rg, tend, k, a, s, T, filtre, slip):
     # filtre : 0 aucun, 1 avec la tendance, 2 contre, 3 après choc
     N = len(c)
