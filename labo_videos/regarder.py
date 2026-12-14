@@ -126,6 +126,9 @@ def main():
             continue
         print("Regarde", v["id"], v["titre"])
         fiche = regarder(v["id"], nom)
+        if "erreur" in fiche and fiche["erreur"][:3] in ("429", "500", "503"):
+            print("  -> quota du jour atteint ou Google occupé : on reprendra au prochain passage.", fiche["erreur"][:150])
+            break
         fiche.update(video_id=v["id"], titre_youtube=v["titre"], chaine=v["chaine"], modele=nom,
                      lu_le=time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()))
         json.dump(fiche, open(chemin, "w"), ensure_ascii=False, indent=1)
