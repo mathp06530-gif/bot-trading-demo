@@ -1,0 +1,122 @@
+"""Gemini (gratuit, clé GEMINI_API_KEY) regarde une vidéo YouTube et écrit sa stratégie en règles codables.
+
+Usage : python -m labo_videos.regarder --test        (vérifie juste la clé)
+        python -m labo_videos.regarder [max_videos]  (regarde les vidéos pas encore lues de videos.json)
+Aucun PC, aucun quota Claude : tout se passe entre GitHub et Google.
+"""
+import json
+import os
+import re
+import sys
+import time
+
+import requests
+
+from .indicateurs import NOMS
+
+ICI = os.path.dirname(__file__)
+API = "https://generativelanguage.googleapis.com/v1beta"
+CLE = os.environ.get("GEMINI_API_KEY", "")
+
+CONSIGNE = """Tu es un analyste qui transforme une vidéo de trading en règles qu'un ordinateur peut exécuter.
+Regarde TOUTE la vidéo (image ET son : graphiques montrés, indicateurs à l'écran, réglages cités).
+Réponds UNIQUEMENT en JSON, sans rien inventer : si un détail n'est pas dit ni montré, mets null et explique-le dans "manque".
+
+Format :
+{
+ "titre": str, "resume": "2-3 phrases en français",
+ "a_une_strategie": true/false,   // false si la vidéo ne donne pas de règles précises (motivation, mindset, vlog...)
+ "statistiques_annoncees": "ce que l'auteur annonce (taux de réussite, nb de tests...) ou null",
+ "strategies": [ {
+   "nom": str,
+   "marches_montres": [str], "unite_de_temps": "15m"|"1h"|"4h"|"1d",
+   "achat": [CONDITION...], "vente": [CONDITION...],      // toutes les conditions doivent être vraies (ET)
+   "stop": STOP, "objectif": OBJECTIF,
+   "sortie_achat": [CONDITION...], "sortie_vente": [CONDITION...],   // sorties sur signal, [] si aucune
+   "duree_max_bougies": int|null,
+   "fidelite": 1-5,   // 5 = les règles ci-dessus sont exactement celles de la vidéo
+   "manque": "ce qui n'a pas pu être traduit (jugement visuel, figures, news...)"
+ } ]
+}
+CONDITION = {"a": EXPR, "op": ">"|"<"|"croise_au_dessus"|"croise_au_dessous", "b": EXPR}
+EXPR = un nombre, ou {"ind": NOM, "n": int, ...réglages, "decalage": nb de bougies en arrière (0 = bougie qui vient de fermer)}
+NOM parmi : """ + ", ".join(NOMS) + """
+  réglages : ema/sma/rsi/atr/adx/plus_haut/plus_bas/volume_moyen/stoch_k/stoch_d -> n ;
+  macd, macd_signal, macd_histo -> rapide, lente, signal ; bb_haut/bb_bas/bb_milieu -> n, k ;
+  supertrend_sens (+1 haussier / -1 baissier), supertrend_ligne -> n, mult ;
+  plus_haut / plus_bas = extrême des n bougies AVANT la bougie en cours (cassure : close > plus_haut).
+STOP = {"type": "atr", "n": int, "mult": float} | {"type": "pct", "valeur": float} |
+       {"type": "extreme", "n": int}  (plus bas des n dernières bougies pour un achat, plus haut pour une vente) |
+       {"type": "niveau", "expr": EXPR}
+OBJECTIF = {"type": "rr", "valeur": float} | {"type": "pct", "valeur": float} | {"type": "aucun"}
+"""
+
+
+def _post(url, corps, essais=5):
+    for i in range(essais):
+        r = requests.post(url, params={"key": CLE}, json=corps, timeout=600)
+        if r.status_code in (429, 500, 503):
+            time.sleep(30 * (i + 1))
+            continue
+        return r
+    return r
+
+
+def modele():
+    """Le modèle « flash » gratuit le plus récent qui sait générer du texte."""
+    if os.environ.get("GEMINI_MODELE"):
+        return os.environ["GEMINI_MODELE"]
+    r = requests.get(f"{API}/models", params={"key": CLE, "pageSize": 200}, timeout=60)
+    r.raise_for_status()
+    noms = [m["name"] for m in r.json().get("models", [])
+            if "generateContent" in m.get("supportedGenerationMethods", [])
+            and re.fullmatch(r"models/gemini-[\d.]+-flash", m["name"])]
+    noms.sort(key=lambda n: [int(x) for x in re.findall(r"\d+", n)])
+    return noms[-1] if noms else "models/gemini-2.5-flash"
+
+
+def regarder(video_id, nom_modele):
+    corps = {
+        "contents": [{"parts": [
+            {"file_data": {"file_uri": f"https://www.youtube.com/watch?v={video_id}"}},
+            {"text": CONSIGNE}]}],
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0},
+    }
+    r = _post(f"{API}/{nom_modele}:generateContent", corps)
+    if r.status_code != 200:
+        return {"erreur": f"{r.status_code} {r.text[:300]}"}
+    texte = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
+    try:
+        return json.loads(texte)
+    except json.JSONDecodeError:
+        return {"erreur": "réponse non JSON", "brut": texte[:2000]}
+
+
+def main():
+    if not CLE:
+        sys.exit("Pas de clé : ajoute le secret GitHub GEMINI_API_KEY.")
+    nom = modele()
+    print("Modèle :", nom)
+    if "--test" in sys.argv:
+        r = _post(f"{API}/{nom}:generateContent", {"contents": [{"parts": [{"text": "Réponds juste : OK"}]}]})
+        print("Test de la clé :", r.status_code, r.text[:200].replace("\n", " "))
+        sys.exit(0 if r.status_code == 200 else 1)
+    maxi = int(next((a for a in sys.argv[1:] if a.isdigit()), "5"))
+    videos = json.load(open(os.path.join(ICI, "videos.json")))
+    faites = 0
+    for v in videos:
+        chemin = os.path.join(ICI, "fiches", v["id"] + ".json")
+        if os.path.exists(chemin) or faites >= maxi:
+            continue
+        print("Regarde", v["id"], v["titre"])
+        fiche = regarder(v["id"], nom)
+        fiche.update(video_id=v["id"], titre_youtube=v["titre"], chaine=v["chaine"], modele=nom,
+                     lu_le=time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()))
+        json.dump(fiche, open(chemin, "w"), ensure_ascii=False, indent=1)
+        print("  ->", fiche.get("erreur") or f"{len(fiche.get('strategies') or [])} stratégie(s)")
+        faites += 1
+        time.sleep(10)
+
+
+if __name__ == "__main__":
+    main()
