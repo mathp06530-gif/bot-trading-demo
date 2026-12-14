@@ -1,0 +1,26 @@
+Couples crypto x réglage : 4320
+Positifs à l'apprentissage (>=100 trades) : 0
+... et encore positifs à l'examen : 0
+... et PAS positifs sur prix mélangés : 0
+
+Top 15 apprentissage (crypto, réglage n|k|a|s|T|filtre, trades, pb/trade, % gagnants) -> examen
+
+Tous les marchés ensemble, meilleur réglage à l'apprentissage :
+60|3.0|2.0|4.0|60|3          IS    23585  -5.75 pb | EXAMEN    18370  -9.13 pb | mélangé  -9.36
+60|3.0|1.0|4.0|60|3          IS    24098  -6.06 pb | EXAMEN    18705  -8.79 pb | mélangé  -9.63
+60|3.0|1.0|4.0|15|3          IS    24254  -6.73 pb | EXAMEN    18838  -9.07 pb | mélangé  -9.58
+60|3.0|2.0|4.0|15|3          IS    24001  -6.94 pb | EXAMEN    18685  -9.36 pb | mélangé  -9.50
+60|4.0|1.0|4.0|15|2          IS    88072  -7.04 pb | EXAMEN    66621  -8.17 pb | mélangé -11.67
+60|4.0|1.0|4.0|60|2          IS    87921  -7.11 pb | EXAMEN    66520  -8.19 pb | mélangé -11.89
+60|4.0|1.0|4.0|15|0          IS    88812  -7.15 pb | EXAMEN    67432  -8.29 pb | mélangé -12.70
+60|4.0|1.0|4.0|60|0          IS    88660  -7.23 pb | EXAMEN    67330  -8.30 pb | mélangé -12.87
+60|3.0|1.0|4.0|60|2          IS   225762  -7.31 pb | EXAMEN   194387  -8.00 pb | mélangé  -9.89
+60|3.0|1.0|4.0|60|0          IS   227166  -7.39 pb | EXAMEN   196073  -8.03 pb | mélangé -10.25
+
+Moyenne par filtre (tous réglages, tous marchés, examen, pb/trade) :
+  aucun                 -9.51 pb  (mélangé -10.83)
+  avec tendance 1 h     -9.76 pb  (mélangé -11.72)
+  contre tendance       -9.47 pb  (mélangé -10.60)
+  après choc           -10.34 pb  (mélangé -10.27)
+
+Meilleure moyenne brute (avant frais) d'un réglage, tous marchés, examen : -4.00 pb (au mieux, frais de 2 ordres limite ajoutés)

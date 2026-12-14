@@ -1,0 +1,41 @@
+Couples crypto x réglage : 6480
+Positifs à l'apprentissage (>=100 trades) : 194
+... et encore positifs à l'examen : 14
+... et PAS positifs sur prix mélangés : 13
+
+Top 15 apprentissage (crypto, réglage n|k|a|s|T|filtre, trades, pb/trade, % gagnants) -> examen
+DOGE  60|4.0|2.0|4.0|240|3         IS    332 +66.05 pb 69.0% | EXAMEN    203 -26.70 pb 53.2% | mélangé  -9.08
+SOL   60|4.0|2.0|4.0|60|3          IS    231 +51.31 pb 58.0% | EXAMEN    184 -21.66 pb 51.1% | mélangé  +1.92
+SOL   60|4.0|2.0|4.0|240|3         IS    227 +47.10 pb 58.1% | EXAMEN    181 -23.72 pb 54.1% | mélangé -44.22
+AVAX  60|2.0|2.0|4.0|240|3         IS    109 +42.35 pb 58.7% | EXAMEN     95  -2.62 pb 58.9% | mélangé -100.78
+SOL   60|4.0|2.0|4.0|15|3          IS    236 +42.05 pb 60.2% | EXAMEN    188 -24.85 pb 51.6% | mélangé  -5.02
+ADA   60|4.0|2.0|4.0|240|3         IS    202 +38.59 pb 62.9% | EXAMEN    167 -10.14 pb 59.9% | mélangé -52.29
+SOL   60|4.0|2.0|2.0|60|3          IS    231 +36.41 pb 53.2% | EXAMEN    187 -18.77 pb 47.1% | mélangé  -8.03
+DOGE  60|4.0|1.0|4.0|240|3         IS    335 +35.27 pb 80.3% | EXAMEN    205 -27.89 pb 67.8% | mélangé  -7.13
+SOL   60|4.0|2.0|2.0|240|3         IS    228 +34.67 pb 50.4% | EXAMEN    185 -27.60 pb 44.9% | mélangé -51.41
+DOGE  60|4.0|2.0|4.0|60|3          IS    335 +33.90 pb 65.1% | EXAMEN    204 -13.72 pb 51.5% | mélangé  +4.42
+AVAX  60|2.0|1.0|4.0|240|3         IS    109 +32.44 pb 73.4% | EXAMEN     97  -7.22 pb 68.0% | mélangé -80.55
+SOL   60|4.0|1.0|4.0|60|3          IS    231 +31.15 pb 67.1% | EXAMEN    185 -22.97 pb 60.5% | mélangé  +0.96
+ADA   60|4.0|2.0|4.0|60|3          IS    203 +30.92 pb 63.5% | EXAMEN    171  -7.30 pb 54.4% | mélangé -23.10
+SOL   60|4.0|2.0|2.0|15|3          IS    236 +30.56 pb 58.5% | EXAMEN    188 -20.19 pb 48.9% | mélangé  -5.37
+SOL   60|4.0|1.0|4.0|15|3          IS    236 +29.41 pb 61.0% | EXAMEN    188 -27.14 pb 54.3% | mélangé  -6.66
+
+Tous les marchés ensemble, meilleur réglage à l'apprentissage :
+60|4.0|2.0|4.0|60|3          IS     2623  +5.89 pb | EXAMEN     2098 -20.19 pb | mélangé  +1.90
+60|4.0|2.0|4.0|240|3         IS     2585  +2.89 pb | EXAMEN     2059 -26.64 pb | mélangé -16.91
+20|4.0|2.0|4.0|60|3          IS     4922  +0.33 pb | EXAMEN     3922 -15.79 pb | mélangé  -4.76
+60|4.0|2.0|4.0|15|3          IS     2683  +0.06 pb | EXAMEN     2159 -18.13 pb | mélangé  +2.54
+60|4.0|1.0|4.0|60|3          IS     2638  -1.21 pb | EXAMEN     2116 -22.01 pb | mélangé  +2.92
+20|4.0|2.0|4.0|15|3          IS     4959  -3.10 pb | EXAMEN     3958 -15.94 pb | mélangé  -3.80
+60|4.0|1.0|4.0|240|3         IS     2616  -3.21 pb | EXAMEN     2095 -25.21 pb | mélangé -11.39
+60|4.0|2.0|4.0|60|2          IS    10149  -3.40 pb | EXAMEN     8384  -5.67 pb | mélangé  -7.98
+20|4.0|2.0|4.0|240|3         IS     4904  -3.41 pb | EXAMEN     3914 -16.52 pb | mélangé -10.18
+60|4.0|2.0|4.0|60|0          IS    10540  -3.63 pb | EXAMEN     8621  -5.95 pb | mélangé  -8.68
+
+Moyenne par filtre (tous réglages, tous marchés, examen, pb/trade) :
+  aucun                -11.80 pb  (mélangé -11.96)
+  avec tendance 1 h    -11.98 pb  (mélangé -12.76)
+  contre tendance      -11.78 pb  (mélangé -11.70)
+  après choc           -17.93 pb  (mélangé  -9.60)
+
+Meilleure moyenne brute (avant frais) d'un réglage, tous marchés, examen : +1.11 pb (au mieux, frais de 2 ordres limite ajoutés)
