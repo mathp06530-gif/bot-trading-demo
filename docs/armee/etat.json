@@ -1994,9 +1994,9 @@
  },
  "levier_regle_le": "2026-12-14",
  "compte": {
-  "solde": 941.99,
-  "latent": 36.31,
-  "disponible": 656.14,
+  "solde": 940.48,
+  "latent": 18.7,
+  "disponible": 683.81,
   "devise": "EUR"
  },
  "depart": {
@@ -2012,7 +2012,7 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 1.43,
+   "latent": 1.46,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
@@ -2025,7 +2025,7 @@
    "prix_entree": 25376.8,
    "stop": 25280.11,
    "objectif": null,
-   "latent": -0.9384,
+   "latent": -1.9584,
    "ouverte_le": "2026-12-14T08:00:23.921",
    "deal_id": "00000000-7ab2-6785-04a3-8b320015549e",
    "soldat": "cassure"
@@ -2038,7 +2038,7 @@
    "prix_entree": 26153.6,
    "stop": 25897.63,
    "objectif": null,
-   "latent": 4.34,
+   "latent": 3.98,
    "ouverte_le": "2026-12-11T12:00:26.107",
    "deal_id": "00000000-7a74-b2c6-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -2051,26 +2051,19 @@
    "prix_entree": 50309.1,
    "stop": 49504.74,
    "objectif": null,
-   "latent": 14.89,
+   "latent": 15.2,
    "ouverte_le": "2026-12-10T02:00:24.556",
    "deal_id": "00000000-79fa-7431-04a3-8b320015549e",
    "soldat": "supertrend"
-  },
-  {
-   "marche": "OIL_CRUDE",
-   "nom": "Crude Oil Spot",
-   "sens": "SELL",
-   "taille": 4.0,
-   "prix_entree": 82.245,
-   "stop": 77.89,
-   "objectif": null,
-   "latent": 16.53,
-   "ouverte_le": "2026-12-07T13:00:24.646",
-   "deal_id": "00000000-7924-7a0f-04a3-8b320015549e",
-   "soldat": "elan"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-14T10:17:59.061",
+   "marche": "OIL_CRUDE",
+   "type": "TRADE",
+   "euros": 16.19
+  },
   {
    "date": "2026-12-13T22:02:12.251",
    "marche": "GOLD",
@@ -2430,16 +2423,10 @@
    "marche": "DE40",
    "type": "TRADE",
    "euros": -4.9
-  },
-  {
-   "date": "2026-12-07T12:03:54.588",
-   "marche": "GOLD",
-   "type": "TRADE",
-   "euros": -4.95
   }
  ],
  "recrues": 11,
- "maj": "2026-12-14T10:17:22Z",
+ "maj": "2026-12-14T10:18:22Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -2448,7 +2435,6 @@
   }
  ],
  "suivi": {
-  "00000000-7924-7a0f-04a3-8b320015549e": 1.3570425000000002,
   "00000000-79fa-7431-04a3-8b320015549e": 342.2681604671631,
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
   "00000000-7a74-b2c6-04a3-8b320015549e": 255.97028239886333,
