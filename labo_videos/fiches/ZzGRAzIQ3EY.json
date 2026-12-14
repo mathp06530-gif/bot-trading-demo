@@ -1,0 +1,105 @@
+{
+ "titre": "TRADING DATA Proves You DON'T NEED The Best Trading Strategy To Make Profits",
+ "resume": "Analyse statistique détaillée de plus de 10 000 trades issus de tests de 38 stratégies différentes. La vidéo démontre que le type de condition de marché (forte tendance, tendance modérée, range étroit) influe de manière bien plus prédominante sur les résultats (taux de réussite, rentabilité, régularité) que le choix de la stratégie elle-même.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Plus de 10 000 trades testés sur 38 stratégies. Pour la stratégie WMA 50/200 : taux de réussite d'environ 60% en achat uniquement sur marché fortement haussier avec un RR de 1.5 (seuil de rentabilité à 40%), baisse à 45% en prenant achats et ventes, et chute à 30-43% en marché de range étroit.",
+ "notes": {
+  "regles_exactes": [
+   "Acheter quand la WMA 50 croise au-dessus de la WMA 200 (26:02).",
+   "Placer le stop loss juste sous le niveau du croisement / dernier plus bas (26:08).",
+   "Placer l'objectif de profit à 1,5 fois la distance du stop loss (26:11)."
+  ],
+  "reglages": [
+   "WMA rapide : 50 périodes",
+   "WMA lente : 200 périodes",
+   "Ratio risque/rendement (RR) : 1:1.5"
+  ],
+  "marches_et_unites": [
+   "Gold Spot (XAU/USD), Forex, Crypto, Actions",
+   "Unité de temps montrée : 30m (26:15)"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/rendement fixe de 1.5",
+   "Stop loss positionné sous le niveau du croisement"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader en marché de range étroit / choppy.",
+   "Privilégier les trades dans le sens de la tendance globale (éviter les ventes en forte tendance haussière)."
+  ],
+  "exemples_montres": [
+   "Gold Spot 30m (26:15) : Croisement haussier 50 WMA / 200 WMA, entrée en achat, TP atteint à 1.5 RR."
+  ],
+  "erreurs_a_eviter": [
+   "Ajouter trop d'indicateurs pour tenter de corriger une stratégie (crée un graphique illisible sans augmenter le taux de réussite).",
+   "Chasser des taux de réussite irréalistes de 70-80% prônés par des gérants/gourous.",
+   "Trader lorsque les conditions de marché deviennent défavorables (range/bruit)."
+  ],
+  "conseils_generaux": [
+   "Savoir quand NE PAS trader est l'une des compétences les plus cruciales en trading.",
+   "La patience et la reconnaissance de la condition de marché priment sur la recherche de la 'meilleure' stratégie."
+  ],
+  "idees_a_tester": [
+   "Combiner un filtre de tendance globale à long terme pour n'autoriser que les achats lorsque le prix est au-dessus d'une moyenne mobile de long terme."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Stratégie de Croisement 50/200 WMA",
+   "marches_montres": [
+    "Gold Spot",
+    "Forex",
+    "Crypto"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "La vidéo utilise des moyennes mobiles pondérées (WMA 50 et WMA 200), modélisées ici avec sma faute de type 'wma' spécifique dans le schéma."
+  }
+ ],
+ "video_id": "ZzGRAzIQ3EY",
+ "titre_youtube": "I Analyzed 10,000 TRADES (50 Strategies) - Here's What Nobody Tells You",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-14T21:36Z"
+}

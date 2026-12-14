@@ -1,0 +1,118 @@
+{
+ "titre": "I Tested 38 Trading Strategies 200 Times (Brutal Test) | Win Rate?",
+ "resume": "Dans cette vidéo, l'auteur teste 38 stratégies de trading 200 fois chacune sur l'or (XAUUSD) en unité de temps 30 minutes. Il compare leurs performances selon trois conditions de marché distinctes : marchés fortement tendanciels, marchés modérément tendanciels et marchés en range/chaoitques.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Plus de 7000 trades backtestés au total sur 38 stratégies. Taux de réussite observés de 28% à 76% selon la stratégie et les conditions de marché, avec un ratio risque/récompense fixe de 1.5:1.",
+ "notes": {
+  "regles_exactes": [
+   "02:39 : Graphique d'exécution des trades sur l'unité de temps 30 minutes (30m).",
+   "02:56 : Filtre de tendance 30m avec l'EMA 200. Prendre uniquement des achats (LONG) quand le prix est au-dessus de l'EMA 200.",
+   "03:05 : Le Stop Loss est placé en dessous du dernier plus bas de swing (swing low).",
+   "03:10 : Le Take Profit est toujours réglé avec un ratio risque/récompense de 1.5:1 (1.5x la distance du stop loss).",
+   "04:24 : Stratégie RSI(14) : Acheter quand le RSI descend en zone de survente (<30) puis re-croise au-dessus de 30.",
+   "06:54 : Stratégie RSI(50) : Acheter quand le RSI avec une période de 50 passe sous 50 puis re-croise au-dessus de 50.",
+   "09:45 : Stratégie MACD Zero Lag : Acheter lorsque la ligne MACD croise au-dessus de la ligne signal en dessous de zéro.",
+   "12:38 : Stratégie Stochastique : Acheter lorsque la ligne %K croise au-dessus de la ligne %D en dessous du niveau 20.",
+   "13:45 : Stratégie Awesome Oscillator (AO) 1 : Acheter lorsque l'histogramme croise au-dessus du niveau 0.",
+   "14:34 : Stratégie Awesome Oscillator (AO) 2 : Acheter sous zéro après l'apparition de 3 barres vertes consécutives.",
+   "29:21 : Stratégie Golden Cross : Acheter lorsque la SMA 50 croise au-dessus de la SMA 200.",
+   "30:24 : Stratégie WMA Golden Cross : Acheter lorsque la WMA 50 croise au-dessus de la WMA 200.",
+   "35:58 : Stratégie Moving Average Channel : Utilise une SMA 20 appliquée aux Plus Hauts et une SMA 20 appliquée aux Plus Bas. Acheter lorsqu'une bougie ouvre et ferme entièrement au-dessus du canal."
+  ],
+  "reglages": [
+   "Filtre de tendance principal : EMA 200 sur 30m",
+   "Filtre quotidien de régime de marché : EMA 9 sur 1D",
+   "Ratio Risque / Récompense : 1.5:1",
+   "RSI Standard : Période 14, survente 30",
+   "RSI Moyen : Période 50, niveau pivot 50",
+   "Stochastique : Niveau de survente 20",
+   "Golden Cross classique : SMA 50 / SMA 200",
+   "WMA Golden Cross : WMA 50 / WMA 200",
+   "Moving Average Channel : SMA 20 High / SMA 20 Low"
+  ],
+  "marches_et_unites": [
+   "Gold Spot / U.S. Dollar (XAUUSD)",
+   "Unité de temps de filtrage macro : 1D",
+   "Unité de temps d'entrée : 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Ratio Risque / Récompense fixe à 1.5:1 (Reward:Risk = 1.5)",
+   "Stop Loss placé sous le récent plus bas de swing"
+  ],
+  "filtres_et_exceptions": [
+   "Prendre uniquement des positions d'achat (LONG) en raison de la tendance haussière long terme de l'or.",
+   "Interdiction d'acheter si le prix de clôture est sous l'EMA 200 (30m).",
+   "Attention aux marchés en range / hachés qui font chuter le taux de réussite de la plupart des indicateurs sous le seuil de rentabilité."
+  ],
+  "exemples_montres": [
+   "Gold Spot 30m : Trade d'achat RSI(14) rebondissant sur la zone 30 avec TP 1.5R atteint.",
+   "Gold Spot 30m : Trade MACD Zero Lag crossover sous zéro avec TP atteint.",
+   "Gold Spot 30m : Trade MA Channel avec clôture complète de la bougie au-dessus du canal."
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas tester une stratégie sur plusieurs régimes de marché différents (tendance forte, range, volatilité).",
+   "Utiliser un stop loss trop proche avec des moyennes mobiles très rapides (comme TEMA) sujettes au bruit du marché.",
+   "Multiplier les indicateurs (stratégies combinées) en pensant augmenter le win rate alors que cela réduit souvent le nombre d'opportunités sans améliorer la rentabilité."
+  ],
+  "conseils_generaux": [
+   "Un ratio risque/récompense de 1.5:1 s'avère statistiquement optimal pour les stratégies de suivi de tendance sur l'or.",
+   "Les moyennes mobiles pondérées (WMA) résistent mieux aux marchés difficiles que les simples moyennes mobiles (SMA)."
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie WMA 50 / WMA 200 en combinaison avec un filtre de volatilité.",
+   "Comparer les breakouts de canaux (Keltner / MA Channel) sur d'autres paires de devises ou indices."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "RSI Rebound 30m + EMA 200",
+   "marches_montres": [
+    "Gold (XAUUSD)"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 30
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 10
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "L'unité de temps exacte dans la vidéo est 30m. Le swing low pour le stop loss est déterminé visuellement sur la structure du graphique."
+  }
+ ],
+ "video_id": "P3RCaNnPxO4",
+ "titre_youtube": "I Tested 7000 TRADES with 38 Trading Strategies (Unbelievable Win Rates)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-14T21:37Z"
+}
