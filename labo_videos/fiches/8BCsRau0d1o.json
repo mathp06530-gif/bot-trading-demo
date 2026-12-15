@@ -1,0 +1,111 @@
+{
+ "titre": "Extreme Price Level Strategy",
+ "resume": "Cette stratégie repose sur l'identification de niveaux de prix extrêmes (points de retournement majeurs) sur une unité de temps journalière. L'entrée se fait sur une unité de temps de 5 minutes lorsqu'une bougie de rejet apparaît près de ces niveaux, avec un ratio risque/récompense de 0,5.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "76% de taux de réussite sur 100 trades testés sur S&P 500 et Nasdaq 100.",
+ "notes": {
+  "regles_exactes": [
+   "Identifier les points de retournement majeurs sur l'unité de temps 1 jour (02:36)",
+   "Tracer une ligne horizontale à l'extrémité de ce point (02:50)",
+   "Passer sur une unité de temps de 5 minutes pour observer le prix (02:55)",
+   "Attendre une bougie de rejet (ex: marteau, englobante) près de la ligne (03:03)",
+   "Entrer en position après la confirmation de la bougie de rejet (03:10)",
+   "Placer le stop-loss de l'autre côté de la bougie et de la ligne (03:25)",
+   "Objectif de profit à 0,5 fois la distance du stop-loss (03:53)"
+  ],
+  "reglages": [
+   "Unité de temps principale : 1 jour",
+   "Unité de temps d'entrée : 5 minutes",
+   "Ratio risque/récompense : 0,5"
+  ],
+  "marches_et_unites": [
+   "S&P 500",
+   "Nasdaq 100",
+   "Forex",
+   "Crypto"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss placé au-delà de la bougie de rejet et du niveau extrême",
+   "Objectif de profit fixé à 0,5 fois le risque (0,5:1)",
+   "Si le premier trade est perdant, un second trade est autorisé sur le même niveau si une nouvelle configuration de rejet apparaît (06:06)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si aucune figure de chandelier de rejet n'est formée (03:13)",
+   "Éviter les zones où le prix devient chaotique ou en range après le premier rejet (05:30)",
+   "Ne pas prendre de trade si le prix traverse directement le niveau sans rejet (05:26)"
+  ],
+  "exemples_montres": [
+   "Plusieurs exemples de cassures et de rejets sur des graphiques S&P 500 et Nasdaq 100 (04:32)"
+  ],
+  "erreurs_a_eviter": [
+   "Sur-trader en prenant tous les rejets après le premier (05:15)",
+   "Utiliser des niveaux de prix mineurs qui ne sont pas visibles sur l'unité de temps journalière (02:42)"
+  ],
+  "conseils_generaux": [
+   "La patience est clé pour attendre des configurations de haute qualité",
+   "Moins de trades peuvent mener à une meilleure performance globale"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie sur d'autres actifs financiers avec une forte liquidité"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Extreme Price Level Strategy",
+   "marches_montres": [
+    "S&P 500",
+    "Nasdaq 100"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "low",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 100,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "high",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 100,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 0.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La détection automatique des 'niveaux extrêmes' sur l'unité de temps journalière est subjective et nécessite une analyse visuelle des sommets/creux majeurs."
+  }
+ ],
+ "video_id": "8BCsRau0d1o",
+ "titre_youtube": "Testing 76% Win Rate Price Action Strategy 100 TIMES",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T17:53Z"
+}

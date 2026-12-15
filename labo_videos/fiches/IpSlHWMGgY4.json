@@ -1,0 +1,89 @@
+{
+ "titre": "5 règles pour un taux de réussite élevé",
+ "resume": "L'auteur présente 5 règles basées sur ses tests de trading pour améliorer le taux de réussite et la rentabilité à long terme. Il insiste sur l'importance de la gestion du risque, de la patience et de l'adaptation aux conditions de marché.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite de 67,83% sur 398 trades (long et court terme), 57,25% sur 248 trades (court terme uniquement).",
+ "notes": {
+  "regles_exactes": [
+   "Règle 5 : Ne pas viser des objectifs de profit trop grands (01:09)",
+   "Règle 4 : Placer les objectifs de profit en dessous de la résistance du swing high (03:17)",
+   "Règle 3 : Ne pas ignorer les setups de support/résistance, mais sortir rapidement quand la pression acheteuse/vendeuse diminue (04:30)",
+   "Règle 2 : Utiliser des ratios risque/récompense plus faibles (inférieurs à 1:1) dans les marchés incertains ou de mauvaise qualité (05:43)",
+   "Règle 1 : Arrêter de trader quand les conditions de marché sont mauvaises (06:21)"
+  ],
+  "reglages": [
+   "Ratio risque/récompense optimal en tendance : 1,5:1 (02:29)",
+   "Ratio risque/récompense en marché incertain : < 1:1 (05:49)"
+  ],
+  "marches_et_unites": [
+   "Forex (mentionné dans les graphiques)"
+  ],
+  "gestion_du_risque": [
+   "Risque de 2% par trade (mentionné dans les graphiques)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les ratios risque/récompense trop élevés (ex: > 2:1) dans les marchés en tendance car le prix a le temps de se retourner (01:38)",
+   "Ne pas trader si le marché est mauvais (07:02)"
+  ],
+  "exemples_montres": [
+   "Graphiques de backtest montrant des courbes de profit cumulé (00:20, 02:44)"
+  ],
+  "erreurs_a_eviter": [
+   "Vouloir des objectifs de profit trop grands (01:10)",
+   "Trader contre la tendance sans confirmation (04:31)",
+   "Ne pas savoir quand arrêter de trader (06:28)",
+   "Trader trop fréquemment (06:38)"
+  ],
+  "conseils_generaux": [
+   "La patience est cruciale (06:33)",
+   "Ne pas trader est aussi une forme de trading (07:28)",
+   "Se baser sur des données réelles plutôt que sur des conseils de gourous (01:32)"
+  ],
+  "idees_a_tester": [
+   "Tester le ratio 1,5:1 vs 2:1 sur différents actifs",
+   "Définir une règle quantitative pour identifier un 'marché mauvais' afin d'arrêter de trader"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Stratégie de tendance Trading Rush",
+   "marches_montres": [
+    "Forex"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": "close",
+     "op": ">",
+     "b": "plus_bas"
+    }
+   ],
+   "vente": [
+    {
+     "a": "close",
+     "op": "<",
+     "b": "plus_haut"
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les conditions exactes d'entrée (indicateurs) ne sont pas détaillées, l'auteur se concentre sur la gestion du trade (RR, stop, sortie)."
+  }
+ ],
+ "video_id": "IpSlHWMGgY4",
+ "titre_youtube": "How I Increased Win Rate In Trading (WITH PROOF)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T17:53Z"
+}
