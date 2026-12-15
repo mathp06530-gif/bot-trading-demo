@@ -1,0 +1,58 @@
+{
+ "titre": "Day Trading vs Swing Trading (Trading Simulator)",
+ "resume": "L'auteur utilise un simulateur de trading informatique pour comparer les résultats du day trading et du swing trading à travers 1000 simulations sous différents scénarios (frais de courtage, bruit de marché, biais psychologiques). Les résultats montrent que bien que le day trading génère plus de revenus théoriques par le cumul des trades, il échoue souvent en pratique à cause des frais et des décisions émotionnelles, faisant du swing trading une méthode plus stable et moins stressante.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Simulations sur 1000 day traders (5 trades/jour) et 1000 swing traders (3 trades/semaine) sur 365 jours. Test 1 : 55% win rate, RR 1:1, 1% de risque par trade. Test 2 : Prise en compte du bruit de marché (60% de trades neutres en day trading vs 40% en swing). Test 3 : Frais de courtage (10% en day trading vs 1% en swing trading). Test 4 : Biais émotionnels/indiscipline (30% d'erreurs en day trading vs 5% en swing trading).",
+ "notes": {
+  "regles_exactes": [
+   "01:12 - Configuration du test 1 : Win rate de 55%, ratio risque/récompense de 1:1, risque de 1% du solde actuel du compte par trade.",
+   "01:34 - Fréquence d'exécution : 5 trades par jour pour les day traders contre 3 trades par semaine pour les swing traders.",
+   "05:19 - Impact des frais de courtage : environ 10% des profits/pertes dépensés en frais en day trading (sur 5 min) contre 1% ou moins en swing trading (sur 4h).",
+   "08:18 - Stratégie de day trading spécifique mentionnée : rebond sur la ligne VWAP (VWAP bounce) combiné au momentum durant les 1 à 2 premières heures d'ouverture du marché.",
+   "18:14 - Règle d'augmentation du capital : démarrer avec le montant minimal autorisé par le courtier (ex: 10$) et n'ajouter du capital qu'après avoir réalisé au moins 30% de profit sur le montant précédent."
+  ],
+  "reglages": [
+   "Day trading : 5 trades par jour, unités de temps 1 minute à 5 minutes.",
+   "Swing trading : 3 trades par semaine, unités de temps 4 heures à 1 jour.",
+   "Gestion de la taille de position : intérêt composé automatique calculé après chaque trade (1% du solde courant)."
+  ],
+  "marches_et_unites": [
+   "Marchés : Actions, Forex, Crypto (Bitcoin).",
+   "Unités de temps : 1m, 5m pour le day trading ; 4h, 1d pour le swing trading."
+  ],
+  "gestion_du_risque": [
+   "Risquer systématiquement 1% du capital disponible par trade (méthode de capitalisation composée).",
+   "Ajuster la distance de Stop Loss et Take Profit pour inclure les frais du courtier (ex. viser 110$ de profit et 90$ de perte pour absorber 10$ de frais).",
+   "Débuter en compte démo ou avec une mise minimale (ex: 10$) pour adapter la croissance du capital à l'expérience acquise."
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les figures chartistes classiques (Support/Résistance) sur très petites unités de temps en raison du bruit de marché élevé.",
+   "Ne pas trader toute la journée en day trading : se restreindre aux 1 à 2 premières heures d'ouverture où le volume et le momentum sont maximaux."
+  ],
+  "exemples_montres": [
+   "Simulations comparatives de solde de compte (Trading Simulator) montrant la dégradation des comptes day trading en présence de frais et d'émotions.",
+   "Trade de swing trading d'action présenté sur Discord/Patreon avec un gain de +145%."
+  ],
+  "erreurs_a_eviter": [
+   "Faire du revenge trading après une série de pertes consécutives.",
+   "Ignorer l'impact cumulatif des commissions et des spreads sur les petites unités de temps.",
+   "Fixer des graphiques pendant des heures jusqu'à exécuter des trades inexistants par fatigue mentale.",
+   "Commencer le trading réels avec un capital important sans historique éprouvé."
+  ],
+  "conseils_generaux": [
+   "Utiliser le day trading au début de son parcours pour accumuler un maximum de feedback et d'expérience rapidement.",
+   "Basculer vers le swing trading pour pérenniser ses gains, réduire les frais et éliminer le stress.",
+   "Il est possible de pratiquer à la fois le day trading et le swing trading pour diversifier l'apprentissage et les opportunités."
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie VWAP bounce spécifiquement durant la première heure d'ouverture des marchés US.",
+   "Calculer le rendement net de frais d'une stratégie de cassure sur 5m vs 4h."
+  ]
+ },
+ "strategies": [],
+ "video_id": "WbCgW9l-9mQ",
+ "titre_youtube": "I TESTED Day Trading vs Swing Trading 1000 TIMES",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:14Z"
+}

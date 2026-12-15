@@ -1,0 +1,47 @@
+{
+ "titre": "Classement des meilleurs et pires types de graphiques en trading (Tier List)",
+ "resume": "L'auteur classe 11 types de graphiques de trading dans une tier list basée sur 8 à 9 ans d'expérience. Les bougies japonaises classiques et les bougies de volume sont classées tout en haut (Tier S), tandis que d'autres graphiques comme Heikin Ashi, Renko, Range ou la simple ligne reçoivent des notes inférieures selon leur capacité à fournir une information exploitable.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "00:25 - Bougies de volume (Volume candles) : classées au Tier S.",
+   "01:12 - Graphique Renko : classé au Tier B.",
+   "01:59 - Bougies creuses (Hollow candles) : classées au Tier D.",
+   "02:41 - Heikin Ashi : classé au Tier A.",
+   "03:16 - Graphique de Range (Range chart) : classé au Tier B.",
+   "03:43 - Graphique Line Break : classé au Tier D.",
+   "04:04 - Graphique à barres (OHLC Bars) : classé au Tier D.",
+   "04:36 - Graphique Kagi : classé au Tier D.",
+   "04:57 - Graphique Point et Figure (Point & Figure) : classé au Tier D.",
+   "05:20 - Graphique en ligne (Line chart) : classé au Tier C.",
+   "05:40 - Bougies japonaises (Candlesticks) : classées au Tier S."
+  ],
+  "reglages": [],
+  "marches_et_unites": [],
+  "gestion_du_risque": [],
+  "filtres_et_exceptions": [
+   "Éviter de prendre un trade d'achat après un mouvement haussier à faible volume (bougie fine sur le graphique de volume).",
+   "Éviter de prendre un trade de vente après un mouvement baissier à faible volume (bougie fine sur le graphique de volume)."
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Se fier aveuglément au lissage des prix (Renko/Heikin Ashi) qui supprime des détails importants sur la dynamique et la force des mouvements de prix."
+  ],
+  "conseils_generaux": [
+   "Les bougies de volume modifient la largeur de la bougie selon le volume : une bougie large signale un mouvement fort avec beaucoup de volume, une bougie fine signale une absence d'énergie.",
+   "Le graphique Renko est particulièrement efficace pour aider les débutants à identifier et tracer les niveaux majeurs de support et résistance sans être perturbés par le bruit de marché.",
+   "Le graphique Heikin Ashi aide à repérer facilement la tendance et la structure du marché mais masque des informations précises sur le prix exact d'ouverture et de clôture."
+  ],
+  "idees_a_tester": [
+   "Utiliser le graphique Renko pour repérer automatiquement les zones de support/résistance, puis basculer sur les bougies japonaises pour exécuter le trade.",
+   "Utiliser les bougies de volume pour valider les cassures (breakouts) de niveaux majeurs."
+  ]
+ },
+ "strategies": [],
+ "video_id": "Xe2f4BbyoDU",
+ "titre_youtube": "Ranking Best Trading Chart Types For High Win Rate (Tier List)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:14Z"
+}

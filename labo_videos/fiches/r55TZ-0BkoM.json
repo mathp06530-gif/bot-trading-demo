@@ -1,0 +1,161 @@
+{
+ "titre": "Test du Stop Loss à Breakeven (Trading Rush)",
+ "resume": "Cette vidéo analyse l'impact du déplacement du stop loss au point d'équilibre (Breakeven) en testant 100 trades sur la stratégie MACD + EMA 200 (unités 30m BTCUSD). L'expérience démontre que déplacer automatiquement le stop loss à Breakeven dès qu'un ratio RR de 1:1 est atteint diminue la rentabilité totale (de +55% à +43.5%) dans un marché en tendance, car les retracements temporaires expulsent prématurément le trader du marché.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Stratégie de base MACD : 62% winrate, +55% de profit sur 100 trades. Avec Breakeven strict à 1:1 RR : 60.71% winrate, +43.5% de profit sur 84 trades fermés. Avec Breakeven + petit profit ($1) : 67% winrate, +43.52% de profit.",
+ "notes": {
+  "regles_exactes": [
+   "01:21 : Tendance haussière si le prix clôture au-dessus de l'EMA 200.",
+   "01:24 : Tendance baissière si le prix clôture en-dessous de l'EMA 200.",
+   "01:27 : Signal d'achat : la ligne MACD croise au-dessus de la ligne de signal, et ce croisement s'effectue sous la ligne zéro.",
+   "01:41 : Signal de vente : la ligne MACD croise en-dessous de la ligne de signal, et ce croisement s'effectue au-dessus de la ligne zéro.",
+   "01:36 : Stop loss initial placé sous le dernier plus bas du pullback (pour un achat) ou au-dessus du plus haut (pour une vente).",
+   "01:38 : Objectif de profit fixé avec un ratio risque/récompense de 1.5.",
+   "02:11 : Lorsque le prix atteint 1:1 RR, le stop loss est déplacé au niveau d'entrée (Breakeven)."
+  ],
+  "reglages": [
+   "Moyenne mobile : EMA 200",
+   "Indicateur MACD : paramètres standards (12, 26, 9)",
+   "Ratio risque/récompense (RR) initial : 1.5",
+   "Seuil de déclenchement du Breakeven : 1.0 RR"
+  ],
+  "marches_et_unites": [
+   "BTCUSD - 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Stop loss sous le dernier swing low / swing high.",
+   "Take profit à 1.5x le risque.",
+   "Breakeven : Déplacement du stop loss au prix d'entrée après avoir atteint 1.0 RR."
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas appliquer le Breakeven de manière automatique dans un marché fortement tendance, car le bruit du marché coupe les trades gagnants.",
+   "Appliquer le Breakeven uniquement si une forte pression contraire apparaît ou près d'un niveau clé d'obstruction (support/résistance)."
+  ],
+  "exemples_montres": [
+   "Backtest de 100 trades sur BTC/USD en 30m comparant la méthode classique vs la méthode Breakeven."
+  ],
+  "erreurs_a_eviter": [
+   "Déplacer automatiquement et aveuglément son stop loss à Breakeven sur chaque trade.",
+   "Oublier d'inclure les frais de courtage (frais de spread/commission) dans la définition du point de Breakeven."
+  ],
+  "conseils_generaux": [
+   "Le Breakeven réduit les pertes maximales mais diminue également l'espérance de gain globale sur les stratégies de suivi de tendance.",
+   "Utiliser le Breakeven de manière discrétionnaire uniquement en présence d'une anomalie ou d'un rejet brutal dans le mouvement."
+  ],
+  "idees_a_tester": [
+   "Tester le Breakeven uniquement lorsqu'une bougie d'englobante ou d'épuisement se forme en sens opposé au trade."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD + EMA 200 (Stratégie de base sans BE)",
+   "marches_montres": [
+    "BTCUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le déplacement du stop loss à breakeven (dès que le trade atteint 1:1 RR) est une règle de gestion en cours de trade non représentable dans une condition fixe statique."
+  }
+ ],
+ "video_id": "r55TZ-0BkoM",
+ "titre_youtube": "I TESTED Breakeven Stoploss 100 TIMES... but this happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:15Z"
+}
