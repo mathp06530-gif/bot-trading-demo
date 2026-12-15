@@ -1,0 +1,119 @@
+{
+ "titre": "Does the RSI Supertrend Trading Strategy Even Work? Tested 100 Times",
+ "resume": "Cette vidéo teste l'association de l'indicateur RSI et du Supertrend sur 100 trades, en combinant les signaux de surachat/survente du RSI avec la direction de tendance du Supertrend. L'auteur détaille les performances, le score TR et les modifications apportées pour améliorer les résultats.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, taux de réussite d'environ 45%, ratio reward/risk de 1.5 à 1, score TR global de 26.3 sur 50.",
+ "notes": {
+  "regles_exactes": [
+   "02:29 - Entrée Achat : Le RSI croise au-dessus du niveau 70 ET le Supertrend indique une tendance haussière (prix au-dessus du Supertrend).",
+   "02:38 - Entrée Vente : Le RSI croise en dessous du niveau 30 ET le Supertrend indique une tendance baissière (prix en dessous du Supertrend).",
+   "03:12 - Stop Loss Achat : Placé en dessous de la ligne du Supertrend.",
+   "03:16 - Stop Loss Vente : Placé au-dessus de la ligne du Supertrend."
+  ],
+  "reglages": [
+   "01:57 - Niveaux RSI : 30 (survente) et 70 (surachat)",
+   "03:12 - Stop loss basé sur le niveau du Supertrend"
+  ],
+  "marches_et_unites": [
+   "00:12 - Graphiques crypto / actions / forex présentés sans distinction précise dans l'exemple"
+  ],
+  "gestion_du_risque": [
+   "03:12 - Stop loss dynamique positionné sur la ligne Supertrend",
+   "06:13 - Ratio Risque/Récompense fixé à 1.5 à 1"
+  ],
+  "filtres_et_exceptions": [
+   "01:36 - Le Supertrend montre la tendance à court terme et le RSI montre les zones de surachat/survente.",
+   "01:48 - Le RSI fonctionne bien en range, mais en tendance unilatérale il génère de faux signaux si utilisé seul."
+  ],
+  "exemples_montres": [
+   "03:22 - Exemple d'achat avec RSI au-dessus de 70 et Supertrend haussier, stop loss sous le Supertrend.",
+   "03:40 - Exemple de vente avec RSI en dessous de 30 et Supertrend baissier, stop loss au-dessus du Supertrend."
+  ],
+  "erreurs_a_eviter": [
+   "04:45 - Le RSI donne parfois de multiples signaux dans une courte période lors de fortes tendances, ce qui peut piéger le trader si la tendance s'essouffle."
+  ],
+  "conseils_generaux": [
+   "06:34 - Regarder la valeur du RSI et placer le stop loss sous ou au-dessus de la ligne Supertrend."
+  ],
+  "idees_a_tester": [
+   "01:29 - Combiner RSI et Supertrend en modifiant la stratégie pour utiliser le Supertrend comme filtre de tendance au lieu d'une moyenne mobile de 200 périodes."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "RSI + Supertrend Strategy",
+   "marches_montres": [
+    "Crypto",
+    "Forex",
+    "Stocks"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 70
+    },
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3.0,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 30
+    },
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3.0,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "supertrend_ligne",
+     "n": 10,
+     "mult": 3.0,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Les paramètres exacts par défaut de la période RSI et du Supertrend (n et mult) ne sont pas explicitement énoncés textuellement mais sont standards (14 pour RSI, 10 et 3 pour Supertrend)."
+  }
+ ],
+ "video_id": "1eRYKQYRUro",
+ "titre_youtube": "I tested RSI + SUPERTREND Trading Strategy 100 TIMES... so you don't have to - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:22Z"
+}

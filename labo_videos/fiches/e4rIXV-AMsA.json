@@ -1,0 +1,131 @@
+{
+ "titre": "How to get more than 60% win rate in trading (MACD Strategy Tested)",
+ "resume": "Cette vidéo analyse la stratégie MACD testée 100 fois pour atteindre plus de 60% de win rate. L'auteur explique que combiner les indicateurs comme le MACD (pour suivre la tendance et la fin des pullbacks) avec l'action des prix (supports et résistances / road blocks) permet d'améliorer significativement les résultats.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Plus de 60% de win rate sur 100 tests MACD, 66% de win rate sur les analyses live Patreon",
+ "notes": {
+  "regles_exactes": [
+   "Entrer dans le sens de la tendance (00:02:18)",
+   "Utiliser l'indicateur MACD pour trouver la fin des pullbacks (00:05:08)",
+   "Placer le stop loss en dessous du pullback ou du support/roadblock (00:04:30)"
+  ],
+  "reglages": [
+   "Moyenne mobile 200 périodes (00:02:51)",
+   "MACD standard (00:07:30)"
+  ],
+  "marches_et_unites": [
+   "Forex et Stock Market (00:02:21)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss placé en dessous/au-dessus du pullback (00:04:30)",
+   "Reward/Risk ratio de 1.5/1 ou 1/1 selon les supports proches (00:08:03)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader contre la tendance principale (00:06:20)"
+  ],
+  "exemples_montres": [
+   "Trade sur GBP/USD avec le MACD et la moyenne mobile (00:09:20)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas placer son stop loss au hasard mais sous le pullback pour éviter d'être touché (00:04:50)"
+  ],
+  "conseils_generaux": [
+   "La tendance est votre amie, tradez dans sa direction (00:06:21)",
+   "Le trading est un jeu de probabilités, rien n'est 100% (00:04:46)"
+  ],
+  "idees_a_tester": [
+   "Combiner MACD et niveaux de support/résistance (00:07:44)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD Pullback Trend Strategy",
+   "marches_montres": [
+    "Forex",
+    "Stocks"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Identification précise des pullbacks et des road blocks (supports/résistances) basée sur l'analyse visuelle."
+  }
+ ],
+ "video_id": "e4rIXV-AMsA",
+ "titre_youtube": "The Reality Of A 60% Win Rate Trading Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:22Z"
+}
