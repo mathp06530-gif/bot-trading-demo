@@ -1,0 +1,101 @@
+{
+ "titre": "Triple EMA Golden Cross Strategy (TEMA) - Trading Rush",
+ "resume": "Test et comparaison d'une stratégie de Golden Cross basée sur la Triple Exponential Moving Average (TEMA) avec deux variantes de gestion du stop loss (stop classique vs stop sur les replis).",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades testés par variante, win rate de 37% à 43% avec un risque/rendement de 1.5 à 1.",
+ "notes": {
+  "regles_exactes": [
+   "Entrée achat quand la TEMA rapide croise au-dessus de la TEMA lente (01:12)",
+   "Entrée vente quand la TEMA rapide croise en dessous de la TEMA lente (01:12)",
+   "Test 1 : stop loss placé sous ou au-dessus de la moyenne mobile (00:30)",
+   "Test 2 : stop loss placé sur les replis (pullbacks) de la tendance (00:50)"
+  ],
+  "reglages": [
+   "TEMA rapide : 50 périodes (01:13)",
+   "TEMA lente : 200 périodes (01:30)",
+   "Ratio risque/rendement : 1.5 à 1 (02:29)"
+  ],
+  "marches_et_unites": [
+   "Marché forex (EUR/USD) montré en arrière-plan (01:56)",
+   "Unité de temps non explicitement précisée, backtest automatisé (00:04)"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/rendement fixe de 1.5:1 (02:29)",
+   "Stop loss testé sous/au-dessus de la moyenne mobile (00:30) et sur les replis (00:50)"
+  ],
+  "filtres_et_exceptions": [
+   "Utilisation d'une TEMA 200 périodes comme filtre pour éliminer les faux signaux (01:30)"
+  ],
+  "exemples_montres": [
+   "Backtest TEMA 1 (stop sur moyenne mobile) avec 200 trades (00:18)",
+   "Backtest TEMA 2 (stop sur replis) avec 200 trades (01:56)"
+  ],
+  "erreurs_a_eviter": [
+   "Placer le stop loss trop près de l'entrée à cause de la réactivité de la TEMA (00:41)",
+   "Générer trop de faux signaux à cause d'une moyenne mobile trop rapide sans filtre (01:25)"
+  ],
+  "conseils_generaux": [
+   "Filtrer les faux signaux avec une période plus longue aide à stabiliser les performances (01:30)"
+  ],
+  "idees_a_tester": [
+   "Comparer les performances d'un golden cross TEMA avec stop sur moyenne mobile versus stop sur pullback (00:54)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "TEMA Golden Cross (Moving Average Stop)",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 50
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 50
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "ema",
+     "n": 50
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La formule exacte de la TEMA (Triple EMA) n'est pas standardisée dans tous les backtesters par défaut, et les règles exactes du stop sur pullback (TEMA 2) reposent sur des notions graphiques non formalisées."
+  }
+ ],
+ "video_id": "guVSb-gYyzs",
+ "titre_youtube": "This SIMPLE Stop-loss TWEAK Got 6% MORE Win Rate with this Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:29Z"
+}

@@ -1,0 +1,105 @@
+{
+ "titre": "Ichimoku Cloud + RSI Trading Strategy",
+ "resume": "Cette vidéo présente un backtest de 100 trades combinant l'Ichimoku Cloud et le RSI, montrant les performances de cette stratégie en tendance et en période de range.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades, winrate 49%, risk-reward 1.5:1, TR Score 26.3/50",
+ "notes": {
+  "regles_exactes": [
+   "Utiliser l'Ichimoku Cloud pour identifier la tendance (00:19)",
+   "Utiliser le RSI pour donner des signaux d'entrée (00:33)",
+   "Prendre les positions en direction de la tendance de l'Ichimoku Cloud (02:22)"
+  ],
+  "reglages": [
+   "Ichimoku Cloud par défaut",
+   "RSI par défaut",
+   "Ratio Reward-Risk 1.5:1"
+  ],
+  "marches_et_unites": [
+   "Forex et Stock Market",
+   "Euro / Japanese Yen",
+   "Unité de temps non spécifiée explicitement"
+  ],
+  "gestion_du_risque": [
+   "Starting balance 10000",
+   "Ratio 1.5 to 1 reward risk",
+   "Stop loss basé sur le prix"
+  ],
+  "filtres_et_exceptions": [
+   "Le cloud filtre certains faux signaux RSI en zone de range",
+   "Les faux signaux restent nombreux dans les marchés lents ou en fin de tendance"
+  ],
+  "exemples_montres": [
+   "100 trades exécutés dans l'application Trading Rush BackTester"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas trader contre la tendance de l'Ichimoku",
+   "Attention aux faux signaux RSI dans les marchés lents"
+  ],
+  "conseils_generaux": [
+   "Le RSI donne beaucoup de signaux d'affilée en tendance",
+   "La tendance finit toujours par s'arrêter"
+  ],
+  "idees_a_tester": [
+   "Combiner Ichimoku Cloud avec d'autres indicateurs de momentum"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Ichimoku + RSI Strategy",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "supertrend_ligne",
+      "n": 10,
+      "mult": 3,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "supertrend_ligne",
+      "n": 10,
+      "mult": 3,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 2.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les paramètres exacts du RSI et de l'Ichimoku ne sont pas explicitement chiffrés dans le texte, et les règles d'entrée exactes croisement RSI ne sont pas formalisées en formules complètes."
+  }
+ ],
+ "video_id": "IJRtkbH5dQo",
+ "titre_youtube": "EASY RSI CLOUD Trading Strategy Tested 100 TIMES so you don't have to...",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:31Z"
+}

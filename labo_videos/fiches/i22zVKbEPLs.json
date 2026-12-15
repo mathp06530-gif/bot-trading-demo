@@ -1,0 +1,45 @@
+{
+ "titre": "The Triple Exponential Moving Average (TEMA) - The Big Experiment (21/30)",
+ "resume": "Cette vidéo analyse le Triple Exponential Moving Average (TEMA) par rapport au DEMA et aux EMA normales. Elle montre que bien que le TEMA soit plus rapide et colle de très près au prix, cette réactivité accrue crée de faux signaux et des sorties prématurées, rendant souvent les EMA plus lentes ou le DEMA plus efficaces comme indicateurs de suivi de tendance ou de signal.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Utiliser une TEMA période 30 dans une forte tendance (02:24)",
+   "Dans un uptrend, acheter quand la bougie clôture au-dessus de la TEMA période 30 (02:29)"
+  ],
+  "reglages": [
+   "TEMA période 200 (00:26)",
+   "DEMA (diverses périodes montrées comme 20, 60, 130)",
+   "TEMA période 30 (02:24)",
+   "EMA période 9 (02:35)",
+   "EMA période 30 (01:40)"
+  ],
+  "marches_et_unites": [
+   "Australian Dollar / U.S. Dollar (AUDUSD)",
+   "Euro / U.S. Dollar (EURUSD)",
+   "Unité de temps non précisée explicitement (graphiques Forex)"
+  ],
+  "gestion_du_risque": [],
+  "filtres_et_exceptions": [
+   "La TEMA réagit trop vite au prix et génère de faux signaux / sorties prématurées lorsqu'utilisée comme indicateur de sortie (00:52)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Croire que plus un indicateur est rapide (moins de lag), meilleur il est (00:37)"
+  ],
+  "conseils_generaux": [
+   "Le DEMA reste un meilleur compromis (sweet spot) entre rapidité et faux signaux que le TEMA",
+   "Une EMA classique période 9 donne souvent de meilleurs signaux d'entrée en tendance forte qu'une TEMA période 30"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie TEMA 100 fois pour voir ses performances par rapport au weighted moving average (03:30)"
+  ]
+ },
+ "strategies": [],
+ "video_id": "i22zVKbEPLs",
+ "titre_youtube": "The TRUTH about TRIPLE EMA you should know (TEMA) - Day Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:30Z"
+}
