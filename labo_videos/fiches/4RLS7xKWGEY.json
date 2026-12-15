@@ -1,0 +1,84 @@
+{
+ "titre": "Can you make money with the Martingale trading strategy?",
+ "resume": "Cette vidéo analyse la stratégie de trading Martingale, qui consiste à doubler la taille de sa position après chaque perte jusqu'à obtenir un gain. L'auteur démontre, via des simulations, que bien que cette méthode puisse générer des profits sur le long terme, elle comporte un risque élevé de ruine totale du compte.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite théorique de 100% (si capital infini), mais risque de ruine élevé. Simulations effectuées sur 100 000 trades.",
+ "notes": {
+  "regles_exactes": [
+   "Si vous perdez un trade, doublez la taille du trade suivant (00:32)",
+   "Continuez à doubler jusqu'à ce que vous ayez un trade gagnant (00:34)",
+   "Si le risque initial est de 100$, le gain sera de 100$ si le trade gagne avec un ratio risque/récompense de 1:1 (00:38)"
+  ],
+  "reglages": [
+   "Risque initial : 1% du capital (02:19)",
+   "Multiplicateur de mise après perte : 2x (00:33)"
+  ],
+  "marches_et_unites": [
+   "Non spécifié, simulation générique"
+  ],
+  "gestion_du_risque": [
+   "La taille de la position augmente exponentiellement après chaque perte",
+   "Risque de ruine totale si une série de pertes dépasse la capacité du capital (04:03)"
+  ],
+  "filtres_et_exceptions": [
+   "Nécessite un capital très important pour absorber les séries de pertes"
+  ],
+  "exemples_montres": [
+   "Simulation de 1000 trades avec un taux de réussite de 55% (02:42)",
+   "Simulation de 100 000 trades avec 100 bots (04:47)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser la Martingale sans une gestion stricte du capital",
+   "Ignorer le risque de 'margin call' ou de blocage par le broker en cas de série de pertes"
+  ],
+  "conseils_generaux": [
+   "La Martingale peut fonctionner sur le papier mais est extrêmement dangereuse en conditions réelles",
+   "Il est préférable d'utiliser des stratégies avec un taux de réussite éprouvé plutôt que de compter sur la Martingale"
+  ],
+  "idees_a_tester": [
+   "Tester la Martingale avec un risque initial plus faible (ex: 0.1%) pour voir si cela réduit le risque de ruine"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Martingale",
+   "marches_montres": [
+    "Non spécifié"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": "close",
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": "close",
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "La stratégie Martingale est une méthode de gestion de mise, pas une stratégie d'entrée sur le marché. Les conditions d'entrée ne sont pas définies."
+  }
+ ],
+ "video_id": "4RLS7xKWGEY",
+ "titre_youtube": "THIS Trading Strategy is a LIE... I took 100,000 TRADES with the Martingale Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:43Z"
+}

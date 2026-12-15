@@ -1,0 +1,135 @@
+{
+ "titre": "Trading Rush: KST Indicator Strategy Test",
+ "resume": "Cette vidéo teste la stratégie de l'indicateur KST (Know Sure Thing) sur 100 trades. L'auteur compare ses performances à celles du MACD et propose une version modifiée incluant une moyenne mobile exponentielle (EMA) 200 pour filtrer la tendance.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, taux de réussite de 52%, ratio risque/récompense de 1.5:1, profit total de 3000 unités.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : KST croise au-dessus de la ligne de signal, KST < 0, et prix > EMA 200 (03:36)",
+   "Vente : KST croise au-dessous de la ligne de signal, KST > 0, et prix < EMA 200 (03:56)"
+  ],
+  "reglages": [
+   "EMA 200 (période 200)",
+   "KST (réglages standards non précisés, mais basés sur le momentum)"
+  ],
+  "marches_et_unites": [
+   "GBP/USD (British Pound / US Dollar)",
+   "Unité de temps non précisée explicitement, mais typique du day trading"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/récompense de 1.5:1",
+   "Stop loss placé sous le pullback (pour achat) ou au-dessus du pullback (pour vente)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader contre la tendance de fond (EMA 200)",
+   "Éviter les signaux KST sans confirmation de la tendance EMA 200"
+  ],
+  "exemples_montres": [
+   "Plusieurs exemples de trades gagnants et perdants montrés avec le backtester Trading Rush"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser le KST seul sans filtre de tendance, car il génère de faux signaux dans les marchés en range ou à contre-tendance"
+  ],
+  "conseils_generaux": [
+   "La discipline est cruciale",
+   "Le backtesting est nécessaire pour valider toute stratégie"
+  ],
+  "idees_a_tester": [
+   "Combiner le KST avec d'autres indicateurs de volatilité comme les bandes de Bollinger"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Modified KST Strategy",
+   "marches_montres": [
+    "GBP/USD"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": {
+      "ind": "kst",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "kst_signal",
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "kst",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "kst",
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "kst_signal",
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "kst",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Les paramètres exacts de l'indicateur KST (périodes des moyennes mobiles internes) ne sont pas explicités dans la vidéo."
+  }
+ ],
+ "video_id": "cNFk9jvJDZo",
+ "titre_youtube": "MACD CLONE 100 TIMES so you  know sure thing - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:43Z"
+}

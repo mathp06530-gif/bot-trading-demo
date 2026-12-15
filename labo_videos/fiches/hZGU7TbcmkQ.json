@@ -1,0 +1,118 @@
+{
+ "titre": "Shaft Trend Cycle Strategy Tested 100 Times",
+ "resume": "Test de la stratégie Shaft Trend Cycle (STC) sur 100 trades avec ajout d'une EMA 200 pour filtrer la tendance.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, win rate de 50%, reward-risk 1.5:1, profit de 2500$",
+ "notes": {
+  "regles_exactes": [
+   "02:18 - Achat STC : signal line croise au dessus de 25 en zone oversold",
+   "02:36 - Vente STC : signal line croise en dessous de 75 en zone overbought",
+   "03:22 - Achat Modifié : prix au dessus de la 200 EMA et STC croise au dessus de 25",
+   "03:36 - Vente Modifié : prix en dessous de la 200 EMA et STC croise en dessous de 75"
+  ],
+  "reglages": [
+   "STC : niveaux 25 (oversold) et 75 (overbought)",
+   "EMA : 200 périodes"
+  ],
+  "marches_et_unites": [
+   "Paire : British Pound / Japanese Yen (GBP/JPY)",
+   "Unité de temps : 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Stop loss : placé sous le pullback de la tendance pour l'achat, au dessus pour la vente",
+   "Reward-risk ratio : 1.5 : 1"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader en range sans filtre de tendance (la 200 EMA filtre la direction)",
+   "Éviter les signaux inverses à la tendance majeure (pas d'achat si prix < 200 EMA, pas de vente si prix > 200 EMA)"
+  ],
+  "exemples_montres": [
+   "03:56 - Exemple trade long validé par EMA 200 et STC",
+   "04:12 - Exemple trade short validé par EMA 200 et STC"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre tous les signaux STC dans un marché en range provoque des pertes",
+   "Prendre des signaux short dans une tendance haussière"
+  ],
+  "conseils_generaux": [
+   "Le STC est rapide mais donne beaucoup de faux signaux en range, l'EMA 200 améliore grandement les résultats."
+  ],
+  "idees_a_tester": [
+   "Combiner STC avec 200 EMA pour filtrer les faux signaux"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Shaft Trend Cycle avec 200 EMA",
+   "marches_montres": [
+    "GBPJPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 10,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 25
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 10,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 75
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": null
+  }
+ ],
+ "video_id": "hZGU7TbcmkQ",
+ "titre_youtube": "This CYCLE I tested makes money... I took 100 Trades with the Schaff Trend Cycle Trading Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:38Z"
+}
