@@ -1,0 +1,95 @@
+{
+ "titre": "Keltner Channels Trading Strategy Backtest",
+ "resume": "Cette vidéo présente un backtest de 100 trades sur la stratégie des canaux de Keltner. L'auteur affine les règles d'entrée pour éviter les faux signaux dans les marchés volatils et analyse les performances globales.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, taux de réussite de 49%, ratio risque/récompense de 1.5:1, profit total de 2250 avec un compte de 10000.",
+ "notes": {
+  "regles_exactes": [
+   "Entrée achat : une bougie ouvre et ferme complètement au-dessus de la bande supérieure de Keltner (00:28)",
+   "Entrée vente : une bougie ouvre et ferme complètement en dessous de la bande inférieure de Keltner (00:40)"
+  ],
+  "reglages": [
+   "Indicateur : Canaux de Keltner (paramètres standards non précisés, basés sur l'ATR)"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY, unité de temps non précisée"
+  ],
+  "gestion_du_risque": [
+   "Risque de 1% par trade",
+   "Ratio risque/récompense de 1.5:1"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de sur-trader après 5 pertes consécutives dans la même tendance (03:10)"
+  ],
+  "exemples_montres": [
+   "Plusieurs trades gagnants et perdants montrés sur le graphique de backtest"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre des trades basés sur la première bougie qui croise la bande (00:25)",
+   "Sur-trader dans un marché en perte de momentum (02:55)"
+  ],
+  "conseils_generaux": [
+   "La discipline est cruciale pour arrêter de trader après une série de pertes",
+   "Le marché peut être imprévisible, il faut savoir quand s'arrêter"
+  ],
+  "idees_a_tester": [
+   "Combiner les canaux de Keltner avec un filtre de tendance pour éviter les signaux en range"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Keltner Channels Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "1m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "bb_haut",
+      "n": 20,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "bb_bas",
+      "n": 20,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 0.66
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Les paramètres exacts des canaux de Keltner (période, multiplicateur ATR) ne sont pas explicitement mentionnés, bien que l'auteur utilise les réglages par défaut de son outil de backtest."
+  }
+ ],
+ "video_id": "yV4u24rCMwQ",
+ "titre_youtube": "I risked Keltner Channel Trading Strategy 100 TIMES and here's what happened... Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:06Z"
+}

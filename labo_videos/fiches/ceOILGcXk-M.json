@@ -1,0 +1,87 @@
+{
+ "titre": "DEMA Golden Cross Strategy Backtest",
+ "resume": "Cette vidéo teste la stratégie 'Golden Cross' en utilisant une Double Moyenne Mobile Exponentielle (DEMA) au lieu d'une SMA classique. L'auteur compare les résultats avec une WMA et conclut que la DEMA génère trop de faux signaux dans les marchés lents.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, winrate de 42%, ratio risque/récompense de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Achat : La DEMA rapide croise au-dessus de la DEMA lente (00:04)",
+   "Vente : La DEMA rapide croise au-dessous de la DEMA lente (00:04)"
+  ],
+  "reglages": [
+   "DEMA rapide : non précisé",
+   "DEMA lente : non précisé"
+  ],
+  "marches_et_unites": [
+   "CAD/JPY (00:04)",
+   "Unité de temps non précisée"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/récompense de 1.5:1 (00:33)"
+  ],
+  "filtres_et_exceptions": [
+   "La DEMA donne trop de faux signaux quand le mouvement de prix est lent (01:24)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser la DEMA comme signal d'entrée principal dans des marchés sans forte tendance (01:58)"
+  ],
+  "conseils_generaux": [
+   "Utiliser la DEMA comme indicateur de sortie pour sécuriser des profits plutôt que comme signal d'entrée (03:07)"
+  ],
+  "idees_a_tester": [
+   "Comparer la DEMA avec la WMA et la SMA sur différentes unités de temps"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "DEMA Golden Cross",
+   "marches_montres": [
+    "CAD/JPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "dema",
+      "n": "rapide"
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "dema",
+      "n": "lente"
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "dema",
+      "n": "rapide"
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "dema",
+      "n": "lente"
+     }
+    }
+   ],
+   "stop": null,
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les périodes exactes des deux DEMA ne sont pas mentionnées dans la vidéo."
+  }
+ ],
+ "video_id": "ceOILGcXk-M",
+ "titre_youtube": "I tested Fastest DEMA Trading Strategy 100 TIMES and this happened... Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:05Z"
+}

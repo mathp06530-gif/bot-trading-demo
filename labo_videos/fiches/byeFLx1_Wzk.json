@@ -1,0 +1,120 @@
+{
+ "titre": "Keltner Channels Strategy",
+ "resume": "Cette vidéo présente une stratégie de suivi de tendance basée sur les canaux de Keltner et une moyenne mobile exponentielle de 200 périodes. L'auteur explique pourquoi les canaux de Keltner sont préférables aux bandes de Bollinger pour identifier les cassures de tendance.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "L'auteur prévoit de tester cette stratégie 100 fois dans une prochaine vidéo.",
+ "notes": {
+  "regles_exactes": [
+   "Entrée achat : Le prix doit être au-dessus de l'EMA 200. Attendre que le prix casse et clôture au-dessus de la bande supérieure du canal de Keltner (02:33)",
+   "Entrée vente : Le prix doit être en dessous de l'EMA 200. Attendre que le prix casse et clôture en dessous de la bande inférieure du canal de Keltner (02:45)",
+   "Stop loss achat : Placé en dessous du pullback (03:03)",
+   "Stop loss vente : Placé au-dessus du pullback (03:06)"
+  ],
+  "reglages": [
+   "EMA 200",
+   "Canaux de Keltner : 2 fois la valeur de l'ATR"
+  ],
+  "marches_et_unites": [
+   "Non spécifié, mais illustré sur des graphiques de trading Forex"
+  ],
+  "gestion_du_risque": [
+   "Stop loss basé sur le pullback récent"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si le prix est en range (les canaux de Keltner sont utilisés pour éviter les phases de consolidation)"
+  ],
+  "exemples_montres": [
+   "Plusieurs exemples de signaux d'achat et de vente sur graphique EUR/USD"
+  ],
+  "erreurs_a_eviter": [
+   "Utiliser les bandes de Bollinger dans un marché en tendance, car elles s'élargissent trop, contrairement aux canaux de Keltner"
+  ],
+  "conseils_generaux": [
+   "Utiliser l'EMA 200 pour déterminer la direction de la tendance à long terme"
+  ],
+  "idees_a_tester": [
+   "Tester le taux de réussite sur 100 trades"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Keltner Channels Trend Following",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "bb_haut",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "bb_bas",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La règle exacte de sortie n'est pas définie, et le stop loss est basé sur une interprétation visuelle du pullback."
+  }
+ ],
+ "video_id": "byeFLx1_Wzk",
+ "titre_youtube": "THIS SIMPLE INDICATOR IS WAY BETTER THAN BOLLINGER BANDS (1/30)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:06Z"
+}
