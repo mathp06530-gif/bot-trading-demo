@@ -1,0 +1,164 @@
+{
+ "titre": "The RVI Trading Strategy Test (The Big Experiment 25/30)",
+ "resume": "Backtest de deux variantes de la stratégie RVI (Relative Vigor Index) sur 200 trades au total, comparant les performances des signaux sur repli important et ceux basés sur la ligne de zéro.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades testés (100 pour chaque variante RVI), taux de réussite 40% et 45%, ratio 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Variante 1: Entrer à l'achat quand le RVI croise au-dessus de sa ligne de signal en dessous de zéro (00:16)",
+   "Variante 2: Entrer à l'achat quand le RVI croise au-dessus de sa ligne de signal au-dessus de zéro (00:20)"
+  ],
+  "reglages": [
+   "RVI (Relative Vigor Index)"
+  ],
+  "marches_et_unites": [
+   "Euro / Japanese Yen",
+   "Unité de temps non précisée explicitement"
+  ],
+  "gestion_du_risque": [
+   "Ratio Risque / Récompense : 1.5 pour 1",
+   "Taille de compte initiale : 10000"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader les faux signaux dans les phases de consolidation ou lors des retournements de tendance rapides."
+  ],
+  "exemples_montres": [
+   "Variante 1 : 100 trades, 40 gagnants, 60 perdants, Winrate 40%",
+   "Variante 2 : 100 trades, 45 gagnants, 55 perdants, Winrate 45%"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre des signaux lorsque l'indicateur donne des croisements trop hâtifs avant le réel repli."
+  ],
+  "conseils_generaux": [
+   "La deuxième variante (croisements au-dessus de zéro) a un meilleur rendement sur le long terme en présence de tendances fortes."
+  ],
+  "idees_a_tester": [
+   "Tester le RVI combiné avec une moyenne mobile pour filtrer la tendance globale."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "RVI Strategy Below Zero (Variante 1)",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "rvi_signal"
+     },
+     "decalage": 0
+    },
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "rvi_signal"
+     },
+     "decalage": 0
+    },
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Paramètres exacts de longueur du RVI non spécifiés dans la vidéo."
+  },
+  {
+   "nom": "RVI Strategy Above Zero (Variante 2)",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "rvi_signal"
+     },
+     "decalage": 0
+    },
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "rvi_signal"
+     },
+     "decalage": 0
+    },
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Paramètres exacts de longueur du RVI non spécifiés dans la vidéo."
+  }
+ ],
+ "video_id": "r8STcH_XnfE",
+ "titre_youtube": "I took 200 TRADES with the RVI Trading Strategies and Here's What Happened...",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:22Z"
+}

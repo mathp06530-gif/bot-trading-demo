@@ -1,0 +1,137 @@
+{
+ "titre": "Trading Rush: MACD + Supertrend Strategy Experiment",
+ "resume": "Cette vidéo teste une stratégie combinant l'indicateur Supertrend et le MACD, filtrée par un indicateur 'Beep Boop' personnalisé. Après 100 trades, la stratégie affiche un taux de réussite de 42%, ce qui la classe comme une stratégie 'quitte ou double' peu performante.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades, 42% de taux de réussite, ratio risque/récompense de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Achat : Supertrend haussier (vert) ET prix au-dessus de la 200 EMA ET MACD croise au-dessus de la ligne de signal (ou indicateur Beep Boop devient vert) (01:32)",
+   "Vente : Supertrend baissier (rouge) ET prix en dessous de la 200 EMA ET MACD croise en dessous de la ligne de signal (ou indicateur Beep Boop devient rouge) (01:56)"
+  ],
+  "reglages": [
+   "200 EMA",
+   "50 EMA (utilisée dans l'indicateur Beep Boop pour filtrer les signaux) (02:14)"
+  ],
+  "marches_et_unites": [
+   "Euro/Japonais/Canada (Forex)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss placé en dessous du pullback pour un achat, au-dessus du pullback pour une vente (01:52)",
+   "Ratio risque/récompense de 1.5:1 (04:08)"
+  ],
+  "filtres_et_exceptions": [
+   "Le Supertrend ne doit pas montrer une tendance opposée au trade (00:45)",
+   "L'indicateur Beep Boop filtre les faux signaux MACD (00:51)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Trader quand le marché est en phase latérale, car le Supertrend reste bloqué sur la tendance précédente (03:14)"
+  ],
+  "conseils_generaux": [
+   "La combinaison de deux stratégies rentables ne garantit pas une meilleure performance globale."
+  ],
+  "idees_a_tester": []
+ },
+ "strategies": [
+  {
+   "nom": "MACD + Supertrend",
+   "marches_montres": [
+    "Forex"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Les paramètres exacts du Supertrend (période/multiplicateur) ne sont pas explicitement cités, et l'indicateur 'Beep Boop' est une boîte noire non standard."
+  }
+ ],
+ "video_id": "j3aTPKWKB-g",
+ "titre_youtube": "I combined MACD with Supertrend 100 TIMES and this is what happened... Forex Day Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T18:26Z"
+}

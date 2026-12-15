@@ -1,0 +1,90 @@
+{
+ "titre": "RVI Indicator Strategy",
+ "resume": "Cette vidéo explique le fonctionnement de l'indicateur Relative Vigor Index (RVI) et propose deux stratégies de trading basées sur ses croisements par rapport à la ligne zéro et à sa ligne de signal. L'auteur souligne l'importance de filtrer les signaux avec une moyenne mobile exponentielle (EMA) 200 pour identifier la tendance de fond.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Aucune statistique de performance n'est annoncée dans cette vidéo, l'auteur précise qu'il testera la stratégie 100 fois dans la prochaine vidéo.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : RVI croise au-dessus de la ligne de signal (01:08)",
+   "Achat (conditionnel) : Le croisement doit se produire au-dessus de la ligne zéro (01:09)",
+   "Achat (alternative) : RVI croise au-dessus de la ligne de signal, en dessous de la ligne zéro, avec le prix au-dessus de l'EMA 200 (02:08)"
+  ],
+  "reglages": [
+   "EMA 200 pour la tendance de fond"
+  ],
+  "marches_et_unites": [
+   "Euro / Japanese Yen (EURJPY) montré à l'écran"
+  ],
+  "gestion_du_risque": [
+   "Le stop loss peut être placé en utilisant le pullback de la tendance (02:53)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas acheter au sommet d'une tendance forte si le croisement RVI est au-dessus de zéro (01:37)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Acheter au sommet d'une tendance forte (01:37)",
+   "Utiliser le RVI pour identifier la tendance à long terme (02:15)"
+  ],
+  "conseils_generaux": [
+   "Le RVI est un indicateur de momentum à court terme",
+   "Utiliser une moyenne mobile longue (EMA 200) pour confirmer la tendance de fond"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie de croisement RVI au-dessus de zéro",
+   "Tester la stratégie de croisement RVI en dessous de zéro avec confirmation EMA 200"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "RVI Trend Following",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "rvi",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "rvi_signal",
+      "n": 0,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rvi",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 10
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La période exacte du RVI n'est pas précisée. La sortie n'est pas définie."
+  }
+ ],
+ "video_id": "bnmTKUrswKs",
+ "titre_youtube": "Simple RVI Trading Strategy for trading the strong trends... Day Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T18:26Z"
+}
