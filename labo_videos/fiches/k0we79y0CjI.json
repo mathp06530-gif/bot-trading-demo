@@ -1,0 +1,75 @@
+{
+ "titre": "Smart Money Concepts vs Price Action",
+ "resume": "Vidéo d'analyse critique montrant que les Smart Money Concepts (SMC) ne sont que du re-branding de concepts classiques de price action avec un vocabulaire plus compliqué.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Step 1: Identify the Trend of the Market (09:33)",
+   "Step 2: Identify Key order block Zones (09:47)",
+   "Step 3: Take a short trade when price comes in this order block zone (10:08)"
+  ],
+  "reglages": [],
+  "marches_et_unites": [
+   "Forex",
+   "Tous types d'unités de temps"
+  ],
+  "gestion_du_risque": [],
+  "filtres_et_exceptions": [],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Croire que les SMC sont fondamentalement différents du price action classique",
+   "Dessiner des lignes partout sans expérience",
+   "Confondre un simple support/résistance avec un order block secret"
+  ],
+  "conseils_generaux": [
+   "La psychologie et le money management font plus de 60% du succès en trading",
+   "Commencer par des concepts simples évite de perdre du temps avec des noms trop compliqués"
+  ],
+  "idees_a_tester": [
+   "Entrer en position short sur un order block (zone de résistance) dans un marché en tendance haussière ou baissière après identification de la structure"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "SMC Order Block Short Strategy",
+   "marches_montres": [
+    "Forex"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 10
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La stratégie SMC présentée est une critique de la vidéo qui montre que les order blocks correspondent aux zones de résistance classiques du price action"
+  }
+ ],
+ "video_id": "k0we79y0CjI",
+ "titre_youtube": "Debunking: Smart Money Concepts Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:58Z"
+}

@@ -1,0 +1,136 @@
+{
+ "titre": "Structured Entries: How to Get 87% Win Rate With Any Strategy",
+ "resume": "Cette vidéo présente une stratégie d'entrées structurées, consistant à diviser la position en trois entrées successives lors d'un retracement pour lisser le prix moyen et améliorer le taux de réussite (jusqu'à 87% sur Bitcoin).",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "87% de taux de réussite après 100 tests sur Bitcoin 30 minutes avec structure, comparé à 73% sans structure.",
+ "notes": {
+  "regles_exactes": [
+   "Diviser la taille de position totale en trois parts égales (ex: 3% de risque total divisé en 3 fois 1%). (01:17)",
+   "Prendre la première entrée au premier signal de l'indicateur (ex: MACD crossover). (01:32)",
+   "Placer le stop-loss initial au meilleur endroit technique (ex: sous le support / 200 EMA) même pour la première entrée, pour simuler un risque réduit sur la première. (02:07)",
+   "Si le prix continue de reculer et donne un deuxième signal valide, prendre un deuxième trade avec le même risque (ex: 1%). (02:40)",
+   "Combiner les trades pour obtenir un prix d'entrée moyen et un stop-loss global unique sous le support. (02:59)",
+   "Prendre un troisième et dernier trade si un nouveau signal valide apparaît, toujours avec le même risque. (03:30)",
+   "Ajuster le ratio reward-to-risk (RR) : utiliser 0.25:1 pour les deux premiers trades et 1.5:1 (ou normal) pour le troisième trade afin d'éviter que l'objectif ne soit trop éloigné. (04:30)",
+   "Éviter de prendre une nouvelle entrée structurée si elle est trop proche ou identique au prix d'entrée précédent. (10:10)"
+  ],
+  "reglages": [
+   "MACD : paramètres standards (rapide, lente, signal)",
+   "200 EMA : sur l'unité de temps 4 heures (pour la tendance) et appliqué sur le 30 minutes",
+   "Unité de temps des trades : 30 minutes",
+   "Risque : 1% par trade (total 3% max par setup)"
+  ],
+  "marches_et_unites": [
+   "Bitcoin / USD",
+   "Unité de temps des trades : 30 minutes",
+   "Unité de temps de tendance : 4 heures"
+  ],
+  "gestion_du_risque": [
+   "Risque total : 3% du capital par setup, réparti en 3 trades de 1%",
+   "Stop-loss global : placé au niveau technique optimal (sous le support / sous la 200 EMA)",
+   "Ratio RR : 0.25:1 pour les entrées 1 et 2, 1.5:1 pour l'entrée 3 (ou moyenne)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader en range (filtré par la 200 EMA 4h)",
+   "Ne pas prendre une nouvelle entrée si elle est trop proche de la précédente"
+  ],
+  "exemples_montres": [
+   "Test Bitcoin 100x sans structure (73% win rate, 28% profit)",
+   "Test Bitcoin 100x avec structure (87% win rate)"
+  ],
+  "erreurs_a_eviter": [
+   "Risquer la totalité du capital sur une seule entrée au milieu d'un retracement (01:40)",
+   "Fixer un objectif de profit trop éloigné en raison d'une entrée moyennée (04:20)",
+   "Prendre des entrées trop proches les unes des autres qui n'améliorent pas significativement le prix moyen (10:10)"
+  ],
+  "conseils_generaux": [
+   "Diviser les entrées augmente le taux de réussite psychologique mais réduit légèrement le profit net par rapport à un risque élevé unique.",
+   "Utiliser une EMA de tendance sur une unité de temps supérieure filtre efficacement les faux signaux en range."
+  ],
+  "idees_a_tester": [
+   "Appliquer les entrées structurées (3 paliers) à n'importe quelle stratégie de suivi de tendance avec retracement."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Structured MACD Trend Strategy",
+   "marches_montres": [
+    "BTCUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "ema",
+     "n": 200,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 0.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La gestion précise des 3 entrées échelonnées et des RR différenciés (0.25 / 0.5 / 1.5) ne peut pas être entièrement modélisée dans un format de règle unique simple sans script multi-ordres."
+  }
+ ],
+ "video_id": "HWhTbBFUO3Y",
+ "titre_youtube": "Testing 87% Win Rate Strategy 100 TIMES (Actually Worked)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:56Z"
+}

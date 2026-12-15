@@ -1,0 +1,83 @@
+{
+ "titre": "Tester le challenge '20 pips par jour' (20$ à 52 399$) avec 1000 bots de trading",
+ "resume": "L'auteur teste une stratégie de croissance de capital agressive appelée '20 Pips a Day Challenge' ou '20 Pips Challenge' avec 1000 bots de trading sur 30 niveaux. Il analyse l'impact du risque, du taux de réussite et de la taille du compte de départ sur les résultats des bots.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Partir de 20$ à 52 399$ en 30 niveaux, avec 30% de profit par niveau, 23% de risque par trade, un ratio risque/récompense de 1.3:1, et 60% de taux de réussite.",
+ "notes": {
+  "regles_exactes": [
+   "Le challenge comporte 30 niveaux avec un solde de compte cible pour chaque niveau (00:54)",
+   "Chaque niveau nécessite 30% de profit par rapport au niveau précédent pour atteindre le niveau supérieur (01:10)",
+   "Risquer 23% du solde du compte par trade et viser 30% de profit, ce qui donne un ratio reward/risk de 1.3:1 (02:37)",
+   "Si le solde du compte descend en dessous du niveau précédent, on redescend d'un niveau (02:08)",
+   "Suppression de la règle '20 pips par jour' et de la règle '1 trade par jour' pour trader uniquement quand le marché offre un bon setup (03:55)"
+  ],
+  "reglages": [
+   "Compte de départ : 20$",
+   "Nombre de niveaux : 30",
+   "Risque par trade : 23%",
+   "Profit visé par trade : 30%",
+   "Ratio Reward/Risk : 1.3 à 1"
+  ],
+  "marches_et_unites": [
+   "Fonctionne sur tous les marchés : actions, crypto, forex (00:48)",
+   "Unité de temps : non spécifiée (dépend du setup du trader)"
+  ],
+  "gestion_du_risque": [
+   "Risque de 23% du solde actuel du compte par trade (02:37)",
+   "Objectif de profit de 30% par trade (02:37)",
+   "Comptes en dessous de 1$ considérés comme 'explosés' (06:17)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader sur un marché en range ou sans tendance claire (05:16)",
+   "Éviter de trader tous les jours si aucun bon setup n'est présent (04:11)"
+  ],
+  "exemples_montres": [
+   "Tableau des 30 niveaux affiché de 20$ à 52 399.91$ (01:48)",
+   "Tests sur 1000 bots avec un taux de réussite de 60% et 50% (05:57)"
+  ],
+  "erreurs_a_eviter": [
+   "Risquer trop gros sur des séries de pertes au début du challenge avec un capital trop faible (07:31)",
+   "Trader des marchés en range avec des stratégies de suivi de tendance (05:16)"
+  ],
+  "conseils_generaux": [
+   "Maintenir un taux de réussite élevé (autour de 60%) est crucial pour réussir ce type de challenge hautement risqué (10:29)",
+   "Pour les débutants ou les petits comptes, les règles strictes de gestion du risque permettent d'éviter des pertes catastrophiques (11:30)"
+  ],
+  "idees_a_tester": [
+   "Tester le challenge avec un taux de réussite de 60% et un ratio 1.3:1 sur 1000 bots (05:57)",
+   "Tester le challenge avec un taux de réussite abaissé à 50% pour voir l'impact sur les bots (08:38)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "20 Pips Challenge Modifié",
+   "marches_montres": [
+    "Forex",
+    "Crypto",
+    "Actions"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [],
+   "vente": [],
+   "stop": {
+    "type": "pct",
+    "valeur": 23.0
+   },
+   "objectif": {
+    "type": "pct",
+    "valeur": 30.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La stratégie d'entrée précise (MACD ou Donchian Channels) n'est pas codée avec des conditions formelles dans la vidéo, l'auteur a testé des bots avec un taux de réussite global de 60% et 50%."
+  }
+ ],
+ "video_id": "MUqW9zzeHro",
+ "titre_youtube": "Testing $20 To $52,400 Strategy 1000 TIMES - Fastest Way To Grow Small Trading Account",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:57Z"
+}
