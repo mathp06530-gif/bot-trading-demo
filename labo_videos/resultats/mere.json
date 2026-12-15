@@ -1,1524 +1,5 @@
 {
- "choix": {
-  "unite": "4h",
-  "regles": [
-   "SMA 9/21 Crossover avec SMA 200",
-   "EMA Crossover ChatGPT",
-   "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-   "Ichimoku Cloud + RSI",
-   "Trading Rush EMA Strategy",
-   "Bollinger Bands %B Breakout Strategy",
-   "Stratégie MACD 30m + Filtre 200 EMA",
-   "SuperTrend + EMA 200 Trend Following",
-   "Supertrend avec filtre EMA 200",
-   "Structured MACD Trend Strategy",
-   "MACD Trend + Trailing Stop Parabolic SAR",
-   "Williams Alligator + SMA 200 Strategy",
-   "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-   "Donchian Channels + 200 EMA Trend Strategy",
-   "Beep Boop Strategy",
-   "Stratégie CCI + EMA 200 (Achats uniquement)",
-   "Williams Fractal + Alligator",
-   "Chaikin Money Flow + SMA 200",
-   "Fractal + Alligator",
-   "Aroon Momentum Breakout 30m",
-   "Fractal Breakout Strategy",
-   "Shaft Trend Cycle avec 200 EMA",
-   "Donchian Channels with 200 EMA Strategy",
-   "Croisement EMA 9/21 avec filtre EMA 200",
-   "MACD + EMA 200 (Stratégie de base sans BE)",
-   "EMA Crossover avec filtre EMA 200",
-   "RSI + ADX + EMA 200",
-   "MACD Zero Lag Strategy",
-   "HMA 100 / SMA 200 Crossover",
-   "PPO Zero Line Crossover with EMA 200"
-  ],
-  "k": 15,
-  "chef": "Ichimoku Cloud + RSI",
-  "dev": {
-   "trades": 30,
-   "moy_pct": 377.549,
-   "gagnants_pct": 13.3,
-   "total_R": 1624.4
-  },
-  "examen": {
-   "trades": 19,
-   "moy_pct": -6.573,
-   "gagnants_pct": 0.0,
-   "total_R": -19.4
-  }
- },
  "essais": [
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 1,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 61,
-    "moy_pct": 81.462,
-    "gagnants_pct": 6.6,
-    "total_R": 1334.7
-   },
-   "examen": {
-    "trades": 10,
-    "moy_pct": -5.969,
-    "gagnants_pct": 10.0,
-    "total_R": -7.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 2,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 61,
-    "moy_pct": 81.462,
-    "gagnants_pct": 6.6,
-    "total_R": 1334.7
-   },
-   "examen": {
-    "trades": 10,
-    "moy_pct": -5.969,
-    "gagnants_pct": 10.0,
-    "total_R": -7.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 3,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 61,
-    "moy_pct": 81.462,
-    "gagnants_pct": 6.6,
-    "total_R": 1334.7
-   },
-   "examen": {
-    "trades": 10,
-    "moy_pct": -5.969,
-    "gagnants_pct": 10.0,
-    "total_R": -7.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 4,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 61,
-    "moy_pct": 81.462,
-    "gagnants_pct": 6.6,
-    "total_R": 1334.7
-   },
-   "examen": {
-    "trades": 10,
-    "moy_pct": -5.969,
-    "gagnants_pct": 10.0,
-    "total_R": -7.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 5,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 59,
-    "moy_pct": 84.364,
-    "gagnants_pct": 6.8,
-    "total_R": 1336.7
-   },
-   "examen": {
-    "trades": 10,
-    "moy_pct": -5.977,
-    "gagnants_pct": 10.0,
-    "total_R": -7.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 6,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 55,
-    "moy_pct": 90.673,
-    "gagnants_pct": 7.3,
-    "total_R": 938.1
-   },
-   "examen": {
-    "trades": 3,
-    "moy_pct": -9.041,
-    "gagnants_pct": 33.3,
-    "total_R": -2.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 7,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 49,
-    "moy_pct": 102.918,
-    "gagnants_pct": 8.2,
-    "total_R": 944.3
-   },
-   "examen": {
-    "trades": 3,
-    "moy_pct": -9.041,
-    "gagnants_pct": 33.3,
-    "total_R": -2.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 8,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 59,
-    "moy_pct": 81.207,
-    "gagnants_pct": 5.1,
-    "total_R": 687.5
-   },
-   "examen": {
-    "trades": 16,
-    "moy_pct": -6.049,
-    "gagnants_pct": 12.5,
-    "total_R": -13.4
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 9,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 54,
-    "moy_pct": 103.409,
-    "gagnants_pct": 5.6,
-    "total_R": 717.5
-   },
-   "examen": {
-    "trades": 15,
-    "moy_pct": -5.942,
-    "gagnants_pct": 13.3,
-    "total_R": -12.3
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 10,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 71,
-    "moy_pct": 80.545,
-    "gagnants_pct": 4.2,
-    "total_R": 766.0
-   },
-   "examen": {
-    "trades": 3,
-    "moy_pct": 1.721,
-    "gagnants_pct": 66.7,
-    "total_R": 6.2
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 11,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 49,
-    "moy_pct": 122.866,
-    "gagnants_pct": 8.2,
-    "total_R": 792.7
-   },
-   "examen": {
-    "trades": 10,
-    "moy_pct": -6.913,
-    "gagnants_pct": 10.0,
-    "total_R": -8.6
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 12,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 71,
-    "moy_pct": 82.782,
-    "gagnants_pct": 4.2,
-    "total_R": 863.0
-   },
-   "examen": {
-    "trades": 9,
-    "moy_pct": 12.566,
-    "gagnants_pct": 22.2,
-    "total_R": 12.4
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 13,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 62,
-    "moy_pct": 98.143,
-    "gagnants_pct": 4.8,
-    "total_R": 871.8
-   },
-   "examen": {
-    "trades": 6,
-    "moy_pct": 21.197,
-    "gagnants_pct": 33.3,
-    "total_R": 17.9
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 14,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 48,
-    "moy_pct": 259.303,
-    "gagnants_pct": 6.2,
-    "total_R": 1250.0
-   },
-   "examen": {
-    "trades": 3,
-    "moy_pct": 48.545,
-    "gagnants_pct": 66.7,
-    "total_R": 21.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 15,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 30,
-    "moy_pct": 377.549,
-    "gagnants_pct": 13.3,
-    "total_R": 1624.4
-   },
-   "examen": {
-    "trades": 19,
-    "moy_pct": -6.573,
-    "gagnants_pct": 0.0,
-    "total_R": -19.4
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 16,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 21,
-    "moy_pct": 204.622,
-    "gagnants_pct": 19.0,
-    "total_R": 747.9
-   },
-   "examen": {
-    "trades": 11,
-    "moy_pct": -8.005,
-    "gagnants_pct": 0.0,
-    "total_R": -11.2
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 17,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 15,
-    "moy_pct": 103.152,
-    "gagnants_pct": 13.3,
-    "total_R": 173.9
-   },
-   "examen": {
-    "trades": 16,
-    "moy_pct": 11.628,
-    "gagnants_pct": 6.2,
-    "total_R": 6.9
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 18,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 8,
-    "moy_pct": 201.437,
-    "gagnants_pct": 25.0,
-    "total_R": 181.0
-   },
-   "examen": {
-    "trades": 10,
-    "moy_pct": 21.677,
-    "gagnants_pct": 10.0,
-    "total_R": 13.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 19,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 5,
-    "moy_pct": 174.613,
-    "gagnants_pct": 20.0,
-    "total_R": 88.5
-   },
-   "examen": {
-    "trades": 9,
-    "moy_pct": 22.83,
-    "gagnants_pct": 11.1,
-    "total_R": 14.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 20,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 1,
-    "moy_pct": 912.048,
-    "gagnants_pct": 100.0,
-    "total_R": 92.5
-   },
-   "examen": {
-    "trades": 5,
-    "moy_pct": 51.741,
-    "gagnants_pct": 20.0,
-    "total_R": 18.1
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 21,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   },
-   "examen": {
-    "trades": 5,
-    "moy_pct": 51.741,
-    "gagnants_pct": 20.0,
-    "total_R": 18.1
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 22,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   },
-   "examen": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 23,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   },
-   "examen": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 24,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   },
-   "examen": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 25,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   },
-   "examen": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 26,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   },
-   "examen": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 27,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   },
-   "examen": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 28,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   },
-   "examen": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 29,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   },
-   "examen": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   }
-  },
-  {
-   "unite": "4h",
-   "regles": [
-    "SMA 9/21 Crossover avec SMA 200",
-    "EMA Crossover ChatGPT",
-    "MACD + 200 EMA Bitcoin Trend Pullback Strategy",
-    "Ichimoku Cloud + RSI",
-    "Trading Rush EMA Strategy",
-    "Bollinger Bands %B Breakout Strategy",
-    "Stratégie MACD 30m + Filtre 200 EMA",
-    "SuperTrend + EMA 200 Trend Following",
-    "Supertrend avec filtre EMA 200",
-    "Structured MACD Trend Strategy",
-    "MACD Trend + Trailing Stop Parabolic SAR",
-    "Williams Alligator + SMA 200 Strategy",
-    "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
-    "Donchian Channels + 200 EMA Trend Strategy",
-    "Beep Boop Strategy",
-    "Stratégie CCI + EMA 200 (Achats uniquement)",
-    "Williams Fractal + Alligator",
-    "Chaikin Money Flow + SMA 200",
-    "Fractal + Alligator",
-    "Aroon Momentum Breakout 30m",
-    "Fractal Breakout Strategy",
-    "Shaft Trend Cycle avec 200 EMA",
-    "Donchian Channels with 200 EMA Strategy",
-    "Croisement EMA 9/21 avec filtre EMA 200",
-    "MACD + EMA 200 (Stratégie de base sans BE)",
-    "EMA Crossover avec filtre EMA 200",
-    "RSI + ADX + EMA 200",
-    "MACD Zero Lag Strategy",
-    "HMA 100 / SMA 200 Crossover",
-    "PPO Zero Line Crossover with EMA 200"
-   ],
-   "k": 30,
-   "chef": "Ichimoku Cloud + RSI",
-   "dev": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   },
-   "examen": {
-    "trades": 0,
-    "moy_pct": 0.0,
-    "gagnants_pct": 0.0,
-    "total_R": 0.0
-   }
-  },
   {
    "unite": "1d",
    "regles": [
@@ -1537,12 +18,14 @@
    "dev": {
     "trades": 2,
     "moy_pct": -19.147,
+    "moy_sans_top5_pct": -23.223,
     "gagnants_pct": 0.0,
     "total_R": -2.0
    },
    "examen": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    }
@@ -1565,12 +48,14 @@
    "dev": {
     "trades": 1,
     "moy_pct": -15.071,
+    "moy_sans_top5_pct": -15.071,
     "gagnants_pct": 0.0,
     "total_R": -1.0
    },
    "examen": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    }
@@ -1593,12 +78,14 @@
    "dev": {
     "trades": 1,
     "moy_pct": -15.071,
+    "moy_sans_top5_pct": -15.071,
     "gagnants_pct": 0.0,
     "total_R": -1.0
    },
    "examen": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    }
@@ -1621,12 +108,14 @@
    "dev": {
     "trades": 1,
     "moy_pct": -15.071,
+    "moy_sans_top5_pct": -15.071,
     "gagnants_pct": 0.0,
     "total_R": -1.0
    },
    "examen": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    }
@@ -1649,12 +138,14 @@
    "dev": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    },
    "examen": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    }
@@ -1677,12 +168,14 @@
    "dev": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    },
    "examen": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    }
@@ -1705,12 +198,14 @@
    "dev": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    },
    "examen": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    }
@@ -1733,12 +228,14 @@
    "dev": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    },
    "examen": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    }
@@ -1761,12 +258,456 @@
    "dev": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    },
    "examen": {
     "trades": 0,
     "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 1,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 142,
+    "moy_pct": 47.482,
+    "moy_sans_top5_pct": -4.875,
+    "gagnants_pct": 2.8,
+    "total_R": 734.9
+   },
+   "examen": {
+    "trades": 15,
+    "moy_pct": -1.285,
+    "moy_sans_top5_pct": -1.379,
+    "gagnants_pct": 6.7,
+    "total_R": -16.8
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 2,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 142,
+    "moy_pct": 47.482,
+    "moy_sans_top5_pct": -4.875,
+    "gagnants_pct": 2.8,
+    "total_R": 734.9
+   },
+   "examen": {
+    "trades": 15,
+    "moy_pct": -1.285,
+    "moy_sans_top5_pct": -1.379,
+    "gagnants_pct": 6.7,
+    "total_R": -16.8
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 3,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 139,
+    "moy_pct": 48.506,
+    "moy_sans_top5_pct": -4.949,
+    "gagnants_pct": 2.9,
+    "total_R": 743.7
+   },
+   "examen": {
+    "trades": 11,
+    "moy_pct": -1.882,
+    "moy_sans_top5_pct": -2.073,
+    "gagnants_pct": 9.1,
+    "total_R": -11.0
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 4,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 68,
+    "moy_pct": 110.464,
+    "moy_sans_top5_pct": -7.011,
+    "gagnants_pct": 5.9,
+    "total_R": 3193.3
+   },
+   "examen": {
+    "trades": 42,
+    "moy_pct": -1.675,
+    "moy_sans_top5_pct": -2.592,
+    "gagnants_pct": 2.4,
+    "total_R": -21.9
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 5,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 61,
+    "moy_pct": 111.933,
+    "moy_sans_top5_pct": -7.84,
+    "gagnants_pct": 6.6,
+    "total_R": 845.7
+   },
+   "examen": {
+    "trades": 42,
+    "moy_pct": -1.825,
+    "moy_sans_top5_pct": -2.596,
+    "gagnants_pct": 2.4,
+    "total_R": -32.4
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 6,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 118,
+    "moy_pct": 119.256,
+    "moy_sans_top5_pct": -5.288,
+    "gagnants_pct": 3.4,
+    "total_R": 5653.0
+   },
+   "examen": {
+    "trades": 31,
+    "moy_pct": -0.83,
+    "moy_sans_top5_pct": -3.557,
+    "gagnants_pct": 3.2,
+    "total_R": 0.3
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 7,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 131,
+    "moy_pct": 125.116,
+    "moy_sans_top5_pct": -4.743,
+    "gagnants_pct": 3.8,
+    "total_R": 5356.5
+   },
+   "examen": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 8,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 32,
+    "moy_pct": 168.018,
+    "moy_sans_top5_pct": -4.674,
+    "gagnants_pct": 6.2,
+    "total_R": 610.9
+   },
+   "examen": {
+    "trades": 22,
+    "moy_pct": -1.318,
+    "moy_sans_top5_pct": -3.337,
+    "gagnants_pct": 4.5,
+    "total_R": -3.8
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 9,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   },
+   "examen": {
+    "trades": 1,
+    "moy_pct": -1.514,
+    "moy_sans_top5_pct": -1.514,
+    "gagnants_pct": 0.0,
+    "total_R": -1.1
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 10,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   },
+   "examen": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 11,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   },
+   "examen": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 12,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   },
+   "examen": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   }
+  },
+  {
+   "unite": "30m",
+   "regles": [
+    "Ichimoku Cloud + RSI",
+    "Trading Rush EMA Strategy",
+    "Golden Cross Modifiee",
+    "MACD Trend + Trailing Stop Parabolic SAR",
+    "Donchian Channels + 200 EMA Trend Strategy",
+    "Stratégie CCI + EMA 200 (Achats uniquement)",
+    "Chaikin Money Flow + SMA 200",
+    "Fractal Breakout Strategy",
+    "Donchian Channels with 200 EMA Strategy",
+    "MACD + Stochastic Trend Following",
+    "RSI + ADX + EMA 200",
+    "HMA 100 / SMA 200 Crossover",
+    "Bollinger Bands + RSI"
+   ],
+   "k": 13,
+   "chef": "Ichimoku Cloud + RSI",
+   "dev": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   },
+   "examen": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "moy_sans_top5_pct": 0.0,
     "gagnants_pct": 0.0,
     "total_R": 0.0
    }
@@ -1781,14 +722,116 @@
    "dev": {
     "trades": 305,
     "moy_pct": 42.42,
+    "moy_sans_top5_pct": -3.473,
     "gagnants_pct": 1.0,
     "total_R": 5537.1
    },
    "examen": {
     "trades": 48,
     "moy_pct": 1.443,
+    "moy_sans_top5_pct": -2.973,
     "gagnants_pct": 4.2,
     "total_R": 52.9
+   }
+  },
+  {
+   "unite": "4h",
+   "regles": [
+    "Supertrend avec filtre EMA 200",
+    "Beep Boop Strategy",
+    "Fractal + Alligator",
+    "EMA Crossover avec filtre EMA 200"
+   ],
+   "k": 1,
+   "chef": "Fractal + Alligator",
+   "dev": {
+    "trades": 213,
+    "moy_pct": 28.122,
+    "moy_sans_top5_pct": -3.572,
+    "gagnants_pct": 1.9,
+    "total_R": 1782.9
+   },
+   "examen": {
+    "trades": 15,
+    "moy_pct": -2.012,
+    "moy_sans_top5_pct": -2.156,
+    "gagnants_pct": 6.7,
+    "total_R": -15.4
+   }
+  },
+  {
+   "unite": "4h",
+   "regles": [
+    "Supertrend avec filtre EMA 200",
+    "Beep Boop Strategy",
+    "Fractal + Alligator",
+    "EMA Crossover avec filtre EMA 200"
+   ],
+   "k": 2,
+   "chef": "Fractal + Alligator",
+   "dev": {
+    "trades": 220,
+    "moy_pct": 22.563,
+    "moy_sans_top5_pct": -3.483,
+    "gagnants_pct": 0.9,
+    "total_R": 923.2
+   },
+   "examen": {
+    "trades": 111,
+    "moy_pct": 1.414,
+    "moy_sans_top5_pct": -1.741,
+    "gagnants_pct": 2.7,
+    "total_R": 373.8
+   }
+  },
+  {
+   "unite": "4h",
+   "regles": [
+    "Supertrend avec filtre EMA 200",
+    "Beep Boop Strategy",
+    "Fractal + Alligator",
+    "EMA Crossover avec filtre EMA 200"
+   ],
+   "k": 3,
+   "chef": "Fractal + Alligator",
+   "dev": {
+    "trades": 176,
+    "moy_pct": 17.996,
+    "moy_sans_top5_pct": -3.158,
+    "gagnants_pct": 1.7,
+    "total_R": 1300.8
+   },
+   "examen": {
+    "trades": 39,
+    "moy_pct": 1.091,
+    "moy_sans_top5_pct": -2.12,
+    "gagnants_pct": 5.1,
+    "total_R": 15.8
+   }
+  },
+  {
+   "unite": "4h",
+   "regles": [
+    "Supertrend avec filtre EMA 200",
+    "Beep Boop Strategy",
+    "Fractal + Alligator",
+    "EMA Crossover avec filtre EMA 200"
+   ],
+   "k": 4,
+   "chef": "Fractal + Alligator",
+   "dev": {
+    "trades": 45,
+    "moy_pct": 4.821,
+    "moy_sans_top5_pct": -5.439,
+    "gagnants_pct": 2.2,
+    "total_R": 115.1
+   },
+   "examen": {
+    "trades": 46,
+    "moy_pct": 3.796,
+    "moy_sans_top5_pct": -4.385,
+    "gagnants_pct": 6.5,
+    "total_R": -1.6
    }
   },
   {
@@ -1807,12 +850,14 @@
    "dev": {
     "trades": 121,
     "moy_pct": 53.388,
+    "moy_sans_top5_pct": -5.86,
     "gagnants_pct": 3.3,
     "total_R": 402.6
    },
    "examen": {
     "trades": 48,
     "moy_pct": -1.882,
+    "moy_sans_top5_pct": -2.741,
     "gagnants_pct": 2.1,
     "total_R": 5.9
    }
@@ -1833,12 +878,14 @@
    "dev": {
     "trades": 108,
     "moy_pct": 59.659,
+    "moy_sans_top5_pct": -6.699,
     "gagnants_pct": 3.7,
     "total_R": 411.8
    },
    "examen": {
     "trades": 25,
     "moy_pct": -2.767,
+    "moy_sans_top5_pct": -4.42,
     "gagnants_pct": 4.0,
     "total_R": -3.1
    }
@@ -1859,12 +906,14 @@
    "dev": {
     "trades": 99,
     "moy_pct": 65.688,
+    "moy_sans_top5_pct": -7.06,
     "gagnants_pct": 4.0,
     "total_R": 796.4
    },
    "examen": {
     "trades": 36,
     "moy_pct": -2.219,
+    "moy_sans_top5_pct": -3.304,
     "gagnants_pct": 2.8,
     "total_R": -8.0
    }
@@ -1885,12 +934,14 @@
    "dev": {
     "trades": 70,
     "moy_pct": 94.191,
+    "moy_sans_top5_pct": -7.802,
     "gagnants_pct": 5.7,
     "total_R": 646.2
    },
    "examen": {
     "trades": 5,
     "moy_pct": 6.026,
+    "moy_sans_top5_pct": -7.422,
     "gagnants_pct": 20.0,
     "total_R": -0.4
    }
@@ -1911,12 +962,14 @@
    "dev": {
     "trades": 146,
     "moy_pct": 33.193,
+    "moy_sans_top5_pct": -6.201,
     "gagnants_pct": 2.1,
     "total_R": 2190.6
    },
    "examen": {
     "trades": 34,
     "moy_pct": -0.646,
+    "moy_sans_top5_pct": -3.968,
     "gagnants_pct": 5.9,
     "total_R": -2.7
    }
@@ -1937,12 +990,14 @@
    "dev": {
     "trades": 111,
     "moy_pct": 33.781,
+    "moy_sans_top5_pct": -6.879,
     "gagnants_pct": 2.7,
     "total_R": 682.7
    },
    "examen": {
     "trades": 31,
     "moy_pct": -0.404,
+    "moy_sans_top5_pct": -4.053,
     "gagnants_pct": 6.5,
     "total_R": 0.6
    }
@@ -1963,16 +1018,18 @@
    "dev": {
     "trades": 46,
     "moy_pct": 50.819,
+    "moy_sans_top5_pct": -4.811,
     "gagnants_pct": 4.3,
     "total_R": 330.3
    },
    "examen": {
     "trades": 29,
     "moy_pct": 0.602,
+    "moy_sans_top5_pct": -4.094,
     "gagnants_pct": 6.9,
     "total_R": 31.8
    }
   }
  ],
- "texte": "Choisie sur le développement : unité 4h, entrer quand au moins 15 règle(s) sur 30 sont d'accord (SMA 9/21 Crossover avec SMA 200, EMA Crossover ChatGPT, MACD + 200 EMA Bitcoin Trend Pullback Strategy, Ichimoku Cloud + RSI, Trading Rush EMA Strategy, Bollinger Bands %B Breakout Strategy, Stratégie MACD 30m + Filtre 200 EMA, SuperTrend + EMA 200 Trend Following, Supertrend avec filtre EMA 200, Structured MACD Trend Strategy, MACD Trend + Trailing Stop Parabolic SAR, Williams Alligator + SMA 200 Strategy, Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance), Donchian Channels + 200 EMA Trend Strategy, Beep Boop Strategy, Stratégie CCI + EMA 200 (Achats uniquement), Williams Fractal + Alligator, Chaikin Money Flow + SMA 200, Fractal + Alligator, Aroon Momentum Breakout 30m, Fractal Breakout Strategy, Shaft Trend Cycle avec 200 EMA, Donchian Channels with 200 EMA Strategy, Croisement EMA 9/21 avec filtre EMA 200, MACD + EMA 200 (Stratégie de base sans BE), EMA Crossover avec filtre EMA 200, RSI + ADX + EMA 200, MACD Zero Lag Strategy, HMA 100 / SMA 200 Crossover, PPO Zero Line Crossover with EMA 200) ; stop/objectif de « Ichimoku Cloud + RSI ».\n\n- Développement : 30 trades, 377.549 % par trade, 13.3 % gagnants\n- **Examen 2023-2026 (jamais vu)** : 19 trades, -6.573 % par trade, 0.0 % gagnants → NE TIENT PAS"
+ "texte": "Aucune combinaison n'est solide en développement (100 trades et positive sans ses 5 % meilleurs trades)."
 }

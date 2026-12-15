@@ -43,15 +43,19 @@ def fabriquer_mere(lignes):
             d, e, chef = _tester_vote(groupe, k, unite)
             essais.append({"unite": unite, "regles": [l["nom"] for l in groupe], "k": k, "chef": chef,
                            "dev": d, "examen": e})
-    candidats = [x for x in essais if x["dev"]["trades"] >= 30]
+    # Choix robuste, sur le DEV seulement : au moins 100 trades, et encore positive sans ses 5 % meilleurs trades.
+    candidats = [x for x in essais if x["dev"]["trades"] >= 100 and x["dev"]["moy_sans_top5_pct"] > 0]
     if not candidats:
-        return {"essais": essais, "texte": "Aucune combinaison n'a assez de trades en développement."}
-    choix = max(candidats, key=lambda x: x["dev"]["moy_pct"])  # choisi sur le DEV seulement
+        return {"essais": essais, "texte": "Aucune combinaison n'est solide en développement (100 trades et positive "
+                                           "sans ses 5 % meilleurs trades)."}
+    choix = max(candidats, key=lambda x: x["dev"]["moy_sans_top5_pct"])
     d, e = choix["dev"], choix["examen"]
     texte = (f"Choisie sur le développement : unité {choix['unite']}, entrer quand au moins {choix['k']} règle(s) "
              f"sur {len(choix['regles'])} sont d'accord ({', '.join(map(str, choix['regles']))}) ; "
              f"stop/objectif de « {choix['chef']} ».\n\n"
-             f"- Développement : {d['trades']} trades, {d['moy_pct']} % par trade, {d['gagnants_pct']} % gagnants\n"
+             f"- Développement : {d['trades']} trades, {d['moy_pct']} % par trade "
+             f"({d['moy_sans_top5_pct']} % sans les 5 % meilleurs), {d['gagnants_pct']} % gagnants\n"
              f"- **Examen 2023-2026 (jamais vu)** : {e['trades']} trades, {e['moy_pct']} % par trade, "
-             f"{e['gagnants_pct']} % gagnants → {'TIENT' if e['moy_pct'] > 0 and e['trades'] >= 15 else 'NE TIENT PAS'}")
+             f"{e['gagnants_pct']} % gagnants → {'TIENT' if e['moy_pct'] > 0 and e['trades'] >= 15 else 'NE TIENT PAS'}\n\n"
+             "Les autres essais (toutes les unités, tous les seuils de vote) sont dans resultats/mere.json.")
     return {"choix": choix, "essais": essais, "texte": texte}

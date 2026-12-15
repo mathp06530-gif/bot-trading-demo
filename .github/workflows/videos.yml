@@ -6,7 +6,9 @@ name: Labo vidéos - Gemini regarde, on teste (SANS ORDRES)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "30 8 * * *"   # 9 h 30 heure de Paris : juste après la remise à zéro du quota gratuit Google (minuit en Californie)
+    # 9 h 30, 13 h 30 et 17 h 30 heure de Paris (après la remise à zéro du quota Google, minuit en Californie).
+    # GitHub saute parfois un tour planifié : les tours suivants rattrapent ; s'il ne reste rien, ils finissent vite.
+    - cron: "30 8,12,16 * * *"
   push:
     branches: [claude/project-thread-eafh4g]
     paths: ["labo_videos/**", ".github/workflows/videos.yml"]

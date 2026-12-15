@@ -20,6 +20,8 @@ COUPURE = pd.Timestamp("2023-01-01", tz="UTC")
 def _expr(df, e, cache):
     if isinstance(e, (int, float)):
         return pd.Series(float(e), df.index)
+    if isinstance(e, str) and e in ("close", "open", "high", "low", "volume"):
+        e = {"ind": e}
     if not isinstance(e, dict) or "ind" not in e:
         raise ValueError(f"expression illisible : {e}")
     reg = {k: v for k, v in e.items() if k not in ("ind", "decalage") and v is not None}
@@ -138,13 +140,16 @@ def melanger(df, graine):
 
 def _resume(t):
     if not len(t):
-        return {"trades": 0, "moy_pct": 0.0, "gagnants_pct": 0.0, "total_R": 0.0}
+        return {"trades": 0, "moy_pct": 0.0, "moy_sans_top5_pct": 0.0, "gagnants_pct": 0.0, "total_R": 0.0}
+    r = t.rendement.sort_values()
+    sans_top = r.iloc[: max(1, int(len(r) * 0.95))]  # sans les 5 % meilleurs trades (un coup de chance ne compte pas)
     return {"trades": int(len(t)), "moy_pct": round(100 * t.rendement.mean(), 3),
+            "moy_sans_top5_pct": round(100 * sans_top.mean(), 3),
             "gagnants_pct": round(100 * (t.rendement > 0).mean(), 1), "total_R": round(t.R.sum(), 1)}
 
 
 def evaluer(st, marches=MARCHES, temoins=5):
-    unite = st.get("unite_de_temps") if st.get("unite_de_temps") in ("1m", "5m", "15m", "1h", "4h", "1d") else "4h"
+    unite = st.get("unite_de_temps") if st.get("unite_de_temps") in ("1m", "5m", "15m", "30m", "1h", "4h", "1d") else "4h"
     par_marche, dev, exa, mel = {}, [], [], []
     for m in marches:
         df = bougies(m, unite)
