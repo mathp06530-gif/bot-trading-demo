@@ -1,0 +1,93 @@
+{
+ "titre": "MA Channel Trading Strategy Backtest",
+ "resume": "L'auteur teste 100 trades avec la stratégie du canal de moyennes mobiles (MA Channel) et compare ses performances avec le canal de Keltner. La stratégie achète et vend lorsque le prix clôture au-dessus ou en dessous du canal formé par deux moyennes mobiles.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades, taux de réussite de 48%, ratio risque/récompense de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Acheter quand le prix clôture au-dessus du canal des moyennes mobiles (00:20)",
+   "Vendre quand le prix clôture en dessous du canal des moyennes mobiles (00:20)"
+  ],
+  "reglages": [
+   "100 trades testés",
+   "Ratio risque/récompense de 1.5 à 1 (02:42)"
+  ],
+  "marches_et_unites": [
+   "EUR/CAD ou autres paires de devises (00:00)"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/récompense de 1.5 à 1"
+  ],
+  "filtres_et_exceptions": [
+   "Le canal de moyennes mobiles souffre dans les marchés en range ou lents avec des cassures répétées au-dessus et en dessous"
+  ],
+  "exemples_montres": [
+   "100 trades backtestés sur la plateforme Trading Rush"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas trader en période de range ou de faible tendance où le prix casse rapidement le haut et le bas du canal"
+  ],
+  "conseils_generaux": [
+   "Les canaux plus étroits donnent de meilleurs signaux d'entrée et filtrent les faux signaux"
+  ],
+  "idees_a_tester": [
+   "Combiner le canal de moyennes mobiles avec un filtre de tendance pour éviter les faux signaux en range"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MA Channel",
+   "marches_montres": [
+    "EURCAD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 20,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 20,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les paramètres exacts des moyennes mobiles (périodes et types) formant le canal ne sont pas explicitement chiffrés dans la vidéo."
+  }
+ ],
+ "video_id": "H5WTXe2imf4",
+ "titre_youtube": "I took 100 TRADES with these 2 INCREDIBLY SIMPLE Moving Averages that create a better CHANNEL than..",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:15Z"
+}

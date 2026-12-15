@@ -1,0 +1,87 @@
+{
+ "titre": "I Made A Trading Indicator That Disappears In Choppy Markets",
+ "resume": "Présentation d'un indicateur de marché agité (TR Choppy Market) qui filtre les faux signaux en phase de range et évalue la force de la tendance, testé sur plus de 100 trades avec CCI.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés sans filtre (winrate 29%), puis avec filtre à 20 (32%), 30 (33%) et 40 (41%)",
+ "notes": {
+  "regles_exactes": [
+   "00:51 - Le marché est bon (vert clair) ou très bon (vert foncé), ou choppy (barres vertes disparaissent)",
+   "01:16 - L'indicateur affiche une ligne de moyenne mobile de force ; si le prix est bon, la ligne monte vers 0-100",
+   "01:28 - Si le prix est choppy, les barres vertes disparaissent et la ligne chute vers la ligne zéro",
+   "02:15 - Par défaut, seuil à 20 ou ajustable à 30, 40 ou 50 pour filtrer les marchés agités"
+  ],
+  "reglages": [
+   "TR Choppy Market Indicator par Trading Rush : longueur par défaut 20, niveaux ajustables 20, 30, 40, 50"
+  ],
+  "marches_et_unites": [
+   "Aud Jpy sur unité de temps 5 minutes"
+  ],
+  "gestion_du_risque": [
+   "Ratio risk-reward de 1.5 pour 1",
+   "Capital de départ 10000"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader quand la ligne de l'indicateur TR Choppy Market est en dessous du niveau choisi (20, 30, 40 ou 50)"
+  ],
+  "exemples_montres": [
+   "Test sur Aud Jpy 5m avec CCI sans filtre (winrate 29%) et avec filtre TR Choppy Market (winrate jusqu'à 41%)"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre des signaux dans les marchés agités ou en range"
+  ],
+  "conseils_generaux": [
+   "Plus le niveau de filtrage est élevé (ex: 40 au lieu de 20), plus les marchés agités sont filtrés, augmentant le winrate mais réduisant le nombre de trades"
+  ],
+  "idees_a_tester": [
+   "Combiner l'indicateur TR Choppy Market avec n'importe quelle stratégie de suivi de tendance pour filtrer les faux signaux"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "CCI + TR Choppy Market Filter",
+   "marches_montres": [
+    "AUDJPY"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "tr_choppy_market",
+      "n": 20
+     },
+     "op": ">",
+     "b": 20
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "tr_choppy_market",
+      "n": 20
+     },
+     "op": ">",
+     "b": 20
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La condition d'achat exacte du CCI n'est pas entièrement formalisée dans la vidéo, le filtre sert de condition supplémentaire à une stratégie existante."
+  }
+ ],
+ "video_id": "t0deK4Omx6A",
+ "titre_youtube": "I made a Trading Indicator that DISAPPEARS in the Choppy Market - Forex Day Trading Strategies Stock",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:14Z"
+}

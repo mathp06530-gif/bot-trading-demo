@@ -1,0 +1,50 @@
+{
+ "titre": "The Big Experiment 30/30: Why Most Trading Strategies Fail",
+ "resume": "Analyse de plus de 5000 trades sur différentes stratégies de trading pour comprendre pourquoi la majorité des traders perdent de l'argent, en mettant en avant l'importance du money management, des ratio risque/récompense et de la temporalité.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Plus de 5000 trades testés sur diverses stratégies avec un ratio risque/récompense de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Tester des stratégies sur un échantillon de 100 trades minimum (00:01)",
+   "Utiliser un ratio risque/récompense de 1.5:1 comme sweet spot (01:57)",
+   "Analyser les unités de temps supérieures avant de trader sur des unités plus faibles (07:15)"
+  ],
+  "reglages": [
+   "Ratio 1.5:1 pour le risque/récompense"
+  ],
+  "marches_et_unites": [
+   "Forex",
+   "Stock market",
+   "Unités de temps conseillées : supérieures (30min ou plus) plutôt que 5min ou 15min"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/récompense de 1.5:1",
+   "Éviter les risk/reward trop élevés comme 2:1 sur des petites unités de temps"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader sur des timeframes trop faibles (5min, 15min) sans regarder la structure globale du marché",
+   "Ne pas se fier uniquement au taux de réussite (win rate)"
+  ],
+  "exemples_montres": [
+   "Aroon trading strategy (01:10) avec break-even à 40% et ratio 1.5:1"
+  ],
+  "erreurs_a_eviter": [
+   "Changer de stratégie trop souvent après quelques pertes (07:50)",
+   "Se focaliser uniquement sur le taux de réussite sans prendre en compte le money management et la psychologie",
+   "Backtester sur des unités de temps trop courtes (5min ou 15min)"
+  ],
+  "conseils_generaux": [
+   "Se concentrer sur la gestion du capital et la psychologie du trading",
+   "Ne pas croire aux gourous qui promettent 80% de win rate avec un haut ratio risque/récompense sur de petites unités de temps"
+  ],
+  "idees_a_tester": [
+   "Tester des stratégies simples compréhensibles par tous avec un ratio risque/récompense de 1.5:1 sur des unités de temps élevées"
+  ]
+ },
+ "strategies": [],
+ "video_id": "iHhH-U4En6s",
+ "titre_youtube": "I took 5000 TRADES with these RIDICULOUS Trading Strategies and got this SURPRISING RESULT!!",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:15Z"
+}
