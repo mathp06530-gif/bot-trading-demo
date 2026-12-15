@@ -1,0 +1,134 @@
+{
+ "titre": "Trading Strategy 100: Fisher Transform",
+ "resume": "Présentation de l'indicateur Fisher Transform appliqué au trading algorithmique, basé sur l'identification des retournements de prix et filtré par la moyenne mobile exponentielle 200 (200 EMA).",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Entrée Achat (Trend): Prix au-dessus de la 200 EMA ET le Fisher Transform donne un croisement haussier (ligne Fisher croise au-dessus de la ligne Trigger) sous la ligne zéro (02:53, 03:36)",
+   "Entrée Vente (Trend): Prix en-dessous de la 200 EMA ET le Fisher Transform donne un croisement baissier (ligne Fisher croise en-dessous de la ligne Trigger) au-dessus de la ligne zéro (03:00, 03:48)",
+   "Sortie / Stop Loss Achat: Placer le stop loss sous le dernier pullback (03:45)",
+   "Sortie / Stop Loss Vente: Placer le stop loss au-dessus du dernier pullback (03:56)"
+  ],
+  "reglages": [
+   "Fisher Transform longueur par défaut: 9",
+   "EMA (Exponential Moving Average) longueur: 200"
+  ],
+  "marches_et_unites": [
+   "Marché: EUR/JPY",
+   "Unités de temps non précisées explicitement (affiché sur TradingView, graphique intraday)"
+  ],
+  "gestion_du_risque": [
+   "Stop Loss basé sur le pullback récent"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader les faux signaux dans un marché en tendance avec des croisements contraires",
+   "En marché en range, utiliser les croisements du Fisher Transform par rapport à la ligne zéro et aux lignes Trigger (02:48)"
+  ],
+  "exemples_montres": [
+   "Achat en range basé sur la ligne zéro (02:48)",
+   "Vente en range basé sur la ligne zéro (03:00)",
+   "Achat en tendance avec filtre 200 EMA (03:36)",
+   "Vente en tendance avec filtre 200 EMA (03:48)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader contre la tendance principale en utilisant le Fisher Transform sans filtre",
+   "Faux signaux de court terme en tendance (03:16)"
+  ],
+  "conseils_generaux": [
+   "Utiliser le Fisher Transform pour identifier les retournements importants et trader les mouvements significatifs"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie Fisher Transform 100 fois pour évaluer son taux de réussite"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Fisher Transform Trend Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 9,
+      "lente": 9,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 9,
+      "lente": 9,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 9,
+      "lente": 9,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 9,
+      "lente": 9,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Les paramètres exacts de la fonction Fisher ne sont pas standardisés de la même manière selon les plateformes, et la distinction précise entre la ligne Fisher et Trigger est simulée via MACD faute d'indicateur Fisher natif dans le parseur."
+  }
+ ],
+ "video_id": "WYlzvMhrVsA",
+ "titre_youtube": "Fisher Transform Trading Strategy - How to use the Fisher Transform Indicator - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:45Z"
+}

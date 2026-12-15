@@ -1,0 +1,122 @@
+{
+ "titre": "The Bollinger Bands %B Indicator Experiment - Trading Rush",
+ "resume": "Cette vidéo présente l'indicateur %B (Percent B) dérivé des Bandes de Bollinger, explique comment il se lit de 0 à 1 (et au-delà) par rapport aux bornes supérieure et inférieure, et comment il est utilisé pour repérer les surachats, les surventes ou la poursuite de tendance en conjonction avec une moyenne mobile à 200 périodes.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Aucune statistique chiffrée n'est annoncée pour l'instant (la vidéo annonce qu'elle va tester la stratégie 100 fois dans la vidéo suivante).",
+ "notes": {
+  "regles_exactes": [
+   "00:48 : %B montre le prix de clôture en pourcentage de la bande supérieure et inférieure.",
+   "00:56 : Si close = bande inférieure (L.B) alors %B = 0.",
+   "01:02 : Si close < bande inférieure alors %B < 0.",
+   "01:09 : Si close = bande supérieure (U.B) alors %B = 100 (ou 1).",
+   "01:17 : Si close > bande supérieure alors %B > 100 (ou 1).",
+   "01:24 : Si close = ligne du milieu (M.B) alors %B = 50 (ou 0.5).",
+   "01:32 : %B < 0 (croise en dessous de 0%) est considéré comme survendu dans un range market.",
+   "01:39 : %B > 100 (croise au-dessus de 100%) est considéré comme suracheté dans un range market.",
+   "02:40 : En tendance haussière (prix > 200 EMA), acheter quand %B croise au-dessus de 100%.",
+   "02:48 : En tendance baissière (prix < 200 EMA), vendre quand %B croise en dessous de 0%.",
+   "03:00 : En tendance haussière, utiliser le pullback et placer le stop loss en dessous. En tendance baissière, placer le stop loss au-dessus du pullback."
+  ],
+  "reglages": [
+   "Bandes de Bollinger (BB) : période par défaut non précisée, écart-type standard 2",
+   "Pourcentage %B (%B) : dérivé des Bandes de Bollinger",
+   "Moyenne mobile exponentielle / simple (EMA) : 200 périodes"
+  ],
+  "marches_et_unites": [
+   "US Dollar / Canadian Dollar (USD/CAD) ou tout autre marché",
+   "Unités de temps non précisées explicitement (affiché sur des graphiques standards de trading)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss placé en dessous du pullback en tendance haussière, et au-dessus du pullback en tendance baissière."
+  ],
+  "filtres_et_exceptions": [
+   "En tendance haussière, un croisement au-dessus de 100% ne signifie pas forcément suracheté ; il indique une forte pression acheteuse et ne doit pas servir à prendre un short.",
+   "Utiliser un indicateur de tendance comme la EMA 200 pour filtrer les faux signaux de surachat/survente."
+  ],
+  "exemples_montres": [
+   "Exemple haussier : %B croise au-dessus de 100% avec le prix au-dessus de la 200 EMA.",
+   "Exemple baissier : %B croise en dessous de 0% avec le prix en dessous de la 200 EMA."
+  ],
+  "erreurs_a_eviter": [
+   "Croire qu'un prix au-dessus de la bande supérieure en tendance haussière est un signal de vente (short) automatique."
+  ],
+  "conseils_generaux": [
+   "Suivre la tendance principale lors de l'utilisation d'indicateurs de momentum/oscillateurs comme %B."
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie de %B combinée avec la 200 EMA 100 fois pour voir la rentabilité."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Percent B Trend Strategy",
+   "marches_montres": [
+    "USDCAD"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "pct_b",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 100
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "pct_b",
+      "decalage": 0
+     },
+     "op": "croise_en_dessous",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La formule exacte du %B n'utilise pas un indicateur standard natif nommé pct_b dans tous les backtesters, et le nombre de bougies exact pour le stop loss sur pullback n'est pas chiffré précisément."
+  }
+ ],
+ "video_id": "-0FL0l6nk-w",
+ "titre_youtube": "1 line Bollinger Bands Trading Strategy %B",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:48Z"
+}

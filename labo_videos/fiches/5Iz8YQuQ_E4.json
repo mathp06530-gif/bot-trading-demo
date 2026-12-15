@@ -1,0 +1,96 @@
+{
+ "titre": "Does the Bollinger Bands Percent B Trading Strategy Work in the Forex and Stock Market?",
+ "resume": "Analyse de la stratégie de trading basée sur l'indicateur Bollinger Bands Percent B (%B) testée 100 fois pour évaluer son taux de réussite, ses faux signaux et sa rentabilité globale sur les marchés financiers.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Testé 100 fois, taux de réussite d'environ 38%, ratio récompense/risque de 1.5 à 1, perte totale de 500 sur un capital initial de 10000 après 100 transactions.",
+ "notes": {
+  "regles_exactes": [
+   "Entrée en achat (Buy) lorsque le prix ou l'indicateur %B dépasse la bande supérieure ou déclenche une cassure à l'achat (01:32)",
+   "La stratégie teste les signaux pris sur le breakout de 100 et 0 (02:08)"
+  ],
+  "reglages": [
+   "Récompense/Risque de 1.5 à 1 (02:13)",
+   "Compte initial de 10000 (02:22)"
+  ],
+  "marches_et_unites": [
+   "Forex et Stock Market (00:03)"
+  ],
+  "gestion_du_risque": [
+   "Ratio récompense/risque de 1.5 à 1 (02:13)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader les faux signaux générés en fin de tendance haussière où le prix stagne ou ralentit (01:46)"
+  ],
+  "exemples_montres": [
+   "100 transactions testées avec un taux de réussite final de 38% (02:16)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser les signaux générés au sommet d'une tendance forte ou lorsque le marché s'essouffle (01:46)"
+  ],
+  "conseils_generaux": [
+   "Garder le trading simple ne garantit pas l'absence de faux signaux (00:15)"
+  ],
+  "idees_a_tester": [
+   "Tester des stratégies qui donnent des signaux en fin de repli (pullback) plutôt qu'aux sommets des swings (01:58)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Bollinger Bands Percent B Strategy",
+   "marches_montres": [
+    "Forex",
+    "Stock"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "bb_haut",
+      "n": 20,
+      "k": 2.0,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "bb_bas",
+      "n": 20,
+      "k": 2.0,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les paramètres exacts par défaut des bandes de Bollinger et le calcul exact du %B ne sont pas explicitement chiffrés dans la vidéo, utilisation standard 20,2 par défaut."
+  }
+ ],
+ "video_id": "5Iz8YQuQ_E4",
+ "titre_youtube": "I took 100 TRADES with Bollinger Bands %B Trading Strategy and here's what happened...",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:46Z"
+}
