@@ -1,0 +1,121 @@
+{
+ "titre": "MACD Strategy 100X Tested (Manual vs Auto Backtesting)",
+ "resume": "Cette vidéo analyse les résultats de la stratégie MACD testée 100 fois manuellement par rapport à l'auto-backtesting. Elle met en garde contre l'utilisation aveugle d'outils automatisés sur des marchés en range, montre l'importance de s'adapter au contexte de marché et explique pourquoi le stop loss basé sur l'ATR fonctionne mieux en tendance qu'en range.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "MACD strategy got ~62% win rate with 1.5:1 reward to risk ratio (manual backtesting in 2019-20 and 2020-21). Auto-backtesting gives lower win rates (e.g. -10% or around 38-47%) when stop loss settings or market conditions (range vs trend) are not adapted.",
+ "notes": {
+  "regles_exactes": [
+   "Utiliser l'indicateur MACD pour trouver la fin du pullback dans une tendance haussière (02:04)",
+   "Acheter à la fin du pullback quand le MACD montre une diminution du momentum baissier et une augmentation du momentum haussier (07:37)",
+   "Placer le stop loss en dessous du pullback (07:58)",
+   "Fixer un ratio gain/risque de 1.5:1 (01:57)"
+  ],
+  "reglages": [
+   "MACD rapide : 12",
+   "MACD lente : 26",
+   "MACD signal : 9",
+   "ATR stop loss multiplié par 2 (06:21)"
+  ],
+  "marches_et_unites": [
+   "EURJPY (03:52)",
+   "USDCAD (04:09)",
+   "GBPJPY (11:51)",
+   "Unité de temps non précisée explicitement (graphiques intrajournaliers montrés)"
+  ],
+  "gestion_du_risque": [
+   "Ratio gain/risque de 1.5:1 (01:57)",
+   "Stop loss placé sous le pullback (07:58)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas utiliser de stratégie de suivi de tendance dans un marché en range (12:50)",
+   "Eviter l'auto-backtesting aveugle qui ne prend pas en compte le contexte de marché (17:35)"
+  ],
+  "exemples_montres": [
+   "USDCAD backtest manuel : 58% à 65% de win rate selon les périodes (04:20-04:48)",
+   "USDCAD auto-backtest : 47% de win rate (06:39)",
+   "GBPJPY backtest manuel : 44% de win rate (11:52)"
+  ],
+  "erreurs_a_eviter": [
+   "Changer les paramètres ou le cœur d'une stratégie pour l'adapter à un auto-backtester (08:55)",
+   "Tester une stratégie de tendance dans un marché en range (12:50)",
+   "Croire que l'auto-backtesting reflète fidèlement la réalité sans filtre de contexte (14:10)"
+  ],
+  "conseils_generaux": [
+   "Garder un esprit critique face aux résultats d'auto-backtesting (09:22)",
+   "Comprendre les bases du trading avant de faire confiance à des robots ou des scripts (03:02)",
+   "Analyser le marché (tendance ou range) avant d'appliquer une stratégie (16:35)"
+  ],
+  "idees_a_tester": [
+   "Tester le MACD avec un stop loss basé sur l'ATR sur différentes paires de devises (04:10)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD Trend Following Strategy",
+   "marches_montres": [
+    "EURJPY",
+    "USDCAD",
+    "GBPJPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 2.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le type exact de croisement MACD (ligne MACD vs signal ou histogramme) n'est pas figé de manière univoque dans toutes les illustrations textuelles, mais l'utilisation de l'histogramme pour détecter la fin du pullback est montrée graphiquement."
+  }
+ ],
+ "video_id": "vq0mtlJNJMg",
+ "titre_youtube": "auto Backtesting is STUPID... How to actually get a 65% WIN RATE in Trading ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:11Z"
+}

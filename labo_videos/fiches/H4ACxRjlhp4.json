@@ -1,0 +1,97 @@
+{
+ "titre": "Weighted Moving Average Golden Cross Strategy Tested 100 Times",
+ "resume": "Cette vidéo teste 100 fois la stratégie de croisement d'or (Golden Cross) en remplaçant la moyenne mobile simple (SMA) par une moyenne mobile pondérée (WMA), plus rapide. Le backtest sur le Forex montre une amélioration significative du taux de réussite (passant de 42% à 48%) et de la profitabilité globale.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés sur le Forex (ex: EURJPY, 30min), risk-reward de 1.5:1, capital initial 10 000, 48% de taux de réussite, profit de 2 000",
+ "notes": {
+  "regles_exactes": [
+   "Achat (Golden Cross WMA) : WMA rapide croise au-dessus de WMA lente (00:37)",
+   "Vente (Death Cross WMA) : WMA rapide croise au-dessous de WMA lente"
+  ],
+  "reglages": [
+   "WMA rapide : non précisé explicitement (Golden Cross standard utilise généralement 50 et 200, ou remplacé par WMA)",
+   "WMA lente : non précisé explicitement"
+  ],
+  "marches_et_unites": [
+   "Paire de devises Forex (ex: EURJPY)",
+   "Unité de temps : 30 minutes (01:52)"
+  ],
+  "gestion_du_risque": [
+   "Risk Reward Ratio : 1.5 pour 1 (00:09, 03:30)",
+   "Stop loss basé sur le système de backtest ou les extrêmes du marché"
+  ],
+  "filtres_et_exceptions": [
+   "Le WMA réagit plus vite que le SMA dans les marchés en range serré ou lents, ce qui réduit les faux signaux tardifs par rapport au SMA."
+  ],
+  "exemples_montres": [
+   "Backtest EURJPY 30min : 100 trades, 48 gagnés, 52 perdus, capital final 12 000"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser le SMA simple car il est trop lent (effet tortue) dans les retournements de tendance, générant des entrées tardives."
+  ],
+  "conseils_generaux": [
+   "Remplacer les moyennes mobiles lentes par des variantes pondérées ou exponentielles pour capter plus tôt les mouvements de tendance."
+  ],
+  "idees_a_tester": [
+   "Tester EMA Golden Cross ou d'autres croisements de moyennes mobiles rapides."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Weighted Golden Cross Strategy",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "wma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "wma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "wma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "wma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les périodes exactes des WMA rapides et lentes ne sont pas explicitement chiffrées dans la vidéo, utilisation standard (ex: 50/200) supposée par défaut."
+  }
+ ],
+ "video_id": "H4ACxRjlhp4",
+ "titre_youtube": "I took 100 TRADES with (FASTER) BEST Golden Cross Trading Strategy and this happened Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:13Z"
+}

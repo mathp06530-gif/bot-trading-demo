@@ -1,0 +1,122 @@
+{
+ "titre": "Creating the World's Worst Trading Strategy Episode 1",
+ "resume": "L'auteur teste plusieurs variantes intentionnellement mauvaises de la stratégie MACD pour voir si elles parviennent à détruire un compte de trading en 100 transactions, constatant qu'avec une gestion du risque adéquate, il est difficile de tout perdre.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés par stratégie, capital de départ de 10000, risque fixe de 150 par trade (1.5:1 RR, 38% à 41% de winrate)",
+ "notes": {
+  "regles_exactes": [
+   "Entrer à l'opposé de la tendance MACD (02:18)",
+   "Entrer en sens inverse du signal MACD normal (03:00)",
+   "Ne pas trader en sens inverse si la tendance globale n'est pas respectée (03:05)"
+  ],
+  "reglages": [
+   "MACD standard",
+   "EMA 20",
+   "EMA 200"
+  ],
+  "marches_et_unites": [
+   "Forex / Stock Market",
+   "Toutes unités de temps"
+  ],
+  "gestion_du_risque": [
+   "Capital de départ 10000",
+   "Risque fixe par trade : 150",
+   "Ratio risque/récompense 1.5 à 1"
+  ],
+  "filtres_et_exceptions": [
+   "Utiliser une EMA pour filtrer les faux signaux en range ou en tendance"
+  ],
+  "exemples_montres": [
+   "Tentative 1 : MACD inversé avec filtre EMA 20 (38% winrate)",
+   "Tentative 2 : MACD inversé et EMA 20 (38% winrate)",
+   "Tentative 3 : No-Lag MACD et TR EMA (41% winrate)"
+  ],
+  "erreurs_a_eviter": [
+   "Croire qu'un winrate élevé garantit d'excellents profits sans bonne gestion du risque"
+  ],
+  "conseils_generaux": [
+   "La psychologie et la gestion du risque sont plus importantes que la stratégie seule"
+  ],
+  "idees_a_tester": [
+   "Créer intentionnellement des stratégies inverses pour tester leur résistance"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Worst MACD Strategy Attempt 1",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Paramètres précis de l'indicateur MACD non explicités graphiquement, utilisation des valeurs par défaut 12, 26, 9"
+  }
+ ],
+ "video_id": "c7Ba7CMoqlE",
+ "titre_youtube": "I tried to create World's WORST Trading Strategy... but this happened ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:12Z"
+}
