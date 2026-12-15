@@ -1,0 +1,115 @@
+{
+ "titre": "TRIX Trading Strategy",
+ "resume": "Cette vidéo présente une stratégie de trading basée sur l'indicateur TRIX, combiné avec une moyenne mobile exponentielle (EMA) de 200 périodes pour filtrer la tendance. L'auteur explique comment utiliser le croisement de la ligne zéro du TRIX pour identifier les points d'entrée, tout en utilisant l'EMA pour s'assurer de trader dans le sens de la tendance globale.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "L'auteur annonce qu'il va tester cette stratégie 100 fois dans une prochaine vidéo.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : TRIX croise au-dessus de la ligne zéro ET la bougie d'entrée est au-dessus de l'EMA 200 (01:34)",
+   "Vente : TRIX croise au-dessous de la ligne zéro ET la bougie d'entrée est au-dessous de l'EMA 200 (01:45)",
+   "Stop loss : Placé en dessous du pullback pour un achat, au-dessus du pullback pour une vente (01:40, 01:52)"
+  ],
+  "reglages": [
+   "TRIX : longueur 18 (00:28)",
+   "EMA : 200 périodes (01:27)"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY (00:43, 01:56)",
+   "Unité de temps non spécifiée"
+  ],
+  "gestion_du_risque": [
+   "Stop loss basé sur le pullback (01:40, 01:52)",
+   "Pas d'objectif de profit ou de gestion de sortie spécifique mentionné"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader contre la tendance définie par l'EMA 200 (01:37, 01:48)"
+  ],
+  "exemples_montres": [
+   "Exemple d'achat dans une tendance haussière (02:07)",
+   "Exemple de vente dans une tendance baissière (02:31)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas acheter au sommet d'une tendance haussière (02:07)",
+   "Ne pas vendre au bas d'une tendance baissière (02:30)"
+  ],
+  "conseils_generaux": [
+   "Le TRIX est présenté comme un indicateur plus fluide et moins sujet aux faux signaux que le CMO (00:54)"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie sur 100 trades pour valider le taux de réussite"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "TRIX + 200 EMA",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "trix",
+      "n": 18,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "trix",
+      "n": 18,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La définition exacte du 'pullback' pour le stop loss est visuelle et non chiffrée. L'unité de temps n'est pas précisée."
+  }
+ ],
+ "video_id": "HEq447LrOHY",
+ "titre_youtube": "How To Make Money with TRIX Trading Strategy (Without Many False Signals)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T18:53Z"
+}

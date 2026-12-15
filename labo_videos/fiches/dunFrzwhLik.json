@@ -1,0 +1,133 @@
+{
+ "titre": "The Big Experiment: CMO Trading Strategy",
+ "resume": "L'auteur teste deux variantes de la stratégie basée sur l'indicateur Chande Momentum Oscillator (CMO). Il compare une approche classique basée sur les zones de surachat/survente à une approche basée sur le croisement de la ligne zéro.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades testés au total (100 par stratégie), ratio risque/récompense de 1.5:1.",
+ "notes": {
+  "regles_exactes": [
+   "Stratégie 1 (Overbought/Oversold) : Achat quand le CMO croise au-dessus de -50 (01:07), Vente quand le CMO croise en-dessous de 50 (01:14).",
+   "Stratégie 2 (Zero Line) : Achat quand le CMO croise au-dessus de 0 (01:56), Vente quand le CMO croise en-dessous de 0 (01:56)."
+  ],
+  "reglages": [
+   "CMO : période non précisée (par défaut 9 ou 14 généralement).",
+   "Niveaux Stratégie 1 : -50 (oversold), +50 (overbought).",
+   "Niveau Stratégie 2 : 0 (ligne zéro)."
+  ],
+  "marches_et_unites": [
+   "EUR/JPY (01:08, 03:00).",
+   "Unité de temps non précisée."
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/récompense de 1.5:1 (01:29, 01:45).",
+   "Stop loss placé sous le dernier pullback (01:09, 01:16)."
+  ],
+  "filtres_et_exceptions": [
+   "L'auteur note que les signaux de surachat/survente sont moins efficaces dans les tendances fortes (02:50)."
+  ],
+  "exemples_montres": [
+   "Comparaison visuelle de 6 signaux sur une tendance baissière (03:00)."
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser les zones de surachat/survente comme seul signal dans des marchés en forte tendance."
+  ],
+  "conseils_generaux": [
+   "Le croisement de la ligne zéro donne plus de signaux, ce qui est avantageux dans les marchés en tendance."
+  ],
+  "idees_a_tester": [
+   "Combiner le croisement de la ligne zéro du CMO avec un indicateur de tendance pour filtrer les faux signaux."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "CMO Overbought/Oversold",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "cmo",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": -50
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "cmo",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 50
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La période exacte du CMO n'est pas mentionnée, et le stop loss est basé sur un 'pullback' visuel plutôt qu'une règle mathématique fixe."
+  },
+  {
+   "nom": "CMO Zero Line",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "cmo",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "cmo",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La période exacte du CMO n'est pas mentionnée."
+  }
+ ],
+ "video_id": "dunFrzwhLik",
+ "titre_youtube": "This Tweak Got 8% MORE Win Rate with this Trading Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T18:53Z"
+}
