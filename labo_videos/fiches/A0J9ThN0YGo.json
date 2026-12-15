@@ -1,0 +1,97 @@
+{
+ "titre": "Classement des meilleures et pires stratégies de trading (Tier List 7-8 ans d'expérience)",
+ "resume": "L'auteur classe de nombreux indicateurs, outils, méthodes et marchés selon leur efficacité constatée au cours de ses 7-8 ans de trading, basant ses tests sur 10 000 heures de live trading (tests sur 100 trades par outil). Il met en avant le support et la résistance horizontaux comme la meilleure méthode, et déconseille les indicateurs non testés ou basés sur du bruit de marché.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "100 trades testés par stratégie, taux de réussite de 41% (stochastique), 46% (supertrend), 38% (fractal), 64% de chance de perdre (breakout), 58% (breakout pullback), 49% (keltner channels), 36% (CCI), 58% (donchian channels), 62% (MACD crossover), 63% (support & résistance).",
+ "notes": {
+  "regles_exactes": [
+   "Fibonacci : ne pas trader uniquement sur les niveaux fibo (01:00)",
+   "Ichimoku : filtrer les faux/mauvais marchés, montrer où le prix trend, donner un point d'entrée (01:28)",
+   "Stochastique : entrées sur retournements, mais faux signaux fréquents (taux de réussite ~41% sur 100 trades) (01:48)",
+   "Supertrend : prendre les trades quand il change de tendance (taux de réussite ~46%) (02:16)",
+   "Fractal : prendre des longs quand la flèche fractal apparaît sous la bougie ou sur cassure au-dessus du chandelier fractal (02:37)",
+   "Alligator : montre la direction et la force de la tendance, indique quand NE PAS trader (03:16)",
+   "Parabolic SAR : utilisé pour placer les bons stop-loss (03:32)",
+   "Money Flow Index (MFI) : flux monétaire (03:42)",
+   "Golden Cross : croisement 50 SMA et 200 SMA sur timeframes élevés (1 jour) (03:51)",
+   "Breakout strategy : 64% de chance de perdre selon les tests sur 100 trades (04:12)",
+   "Breakout Pullback : 58% de chance de profit après un pullback de cassure (04:27)",
+   "Bollinger Bands : prendre des trades opposés quand le prix sort des bandes (04:38)",
+   "Percent B (%B) : montre la position du prix par rapport aux bandes de Bollinger (05:15)",
+   "CCI : taux de réussite de 36% (05:44)",
+   "9 EMA : suivre la tendance très court terme, attendre que le prix passe en dessous et y reste pour confirmer un pullback (05:56)",
+   "21 EMA : tendance moyen terme (06:36)",
+   "200 EMA : tendance long terme et support/résistance dynamique (06:48)",
+   "TR EMA : EMA 200 maison qui disparaît en range (07:11)",
+   "SMA : moyenne mobile simple, réagit moins vite que l'EMA (07:24)",
+   "ATR : utilisé pour ajouter la volatilité au stop-loss pour éviter le bruit de marché (07:39)",
+   "Keltner Channel : similaire aux Bollinger mais trade dans la direction de la cassure (taux de réussite 49%) (08:24)",
+   "Double Top / Double Bottom : figures de prix (09:00)",
+   "Head and Shoulders : figure de prix (09:11)",
+   "Flag : pattern de drapeau, excellent pour trader le momentum sur petits timeframes (09:17)",
+   "Trend lines : tracées sur les pullbacks de tendance (09:35)",
+   "Engulfing (avalement) : l'un des meilleurs patterns en chandelier (09:51)",
+   "Hammer / Shooting Star : similaires à l'avalement (10:04)",
+   "Doji : montre une force d'achat et de vente égale (10:13)",
+   "Awesome Oscillator : taux de réussite légèrement supérieur au break-even (~42%) (10:23)",
+   "Gap strategy : trader dans le sens ou le contre-sens du gap (10:33)",
+   "VWAP : trader les rebonds sur la ligne VWAP (10:49)",
+   "RSI : stratégie d'achat/vente sur suracheté/survendu (taux de réussite ~46%) (11:01)",
+   "Renko Charts : réduit le bruit de marché et montre clairement les points de retournement (11:17)",
+   "Heikin Ashi : filtre le bruit et sert à traîner le stop-loss (11:29)",
+   "Candlestick charts : donne l'intérêt des autres participants (11:39)",
+   "Bar chart : non retenu face aux autres (11:55)",
+   "Forex Market : beaucoup de bruit, paires majeures uniquement (12:12)",
+   "Stock Market : moins de bruit, timeframes plus courts possibles (12:28)",
+   "Crypto : mouvement très volatil, mouvements soudains forts (12:44)",
+   "Donchian Channels : taux de réussite élevé (~58%) (13:30)",
+   "MACD Crossover et Histogram : taux de réussite de 62%, excellent pour identifier la fin des pullbacks (13:40)",
+   "Support & Résistance horizontaux : taux de réussite de 63%, la meilleure stratégie basée sur la psychologie des marchés (14:04)"
+  ],
+  "reglages": [
+   "Fibonacci : niveaux 23.6, 38.2, 50, 61.8, 78.6 (00:52)",
+   "9 EMA, 21 EMA, 200 EMA, SMA (05:56 - 07:30)",
+   "ATR : période 14 (07:40)",
+   "Golden Cross : 50 SMA et 200 SMA (03:51)"
+  ],
+  "marches_et_unites": [
+   "Forex (EURUSD, GBPUSD, USDJPY, etc.) (12:12)",
+   "Actions (Tesla, Apple, NVDA, Microsoft, etc.) (12:35)",
+   "Crypto (12:44)",
+   "Unités de temps variées (du 1m au Daily)"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss placé sous le support ou en utilisant l'ATR (Stop-loss + ATR pour le bruit de marché) (07:39)",
+   "Prises partielles et booking de profits sur résistance (14:18)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader avec des indicateurs en range / marché sans tendance",
+   "Filtrer les faux signaux des stochastiques et RSI",
+   "Éviter de trader les cryptos lors de mouvements erratiques sans structure"
+  ],
+  "exemples_montres": [
+   "Graphiques de prix en chandeliers japonais, graphiques de backtest avec courbes de capital (00:00 - 17:09)"
+  ],
+  "erreurs_a_eviter": [
+   "Croire au Saint Graal (15:28)",
+   "Trader sans expérience en utilisant des indicateurs aveuglément comme un bot",
+   "Trader des indicateurs de tendance en marché en range"
+  ],
+  "conseils_generaux": [
+   "L'expérience est le multiplicateur des stratégies",
+   "Les indicateurs ne sont jamais le problème, c'est l'utilisateur qui manque d'expérience",
+   "Apprendre à ne pas trader est la clé pour arrêter de trader comme un bot"
+  ],
+  "idees_a_tester": [
+   "Ajouter l'ATR à la distance du stop-loss pour absorber le bruit de marché",
+   "Combiner les moyennes mobiles EMA 9/21/200 pour le filtrage de tendance",
+   "Utiliser les canaux de Donchian et MACD histogram pour les retournements de tendance"
+  ]
+ },
+ "strategies": [],
+ "video_id": "A0J9ThN0YGo",
+ "titre_youtube": "Best Trading Strategies I Have Used EVER (Tier List Edition)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:59Z"
+}

@@ -1,0 +1,91 @@
+{
+ "titre": "The 97% Winning Days Strategy: Testing Random Trades & Martingale",
+ "resume": "L'auteur teste si une stratégie avec 97% de jours gagnants peut être obtenue par des méthodes de trading aléatoires, par le moyennage (martingale) ou par l'utilisation d'un ratio risque/récompense extrêmement faible couplé au support/résistance.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "97% de jours gagnants avec un ratio risque/récompense de 0.1/1 et des trades sur les zones de support/résistance.",
+ "notes": {
+  "regles_exactes": [
+   "Étape 1 : Identifier une zone de support/résistance, acheter de bons stocks, ou trader sur les indices boursiers sur des unités de temps élevées (14:00)",
+   "Étape 2 : Entrer en position en utilisant un ratio risque/récompense de 0.1/1 (14:15)",
+   "Étape 3 : Essayer de clôturer le trade au point d'équilibre (breakeven) si le prix montre des signes de mouvement vers le stop loss (14:20)"
+  ],
+  "reglages": [
+   "Ratio risque/récompense : 0.1/1",
+   "Maximum de trades par jour : 1"
+  ],
+  "marches_et_unites": [
+   "Forex (EUR/USD, EUR/GBP)",
+   "Actions de bonne qualité",
+   "Indices boursiers (S&P 500)",
+   "Unité de temps : 1 jour (1D) ou graphiques journaliers"
+  ],
+  "gestion_du_risque": [
+   "Risque par trade : très faible (ex: 1% du capital)",
+   "Récompense visée : 0.1% du capital",
+   "Ratio risque/récompense : 0.1/1",
+   "Clôture manuelle au breakeven si le prix tourne contre la position"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter d'averager les pertes en day trading sur des supports brisés",
+   "Ne pas utiliser la martingale agressive sans capital suffisant"
+  ],
+  "exemples_montres": [
+   "Trade sur EUR/GBP avec support identifié, entrée longue, TP court (0.1%), SL large (1.0%)"
+  ],
+  "erreurs_a_eviter": [
+   "Averager les pertes (ajouter à une position perdante sans limite)",
+   "Martingale (doubler la taille de position après chaque perte)"
+  ],
+  "conseils_generaux": [
+   "La discipline est essentielle",
+   "Les stratégies à haut taux de réussite avec un ratio risque/récompense très faible nécessitent un taux de réussite quasi parfait pour être rentables à long terme"
+  ],
+  "idees_a_tester": [
+   "Stratégie de couverture (options) sur actions détenues à long terme",
+   "Utilisation d'un ratio risque/récompense de 0.1/1 sur des supports horizontaux"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "The 97% Winning Days Strategy",
+   "marches_montres": [
+    "EURUSD",
+    "EURGBP",
+    "S&P 500"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "support",
+      "n": 20
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "pct",
+    "valeur": 0.1
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": 1,
+   "fidelite": 5,
+   "manque": "La détection précise automatique des zones de support et résistance horizontales nécessite un jugement visuel ou un indicateur personnalisé non standard."
+  }
+ ],
+ "video_id": "NdHGgmG1asM",
+ "titre_youtube": "97% Win Rate Trading Strategy (Exposed)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:00Z"
+}

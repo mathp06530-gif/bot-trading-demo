@@ -1,0 +1,106 @@
+{
+ "titre": "Can ChatGPT Make a Profitable Trading Strategy?",
+ "resume": "Cette vidéo teste différentes stratégies de trading générées par ChatGPT sur 100 trades, analyse leurs résultats (notamment sur l'EMA crossover, le RSI et le MACD Zero Lag), et montre comment affiner les règles pour améliorer le taux de réussite.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés pour chaque stratégie, 1.5/1 reward/risk ratio, winrate de 48% (EMA), 33% (Zero Lag MACD initial), et 47% (Zero Lag MACD optimisé avec RSI)",
+ "notes": {
+  "regles_exactes": [
+   "Stratégie EMA Crossover : Acheter quand la EMA 20 croise au-dessus de la EMA 50, vendre quand elle croise en dessous (00:28)",
+   "Stratégie Breakout (ChatGPT) : Entrer en position dès que le prix casse le range par le haut (achat) ou par le bas (vente) (01:31)",
+   "Stratégie Breakout optimale : Entrer au retest après la cassure du range (01:53)",
+   "Stratégie Zero Lag MACD + RSI : Prendre un achat si le RSI passe sous 30 puis remonte, et inversement pour la vente (02:37)"
+  ],
+  "reglages": [
+   "EMA 20 et EMA 50 (00:20)",
+   "Reward/Risk Ratio 1.5/1 (00:52)",
+   "RSI longueur 14 réduit à 7 (02:29)",
+   "RSI seuils : en dessous de 30 pour achat, au-dessus de 70 pour vente (02:37)"
+  ],
+  "marches_et_unites": [
+   "EURJPY, unité de temps 30 minutes (00:44)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss placé après le plus récent swing low (pour achat) ou swing high (pour vente) (00:36)",
+   "Reward/Risk ratio fixé à 1.5/1 (00:52)"
+  ],
+  "filtres_et_exceptions": [
+   "Les stratégies de tendance ne fonctionnent pas bien en marché en range (01:19)",
+   "Les breakouts directs ont un taux d'échec élevé (64% de chance de perdre si on trade naïvement) (01:43)"
+  ],
+  "exemples_montres": [
+   "Backtest sur EURJPY 30min montrant 48% de winrate sur 100 trades avec l'EMA Crossover (00:57)",
+   "Backtest Zero Lag MACD avant optimisation : 33% winrate (02:44)",
+   "Backtest Zero Lag MACD après optimisation avec RSI 7 : 47% winrate (02:44)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader les breakouts de range immédiatement sans attendre le retest (01:35)",
+   "Utiliser des indicateurs sans filtrer les faux signaux (02:11)"
+  ],
+  "conseils_generaux": [
+   "ChatGPT peut donner de bons conseils d'optimisation (réduire la période d'un indicateur pour plus de sensibilité) mais donne parfois des réponses fausses avec haute confiance",
+   "Le 'holy grail' du trading n'existe pas"
+  ],
+  "idees_a_tester": [
+   "Combiner Zero Lag MACD avec RSI pour filtrer les faux signaux (02:20)",
+   "Tester un reward/risk ratio de 0.1/1 pour obtenir un winrate très élevé (05:59)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "EMA Crossover ChatGPT",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 20,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "ema",
+      "n": 50,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 20,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "ema",
+      "n": 50,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": null
+  }
+ ],
+ "video_id": "-uTHp4zwYxQ",
+ "titre_youtube": "I tested AI Trading Strategies 100 Times",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:05Z"
+}
