@@ -1,0 +1,93 @@
+{
+ "titre": "Is the Weighted Moving Average (WMA) Better?",
+ "resume": "Cette vidéo compare la moyenne mobile pondérée (WMA) aux moyennes mobiles simple (SMA) et exponentielle (EMA). L'auteur présente une stratégie de croisement basée sur deux WMA et annonce qu'il testera cette stratégie 100 fois dans une prochaine vidéo.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "L'auteur annonce qu'il va tester la stratégie 100 fois dans une prochaine vidéo pour en déterminer le taux de réussite.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : La WMA 50 croise au-dessus de la WMA 200 (03:16)",
+   "Vente : La WMA 50 croise au-dessous de la WMA 200 (03:27)",
+   "Stop loss achat : En dessous de la WMA 200 (03:35)",
+   "Stop loss vente : Au-dessus de la WMA 200 (03:41)"
+  ],
+  "reglages": [
+   "WMA 50",
+   "WMA 200"
+  ],
+  "marches_et_unites": [
+   "EUR/USD (montré sur les graphiques)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss basé sur la position de la WMA 200"
+  ],
+  "filtres_et_exceptions": [],
+  "exemples_montres": [
+   "Exemple d'achat sur croisement WMA 50/200 (03:48)",
+   "Exemple de vente sur croisement WMA 50/200 (03:57)"
+  ],
+  "erreurs_a_eviter": [],
+  "conseils_generaux": [
+   "La WMA est plus rapide que l'EMA et la SMA, ce qui peut donner des signaux plus précoces."
+  ],
+  "idees_a_tester": [
+   "Comparer le taux de réussite de la stratégie de croisement WMA 50/200 par rapport à la stratégie Golden Cross utilisant des SMA."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Croisement WMA 50/200",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 50
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 50
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "ema",
+     "n": 200
+    }
+   },
+   "objectif": {
+    "type": "aucun",
+    "valeur": null
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "L'unité de temps n'est pas explicitement précisée, bien que le graphique montre des bougies standards. L'objectif de profit n'est pas défini."
+  }
+ ],
+ "video_id": "bGjwKLrIUdc",
+ "titre_youtube": "BEST WMA Trading Strategy that gives FASTEST Signals ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:17Z"
+}

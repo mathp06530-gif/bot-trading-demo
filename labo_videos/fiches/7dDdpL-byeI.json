@@ -1,0 +1,122 @@
+{
+ "titre": "Trading Rush Moving Average Strategy",
+ "resume": "Cette vidéo présente une stratégie de trading basée sur une moyenne mobile exponentielle (EMA) de 200 périodes modifiée pour filtrer les marchés en range. L'auteur combine cette EMA avec l'indicateur 'Beep Boop' et les bandes de Bollinger pour définir des signaux d'achat et de vente.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "L'auteur annonce un taux de réussite de 50% pour sa stratégie 'Trading Rush EMA' après 100 tests, contre 45% pour une EMA 200 classique.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : Prix au-dessus de l'EMA 200, signal d'achat 'Beep Boop', prix de clôture de la bougie d'entrée au-dessus de la bande de Bollinger supérieure (04:35)",
+   "Vente : Prix en dessous de l'EMA 200, signal de vente 'Beep Boop', prix de clôture de la bougie d'entrée en dessous de la bande de Bollinger inférieure (04:49)"
+  ],
+  "reglages": [
+   "EMA 200 périodes",
+   "Bandes de Bollinger : n=20, k=2 (standard)"
+  ],
+  "marches_et_unites": [
+   "Forex et actions",
+   "Unité de temps : 30 minutes (montré dans les exemples)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss : en dessous du pullback pour un achat, au-dessus du pullback pour une vente (04:46)",
+   "Ratio risque/récompense : 1.5:1 (06:08)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si le prix est en range (filtré par l'EMA 200 qui change de couleur ou disparaît)"
+  ],
+  "exemples_montres": [
+   "Exemples sur EUR/JPY en 30m"
+  ],
+  "erreurs_a_eviter": [
+   "Trader dans un marché en range (latéral) car cela génère de faux signaux"
+  ],
+  "conseils_generaux": [
+   "La discipline est cruciale",
+   "Tester les stratégies avant de risquer de l'argent réel"
+  ],
+  "idees_a_tester": [
+   "Utiliser l'EMA 200 comme filtre de tendance pour éviter les marchés sans direction"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Trading Rush EMA Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "bb_haut",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "bb_bas",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'indicateur 'Beep Boop' n'est pas défini mathématiquement dans la vidéo, il est traité comme une boîte noire."
+  }
+ ],
+ "video_id": "7dDdpL-byeI",
+ "titre_youtube": "I made the BEST Moving Average that Disappears in Range Market - Forex Day Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:18Z"
+}

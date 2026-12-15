@@ -1,0 +1,100 @@
+{
+ "titre": "Hull Moving Average Trading Strategy",
+ "resume": "Cette vidéo teste une stratégie de croisement basée sur la moyenne mobile de Hull (HMA) et une moyenne mobile simple (SMA) sur 100 trades. L'auteur conclut que, bien que la HMA soit plus réactive, elle ne surpasse pas les autres stratégies testées sur sa chaîne.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "42% de taux de réussite sur 100 trades avec un ratio risque/récompense de 1.5:1.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : La HMA 100 croise au-dessus de la SMA 200 (03:47).",
+   "Vente : La HMA 100 croise au-dessous de la SMA 200 (04:00).",
+   "Le stop loss doit être placé en dessous de la SMA 200 pour un achat, et au-dessus pour une vente (03:55, 04:08).",
+   "La bougie d'entrée ne doit pas être sur ou entre la SMA 200 et la HMA 100 (04:15)."
+  ],
+  "reglages": [
+   "HMA (Hull Moving Average) : 100 périodes",
+   "SMA (Simple Moving Average) : 200 périodes"
+  ],
+  "marches_et_unites": [
+   "EURJPY et EURUSD",
+   "Unité de temps : 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/récompense de 1.5:1 (05:41)."
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre de trade si la bougie d'entrée est sur ou entre la SMA 200 et la HMA 100 (04:15)."
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser la HMA pour générer des signaux de croisement, car elle est conçue pour réduire le lag et non pour les croisements (02:30)."
+  ],
+  "conseils_generaux": [
+   "Ne pas trader uniquement sur la base d'une moyenne mobile (03:00).",
+   "Le trailing stop peut être utilisé pour capturer de grands mouvements (05:55)."
+  ],
+  "idees_a_tester": []
+ },
+ "strategies": [
+  {
+   "nom": "HMA 100 / SMA 200 Crossover",
+   "marches_montres": [
+    "EURJPY",
+    "EURUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 100,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 100,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "sma",
+     "n": 200,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": null
+  }
+ ],
+ "video_id": "vrk54G4txHk",
+ "titre_youtube": "I took 100 TRADES with FASTEST Moving Average Trading Strategy and this happened... HMA Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:20Z"
+}
