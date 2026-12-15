@@ -1,0 +1,95 @@
+{
+ "titre": "Stratégie CCI (Commodity Channel Index) testée 200 fois",
+ "resume": "La vidéo teste la stratégie basée sur l'indicateur CCI (Commodity Channel Index) combiné à une moyenne mobile EMA 200. Testée 100 fois dans un marché très fortement haussier (Extreme Good Market) et 100 fois dans un marché en range ou haché (Extreme Bad Market), la stratégie obtient respectivement 56% et 36% de taux de réussite avec un ratio Risk/Reward de 1.5:1.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Backtest de 100 trades en marché idéal (Extreme Good Market) : 56% de win rate. Backtest de 100 trades en marché difficile (Extreme Bad Market) : 36% de win rate. Ratio Risk/Reward de 1.5 pour 1 (seuil de rentabilité à 40%). Dans un test précédent 'Mostly Good Market', la stratégie obtenait 36% de win rate.",
+ "notes": {
+  "regles_exactes": [
+   "01:03 - L'indicateur CCI (période 20) passe sous la ligne inférieure (-100), indiquant un marché survendu.",
+   "01:27 - Signal d'achat : Le CCI se retourne et repasse au-dessus de la ligne -100.",
+   "01:36 - Le Stop Loss est placé sous le dernier plus bas (swing low).",
+   "01:39 - Filtre de tendance : Prendre uniquement des positions d'achat quand le prix est au-dessus de l'EMA 200 sur l'unité de temps d'entrée (30 minutes).",
+   "01:57 - Filtre global (1D) : Sélection des périodes haussières où le prix quotidien est au-dessus de l'EMA 9 (Extreme Good Market).",
+   "02:41 - Objectif de profit (Take Profit) placé à 1,5 fois la distance du Stop Loss."
+  ],
+  "reglages": [
+   "CCI : Période 20, niveau de survente à -100",
+   "EMA tendance long terme (entrée) : 200 périodes",
+   "EMA filtre quotidien (1D) : 9 périodes",
+   "Ratio Risk/Reward : 1.5:1"
+  ],
+  "marches_et_unites": [
+   "Or contre Dollar US (Gold / XAUUSD)",
+   "Unité de temps d'entrée : 30 minutes (30m)",
+   "Unité de temps de filtre de marché : 1 jour (1D)"
+  ],
+  "gestion_du_risque": [
+   "Stop Loss sous le dernier swing low.",
+   "Take Profit fixe à 1.5x le risque (R/R = 1.5)."
+  ],
+  "filtres_et_exceptions": [
+   "Ne prendre des achats que si le prix est au-dessus de l'EMA 200 en 30m.",
+   "Éviter les marchés sans tendance nette ou hachés (les zones rouges encadrées dans la vidéo), car le CCI donne de nombreux faux signaux lorsque la volatilité devient lente ou latérale."
+  ],
+  "exemples_montres": [
+   "02:49 - Exemples de trades gagnants et perdants montrés sur le graphique XAU/USD 30m.",
+   "03:20 - Résultat final 'Extreme Good Market' : 56 gagnés, 44 perdus.",
+   "04:52 - Résultat final 'Extreme Bad Market' : 36 gagnés, 64 perdus."
+  ],
+  "erreurs_a_eviter": [
+   "Utiliser le CCI dans un marché en range ou haché : la réactivité rapide de l'indicateur génère de multiples faux signaux dès que le marché ralentit.",
+   "Ne pas filtrer la tendance globale avec une moyenne mobile."
+  ],
+  "conseils_generaux": [
+   "Le CCI est très réactif pour détecter la fin des corrections (pullbacks), mais cette réactivité devient un désavantage important dans les marchés sans direction forte.",
+   "Toujours combiner un indicateur d'oscillateur comme le CCI avec un filtre de tendance puissant (comme l'EMA 200 et l'analyse de tendance sur une unité de temps supérieure)."
+  ],
+  "idees_a_tester": [
+   "Tester le CCI avec une période plus longue (ex: 50 ou 100) pour réduire les faux signaux dans les marchés moins directionnels.",
+   "Ajouter un deuxième filtre de confirmation (ex: chandelier de retournement ou RSI) avant d'entrer lorsque le CCI repasse au-dessus de -100."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Stratégie CCI + EMA 200 (Achats uniquement)",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 10
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le déclencheur d'entrée précis repose sur l'indicateur CCI (période 20) repassant au-dessus du niveau -100 après y être descendu, ce qui ne fait pas partie des indicateurs de base strictement énumérés dans le schéma EXPR. Seuls les trades longs (achats) ont été exécutés."
+  }
+ ],
+ "video_id": "XaMLtp-QqbQ",
+ "titre_youtube": "I TESTED 'Reversal Finding' Indicator 200 TIMES (Does It Actually Work?) ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:03Z"
+}

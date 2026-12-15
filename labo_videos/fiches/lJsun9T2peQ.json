@@ -1,0 +1,129 @@
+{
+ "titre": "Test de la stratégie Croisement de Moyennes Mobiles (EMA/SMA) 200 fois",
+ "resume": "L'auteur teste la stratégie de croisement de moyennes mobiles (EMA 9 et EMA 21) 200 fois au total sur le Gold (XAUUSD). Le test comprend 100 trades en marché très favorable et 100 trades en marché très défavorable, avec filtrage de tendance sur l'unité 30m (EMA 200) et sur le graphique journalier (EMA 9 1D).",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades au total (100 marché très bon / 100 marché très mauvais). Marché bon : 58% win rate, profit +45% (sans compounding). Marché mauvais : 33% win rate, -17.8%. Ratio R:R de 1:1.5. Risque par trade 1%.",
+ "notes": {
+  "regles_exactes": [
+   "02:20 - Filtre Daily : Prendre uniquement des positions d'achat lorsque le prix est au-dessus de l'EMA 9 journalière dans une tendance haussière claire.",
+   "03:04 - Signal d'achat 30m : L'EMA 9 (bleue) croise au-dessus de l'EMA 21 (orange).",
+   "03:11 - La bougie de signal doit clôturer au-dessus des deux moyennes mobiles.",
+   "03:16 - Placer le Stop Loss au-dessous du plus bas récent (swing low) / des MAs.",
+   "03:17 - Fixer le Take Profit à 1.5 fois la distance du Stop Loss (Ratio Risque/Rendement 1:1.5).",
+   "03:25 - Filtre de tendance 30m : Le prix ainsi que les EMA 9 et EMA 21 doivent se trouver au-dessus de l'EMA 200."
+  ],
+  "reglages": [
+   "Filtre 1D : EMA 9",
+   "Moyennes mobiles de croisement 30m : EMA 9 et EMA 21",
+   "Filtre de tendance 30m : EMA 200"
+  ],
+  "marches_et_unites": [
+   "Gold Spot / U.S. Dollar (XAUUSD)",
+   "Unité de temps d'entrée : 30 minutes (30m)",
+   "Unité de temps de filtre : 1 jour (1D)"
+  ],
+  "gestion_du_risque": [
+   "Risque par trade : 1% du capital",
+   "Ratio risque/récompense (R:R) : 1:1.5",
+   "Stop Loss : placé au sous le dernier plus bas récent"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les périodes où le marché est lent, haché ou en range sur le graphique 1D (marquées par des boîtes rouges dans la vidéo).",
+   "Ne pas prendre de trade si le prix ou l'une des EMA 9 / EMA 21 est située sous l'EMA 200 30m."
+  ],
+  "exemples_montres": [
+   "03:04 - Signal d'achat 30m avec croisement EMA 9 au-dessus de l'EMA 21, prix et MAs au-dessus de l'EMA 200."
+  ],
+  "erreurs_a_eviter": [
+   "Utiliser cette stratégie dans un marché en range ou haché : en marché très mauvais, le taux de réussite chute à 33%, entraînant des pertes consécutives importantes."
+  ],
+  "conseils_generaux": [
+   "Les moyennes mobiles étant des indicateurs retardés (lagging), elles génèrent de faux croisements fréquents dans des conditions de marché sans tendance."
+  ],
+  "idees_a_tester": [
+   "Ajouter un indicateur de volatilité ou d'intensité de tendance (ex: ADX) pour mieux éliminer les phases hachées."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Croisement EMA 9/21 avec filtre EMA 200",
+   "marches_montres": [
+    "XAUUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "ema",
+      "n": 21,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "ema",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "ema",
+      "n": 21,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le filtre de sélection des périodes favorables/défavorables sur le graphique 1D repose sur une appréciation visuelle du trader (définition des zones de consolidation)."
+  }
+ ],
+ "video_id": "lJsun9T2peQ",
+ "titre_youtube": "I TESTED Popular Moving Average Strategy 200 TIMES (Win Rate?) ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:00Z"
+}

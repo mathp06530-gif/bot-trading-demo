@@ -1,0 +1,107 @@
+{
+ "titre": "Test de la stratégie Ichimoku Cloud 200 fois",
+ "resume": "L'auteur teste la stratégie de trading Ichimoku Cloud 200 fois sur le marché de l'or (XAUUSD) en unité de temps 30 minutes. Il teste 100 trades dans un marché en forte tendance (Extremely Good Market) et 100 trades dans un marché chahuté/sans tendance (Extremely Bad Market) avec un ratio risque/récompense de 1.5:1.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades testés sur XAUUSD 30m. Marché extrêmement bon : 58% de réussite (profit net élevé, max 10 victoires consécutives). Marché extrêmement mauvais : 39% de réussite (proche du seuil de rentabilité de 40%). Précédent test en marché moyennement bon : 53% de réussite.",
+ "notes": {
+  "regles_exactes": [
+   "00:53 - Simplifier l'indicateur Ichimoku Cloud en décochant la Lagging Span, Leading Span A et Leading Span B dans les paramètres visuels.",
+   "01:27 - ACHAT : La Conversion Line (Tenkan-sen) croise au-dessus de la Base Line (Kijun-sen). Le croisement doit avoir lieu au-dessus du Nuage (Kumo Cloud). Le Nuage doit être vert. Le prix de clôture de la bougie d'entrée doit être au-dessus de la Conversion Line et de la Base Line. Le prix doit être au-dessus de la 200 EMA.",
+   "01:55 - VENTE : La Conversion Line croise en dessous de la Base Line. Le croisement doit avoir lieu en dessous du Nuage. Le Nuage doit être rouge. Le prix de clôture de la bougie d'entrée doit être en dessous de la Conversion Line et de la Base Line. Le prix doit être en dessous de la 200 EMA.",
+   "02:11 - STOP LOSS : Placé sous la Base Line pour un achat, et au-dessus de la Base Line pour une vente.",
+   "02:58 - TAKE PROFIT : Ratio Risque / Récompense fixe de 1.5:1."
+  ],
+  "reglages": [
+   "Ichimoku Cloud : réglages par défaut (Conversion Line 9, Base Line 26, Lagging Span 26, Lead 52), mais uniquement Tenkan, Kijun et Kumo affichés.",
+   "Moyenne mobile exponentielle (EMA) : 200 périodes sur le graphique de trading 30m.",
+   "EMA 9 périodes sur graphique 1D utilisé uniquement comme filtre global de marché (bon marché vs mauvais marché)."
+  ],
+  "marches_et_unites": [
+   "Marché testé : Gold Spot / U.S. Dollar (XAUUSD), EURJPY monté en exemple.",
+   "Unité de temps de trading : 30 minutes (30m).",
+   "Unité de temps de filtrage de tendance globale : 1 jour (1D)."
+  ],
+  "gestion_du_risque": [
+   "Stop Loss dynamique calé sur la ligne de base (Kijun-sen).",
+   "Objectif de gain calculé à 1.5 fois la distance du Stop Loss (Ratio R:R de 1.5:1)."
+  ],
+  "filtres_et_exceptions": [
+   "Ne prendre des achats que si le prix est au-dessus de la 200 EMA.",
+   "Ne prendre des ventes que si le prix est en dessous de la 200 EMA.",
+   "Arrêter le trading automatique / bot pendant les périodes de range ou marchés chahutés pour éviter la dégradation du taux de réussite."
+  ],
+  "exemples_montres": [
+   "00:00 - Trade d'achat gagnant sur XAUUSD 30m.",
+   "01:27 - Configuration de signal d'achat sur XAUUSD 30m avec rebond sur la 200 EMA et croisement au-dessus du nuage vert.",
+   "01:56 - Configuration de signal de vente sur EURJPY 30m avec croisement en dessous du nuage rouge."
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas laisser le graphique surchargé avec toutes les lignes Ichimoku par défaut si cela nuit à la lisibilité.",
+   "Ne pas utiliser la stratégie en continu sans filtrer la tendance du marché global."
+  ],
+  "conseils_generaux": [
+   "Le Stop Loss basé sur la Kijun-sen est très facile à coder dans un robot de trading par rapport à un Stop Loss basé sur les derniers plus bas/hauts.",
+   "Le filtrage des conditions de marché est la clé pour transformer une stratégie neutre en stratégie très profitable."
+  ],
+  "idees_a_tester": [
+   "Comparer l'automatisation par bot d'Ichimoku avec filtrage multi-timeframe 1D vs sans filtrage."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Ichimoku Cloud + 200 EMA Strategy",
+   "marches_montres": [
+    "XAUUSD",
+    "EURJPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": "Base Line (Kijun-sen 26)"
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Les conditions exactes de croisement Tenkan/Kijun et de position par rapport au Kumo Cloud nécessitent des primitives Ichimoku dédiées non représentables directement par de simples indicateurs scalaires standards dans ce schéma."
+  }
+ ],
+ "video_id": "8DY59qAj2ZA",
+ "titre_youtube": "I TESTED Ichimoku Cloud Strategy 200 TIMES (Best Messy Indicator EVER) ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:01Z"
+}
