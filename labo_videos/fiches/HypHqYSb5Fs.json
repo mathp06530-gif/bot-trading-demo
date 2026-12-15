@@ -1,0 +1,128 @@
+{
+ "titre": "Vortex Indicator 100 Times Backtested",
+ "resume": "Cette vidéo présente un backtest complet de l'indicateur Vortex sur 100 transactions pour évaluer son taux de réussite réel. Elle explique ses règles d'utilisation basées sur le croisement des lignes positive et négative, l'ajout d'une moyenne mobile 200 pour filtrer les tendances, et l'utilisation de Parabolic SAR pour le stop-loss.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite de 46% sur 100 transactions avec un ratio récompense/risque de 1.5 à 1.",
+ "notes": {
+  "regles_exactes": [
+   "Acheter quand la ligne positive du Vortex croise au-dessus de la ligne négative et que le prix est au-dessus de la moyenne mobile 200 (02:40)",
+   "Vendre quand la ligne négative du Vortex croise au-dessus de la ligne positive et que le prix est en dessous de la moyenne mobile 200 (03:08)",
+   "Placer le stop-loss en utilisant le Parabolic SAR ou l'indicateur ATR (02:53)"
+  ],
+  "reglages": [
+   "Vortex : 14 périodes (implicite)",
+   "Moyenne Mobile Exponentielle ou simple (EMA conseillée) : 200 périodes (02:16)",
+   "Stop-loss : Parabolic SAR ou ATR (02:53)"
+  ],
+  "marches_et_unites": [
+   "Paire de devises : EUR/JPY (01:00)",
+   "Unité de temps : 30 minutes (03:28)"
+  ],
+  "gestion_du_risque": [
+   "Ratio récompense/risque : 1.5 à 1 (05:58)",
+   "Risque par trade conseillé : 1% à 2% du capital (06:44)",
+   "Stop-loss initial : basé sur le Parabolic SAR"
+  ],
+  "filtres_et_exceptions": [
+   "Ne prendre que les signaux d'achat si le prix est au-dessus de la moyenne mobile 200 (02:30)",
+   "Ne prendre que les signaux de vente si le prix est en dessous de la moyenne mobile 200 (02:22)",
+   "Éviter de trader le Vortex seul dans des marchés en range ou avec des tendances faibles pour limiter les faux signaux (04:40)"
+  ],
+  "exemples_montres": [
+   "Trade gagnant sur EUR/JPY en unité 30 minutes avec un gain de 1.5R (03:26)"
+  ],
+  "erreurs_a_eviter": [
+   "Utiliser le Vortex seul sans filtre de tendance, car il génère beaucoup de faux signaux en marché latéral (04:30)",
+   "Risquer plus de 2% par trade alors que la stratégie génère des séries de pertes consécutives (06:50)"
+  ],
+  "conseils_generaux": [
+   "Combiner le Vortex avec un indicateur de tendance comme une moyenne mobile ou l'indicateur Alligator (05:30)",
+   "Gérer rigoureusement son risque car l'indicateur peut donner des séries de pertes d'affilée"
+  ],
+  "idees_a_tester": [
+   "Utiliser le Vortex avec une moyenne mobile rapide (21 ou 50 périodes) pour filtrer les tendances faibles (04:50)",
+   "Combiner le Vortex avec l'indicateur Alligator pour mesurer la force de la tendance (05:30)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Vortex Trend Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "vortex_positif",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "vortex_negatif",
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "vortex_negatif",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "vortex_positif",
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "parabolic_sar",
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le nom exact des lignes du Vortex et la configuration précise du Parabolic SAR ne sont pas explicitement chiffrés."
+  }
+ ],
+ "video_id": "HypHqYSb5Fs",
+ "titre_youtube": "Taking 100 Trades with New Trend Following Indicator - Vortex",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:18Z"
+}

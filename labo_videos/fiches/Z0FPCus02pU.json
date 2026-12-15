@@ -1,0 +1,54 @@
+{
+ "titre": "Stop Loss vs No Stop Loss in Trading",
+ "resume": "Cette vidéo analyse l'impact de l'utilisation ou non d'un stop loss et d'un objectif de profit sur 100 trades de forex sur différentes paires en time-frame de 3 minutes sur 24 heures, en comparant 4 configurations : avec stop et objectif, sans stop avec objectif, avec stop sans objectif, et sans stop ni objectif.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "100 trades live sur différents paires forex testés sur 24h avec 4 configurations (avec stop/profit, sans stop avec profit, avec stop sans profit, sans stop ni profit), compte de 10000$ risquant 1% par trade, time-frame 3 minutes.",
+ "notes": {
+  "regles_exactes": [
+   "Prendre des trades dans la direction de la tendance à long terme en utilisant la moyenne mobile exponentielle 200 (200 EMA) sur le time-frame de 3 minutes (01:00)",
+   "Prendre 4 types de trades en même temps sur un seul pair et sur le time-frame 3 minutes (01:08)",
+   "Fixer le stop loss à une distance suffisante de l'entrée en utilisant l'outil de position de TradingView (01:14)",
+   "Risquer 1% du compte de 10 000$ par trade (01:21)"
+  ],
+  "reglages": [
+   "Moyenne mobile exponentielle : période 200 (200 EMA)",
+   "Time-frame : 3 minutes",
+   "Compte de trading : 10000$",
+   "Risque par trade : 1% (100$)"
+  ],
+  "marches_et_unites": [
+   "Différentes paires forex (EUR/USD, GBP/USD, USD/JPY, AUD/USD, NZD/USD, USD/CAD, EUR/JPY, GBP/JPY, AUD/JPY, NZD/JPY, EUR/GBP, EUR/AUD, EUR/NZD, GBP/AUD, GBP/NZD, AUD/CAD, AUD/CHF, CAD/CHF, NZD/CAD, NZD/CHF)",
+   "Unité de temps : 3 minutes"
+  ],
+  "gestion_du_risque": [
+   "Risque de 1% du capital par trade",
+   "Comparaison de 4 modes : avec stop loss et take profit (fixé à 1.5/1 reward-risk), sans stop loss avec take profit, avec stop loss sans take profit, et sans stop loss ni take profit"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader contre la tendance définie par la 200 EMA"
+  ],
+  "exemples_montres": [
+   "Trade sur EUR/USD avec stop loss : perdu (-100$)",
+   "Même trade sur EUR/USD sans stop loss : en profit final après 24h",
+   "Trade sur GBP/USD avec stop loss et take profit : 150$",
+   "Trade sur GBP/USD sans take profit : potentiel de 2100$"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser de stop loss peut mener à des pertes catastrophiques (jusqu'à la perte totale du compte, comme le trade avec perte de 22800$)",
+   "Laisser courir des trades perdants sans stop en espérant que le marché se retourne"
+  ],
+  "conseils_generaux": [
+   "Utiliser un stop loss si vous ne voulez pas finir avec un solde de compte négatif",
+   "Ne pas se laisser tromper par les profits potentiels élevés des stratégies sans stop loss car le risque de ruine est extrême"
+  ],
+  "idees_a_tester": [
+   "Comparer les performances des stratégies avec stop loss et take profit par rapport au trading sans stop loss"
+  ]
+ },
+ "strategies": [],
+ "video_id": "Z0FPCus02pU",
+ "titre_youtube": "Taking 100 Trades WITH Stoploss vs WITHOUT Stoploss (Win Rate?)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:13Z"
+}

@@ -1,0 +1,59 @@
+{
+ "titre": "Top 5 Trading Strategies Tested 100 Times (Best Indicators)",
+ "resume": "La vidéo présente le classement des 5 meilleures stratégies de trading testées 100 fois sur la chaîne Trading Rush (SMA/EMA Crossover, Alligator, Bollinger Bands, Ichimoku Cloud, MACD). Elle aborde aussi des outils utiles comme l'ATR, le Parabolic SAR et le VWAP, en rappelant l'importance de la gestion du risque.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "SMA Crossover (00:36) : Trader dans le sens de la tendance avec le croisement de moyennes mobiles simples.",
+   "Alligator (01:54) : Suivi de tendance permettant également de détecter les marchés en range.",
+   "Bollinger Bands (02:52) : Stratégie modifiée pour filtrer les faux signaux et trader avec un ratio risque/rendement > 1.",
+   "Ichimoku Cloud (03:35) : Fournit signal d'entrée, stop loss, direction de tendance et zones d'évitement.",
+   "MACD Strategy (06:50) : Stratégie de suivi de tendance avec le plus haut taux de réussite (~60%) testé 100 fois."
+  ],
+  "reglages": [
+   "SMA Crossover : Moyenne mobile simple croisée (00:52)",
+   "Bollinger Bands : Paramètres modifiés pour filtrer les faux signaux (03:17)"
+  ],
+  "marches_et_unites": [
+   "Forex (Euro / Japanese Yen 30m : 00:41)",
+   "Stock Market (Tesla : 05:12)"
+  ],
+  "gestion_du_risque": [
+   "Reward to Risk Ratio de 1.5 à 1 (00:56)",
+   "Money Management est plus important que la stratégie (07:07)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader en marché range (02:22)",
+   "Éviter les faux signaux sur les indicateurs de tendance en range",
+   "VWAP ne doit pas être utilisé seul sans configuration de chandeliers (05:27)"
+  ],
+  "exemples_montres": [
+   "SMA Crossover sur Euro/JPY 30m : 48% winrate sur 100 trades (00:52)",
+   "Alligator Strategy : 50% winrate sur 100 trades (02:04)",
+   "Bollinger Bands : 55% winrate sur 100 trades (02:54)",
+   "Ichimoku Cloud : ~53% winrate (03:48)",
+   "MACD Strategy : >60% winrate sur 100 trades (07:15)"
+  ],
+  "erreurs_a_eviter": [
+   "Risquer son argent sur une stratégie non testée (00:31)",
+   "Trader en période de range avec des stratégies de suivi de tendance (02:22)",
+   "Utiliser VWAP comme stratégie standalone sans motifs de chandeliers (05:27)"
+  ],
+  "conseils_generaux": [
+   "Toujours back-tester les indicateurs 100 fois avant de risquer de l'argent (00:25)",
+   "Le money management est crucial pour éviter de faire exploser son compte (07:07)"
+  ],
+  "idees_a_tester": [
+   "Tester l'indicateur ATR pour placer dynamiquement le stop loss (04:31)",
+   "Tester le Parabolic SAR comme indicateur de stop loss ou trailing stop (04:53)",
+   "Tester le VWAP combiné avec des motifs de chandeliers japonais (05:40)"
+  ]
+ },
+ "strategies": [],
+ "video_id": "eGb2wBfPVRA",
+ "titre_youtube": "Top 5 BEST Trading Strategies that work with PROOF - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:19Z"
+}
