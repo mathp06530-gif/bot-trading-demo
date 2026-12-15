@@ -1,0 +1,125 @@
+{
+ "titre": "5 Simple Steps Complete Trading Strategy",
+ "resume": "Cette vidéo présente une stratégie complète en 5 étapes basée sur l'analyse de tendance, l'utilisation de la multi-temporalité, le croisement de la MACD, la gestion du stop-loss via l'ATR et un ratio risque/rendement fixe de 1.5.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Étape 1 : Vérifier si le marché vaut la peine d'être tradé en utilisant une EMA 200 (01:02)",
+   "Étape 2 : Analyser les plus hauts et plus bas des unités de temps supérieures (support/résistance) (03:13)",
+   "Étape 3 : Attendre un signal d'entrée sur l'indicateur MACD (05:10)",
+   "Étape 4 : Calculer la taille de position et placer le stop-loss sous le swing low (06:27)",
+   "Étape 5 : Fixer l'objectif de profit à 1.5 fois le risque (07:16)"
+  ],
+  "reglages": [
+   "EMA 200 (Exponential Moving Average 200 périodes)",
+   "MACD standard (12, 26, 9)",
+   "Unité de temps de trade : 5 minutes",
+   "Unités de temps d'analyse : Daily, 4 heures, 30 minutes",
+   "Ratio risque/rendement : 1.5"
+  ],
+  "marches_et_unites": [
+   "Forex (EUR/USD, GBP/USD, USD/JPY, NZD/USD)",
+   "Unité de temps : 5 minutes pour l'exécution"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss placé juste en dessous du swing low",
+   "Calcul de la position basé sur la distance du stop-loss",
+   "Objectif de profit fixé à 1.5 fois le risque (RR 1.5)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader quand l'EMA 200 est plate ou que le prix la croise sans cesse (marché en range)",
+   "Ne pas prendre de trades sur des graphiques trop chaotiques ou sans tendance claire"
+  ],
+  "exemples_montres": [
+   "Trade en direct sur NZD/USD en unité 5 minutes utilisant la stratégie MACD et support journalier"
+  ],
+  "erreurs_a_eviter": [
+   "Trader des paires ou des graphiques où l'EMA 200 est plate",
+   "Prendre des trades sans vérifier les niveaux de support et résistance sur les unités de temps supérieures",
+   "Placer un stop-loss trop serré sans laisser de marge au prix pour osciller"
+  ],
+  "conseils_generaux": [
+   "La patience est la clé pour attendre le bon signal MACD et le bon contexte de marché",
+   "Fermer la plateforme de trading une fois le trade pris pour éviter de le fixer"
+  ],
+  "idees_a_tester": [
+   "Combiner l'EMA 200, la MACD et des zones de support/résistance multi-temporelles avec un objectif fixe de 1.5"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Trading Rush 5 Steps MACD Strategy",
+   "marches_montres": [
+    "NZD/USD",
+    "EUR/USD",
+    "GBP/USD"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 10
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'identification précise des supports et résistances multi-temporelles repose sur le jugement visuel de l'utilisateur."
+  }
+ ],
+ "video_id": "-sh8E8K0ghM",
+ "titre_youtube": "5 Simple Steps Complete Trading Strategy that PRO Traders Know but Beginners Ignore...",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:12Z"
+}

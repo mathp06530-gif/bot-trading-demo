@@ -1,0 +1,107 @@
+{
+ "titre": "Donchian Channels Trading Strategy Tested 100 Times",
+ "resume": "Cette vidéo teste 100 fois la stratégie de trading basée sur les canaux de Donchian modifiés avec une moyenne mobile exponentielle à 200 périodes. Le taux de réussite obtenu est d'environ 58 % sur un historique de 100 transactions.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite de 58 %, 100 trades testés sur l'unité de temps 30 minutes, ratio risque/rendement de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Entrée Achat : (02:48) La bande supérieure du canal de Donchian fait un nouveau plus haut après que la bande inférieure ait fait un nouveau plus bas, ET le prix est au-dessus de l'EMA 200.",
+   "Entrée Vente : (03:04) La bande inférieure du canal de Donchian fait un nouveau plus bas après que la bande supérieure ait fait un plus haut, ET le prix est en dessous de l'EMA 200.",
+   "Stop Loss Achat : (03:00) Juste en dessous de la bande inférieure du canal de Donchian.",
+   "Stop Loss Vente : (03:12) Juste au-dessus de la bande supérieure du canal de Donchian."
+  ],
+  "reglages": [
+   "Canal de Donchian : paramètres par défaut (bas, haut, basis)",
+   "Moyenne mobile exponentielle (EMA) : 200 périodes",
+   "Unité de temps : 30 minutes",
+   "Ratio risque/rendement : 1.5 à 1"
+  ],
+  "marches_et_unites": [
+   "Paire de devises EUR/USD sur le graphique en 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Risque/rendement fixe de 1.5:1 utilisé lors du backtest",
+   "Stop loss positionné sur la bande opposée du Donchian",
+   "Possibilité d'utiliser un stop suiveur en suivant la bande inférieure (en achat) ou la bande supérieure (en vente)"
+  ],
+  "filtres_et_exceptions": [
+   "Filtre de tendance : 200 EMA (uniquement des achats si le prix est au-dessus, uniquement des ventes si en dessous)",
+   "Ignorer les trades si l'entrée et le stop loss sont trop éloignés l'un de l'autre"
+  ],
+  "exemples_montres": [
+   "Trades gagnants et perdants affichés via l'application de backtesting Trading Rush"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas trader sans filtre de tendance sur les canaux de Donchian",
+   "Ne pas placer son stop loss trop près pour éviter le bruit des petites fluctuations"
+  ],
+  "conseils_generaux": [
+   "Suivre la tendance en utilisant les canaux de Donchian",
+   "Utiliser un indicateur de tendance comme la 200 EMA pour filtrer les faux signaux"
+  ],
+  "idees_a_tester": [
+   "Utiliser un trailing stop basé sur les bandes du canal de Donchian"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Donchian Channels with 200 EMA Strategy",
+   "marches_montres": [
+    "EURUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "close",
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "close",
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "bb_bas",
+     "n": 20,
+     "k": 2,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La condition exacte de détection d'un 'nouveau plus haut' de la bande supérieure après un 'nouveau plus bas' de la bande inférieure nécessite une logique complexe sur les extrema des bandes Donchian qui ne rentre pas strictement dans les opérateurs de base."
+  }
+ ],
+ "video_id": "icYe2SS3-4M",
+ "titre_youtube": "TESTING Best Trend Following Strategy Ever 100 TIMES - Donchian Channels",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:13Z"
+}

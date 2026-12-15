@@ -1,0 +1,130 @@
+{
+ "titre": "Golden Cross - Death Cross Strategy Tested 100 Times",
+ "resume": "Cette vidéo analyse la célèbre stratégie de la 'Golden Cross' (croisement de la SMA 50 au-dessus de la SMA 200) et de la 'Death Cross' (croisement en dessous), testée 100 fois sur différents paires Forex.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Testé 100 fois, winrate d'environ 42%, reward-to-risk ratio de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Quand la 50 SMA croise au-dessus de la 200 SMA, c'est un signal d'achat (01:23)",
+   "Quand la 50 SMA croise en dessous de la 200 SMA, c'est un signal de vente (01:31)",
+   "Filtre de la stratégie modifiée : acheter uniquement quand la bougie est complètement au-dessus de la 200 SMA lors du croisement (02:30)",
+   "Filtre de la stratégie modifiée : vendre uniquement quand la bougie est complètement en dessous de la 200 SMA lors du croisement (02:39)"
+  ],
+  "reglages": [
+   "SMA rapide : 50 périodes (01:03)",
+   "SMA lente : 200 périodes (01:01)"
+  ],
+  "marches_et_unites": [
+   "EUR/USD, GBP/USD, EUR/JPY (06:39)",
+   "Unité de temps : 30 minutes (01:04)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss en dessous/au-dessus de la 200 SMA (02:00, 02:59)",
+   "Trailing stop avec la 200 SMA (02:05, 03:17)",
+   "Sortie sur croisement inverse (03:22)",
+   "Reward-to-risk ratio utilisé dans le backtest : 1.5:1 (05:46)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre tous les signaux dans un marché en range pour éviter les faux signaux (02:13)",
+   "Attendre que la bougie soit complètement au-dessus/en dessous de la 200 SMA pour filtrer (02:30)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Entrées tardives dues au retard des moyennes mobiles entraînant un mauvais ratio risk-to-reward (04:02)"
+  ],
+  "conseils_generaux": [
+   "Le money management est crucial ; utiliser un stop loss approprié et un bon ratio risk-to-reward (05:30)"
+  ],
+  "idees_a_tester": [
+   "Utiliser d'autres indicateurs pour confirmer les signaux d'entrée de la Golden Cross (05:22)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Golden Cross Modifiee",
+   "marches_montres": [
+    "EUR/USD",
+    "GBP/USD",
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "low",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "high",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "sma",
+     "n": 200,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La gestion précise du trailing stop avec la SMA 200 n'est pas entièrement formalisable en conditions fixes."
+  }
+ ],
+ "video_id": "EAMe9As-0z4",
+ "titre_youtube": "I Tested Famous Trading Strategy 100 TIMES - Golden Cross",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:11Z"
+}
