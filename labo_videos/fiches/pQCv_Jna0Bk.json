@@ -1,0 +1,123 @@
+{
+ "titre": "Awesome Oscillator Trading Strategy (Part 2)",
+ "resume": "Cette vidéo teste une stratégie alternative sur l'Awesome Oscillator en entrant non pas au croisement de la ligne zéro, mais lorsque l'indicateur augmente ou diminue trois fois de suite, en combinant avec une moyenne mobile exponentielle à 200 périodes.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 tests effectués sur l'Awesome Oscillator, taux de réussite de 45%",
+ "notes": {
+  "regles_exactes": [
+   "Achat : L'Awesome Oscillator est sous la ligne zéro et sa valeur augmente 3 fois de suite (3 barres consécutives montantes). 03:16",
+   "Vente : L'Awesome Oscillator est au-dessus de la ligne zéro et sa valeur diminue 3 fois de suite (3 barres consécutives descendantes). 03:45",
+   "Filtre de tendance long terme : N'acheter que si l'entrée est au-dessus de la EMA 200, ne vendre que si l'entrée est en dessous de la EMA 200. 04:40",
+   "Stop loss : Placé sous le pullback (plus bas local) pour les achats, et au-dessus du pullback (plus haut local) pour les ventes. 04:55"
+  ],
+  "reglages": [
+   "Awesome Oscillator (paramètres par défaut)",
+   "EMA 200 (Exponential Moving Average 200 périodes)"
+  ],
+  "marches_et_unites": [
+   "Forex",
+   "Stock market / Indices (ex: EURUSD, indices représentés dans la vidéo)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss fixé au-delà du pullback récent",
+   "Aucun objectif en RR fixe annoncé explicitement (gestion par suivi de tendance/indicateur ou sortie inverse)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader en contre-tendance à long terme (filtré par la EMA 200)",
+   "Éviter les faux signaux dans les marchés en range"
+  ],
+  "exemples_montres": [
+   "100 tests backtestés avec un taux de réussite final de 45%"
+  ],
+  "erreurs_a_eviter": [
+   "Entrer uniquement au croisement de la ligne zéro car cela donne des signaux trop tardifs",
+   "Trader contre la tendance globale"
+  ],
+  "conseils_generaux": [
+   "Utiliser des indicateurs de filtre de tendance et de volatilité pour éliminer les marchés en range",
+   "Ne pas utiliser l'Awesome Oscillator seul sans filtre de tendance"
+  ],
+  "idees_a_tester": [
+   "Ajouter d'autres indicateurs pour filtrer les faux signaux en range (ex: ADX, RSI)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Awesome Oscillator 3-Bar Momentum Strategy with 200 EMA",
+   "marches_montres": [
+    "EURUSD",
+    "Forex"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 5,
+      "lente": 34,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 5,
+      "lente": 34,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun",
+    "valeur": 0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La règle exacte des 3 barres consécutives croissantes/décroissantes de l'Awesome Oscillator ne peut pas être encodée strictement avec les opérateurs de base simples fournis dans le format JSON (nécessite une condition sur 3 pas temporels de l'oscillateur)."
+  }
+ ],
+ "video_id": "pQCv_Jna0Bk",
+ "titre_youtube": "I tested Awesome Oscillator 100 TIMES with this and this happened? Oscillator Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:23Z"
+}

@@ -1,0 +1,119 @@
+{
+ "titre": "Trading Rush - Test MACD Zero-Lag avec 200 EMA vs 50 EMA",
+ "resume": "La vidéo teste si remplacer la moyenne mobile exponentielle 200 par une 50 EMA peut améliorer le taux de réussite catastrophique de la stratégie MACD Zero-Lag. Après 100 tests, le passage à la 50 EMA ne transforme pas une mauvaise stratégie en une stratégie rentable, confirmant que changer de moyenne mobile ne suffit pas si les signaux d'entrée initiaux sont mauvais.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés avec 200 EMA (33% de réussite), 100 trades avec 50 EMA (35% de réussite), puis 200 trades cumulés avec 50 EMA (37% de réussite).",
+ "notes": {
+  "regles_exactes": [
+   "00:00: Utiliser la stratégie MACD Zero-Lag combinée à une moyenne mobile exponentielle pour filtrer les faux signaux.",
+   "01:34: Ne pas acheter ou vendre lors des faux signaux pendant un retracement dans une tendance.",
+   "01:52: Utiliser la moyenne mobile comme support et résistance dynamique."
+  ],
+  "reglages": [
+   "MACD Zero-Lag",
+   "EMA 200",
+   "EMA 50"
+  ],
+  "marches_et_unites": [
+   "Forex (ex: AUDUSD, GBPJPY)",
+   "Unité de temps 5 minutes (ex: 01:56)"
+  ],
+  "gestion_du_risque": [
+   "Capital de départ : 10 000 (ex: 02:48)",
+   "Objectif de profit testé",
+   "Pas de stop loss détaillé en valeur fixe"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre les signaux contre la tendance globale définie par l'EMA",
+   "Filtrer les faux signaux lors des grands retracements"
+  ],
+  "exemples_montres": [
+   "01:56: Trade sur GBPJPY en 5 minutes avec rebond sur 200 EMA et atteinte de l'objectif de profit."
+  ],
+  "erreurs_a_eviter": [
+   "01:44: Ne pas acheter ou vendre aux extrêmes (haut et bas de range) sans tenir compte de la moyenne mobile.",
+   "05:06: Croire qu'un meilleur filtre de moyenne mobile va sauver une stratégie aux signaux d'entrée médiocres."
+  ],
+  "conseils_generaux": [
+   "Tester une stratégie sur un grand nombre de trades (100, 1000, 10000) pour stabiliser le taux de réussite.",
+   "Ne pas changer de moyenne mobile en espérant des miracles si la base de la stratégie comporte de mauvais signaux d'entrée."
+  ],
+  "idees_a_tester": [
+   "Remplacer l'EMA 200 par une EMA 50 pour filtrer les faux signaux du MACD Zero-Lag.",
+   "Comparer les performances sur 100 à 200 trades avec différents types de moyennes mobiles."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD Zero-Lag avec EMA de filtre",
+   "marches_montres": [
+    "GBPJPY",
+    "AUDUSD"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 50,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 50,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "stop": null,
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les paramètres exacts du MACD Zero-Lag (formule spécifique) et les règles précises de stop loss et de take profit ne sont pas explicitement chiffrés dans la vidéo."
+  }
+ ],
+ "video_id": "rtkBd9PXg9I",
+ "titre_youtube": "50 EMA vs 200 EMA? I took 100 TRADES to find the TRUTH... Trading Strategy - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:24Z"
+}

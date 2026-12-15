@@ -1,0 +1,155 @@
+{
+ "titre": "MACD Zero Lag Trading Strategy 100 Times",
+ "resume": "L'auteur teste 100 fois la stratégie basée sur l'indicateur MACD Zero Lag combiné avec une EMA 200 pour filtrer la tendance de long terme. La stratégie obtient un taux de réussite décevant de 33% après 100 trades.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades, taux de réussite de 33%, rapport risque/récompense de 1.5:1, perte nette de 17.5 unités sur un compte de départ de 10000",
+ "notes": {
+  "regles_exactes": [
+   "Achat quand la ligne MACD Zero Lag croise au-dessus de la ligne de signal, si le croisement est sous la ligne zéro et que toute la bougie est au-dessus de l'EMA 200 (02:53)",
+   "Vente quand la ligne MACD Zero Lag croise en-dessous de la ligne de signal, si le croisement est au-dessus de la ligne zéro et en-dessous de l'EMA 200 (03:12)",
+   "Stop loss placé en-dessous du pullback précédent pour un achat, et au-dessus du pullback précédent pour une vente (03:24)"
+  ],
+  "reglages": [
+   "MACD Zero Lag : rapide 12, lente 26, signal 9",
+   "EMA 200 (200 period moving average)"
+  ],
+  "marches_et_unites": [
+   "EUR/AUD, unité de temps 30 minutes (00:20, 01:04)"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/récompense de 1.5 à 1 (05:56)",
+   "Stop loss sous/sur le pullback précédent (03:24)"
+  ],
+  "filtres_et_exceptions": [
+   "Règle de la ligne zéro : filtre les faux signaux lorsque le marché va de sideways (02:35)",
+   "Filtre de tendance EMA 200 : achat uniquement au-dessus de l'EMA 200, vente uniquement en-dessous (03:00)"
+  ],
+  "exemples_montres": [
+   "Exemple de trade gagnant sur tendance haussière rapide (03:37)",
+   "Exemple de trade perdant lors d'un faux signal dans un pullback (05:12)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas trader sans le filtre de la ligne zéro pour éviter les faux signaux en range (02:35)",
+   "Attention aux faux signaux lors de petits pullbacks dans une tendance faible (07:18)"
+  ],
+  "conseils_generaux": [
+   "Les indicateurs plus rapides donnent plus de faux signaux lors des pullbacks importants (05:29)",
+   "Vérifier la force de la tendance avant d'appliquer des indicateurs rapides (07:37)"
+  ],
+  "idees_a_tester": [
+   "Tester MACD Zero Lag avec d'autres filtres de tendance (07:54)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD Zero Lag Strategy",
+   "marches_montres": [
+    "EUR/AUD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le stop loss exact utilise le pullback précédent dont la profondeur n'est pas codable précisément en nombre de bougies fixe."
+  }
+ ],
+ "video_id": "uXWAEoYUD5k",
+ "titre_youtube": "I tested FASTER MACD 100 TIMES and it was... Zero Lag MACD Trading Strategy - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:24Z"
+}
