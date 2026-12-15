@@ -1,0 +1,121 @@
+{
+ "titre": "MACD + Alligator Trading Strategy",
+ "resume": "La vidéo teste une stratégie combinant l'indicateur Williams Alligator et le MACD (via le Beep Boop Indicator de Trading Rush) sur 100 trades, analysant ses performances, ses faux signaux et comment l'améliorer.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, taux de réussite de 45% avec un reward/risk de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "00:51 - Acheter quand l'Alligator montre une tendance haussière au-dessus de la SMA 200 et que l'indicateur MACD (Beep Boop) passe au vert (donne un signal d'achat)",
+   "01:04 - Vendre quand l'Alligator montre une tendance baissière en-dessous de la SMA 200 et que l'indicateur MACD (Beep Boop) passe au rouge (donne un signal de vente)",
+   "01:17 - En configuration longue, la bougie d'entrée doit être complètement au-dessus de toutes les lignes de l'Alligator",
+   "01:24 - En configuration courte, la bougie d'entrée doit être en-dessous de toutes les lignes de l'Alligator"
+  ],
+  "reglages": [
+   "SMA 200 (moving average de référence pour la tendance)",
+   "Williams Alligator",
+   "MACD (Beep Boop Indicator basé sur le MACD)"
+  ],
+  "marches_et_unites": [
+   "EUR/USD ou autre marché forex, unités de temps non explicitement chiffrées dans les paramètres par défaut mais graphiques affichés"
+  ],
+  "gestion_du_risque": [
+   "Stop loss en dessous du pullback (ou au-dessus pour les ventes)",
+   "Ratio reward/risk de 1.5 à 1 utilisé dans le backtest"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader quand l'Alligator et la SMA 200 ne sont pas en accord sur la tendance",
+   "Éviter les faux signaux dans les marchés lents ou en fin de tendance lorsque l'Alligator réagit trop lentement"
+  ],
+  "exemples_montres": [
+   "02:20 - Exemple d'un premier signal d'achat où l'Alligator a réagi avec retard par rapport au croisement MACD, entraînant une opportunité manquée"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre les signaux MACD alors que l'Alligator est lent ou montre des signaux contradictoires",
+   "Trader dans les marchés latéraux où les faux signaux du MACD entraînent des pertes"
+  ],
+  "conseils_generaux": [
+   "Le meilleur moyen d'utiliser l'Alligator avec le MACD n'est pas sur la même unité de temps, mais MACD sur l'unité d'entrée et Alligator sur une unité de temps supérieure."
+  ],
+  "idees_a_tester": [
+   "Combiner MACD et Alligator sur des unités de temps différentes"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD + Alligator Strategy",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les paramètres exacts des lignes de l'Alligator (Williams Alligator) ne sont pas textuellement chiffrés dans la vidéo, et la position exacte par rapport aux lignes de l'Alligator est un jugement visuel."
+  }
+ ],
+ "video_id": "r02ke40pCh0",
+ "titre_youtube": "I combined Beep Boop (MACD) and Alligator 100 TIMES Here's What Happened... Day Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:36Z"
+}

@@ -1,0 +1,121 @@
+{
+ "titre": "Ichimoku Cloud + RSI Trading Strategy",
+ "resume": "Cette vidéo présente une stratégie de trading combinant le nuage d'Ichimoku, une EMA à 200 périodes et le RSI pour filtrer les faux signaux et trader dans le sens de la tendance à long terme.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Test de 100 trades prévu dans la prochaine vidéo avec un score TR élevé.",
+ "notes": {
+  "regles_exactes": [
+   "01:52: When the Ichimoku Cloud is green in color, above the 200 period moving average, only look for long RSI signals.",
+   "02:00: When the RSI line crosses above the overbought level of 70, it's a long entry signal, only if the entry candle is above the cloud.",
+   "02:09: Stop loss goes below the pullback.",
+   "02:11: When the Ichimoku Cloud is red in color, below the 200 period exponential moving average, only look for short RSI signals.",
+   "02:21: When the RSI line crosses below the oversold level of 30, it's a short entry signal, only if the entry candle is below the cloud.",
+   "02:30: Stop loss goes above the pullback of the trend.",
+   "02:33: Taking short trades only below the red cloud, and long trades only above the green cloud."
+  ],
+  "reglages": [
+   "RSI : suracheté à 70, oversold à 30",
+   "EMA : 200 périodes",
+   "Nuage d'Ichimoku (Cloud) : couleur verte (haussier) / rouge (baissier)"
+  ],
+  "marches_et_unites": [
+   "Forex et stock market charts",
+   "Unité de temps non précisée textuellement"
+  ],
+  "gestion_du_risque": [
+   "Stop loss placé sous le pullback pour les achats, et au-dessus du pullback pour les ventes."
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas acheter en zone de survente si le prix est dans une tendance baissière globale.",
+   "Ne pas vendre en zone de surachat si le prix est dans une tendance haussière globale.",
+   "Utiliser la couleur du nuage Ichimoku et la position par rapport à l'EMA 200 pour filtrer les faux signaux en marché range."
+  ],
+  "exemples_montres": [
+   "Exemples graphiques montrant des signaux d'achat au-dessus du nuage vert avec croisement RSI > 70",
+   "Exemples graphiques montrant des signaux de vente en dessous du nuage rouge avec croisement RSI < 30"
+  ],
+  "erreurs_a_eviter": [
+   "Acheter simplement parce que le RSI est survendu en tendance baissière.",
+   "Vendre simplement parce que le RSI est suracheté en tendance haussière."
+  ],
+  "conseils_generaux": [
+   "Filtrer les faux signaux du RSI dans les marchés lents et en range en utilisant un indicateur de tendance à long terme comme l'Ichimoku Cloud et une EMA."
+  ],
+  "idees_a_tester": [
+   "Combiner RSI, EMA 200 et Ichimoku Cloud pour augmenter le taux de réussite des stratégies de suivi de tendance."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Ichimoku Cloud + RSI",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "close",
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 70
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "close",
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 30
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La gestion précise du nuage Ichimoku (tenkan/kijun/senkou) et l'évaluation exacte du pullback pour le stop loss sont basées sur une appréciation visuelle."
+  }
+ ],
+ "video_id": "4SslOXhsn6Q",
+ "titre_youtube": "BEST Ichimoku Cloud RSI Trading Strategy - How to make money with RSI Ichimoku Indicator Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:36Z"
+}

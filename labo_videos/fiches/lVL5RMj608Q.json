@@ -1,0 +1,47 @@
+{
+ "titre": "The Big Experiment 17/30: Combining Williams Alligator with MACD",
+ "resume": "Cette vidéo combine l'indicateur Williams Alligator avec la stratégie MACD pour filtrer les faux signaux et améliorer les performances de trading.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Utiliser MACD sur l'unité de temps d'entrée (01:13)",
+   "Utiliser l'Alligator sur une unité de temps supérieure pour filtrer les marchés en range ou lents (01:32)",
+   "Vérifier la position du prix par rapport à la moyenne mobile 200 EMA pour éviter les marchés plats ou en range (01:50)"
+  ],
+  "reglages": [
+   "MACD (réglages standard par défaut non spécifiés explicitement)",
+   "Alligator (réglages standard par défaut non spécifiés explicitement)",
+   "200 EMA (moyenne mobile exponentielle sur 200 périodes)"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY (mentionné sur les graphiques)",
+   "Unités de temps : 30 minutes (entrée) et 4 heures (filtre supérieur)"
+  ],
+  "gestion_du_risque": [],
+  "filtres_et_exceptions": [
+   "Ne pas trader si l'Alligator montre un marché en range (bouche fermée)",
+   "Ne pas trader si la moyenne mobile 200 EMA est plate"
+  ],
+  "exemples_montres": [
+   "Trade sur Euro/Japanese Yen en unité 30 minutes avec MACD et filtre 4h Alligator"
+  ],
+  "erreurs_a_eviter": [
+   "Combiner MACD et Alligator sur la même unité de temps simultanément (ce qui filtre de bons signaux MACD)",
+   "Trader lorsque l'Alligator est fermé ou que le 200 EMA est plat"
+  ],
+  "conseils_generaux": [
+   "Utiliser MACD pour les signaux d'entrée lors de pullbacks dans une tendance",
+   "Utiliser l'Alligator ou la 200 EMA sur un graphique de plus grand intervalle pour filtrer les faux signaux"
+  ],
+  "idees_a_tester": [
+   "Tester 100 trades avec MACD sans sa règle de ligne zéro combiné avec l'Alligator sur le même graphique"
+  ]
+ },
+ "strategies": [],
+ "video_id": "lVL5RMj608Q",
+ "titre_youtube": "BEST and Proper Way to use MACD Alligator Trading Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:41Z"
+}
