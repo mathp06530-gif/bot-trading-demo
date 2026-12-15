@@ -1,0 +1,107 @@
+{
+ "titre": "Money Flow Index (MFI) Strategy",
+ "resume": "Cette vidéo présente l'indicateur Money Flow Index (MFI) comme un oscillateur similaire au RSI mais intégrant le volume. Elle explique comment utiliser les zones de surachat et de survente pour identifier des opportunités de trading, tout en soulignant l'importance de filtrer les signaux avec une moyenne mobile 200 périodes.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "L'auteur annonce qu'il va tester la stratégie 100 fois dans une prochaine vidéo pour en déterminer le taux de réussite réel.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : MFI sort de la zone de survente (01:58)",
+   "Vente : MFI sort de la zone de surachat (02:10)",
+   "Filtre de tendance : Si le prix est au-dessus de la SMA 200, ne chercher que des achats. Si le prix est en dessous de la SMA 200, ne chercher que des ventes (03:00)"
+  ],
+  "reglages": [
+   "MFI : longueur 14, surachat 80, survente 20 (00:48)",
+   "SMA : 200 périodes (03:00)",
+   "ATR : longueur 14 (02:32)"
+  ],
+  "marches_et_unites": [
+   "Non spécifié, applicable aux actions et au Forex"
+  ],
+  "gestion_du_risque": [
+   "Stop loss : Utiliser l'indicateur ATR ou placer le stop sous le swing low (achat) / au-dessus du swing high (vente) (02:03)"
+  ],
+  "filtres_et_exceptions": [
+   "Ignorer les signaux de vente si le prix est au-dessus de la SMA 200 (03:14)",
+   "Ignorer les signaux d'achat si le prix est en dessous de la SMA 200 (03:21)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Ne pas trader le MFI seul car il génère beaucoup de faux signaux (02:35)",
+   "Ne pas ignorer les divergences entre le prix et le MFI (04:03)"
+  ],
+  "conseils_generaux": [
+   "Le MFI est meilleur pour identifier les zones de surachat/survente que comme signal d'entrée pur (03:54)",
+   "Attendre une confirmation supplémentaire comme une cassure de ligne de tendance (06:53)"
+  ],
+  "idees_a_tester": [
+   "Tester les niveaux de surachat/survente à 90/10 au lieu de 80/20 pour réduire les faux signaux (06:12)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MFI Trend Following",
+   "marches_montres": [],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "mfi",
+      "n": 14
+     },
+     "op": "croise_au_dessus",
+     "b": 20
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "mfi",
+      "n": 14
+     },
+     "op": "croise_au_dessous",
+     "b": 80
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 14
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "La sortie de position n'est pas définie précisément par des règles chiffrées, l'auteur suggère d'utiliser l'ATR ou des swings."
+  }
+ ],
+ "video_id": "A0uPiLtLTIA",
+ "titre_youtube": "Is Money Flow Index Better Than RSI? How To Trade MFI Indicator",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:29Z"
+}

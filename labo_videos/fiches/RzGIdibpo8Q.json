@@ -1,0 +1,48 @@
+{
+ "titre": "How to use MACD Histogram to analyze trend strength",
+ "resume": "This video explains how to use the MACD histogram to identify the strength of a trend and avoid trading against it. It emphasizes that the MACD is not a standalone entry signal but a tool to improve existing trading strategies by filtering out weak trends.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Use MACD histogram to analyze trend strength (01:09)",
+   "If the histogram bars are shrinking in a downtrend, the trend is weakening (01:20)",
+   "If the histogram bars are shrinking in an uptrend, the trend is weakening (03:02)"
+  ],
+  "reglages": [
+   "MACD Fast Length: 12",
+   "MACD Slow Length: 26",
+   "MACD Signal Smoothing: 9"
+  ],
+  "marches_et_unites": [
+   "Stocks",
+   "Forex"
+  ],
+  "gestion_du_risque": [
+   "Wait for a proper long entry signal like a candlestick pattern after identifying trend weakness (04:20)"
+  ],
+  "filtres_et_exceptions": [
+   "Do not trade using the MACD histogram alone (03:30)"
+  ],
+  "exemples_montres": [
+   "Example of a failed short trade due to trend weakness (01:25)",
+   "Example of a successful trade near a support area using histogram weakness (04:05)"
+  ],
+  "erreurs_a_eviter": [
+   "Entering trades at the end of trends without checking trend strength (00:25)",
+   "Assuming a strong trend based only on price action without confirming with indicators (00:38)"
+  ],
+  "conseils_generaux": [
+   "MACD is a leading indicator because it can predict a possible change in direction before other indicators (05:15)"
+  ],
+  "idees_a_tester": [
+   "Use MACD histogram divergence or shrinking bars as a filter for support/resistance breakout strategies"
+  ]
+ },
+ "strategies": [],
+ "video_id": "RzGIdibpo8Q",
+ "titre_youtube": "Best Part Of The MACD Indicator Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:29Z"
+}

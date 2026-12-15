@@ -1,0 +1,47 @@
+{
+ "titre": "Responding to your comments - Part 1",
+ "resume": "The video explains the concept of repainting indicators and why they should be avoided. It also clarifies why the author does not backtest the VWAP indicator, as it is a volume-weighted average price tool rather than an entry signal generator.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "MACD strategy tested 100 times, Fractal strategy tested 100 times.",
+ "notes": {
+  "regles_exactes": [
+   "Repainting indicator: An indicator that changes its historical values (00:35).",
+   "Fractal strategy: Only take trades on the opening price of the 3rd candle after the arrow (03:24).",
+   "VWAP: Not an entry signal generator, but a tool to show volume-weighted average price (04:58)."
+  ],
+  "reglages": [
+   "Fractal: Based on 5 candles (2 on the left, 2 on the right) (02:32)."
+  ],
+  "marches_et_unites": [
+   "Euro / Japanese Yen (01:24)",
+   "Stock market (04:45)"
+  ],
+  "gestion_du_risque": [
+   "null"
+  ],
+  "filtres_et_exceptions": [
+   "Do not trade on the running candle because it is not closed (02:10).",
+   "Do not buy indicators that only work on historical data (03:55)."
+  ],
+  "exemples_montres": [
+   "null"
+  ],
+  "erreurs_a_eviter": [
+   "Entering trades on the running candle (02:18).",
+   "Assuming all indicators repaint historical values (01:02)."
+  ],
+  "conseils_generaux": [
+   "Use free, non-repainting indicators available on platforms like TradingView (04:05).",
+   "Understand how an indicator works before using it (01:08)."
+  ],
+  "idees_a_tester": [
+   "null"
+  ]
+ },
+ "strategies": [],
+ "video_id": "7-Ntn-5cw1U",
+ "titre_youtube": "Check If Your Indicator Is Lying RIGHT NOW!!",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:30Z"
+}
