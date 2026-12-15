@@ -1,0 +1,174 @@
+[
+ {
+  "video_id": "26s8e-92AzY",
+  "titre": "I tested Fibonacci Trading Strategy 100 TIMES to find the truth about Fibonacci Retracements",
+  "n": 0,
+  "nom": "Fibonacci Retracement Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Fibonacci Retracement Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "plus_bas",
+      "n": 5
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "plus_haut",
+      "n": 5
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La définition exacte du swing high/low via ZigZag n'est pas paramétrée numériquement, et la sortie n'est pas explicitement définie par un RR fixe dans la vidéo."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 2277,
+    "moy_pct": 0.004,
+    "gagnants_pct": 41.6,
+    "total_R": -68.9
+   },
+   "examen_2023_2026": {
+    "trades": 2072,
+    "moy_pct": -0.063,
+    "gagnants_pct": 41.0,
+    "total_R": -186.4
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 11550,
+    "moy_pct": -0.203,
+    "gagnants_pct": 35.6,
+    "total_R": -2249.4
+   },
+   "marches_positifs_dev": 2,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 525,
+      "moy_pct": -0.013,
+      "gagnants_pct": 40.2,
+      "total_R": -46.3
+     },
+     "examen": {
+      "trades": 381,
+      "moy_pct": -0.069,
+      "gagnants_pct": 40.7,
+      "total_R": -50.4
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 524,
+      "moy_pct": -0.196,
+      "gagnants_pct": 39.1,
+      "total_R": -47.2
+     },
+     "examen": {
+      "trades": 390,
+      "moy_pct": 0.127,
+      "gagnants_pct": 43.6,
+      "total_R": -3.4
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 276,
+      "moy_pct": 0.209,
+      "gagnants_pct": 42.4,
+      "total_R": 3.8
+     },
+     "examen": {
+      "trades": 468,
+      "moy_pct": -0.111,
+      "gagnants_pct": 41.2,
+      "total_R": -27.4
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 524,
+      "moy_pct": 0.222,
+      "gagnants_pct": 45.0,
+      "total_R": 30.1
+     },
+     "examen": {
+      "trades": 428,
+      "moy_pct": -0.249,
+      "gagnants_pct": 39.3,
+      "total_R": -67.4
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 428,
+      "moy_pct": -0.131,
+      "gagnants_pct": 41.8,
+      "total_R": -9.4
+     },
+     "examen": {
+      "trades": 405,
+      "moy_pct": 0.014,
+      "gagnants_pct": 40.5,
+      "total_R": -37.8
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

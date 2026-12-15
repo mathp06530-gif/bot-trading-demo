@@ -1,0 +1,101 @@
+[
+ {
+  "video_id": "e_sIKV_xA4s",
+  "titre": "Taking 100 Trades with Indicator that shows Trend & Range Combined - Aroon",
+  "n": 0,
+  "nom": "Aroon Trend Strategy",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Aroon Trend Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "aroon_up",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": ">=",
+     "b": 100
+    },
+    {
+     "a": {
+      "ind": "aroon_down",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "<=",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "aroon_down",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": ">=",
+     "b": 100
+    },
+    {
+     "a": {
+      "ind": "aroon_up",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "<=",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "parabolic_sar",
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le réglage exact du Parabolic SAR n'est pas précisé, l'auteur utilise les réglages par défaut de TradingView."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : aroon_up"
+  }
+ }
+]

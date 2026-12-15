@@ -1,0 +1,187 @@
+[
+ {
+  "video_id": "WYlzvMhrVsA",
+  "titre": "Fisher Transform Trading Strategy - How to use the Fisher Transform Indicator - Forex Day Trading",
+  "n": 0,
+  "nom": "Fisher Transform Trend Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Fisher Transform Trend Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 9,
+      "lente": 9,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 9,
+      "lente": 9,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 9,
+      "lente": 9,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 9,
+      "lente": 9,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Les paramètres exacts de la fonction Fisher ne sont pas standardisés de la même manière selon les plateformes, et la distinction précise entre la ligne Fisher et Trigger est simulée via MACD faute d'indicateur Fisher natif dans le parseur."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   },
+   "examen_2023_2026": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

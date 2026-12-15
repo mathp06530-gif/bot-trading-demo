@@ -1,0 +1,76 @@
+[
+ {
+  "video_id": "FGZVQwR9SuQ",
+  "titre": "BEST CHAIKIN Trading Strategy that actually makes MONEY after 100 TRADES !! - Forex Day Trading",
+  "n": 0,
+  "nom": "Chaikin Oscillator + 200 EMA",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Chaikin Oscillator + 200 EMA",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "chaikin_oscillator",
+      "n": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "chaikin_oscillator",
+      "n": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Les paramètres exacts du Chaikin Oscillator ne sont pas explicités, les valeurs par défaut de TradingView sont supposées."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : chaikin_oscillator"
+  }
+ }
+]

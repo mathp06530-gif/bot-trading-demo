@@ -1,0 +1,362 @@
+[
+ {
+  "video_id": "TkqqeCB-CZE",
+  "titre": "I TESTED Trend Breakout Strategy 100 TIMES and this happened…",
+  "n": 0,
+  "nom": "Trend Breakout - Test 1 (Entrée immédiate & SL étroit)",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Trend Breakout - Test 1 (Entrée immédiate & SL étroit)",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "plus_haut",
+      "n": 10,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "plus_bas",
+      "n": 10,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "plus_haut",
+     "n": 10,
+     "decalage": 1
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'entrée exacte dans le Test 1 se fait en cours de bougie dès l'effraction du sommet/creux, ce qui ne peut être parfait sur des bougies de clôture."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 1280,
+    "moy_pct": -0.123,
+    "gagnants_pct": 32.8,
+    "total_R": -593.3
+   },
+   "examen_2023_2026": {
+    "trades": 1074,
+    "moy_pct": -0.053,
+    "gagnants_pct": 33.8,
+    "total_R": -490.4
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 6797,
+    "moy_pct": -0.775,
+    "gagnants_pct": 29.6,
+    "total_R": -5619.5
+   },
+   "marches_positifs_dev": 2,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 265,
+      "moy_pct": 0.001,
+      "gagnants_pct": 32.8,
+      "total_R": -170.6
+     },
+     "examen": {
+      "trades": 267,
+      "moy_pct": -0.098,
+      "gagnants_pct": 34.8,
+      "total_R": -148.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 316,
+      "moy_pct": -0.121,
+      "gagnants_pct": 36.7,
+      "total_R": -132.6
+     },
+     "examen": {
+      "trades": 230,
+      "moy_pct": 0.301,
+      "gagnants_pct": 34.8,
+      "total_R": -85.7
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 166,
+      "moy_pct": -0.429,
+      "gagnants_pct": 27.1,
+      "total_R": -93.3
+     },
+     "examen": {
+      "trades": 238,
+      "moy_pct": -0.355,
+      "gagnants_pct": 32.8,
+      "total_R": -84.5
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 311,
+      "moy_pct": -0.173,
+      "gagnants_pct": 31.5,
+      "total_R": -123.6
+     },
+     "examen": {
+      "trades": 160,
+      "moy_pct": 0.12,
+      "gagnants_pct": 32.5,
+      "total_R": -100.6
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 222,
+      "moy_pct": 0.025,
+      "gagnants_pct": 33.3,
+      "total_R": -73.2
+     },
+     "examen": {
+      "trades": 179,
+      "moy_pct": -0.194,
+      "gagnants_pct": 33.5,
+      "total_R": -71.5
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ },
+ {
+  "video_id": "TkqqeCB-CZE",
+  "titre": "I TESTED Trend Breakout Strategy 100 TIMES and this happened…",
+  "n": 1,
+  "nom": "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 10,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 10,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "plus_haut",
+     "n": 10,
+     "decalage": 1
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le nombre de bougies exact pour définir le sommet/creux du swing (pullback) est évalué visuellement."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 1334,
+    "moy_pct": 0.024,
+    "gagnants_pct": 35.8,
+    "total_R": -442.1
+   },
+   "examen_2023_2026": {
+    "trades": 1119,
+    "moy_pct": -0.284,
+    "gagnants_pct": 34.0,
+    "total_R": -669.1
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 7639,
+    "moy_pct": -0.721,
+    "gagnants_pct": 31.0,
+    "total_R": -5680.2
+   },
+   "marches_positifs_dev": 3,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 255,
+      "moy_pct": 0.467,
+      "gagnants_pct": 40.4,
+      "total_R": -70.8
+     },
+     "examen": {
+      "trades": 240,
+      "moy_pct": -0.205,
+      "gagnants_pct": 32.1,
+      "total_R": -312.2
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 327,
+      "moy_pct": -0.17,
+      "gagnants_pct": 37.6,
+      "total_R": -125.9
+     },
+     "examen": {
+      "trades": 258,
+      "moy_pct": -0.065,
+      "gagnants_pct": 34.5,
+      "total_R": -106.1
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 203,
+      "moy_pct": 0.568,
+      "gagnants_pct": 32.0,
+      "total_R": -78.1
+     },
+     "examen": {
+      "trades": 266,
+      "moy_pct": -0.229,
+      "gagnants_pct": 35.0,
+      "total_R": -66.6
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 337,
+      "moy_pct": -0.544,
+      "gagnants_pct": 32.6,
+      "total_R": -124.5
+     },
+     "examen": {
+      "trades": 196,
+      "moy_pct": -0.35,
+      "gagnants_pct": 33.2,
+      "total_R": -127.7
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 212,
+      "moy_pct": 0.17,
+      "gagnants_pct": 36.3,
+      "total_R": -42.8
+     },
+     "examen": {
+      "trades": 159,
+      "moy_pct": -0.768,
+      "gagnants_pct": 35.8,
+      "total_R": -56.3
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

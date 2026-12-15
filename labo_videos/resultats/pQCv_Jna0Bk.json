@@ -1,0 +1,177 @@
+[
+ {
+  "video_id": "pQCv_Jna0Bk",
+  "titre": "I tested Awesome Oscillator 100 TIMES with this and this happened? Oscillator Trading Strategies",
+  "n": 0,
+  "nom": "Awesome Oscillator 3-Bar Momentum Strategy with 200 EMA",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Awesome Oscillator 3-Bar Momentum Strategy with 200 EMA",
+   "marches_montres": [
+    "EURUSD",
+    "Forex"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 5,
+      "lente": 34,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 5,
+      "lente": 34,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun",
+    "valeur": 0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La règle exacte des 3 barres consécutives croissantes/décroissantes de l'Awesome Oscillator ne peut pas être encodée strictement avec les opérateurs de base simples fournis dans le format JSON (nécessite une condition sur 3 pas temporels de l'oscillateur)."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 84,
+    "moy_pct": 77.909,
+    "gagnants_pct": 4.8,
+    "total_R": 812.0
+   },
+   "examen_2023_2026": {
+    "trades": 5,
+    "moy_pct": 6.238,
+    "gagnants_pct": 20.0,
+    "total_R": -0.4
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 1107,
+    "moy_pct": 5.926,
+    "gagnants_pct": 2.2,
+    "total_R": 1292.8
+   },
+   "marches_positifs_dev": 4,
+   "marches_positifs_examen": 1,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 10,
+      "moy_pct": 25.784,
+      "gagnants_pct": 10.0,
+      "total_R": 116.7
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 13,
+      "moy_pct": 1.218,
+      "gagnants_pct": 7.7,
+      "total_R": -4.3
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 25,
+      "moy_pct": 79.019,
+      "gagnants_pct": 4.0,
+      "total_R": 48.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 30,
+      "moy_pct": 145.102,
+      "gagnants_pct": 3.3,
+      "total_R": 657.8
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 6,
+      "moy_pct": -9.644,
+      "gagnants_pct": 0.0,
+      "total_R": -6.1
+     },
+     "examen": {
+      "trades": 5,
+      "moy_pct": 6.238,
+      "gagnants_pct": 20.0,
+      "total_R": -0.4
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

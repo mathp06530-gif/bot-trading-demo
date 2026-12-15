@@ -1,0 +1,77 @@
+[
+ {
+  "video_id": "m-D-JrN2x_w",
+  "titre": "The Ultimate Guide To CMO Trading Strategy",
+  "n": 0,
+  "nom": "CMO et 200 EMA",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "CMO et 200 EMA",
+   "marches_montres": [
+    "NZDUSD"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "cmo",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "cmo",
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La période exacte du CMO n'est pas précisée numériquement, valeur standard utilisée par défaut. Le stop loss utilise le pullback visuel traduit par un extreme sur 5 bougies."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : cmo"
+  }
+ }
+]

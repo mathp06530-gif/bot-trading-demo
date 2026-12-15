@@ -1,0 +1,252 @@
+[
+ {
+  "video_id": "T3ToiAm5ibQ",
+  "titre": "I TESTED Alligator Indicator 200 TIMES (Unexpected Win Rate)",
+  "n": 0,
+  "nom": "Williams Alligator + SMA 200 Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Williams Alligator + SMA 200 Strategy",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "sma",
+      "n": 5,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "sma",
+      "n": 13,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 5,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 8,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 13,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "sma",
+      "n": 5,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "sma",
+      "n": 13,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 5,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 8,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 13,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Les décalages (shifts) spécifiques des lignes de l'Alligator (5, 3, 2) sont implicites dans l'indicateur standard TradingView. Le placement du stop sous l'Alligator est approximé par un plus bas recent."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 1274,
+    "moy_pct": 0.435,
+    "gagnants_pct": 43.4,
+    "total_R": 55.1
+   },
+   "examen_2023_2026": {
+    "trades": 1173,
+    "moy_pct": -0.038,
+    "gagnants_pct": 41.9,
+    "total_R": -21.5
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 6144,
+    "moy_pct": -0.208,
+    "gagnants_pct": 38.2,
+    "total_R": -472.8
+   },
+   "marches_positifs_dev": 5,
+   "marches_positifs_examen": 1,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 266,
+      "moy_pct": 0.208,
+      "gagnants_pct": 41.4,
+      "total_R": -5.6
+     },
+     "examen": {
+      "trades": 222,
+      "moy_pct": -0.008,
+      "gagnants_pct": 43.2,
+      "total_R": -2.9
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 302,
+      "moy_pct": 0.393,
+      "gagnants_pct": 45.0,
+      "total_R": 25.3
+     },
+     "examen": {
+      "trades": 235,
+      "moy_pct": -0.153,
+      "gagnants_pct": 40.0,
+      "total_R": -14.3
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 133,
+      "moy_pct": 1.509,
+      "gagnants_pct": 49.6,
+      "total_R": 29.2
+     },
+     "examen": {
+      "trades": 239,
+      "moy_pct": 0.182,
+      "gagnants_pct": 42.3,
+      "total_R": 3.6
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 298,
+      "moy_pct": 0.407,
+      "gagnants_pct": 40.3,
+      "total_R": -10.0
+     },
+     "examen": {
+      "trades": 219,
+      "moy_pct": -0.217,
+      "gagnants_pct": 42.0,
+      "total_R": -5.2
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 275,
+      "moy_pct": 0.209,
+      "gagnants_pct": 44.0,
+      "total_R": 16.2
+     },
+     "examen": {
+      "trades": 258,
+      "moy_pct": -0.012,
+      "gagnants_pct": 41.9,
+      "total_R": -2.7
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

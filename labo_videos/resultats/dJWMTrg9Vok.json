@@ -1,0 +1,154 @@
+[
+ {
+  "video_id": "dJWMTrg9Vok",
+  "titre": "I TESTED High Win Rate Strategy 200 TIMES (Broke Win Rate Record)",
+  "n": 0,
+  "nom": "Aroon Momentum Breakout 30m",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Aroon Momentum Breakout 30m",
+   "marches_montres": [
+    "Gold Spot / U.S. Dollar (XAUUSD)"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "L'indicateur Aroon (Aroon Up = 100 et Aroon Down = 0) et le Parabolic SAR (utilisé pour placer le stop loss exact) ne font pas partie de la liste fermée des indicateurs autorisés pour EXPR/STOP. Le stop loss a été approximé par le plus bas récent (extreme 3) et le filtre Daily EMA 9 ne peut pas être combiné multi-timeframe."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 3085,
+    "moy_pct": 0.194,
+    "gagnants_pct": 41.1,
+    "total_R": -226.0
+   },
+   "examen_2023_2026": {
+    "trades": 2829,
+    "moy_pct": -0.026,
+    "gagnants_pct": 40.2,
+    "total_R": -298.4
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 15788,
+    "moy_pct": -0.163,
+    "gagnants_pct": 37.0,
+    "total_R": -2388.1
+   },
+   "marches_positifs_dev": 5,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 610,
+      "moy_pct": 0.116,
+      "gagnants_pct": 40.7,
+      "total_R": -29.1
+     },
+     "examen": {
+      "trades": 506,
+      "moy_pct": 0.03,
+      "gagnants_pct": 42.7,
+      "total_R": -35.8
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 778,
+      "moy_pct": 0.355,
+      "gagnants_pct": 43.4,
+      "total_R": 7.2
+     },
+     "examen": {
+      "trades": 507,
+      "moy_pct": -0.063,
+      "gagnants_pct": 39.8,
+      "total_R": -46.2
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 315,
+      "moy_pct": 0.286,
+      "gagnants_pct": 39.7,
+      "total_R": -25.5
+     },
+     "examen": {
+      "trades": 669,
+      "moy_pct": 0.149,
+      "gagnants_pct": 40.2,
+      "total_R": -67.9
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 746,
+      "moy_pct": 0.052,
+      "gagnants_pct": 39.7,
+      "total_R": -157.9
+     },
+     "examen": {
+      "trades": 639,
+      "moy_pct": -0.114,
+      "gagnants_pct": 39.7,
+      "total_R": -82.9
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 636,
+      "moy_pct": 0.193,
+      "gagnants_pct": 40.9,
+      "total_R": -20.7
+     },
+     "examen": {
+      "trades": 508,
+      "moy_pct": -0.165,
+      "gagnants_pct": 38.4,
+      "total_R": -65.6
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

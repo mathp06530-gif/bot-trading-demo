@@ -1,0 +1,179 @@
+[
+ {
+  "video_id": "yBjk9r9igcQ",
+  "titre": "Taking 100 Trades with Bollinger Bands + RSI Trading Strategy",
+  "n": 0,
+  "nom": "Bollinger Bands + RSI",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Bollinger Bands + RSI",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 30
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "bb_milieu",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 70
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "bb_milieu",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "bb_bas",
+     "n": 20,
+     "k": 2,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le réglage exact des périodes des indicateurs n'est pas explicitement mentionné, les standards (20, 2 pour BB et 14 pour RSI) ont été supposés."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 8,
+    "moy_pct": 0.545,
+    "gagnants_pct": 37.5,
+    "total_R": -1.3
+   },
+   "examen_2023_2026": {
+    "trades": 3,
+    "moy_pct": -5.528,
+    "gagnants_pct": 0.0,
+    "total_R": -3.2
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 147,
+    "moy_pct": -0.82,
+    "gagnants_pct": 36.1,
+    "total_R": -16.7
+   },
+   "marches_positifs_dev": 1,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 6,
+      "moy_pct": -0.788,
+      "gagnants_pct": 33.3,
+      "total_R": -1.8
+     },
+     "examen": {
+      "trades": 1,
+      "moy_pct": -0.894,
+      "gagnants_pct": 0.0,
+      "total_R": -1.1
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 1,
+      "moy_pct": -11.114,
+      "gagnants_pct": 0.0,
+      "total_R": -1.0
+     },
+     "examen": {
+      "trades": 1,
+      "moy_pct": -13.001,
+      "gagnants_pct": 0.0,
+      "total_R": -1.0
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 1,
+      "moy_pct": 20.202,
+      "gagnants_pct": 100.0,
+      "total_R": 1.5
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 1,
+      "moy_pct": -2.689,
+      "gagnants_pct": 0.0,
+      "total_R": -1.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

@@ -1,0 +1,312 @@
+[
+ {
+  "video_id": "e3-dmG6EW5Y",
+  "titre": "The Billion Dollar Trading Strategy",
+  "n": 0,
+  "nom": "Tendance court terme (Simons Stratégie 1)",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Tendance court terme (Simons Stratégie 1)",
+   "marches_montres": [
+    "Commodities",
+    "Currencies"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 20,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 20,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "pct",
+    "valeur": 2.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les paramètres exacts de la moyenne mobile et de la règle de repli ne sont que suggérés à titre d'exemple dans la vidéo."
+  },
+  "resultat": {
+   "unite": "1d",
+   "developpement_2018_2022": {
+    "trades": 676,
+    "moy_pct": -0.488,
+    "gagnants_pct": 32.2,
+    "total_R": -164.8
+   },
+   "examen_2023_2026": {
+    "trades": 621,
+    "moy_pct": -0.305,
+    "gagnants_pct": 35.9,
+    "total_R": -94.6
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 3852,
+    "moy_pct": -0.678,
+    "gagnants_pct": 28.4,
+    "total_R": -1307.1
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 1,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 145,
+      "moy_pct": -0.617,
+      "gagnants_pct": 29.7,
+      "total_R": -44.7
+     },
+     "examen": {
+      "trades": 114,
+      "moy_pct": -0.17,
+      "gagnants_pct": 38.6,
+      "total_R": -9.7
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 154,
+      "moy_pct": -0.444,
+      "gagnants_pct": 33.1,
+      "total_R": -34.2
+     },
+     "examen": {
+      "trades": 117,
+      "moy_pct": -0.006,
+      "gagnants_pct": 41.9,
+      "total_R": -0.4
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 60,
+      "moy_pct": -0.767,
+      "gagnants_pct": 26.7,
+      "total_R": -23.0
+     },
+     "examen": {
+      "trades": 149,
+      "moy_pct": -0.489,
+      "gagnants_pct": 32.2,
+      "total_R": -36.5
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 150,
+      "moy_pct": -0.133,
+      "gagnants_pct": 39.3,
+      "total_R": -10.0
+     },
+     "examen": {
+      "trades": 113,
+      "moy_pct": 0.024,
+      "gagnants_pct": 42.5,
+      "total_R": 1.3
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 167,
+      "moy_pct": -0.633,
+      "gagnants_pct": 29.3,
+      "total_R": -52.9
+     },
+     "examen": {
+      "trades": 128,
+      "moy_pct": -0.772,
+      "gagnants_pct": 26.6,
+      "total_R": -49.4
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ },
+ {
+  "video_id": "e3-dmG6EW5Y",
+  "titre": "The Billion Dollar Trading Strategy",
+  "n": 1,
+  "nom": "Mean Reversion (Simons Stratégie 2)",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Mean Reversion (Simons Stratégie 2)",
+   "marches_montres": [
+    "Commodities",
+    "Currencies"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 2.0
+   },
+   "objectif": {
+    "type": "niveau",
+    "expr": {
+     "ind": "sma",
+     "n": 50,
+     "decalage": 0
+    }
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La distance exacte requise par rapport à la moyenne n'est pas chiffrée dans la vidéo."
+  },
+  "resultat": {
+   "unite": "1d",
+   "developpement_2018_2022": {
+    "trades": 382,
+    "moy_pct": 8.205,
+    "gagnants_pct": 0.8,
+    "total_R": 1567.5
+   },
+   "examen_2023_2026": {
+    "trades": 28,
+    "moy_pct": 2.644,
+    "gagnants_pct": 7.1,
+    "total_R": 37.0
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 2070,
+    "moy_pct": 4.677,
+    "gagnants_pct": 1.1,
+    "total_R": 4841.1
+   },
+   "marches_positifs_dev": 3,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 43,
+      "moy_pct": 38.552,
+      "gagnants_pct": 2.3,
+      "total_R": 829.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 46,
+      "moy_pct": 38.526,
+      "gagnants_pct": 2.2,
+      "total_R": 886.2
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 120,
+      "moy_pct": -2.1,
+      "gagnants_pct": 0.0,
+      "total_R": -126.0
+     },
+     "examen": {
+      "trades": 6,
+      "moy_pct": 10.183,
+      "gagnants_pct": 16.7,
+      "total_R": 30.5
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 109,
+      "moy_pct": -2.1,
+      "gagnants_pct": 0.0,
+      "total_R": -114.4
+     },
+     "examen": {
+      "trades": 22,
+      "moy_pct": 0.589,
+      "gagnants_pct": 4.5,
+      "total_R": 6.5
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 64,
+      "moy_pct": 2.895,
+      "gagnants_pct": 1.6,
+      "total_R": 92.7
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

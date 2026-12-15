@@ -1,0 +1,48 @@
+[
+ {
+  "video_id": "4RLS7xKWGEY",
+  "titre": "THIS Trading Strategy is a LIE... I took 100,000 TRADES with the Martingale Strategy",
+  "n": 0,
+  "nom": "Martingale",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Martingale",
+   "marches_montres": [
+    "Non spécifié"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": "close",
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": "close",
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "La stratégie Martingale est une méthode de gestion de mise, pas une stratégie d'entrée sur le marché. Les conditions d'entrée ne sont pas définies."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: expression illisible : close"
+  }
+ }
+]

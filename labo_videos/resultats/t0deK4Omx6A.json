@@ -1,0 +1,54 @@
+[
+ {
+  "video_id": "t0deK4Omx6A",
+  "titre": "I made a Trading Indicator that DISAPPEARS in the Choppy Market - Forex Day Trading Strategies Stock",
+  "n": 0,
+  "nom": "CCI + TR Choppy Market Filter",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "CCI + TR Choppy Market Filter",
+   "marches_montres": [
+    "AUDJPY"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "tr_choppy_market",
+      "n": 20
+     },
+     "op": ">",
+     "b": 20
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "tr_choppy_market",
+      "n": 20
+     },
+     "op": ">",
+     "b": 20
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La condition d'achat exacte du CCI n'est pas entièrement formalisée dans la vidéo, le filtre sert de condition supplémentaire à une stratégie existante."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : tr_choppy_market"
+  }
+ }
+]

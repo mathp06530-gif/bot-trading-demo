@@ -1,0 +1,154 @@
+[
+ {
+  "video_id": "7lWMAe8P4N0",
+  "titre": "How this Trading Strategy has MORE than 70% WIN RATE with Proof... Intraday Trading Strategies",
+  "n": 0,
+  "nom": "Beep Boop Trend Strategy 0.5 R/R",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Beep Boop Trend Strategy 0.5 R/R",
+   "marches_montres": [
+    "GBP/JPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 0.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Paramètres exacts de l'indicateur Beep Boop non détaillés dans la vidéo"
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 25945,
+    "moy_pct": -0.087,
+    "gagnants_pct": 62.3,
+    "total_R": -10570.6
+   },
+   "examen_2023_2026": {
+    "trades": 22998,
+    "moy_pct": -0.115,
+    "gagnants_pct": 59.7,
+    "total_R": -12930.4
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 129793,
+    "moy_pct": -0.188,
+    "gagnants_pct": 57.9,
+    "total_R": -23668938633411.9
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 5544,
+      "moy_pct": -0.071,
+      "gagnants_pct": 62.1,
+      "total_R": -5813.2
+     },
+     "examen": {
+      "trades": 4151,
+      "moy_pct": -0.096,
+      "gagnants_pct": 58.7,
+      "total_R": -7557.6
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 6121,
+      "moy_pct": -0.085,
+      "gagnants_pct": 63.1,
+      "total_R": -1023.4
+     },
+     "examen": {
+      "trades": 4161,
+      "moy_pct": -0.137,
+      "gagnants_pct": 60.5,
+      "total_R": -1017.2
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 3040,
+      "moy_pct": -0.122,
+      "gagnants_pct": 60.9,
+      "total_R": -571.1
+     },
+     "examen": {
+      "trades": 5152,
+      "moy_pct": -0.116,
+      "gagnants_pct": 60.9,
+      "total_R": -1178.3
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 5983,
+      "moy_pct": -0.101,
+      "gagnants_pct": 61.6,
+      "total_R": -2291.4
+     },
+     "examen": {
+      "trades": 4978,
+      "moy_pct": -0.131,
+      "gagnants_pct": 57.2,
+      "total_R": -1970.7
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 5257,
+      "moy_pct": -0.071,
+      "gagnants_pct": 63.2,
+      "total_R": -871.6
+     },
+     "examen": {
+      "trades": 4556,
+      "moy_pct": -0.096,
+      "gagnants_pct": 61.0,
+      "total_R": -1206.6
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

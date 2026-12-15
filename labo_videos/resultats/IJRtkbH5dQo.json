@@ -1,0 +1,157 @@
+[
+ {
+  "video_id": "IJRtkbH5dQo",
+  "titre": "EASY RSI CLOUD Trading Strategy Tested 100 TIMES so you don't have to...",
+  "n": 0,
+  "nom": "Ichimoku + RSI Strategy",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Ichimoku + RSI Strategy",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "supertrend_ligne",
+      "n": 10,
+      "mult": 3,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "supertrend_ligne",
+      "n": 10,
+      "mult": 3,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 2.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les paramètres exacts du RSI et de l'Ichimoku ne sont pas explicitement chiffrés dans le texte, et les règles d'entrée exactes croisement RSI ne sont pas formalisées en formules complètes."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 8796,
+    "moy_pct": -0.027,
+    "gagnants_pct": 41.8,
+    "total_R": 47.0
+   },
+   "examen_2023_2026": {
+    "trades": 8373,
+    "moy_pct": -0.112,
+    "gagnants_pct": 40.5,
+    "total_R": -405.3
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 59784,
+    "moy_pct": -0.148,
+    "gagnants_pct": 39.4,
+    "total_R": -2872.5
+   },
+   "marches_positifs_dev": 1,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 1871,
+      "moy_pct": -0.081,
+      "gagnants_pct": 41.6,
+      "total_R": -22.5
+     },
+     "examen": {
+      "trades": 1650,
+      "moy_pct": -0.105,
+      "gagnants_pct": 40.5,
+      "total_R": -108.3
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 2101,
+      "moy_pct": 0.079,
+      "gagnants_pct": 43.1,
+      "total_R": 79.1
+     },
+     "examen": {
+      "trades": 1715,
+      "moy_pct": -0.157,
+      "gagnants_pct": 40.0,
+      "total_R": -102.9
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 1098,
+      "moy_pct": -0.022,
+      "gagnants_pct": 41.4,
+      "total_R": 11.3
+     },
+     "examen": {
+      "trades": 1729,
+      "moy_pct": -0.058,
+      "gagnants_pct": 40.9,
+      "total_R": -31.9
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 2014,
+      "moy_pct": -0.011,
+      "gagnants_pct": 41.3,
+      "total_R": -13.5
+     },
+     "examen": {
+      "trades": 1708,
+      "moy_pct": -0.093,
+      "gagnants_pct": 40.6,
+      "total_R": -99.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 1712,
+      "moy_pct": -0.12,
+      "gagnants_pct": 41.4,
+      "total_R": -7.4
+     },
+     "examen": {
+      "trades": 1571,
+      "moy_pct": -0.148,
+      "gagnants_pct": 40.5,
+      "total_R": -63.2
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

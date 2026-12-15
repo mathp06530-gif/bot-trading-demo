@@ -1,0 +1,49 @@
+[
+ {
+  "video_id": "NdHGgmG1asM",
+  "titre": "97% Win Rate Trading Strategy (Exposed)",
+  "n": 0,
+  "nom": "The 97% Winning Days Strategy",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "The 97% Winning Days Strategy",
+   "marches_montres": [
+    "EURUSD",
+    "EURGBP",
+    "S&P 500"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "support",
+      "n": 20
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "pct",
+    "valeur": 0.1
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": 1,
+   "fidelite": 5,
+   "manque": "La détection précise automatique des zones de support et résistance horizontales nécessite un jugement visuel ou un indicateur personnalisé non standard."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : support"
+  }
+ }
+]

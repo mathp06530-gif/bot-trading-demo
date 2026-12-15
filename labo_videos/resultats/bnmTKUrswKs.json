@@ -1,0 +1,58 @@
+[
+ {
+  "video_id": "bnmTKUrswKs",
+  "titre": "Simple RVI Trading Strategy for trading the strong trends... Day Trading Strategies",
+  "n": 0,
+  "nom": "RVI Trend Following",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "RVI Trend Following",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "rvi",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "rvi_signal",
+      "n": 0,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rvi",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 10
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La période exacte du RVI n'est pas précisée. La sortie n'est pas définie."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : rvi"
+  }
+ }
+]

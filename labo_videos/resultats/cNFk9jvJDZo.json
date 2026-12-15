@@ -1,0 +1,100 @@
+[
+ {
+  "video_id": "cNFk9jvJDZo",
+  "titre": "MACD CLONE 100 TIMES so you  know sure thing - Forex Day Trading",
+  "n": 0,
+  "nom": "Modified KST Strategy",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Modified KST Strategy",
+   "marches_montres": [
+    "GBP/USD"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": {
+      "ind": "kst",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "kst_signal",
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "kst",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "kst",
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "kst_signal",
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "kst",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Les paramètres exacts de l'indicateur KST (périodes des moyennes mobiles internes) ne sont pas explicités dans la vidéo."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : kst"
+  }
+ }
+]

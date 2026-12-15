@@ -1,0 +1,48 @@
+[
+ {
+  "video_id": "IpSlHWMGgY4",
+  "titre": "How I Increased Win Rate In Trading (WITH PROOF)",
+  "n": 0,
+  "nom": "Stratégie de tendance Trading Rush",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Stratégie de tendance Trading Rush",
+   "marches_montres": [
+    "Forex"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": "close",
+     "op": ">",
+     "b": "plus_bas"
+    }
+   ],
+   "vente": [
+    {
+     "a": "close",
+     "op": "<",
+     "b": "plus_haut"
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les conditions exactes d'entrée (indicateurs) ne sont pas détaillées, l'auteur se concentre sur la gestion du trade (RR, stop, sortie)."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: expression illisible : close"
+  }
+ }
+]

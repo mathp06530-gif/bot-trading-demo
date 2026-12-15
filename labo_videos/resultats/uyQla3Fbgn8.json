@@ -1,0 +1,146 @@
+[
+ {
+  "video_id": "uyQla3Fbgn8",
+  "titre": "Ranking Best Price Action Only Trading Strategies (Tier List)",
+  "n": 0,
+  "nom": "Support et Résistance Horizontale Majeure (S-Tier)",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Support et Résistance Horizontale Majeure (S-Tier)",
+   "marches_montres": [
+    "Forex / Actions / Crypto"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "low",
+      "decalage": 0
+     },
+     "op": "<=",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "high",
+      "decalage": 0
+     },
+     "op": ">=",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La sélection de la zone horizontale forte et multi-timeframe nécessite une identification visuelle des rejets passés importants."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: opérateur inconnu : <="
+  }
+ },
+ {
+  "video_id": "uyQla3Fbgn8",
+  "titre": "Ranking Best Price Action Only Trading Strategies (Tier List)",
+  "n": 1,
+  "nom": "Rebond Swing High/Low en Tendance (A-Tier)",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Rebond Swing High/Low en Tendance (A-Tier)",
+   "marches_montres": [
+    "Forex / Actions / Crypto"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 1
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 10,
+      "decalage": 2
+     }
+    },
+    {
+     "a": {
+      "ind": "low",
+      "decalage": 0
+     },
+     "op": "<=",
+     "b": {
+      "ind": "plus_haut",
+      "n": 10,
+      "decalage": 2
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 1
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 10,
+      "decalage": 2
+     }
+    },
+    {
+     "a": {
+      "ind": "high",
+      "decalage": 0
+     },
+     "op": ">=",
+     "b": {
+      "ind": "plus_bas",
+      "n": 10,
+      "decalage": 2
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La détection précise du Swing High précédent repose sur une analyse visuelle du sommet."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: opérateur inconnu : <="
+  }
+ }
+]

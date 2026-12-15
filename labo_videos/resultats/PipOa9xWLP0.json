@@ -1,0 +1,138 @@
+[
+ {
+  "video_id": "PipOa9xWLP0",
+  "titre": "I TESTED Money Flow Indicator 200 TIMES... But This Happened",
+  "n": 0,
+  "nom": "MFI Extreme Oversold Pullback",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "MFI Extreme Oversold Pullback",
+   "marches_montres": [
+    "XAUUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 10
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'indicateur MFI (Money Flow Index) intègre le volume contrairement au RSI classique. Le filtre multi-timeframe 1D avec l'EMA 9 (prix nettement au-dessus) nécessite un jugement visuel ou une règle multi-timeframe."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 4,
+    "moy_pct": -5.879,
+    "gagnants_pct": 0.0,
+    "total_R": -4.1
+   },
+   "examen_2023_2026": {
+    "trades": 8,
+    "moy_pct": 7.714,
+    "gagnants_pct": 75.0,
+    "total_R": 6.8
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 13,
+    "moy_pct": -1.795,
+    "gagnants_pct": 30.8,
+    "total_R": -3.4
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 4,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 2,
+      "moy_pct": -7.658,
+      "gagnants_pct": 0.0,
+      "total_R": -2.0
+     },
+     "examen": {
+      "trades": 2,
+      "moy_pct": 0.818,
+      "gagnants_pct": 50.0,
+      "total_R": 0.4
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 2,
+      "moy_pct": 3.585,
+      "gagnants_pct": 50.0,
+      "total_R": 0.5
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 3,
+      "moy_pct": 9.427,
+      "gagnants_pct": 100.0,
+      "total_R": 4.4
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 2,
+      "moy_pct": -4.1,
+      "gagnants_pct": 0.0,
+      "total_R": -2.1
+     },
+     "examen": {
+      "trades": 1,
+      "moy_pct": 24.628,
+      "gagnants_pct": 100.0,
+      "total_R": 1.5
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

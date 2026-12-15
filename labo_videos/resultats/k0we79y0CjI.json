@@ -1,0 +1,140 @@
+[
+ {
+  "video_id": "k0we79y0CjI",
+  "titre": "Debunking: Smart Money Concepts Trading Strategies",
+  "n": 0,
+  "nom": "SMC Order Block Short Strategy",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "SMC Order Block Short Strategy",
+   "marches_montres": [
+    "Forex"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 10
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La stratégie SMC présentée est une critique de la vidéo qui montre que les order blocks correspondent aux zones de résistance classiques du price action"
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 6336,
+    "moy_pct": -0.159,
+    "gagnants_pct": 23.1,
+    "total_R": -27233.9
+   },
+   "examen_2023_2026": {
+    "trades": 5749,
+    "moy_pct": -0.143,
+    "gagnants_pct": 22.9,
+    "total_R": -179284.4
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 36375,
+    "moy_pct": -0.172,
+    "gagnants_pct": 23.0,
+    "total_R": -96328356623339.2
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 1350,
+      "moy_pct": -0.169,
+      "gagnants_pct": 21.4,
+      "total_R": -16070.3
+     },
+     "examen": {
+      "trades": 1149,
+      "moy_pct": -0.136,
+      "gagnants_pct": 22.8,
+      "total_R": -171318.1
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 1490,
+      "moy_pct": -0.185,
+      "gagnants_pct": 22.6,
+      "total_R": -3569.7
+     },
+     "examen": {
+      "trades": 1093,
+      "moy_pct": -0.139,
+      "gagnants_pct": 25.3,
+      "total_R": -2181.7
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 774,
+      "moy_pct": -0.132,
+      "gagnants_pct": 24.5,
+      "total_R": -982.1
+     },
+     "examen": {
+      "trades": 1225,
+      "moy_pct": -0.155,
+      "gagnants_pct": 23.3,
+      "total_R": -1363.8
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 1611,
+      "moy_pct": -0.153,
+      "gagnants_pct": 21.8,
+      "total_R": -5360.9
+     },
+     "examen": {
+      "trades": 1248,
+      "moy_pct": -0.153,
+      "gagnants_pct": 19.6,
+      "total_R": -3234.2
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 1111,
+      "moy_pct": -0.142,
+      "gagnants_pct": 26.6,
+      "total_R": -1250.9
+     },
+     "examen": {
+      "trades": 1034,
+      "moy_pct": -0.127,
+      "gagnants_pct": 24.3,
+      "total_R": -1186.5
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

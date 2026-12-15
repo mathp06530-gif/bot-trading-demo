@@ -1,0 +1,186 @@
+[
+ {
+  "video_id": "EAMe9As-0z4",
+  "titre": "I Tested Famous Trading Strategy 100 TIMES - Golden Cross",
+  "n": 0,
+  "nom": "Golden Cross Modifiee",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Golden Cross Modifiee",
+   "marches_montres": [
+    "EUR/USD",
+    "GBP/USD",
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "low",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "high",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "sma",
+     "n": 200,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La gestion précise du trailing stop avec la SMA 200 n'est pas entièrement formalisable en conditions fixes."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 177,
+    "moy_pct": -0.048,
+    "gagnants_pct": 46.3,
+    "total_R": 22.9
+   },
+   "examen_2023_2026": {
+    "trades": 193,
+    "moy_pct": -0.258,
+    "gagnants_pct": 40.9,
+    "total_R": -2.0
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 1123,
+    "moy_pct": 0.37,
+    "gagnants_pct": 41.6,
+    "total_R": 23.3
+   },
+   "marches_positifs_dev": 2,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 43,
+      "moy_pct": -0.154,
+      "gagnants_pct": 48.8,
+      "total_R": 8.2
+     },
+     "examen": {
+      "trades": 37,
+      "moy_pct": -0.441,
+      "gagnants_pct": 32.4,
+      "total_R": -8.5
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 37,
+      "moy_pct": 0.253,
+      "gagnants_pct": 48.6,
+      "total_R": 7.1
+     },
+     "examen": {
+      "trades": 37,
+      "moy_pct": 0.378,
+      "gagnants_pct": 45.9,
+      "total_R": 4.3
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 13,
+      "moy_pct": 2.466,
+      "gagnants_pct": 38.5,
+      "total_R": -0.7
+     },
+     "examen": {
+      "trades": 38,
+      "moy_pct": 1.155,
+      "gagnants_pct": 44.7,
+      "total_R": 3.6
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 38,
+      "moy_pct": -0.317,
+      "gagnants_pct": 47.4,
+      "total_R": 6.2
+     },
+     "examen": {
+      "trades": 41,
+      "moy_pct": -1.646,
+      "gagnants_pct": 36.6,
+      "total_R": -5.3
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 46,
+      "moy_pct": -0.679,
+      "gagnants_pct": 43.5,
+      "total_R": 2.2
+     },
+     "examen": {
+      "trades": 40,
+      "moy_pct": -0.594,
+      "gagnants_pct": 45.0,
+      "total_R": 4.0
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

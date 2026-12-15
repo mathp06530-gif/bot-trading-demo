@@ -1,0 +1,156 @@
+[
+ {
+  "video_id": "_zsCPiPxdcU",
+  "titre": "5 Steps Beginner Trading Strategy that worked for me",
+  "n": 0,
+  "nom": "Extreme Support Resistance Strategy",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Extreme Support Resistance Strategy",
+   "marches_montres": [
+    "Forex",
+    "Stocks",
+    "Crypto"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_bas",
+      "n": 50,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_haut",
+      "n": 50,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 0.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les niveaux de support et résistance extrêmes nécessitent un jugement visuel humain pour identifier les grands points de retournement et tracer les lignes horizontales."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 74351,
+    "moy_pct": -0.195,
+    "gagnants_pct": 43.3,
+    "total_R": -132676.4
+   },
+   "examen_2023_2026": {
+    "trades": 66255,
+    "moy_pct": -0.161,
+    "gagnants_pct": 38.3,
+    "total_R": -742301.9
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 337557,
+    "moy_pct": -0.228,
+    "gagnants_pct": 39.9,
+    "total_R": -62434394776110.3
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 16697,
+      "moy_pct": -0.173,
+      "gagnants_pct": 41.1,
+      "total_R": -85242.7
+     },
+     "examen": {
+      "trades": 13172,
+      "moy_pct": -0.138,
+      "gagnants_pct": 33.9,
+      "total_R": -675944.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 16888,
+      "moy_pct": -0.173,
+      "gagnants_pct": 44.2,
+      "total_R": -15520.3
+     },
+     "examen": {
+      "trades": 13217,
+      "moy_pct": -0.151,
+      "gagnants_pct": 39.2,
+      "total_R": -26815.8
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 8307,
+      "moy_pct": -0.241,
+      "gagnants_pct": 44.9,
+      "total_R": -5345.5
+     },
+     "examen": {
+      "trades": 13784,
+      "moy_pct": -0.186,
+      "gagnants_pct": 42.2,
+      "total_R": -10918.4
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 16926,
+      "moy_pct": -0.208,
+      "gagnants_pct": 44.0,
+      "total_R": -14644.3
+     },
+     "examen": {
+      "trades": 13336,
+      "moy_pct": -0.152,
+      "gagnants_pct": 35.6,
+      "total_R": -17584.9
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 15533,
+      "moy_pct": -0.206,
+      "gagnants_pct": 43.1,
+      "total_R": -11923.6
+     },
+     "examen": {
+      "trades": 12746,
+      "moy_pct": -0.175,
+      "gagnants_pct": 40.7,
+      "total_R": -11038.8
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

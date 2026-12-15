@@ -1,0 +1,142 @@
+[
+ {
+  "video_id": "r8STcH_XnfE",
+  "titre": "I took 200 TRADES with the RVI Trading Strategies and Here's What Happened...",
+  "n": 0,
+  "nom": "RVI Strategy Below Zero (Variante 1)",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "RVI Strategy Below Zero (Variante 1)",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "rvi_signal"
+     },
+     "decalage": 0
+    },
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "rvi_signal"
+     },
+     "decalage": 0
+    },
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Paramètres exacts de longueur du RVI non spécifiés dans la vidéo."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : rvi"
+  }
+ },
+ {
+  "video_id": "r8STcH_XnfE",
+  "titre": "I took 200 TRADES with the RVI Trading Strategies and Here's What Happened...",
+  "n": 1,
+  "nom": "RVI Strategy Above Zero (Variante 2)",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "RVI Strategy Above Zero (Variante 2)",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "rvi_signal"
+     },
+     "decalage": 0
+    },
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "rvi_signal"
+     },
+     "decalage": 0
+    },
+    {
+     "a": {
+      "ind": "rvi"
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Paramètres exacts de longueur du RVI non spécifiés dans la vidéo."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : rvi"
+  }
+ }
+]

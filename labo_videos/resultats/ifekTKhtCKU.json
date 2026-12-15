@@ -1,0 +1,198 @@
+[
+ {
+  "video_id": "ifekTKhtCKU",
+  "titre": "I took 100 trades with MACD + STOCHASTIC Trading Strategy and the results were...",
+  "n": 0,
+  "nom": "MACD + Stochastic Trend Following",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "MACD + Stochastic Trend Following",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": "croise_au_dessus",
+     "b": 20
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": "croise_au_dessous",
+     "b": 80
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "La définition exacte du 'swing low/high' pour le stop loss est visuelle."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 20,
+    "moy_pct": 1.894,
+    "gagnants_pct": 45.0,
+    "total_R": 2.1
+   },
+   "examen_2023_2026": {
+    "trades": 21,
+    "moy_pct": -0.112,
+    "gagnants_pct": 33.3,
+    "total_R": -4.4
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 346,
+    "moy_pct": -0.635,
+    "gagnants_pct": 38.2,
+    "total_R": -24.0
+   },
+   "marches_positifs_dev": 4,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 2,
+      "moy_pct": 4.217,
+      "gagnants_pct": 50.0,
+      "total_R": 0.5
+     },
+     "examen": {
+      "trades": 7,
+      "moy_pct": -1.275,
+      "gagnants_pct": 14.3,
+      "total_R": -4.8
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 9,
+      "moy_pct": -2.398,
+      "gagnants_pct": 33.3,
+      "total_R": -1.7
+     },
+     "examen": {
+      "trades": 4,
+      "moy_pct": -2.225,
+      "gagnants_pct": 25.0,
+      "total_R": -1.7
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 3,
+      "moy_pct": 5.863,
+      "gagnants_pct": 66.7,
+      "total_R": 1.9
+     },
+     "examen": {
+      "trades": 4,
+      "moy_pct": 4.595,
+      "gagnants_pct": 75.0,
+      "total_R": 3.4
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 3,
+      "moy_pct": 5.851,
+      "gagnants_pct": 33.3,
+      "total_R": -0.6
+     },
+     "examen": {
+      "trades": 4,
+      "moy_pct": -2.628,
+      "gagnants_pct": 0.0,
+      "total_R": -4.2
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 3,
+      "moy_pct": 5.294,
+      "gagnants_pct": 66.7,
+      "total_R": 2.0
+     },
+     "examen": {
+      "trades": 2,
+      "moy_pct": 3.805,
+      "gagnants_pct": 100.0,
+      "total_R": 2.9
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

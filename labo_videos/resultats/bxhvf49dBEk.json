@@ -1,0 +1,195 @@
+[
+ {
+  "video_id": "bxhvf49dBEk",
+  "titre": "This Indicator Shows Important Price Levels Easily",
+  "n": 0,
+  "nom": "Fractal + Alligator",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Fractal + Alligator",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 13
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 8
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 5
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 13
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 8
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 5
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'indicateur Alligator est composé de 3 moyennes mobiles lissées avec des décalages spécifiques, non modélisables simplement par des SMA standards. Le signal fractal est visuel."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 239,
+    "moy_pct": 23.544,
+    "gagnants_pct": 1.3,
+    "total_R": 1966.2
+   },
+   "examen_2023_2026": {
+    "trades": 11,
+    "moy_pct": 2.218,
+    "gagnants_pct": 18.2,
+    "total_R": 6.7
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 2569,
+    "moy_pct": 3.191,
+    "gagnants_pct": 0.9,
+    "total_R": 790.5
+   },
+   "marches_positifs_dev": 3,
+   "marches_positifs_examen": 1,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 13,
+      "moy_pct": 18.998,
+      "gagnants_pct": 7.7,
+      "total_R": 550.5
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 61,
+      "moy_pct": -3.214,
+      "gagnants_pct": 0.0,
+      "total_R": -70.9
+     },
+     "examen": {
+      "trades": 1,
+      "moy_pct": 28.993,
+      "gagnants_pct": 100.0,
+      "total_R": 14.5
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 21,
+      "moy_pct": 80.723,
+      "gagnants_pct": 4.8,
+      "total_R": 827.7
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 78,
+      "moy_pct": 51.847,
+      "gagnants_pct": 1.3,
+      "total_R": 732.4
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 66,
+      "moy_pct": -2.47,
+      "gagnants_pct": 0.0,
+      "total_R": -73.5
+     },
+     "examen": {
+      "trades": 10,
+      "moy_pct": -0.46,
+      "gagnants_pct": 10.0,
+      "total_R": -7.8
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

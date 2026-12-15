@@ -1,0 +1,156 @@
+[
+ {
+  "video_id": "lAKarWoMGXs",
+  "titre": "EMA vs DYNAMIC Moving Average tested 100 TIMES and this happened? Day Trading Strategies",
+  "n": 0,
+  "nom": "McGinley Dynamic Crossover 9/21",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "McGinley Dynamic Crossover 9/21",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "ema",
+      "n": 21,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "ema",
+      "n": 21,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "L'indicateur McGinley Dynamic n'est pas disponible directement dans la syntaxe standard, les EMA sont utilisées comme approximation pédagogique dans le JSON."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 1855,
+    "moy_pct": -0.25,
+    "gagnants_pct": 34.0,
+    "total_R": -463.0
+   },
+   "examen_2023_2026": {
+    "trades": 1739,
+    "moy_pct": -0.128,
+    "gagnants_pct": 38.9,
+    "total_R": -222.9
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 9664,
+    "moy_pct": -0.273,
+    "gagnants_pct": 33.1,
+    "total_R": -2637.9
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 402,
+      "moy_pct": -0.086,
+      "gagnants_pct": 40.5,
+      "total_R": -34.7
+     },
+     "examen": {
+      "trades": 325,
+      "moy_pct": -0.015,
+      "gagnants_pct": 43.4,
+      "total_R": -5.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 423,
+      "moy_pct": -0.296,
+      "gagnants_pct": 32.2,
+      "total_R": -125.3
+     },
+     "examen": {
+      "trades": 373,
+      "moy_pct": -0.041,
+      "gagnants_pct": 42.4,
+      "total_R": -15.3
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 196,
+      "moy_pct": -0.335,
+      "gagnants_pct": 30.6,
+      "total_R": -65.6
+     },
+     "examen": {
+      "trades": 351,
+      "moy_pct": -0.26,
+      "gagnants_pct": 33.6,
+      "total_R": -91.1
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 409,
+      "moy_pct": -0.257,
+      "gagnants_pct": 33.7,
+      "total_R": -104.9
+     },
+     "examen": {
+      "trades": 328,
+      "moy_pct": -0.193,
+      "gagnants_pct": 36.3,
+      "total_R": -63.3
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 425,
+      "moy_pct": -0.312,
+      "gagnants_pct": 31.5,
+      "total_R": -132.5
+     },
+     "examen": {
+      "trades": 362,
+      "moy_pct": -0.133,
+      "gagnants_pct": 38.7,
+      "total_R": -48.2
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

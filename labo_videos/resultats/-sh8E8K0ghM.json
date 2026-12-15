@@ -1,0 +1,173 @@
+[
+ {
+  "video_id": "-sh8E8K0ghM",
+  "titre": "5 Simple Steps Complete Trading Strategy that PRO Traders Know but Beginners Ignore...",
+  "n": 0,
+  "nom": "Trading Rush 5 Steps MACD Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Trading Rush 5 Steps MACD Strategy",
+   "marches_montres": [
+    "NZD/USD",
+    "EUR/USD",
+    "GBP/USD"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 10
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'identification précise des supports et résistances multi-temporelles repose sur le jugement visuel de l'utilisateur."
+  },
+  "resultat": {
+   "unite": "5m",
+   "developpement_2018_2022": {
+    "trades": 30790,
+    "moy_pct": -0.079,
+    "gagnants_pct": 40.1,
+    "total_R": -7178.0
+   },
+   "examen_2023_2026": {
+    "trades": 41202,
+    "moy_pct": -0.097,
+    "gagnants_pct": 38.5,
+    "total_R": -39848.6
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 139295,
+    "moy_pct": -0.1,
+    "gagnants_pct": 38.8,
+    "total_R": -46165.3
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 5450,
+      "moy_pct": -0.105,
+      "gagnants_pct": 38.9,
+      "total_R": -1715.0
+     },
+     "examen": {
+      "trades": 7612,
+      "moy_pct": -0.085,
+      "gagnants_pct": 38.2,
+      "total_R": -24806.8
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 6170,
+      "moy_pct": -0.057,
+      "gagnants_pct": 41.3,
+      "total_R": -1243.3
+     },
+     "examen": {
+      "trades": 7876,
+      "moy_pct": -0.085,
+      "gagnants_pct": 38.9,
+      "total_R": -4688.3
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 5306,
+      "moy_pct": -0.047,
+      "gagnants_pct": 40.9,
+      "total_R": -777.7
+     },
+     "examen": {
+      "trades": 8741,
+      "moy_pct": -0.096,
+      "gagnants_pct": 39.3,
+      "total_R": -2487.8
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 7229,
+      "moy_pct": -0.079,
+      "gagnants_pct": 39.8,
+      "total_R": -1788.6
+     },
+     "examen": {
+      "trades": 8910,
+      "moy_pct": -0.107,
+      "gagnants_pct": 37.4,
+      "total_R": -4850.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 6635,
+      "moy_pct": -0.103,
+      "gagnants_pct": 39.6,
+      "total_R": -1653.3
+     },
+     "examen": {
+      "trades": 8063,
+      "moy_pct": -0.108,
+      "gagnants_pct": 38.5,
+      "total_R": -3015.8
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

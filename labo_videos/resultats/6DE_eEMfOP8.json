@@ -1,0 +1,196 @@
+[
+ {
+  "video_id": "6DE_eEMfOP8",
+  "titre": "5 MACD Strategy MISTAKES you should avoid in Trading",
+  "n": 0,
+  "nom": "Stratégie MACD Trading Rush",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Stratégie MACD Trading Rush",
+   "marches_montres": [
+    "EUR/USD",
+    "EUR/AUD",
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "n": 0,
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "n": 0,
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "n": 0,
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "n": 0,
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La définition exacte du pullback pour le stop loss est visuelle et subjective."
+  },
+  "resultat": {
+   "unite": "5m",
+   "developpement_2018_2022": {
+    "trades": 33665,
+    "moy_pct": -0.089,
+    "gagnants_pct": 40.5,
+    "total_R": -6215.3
+   },
+   "examen_2023_2026": {
+    "trades": 44925,
+    "moy_pct": -0.092,
+    "gagnants_pct": 40.1,
+    "total_R": -24849.1
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 143927,
+    "moy_pct": -0.115,
+    "gagnants_pct": 39.4,
+    "total_R": -20727.5
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 6853,
+      "moy_pct": -0.117,
+      "gagnants_pct": 39.4,
+      "total_R": -1917.1
+     },
+     "examen": {
+      "trades": 8892,
+      "moy_pct": -0.096,
+      "gagnants_pct": 39.6,
+      "total_R": -14681.4
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 6819,
+      "moy_pct": -0.077,
+      "gagnants_pct": 41.6,
+      "total_R": -1082.3
+     },
+     "examen": {
+      "trades": 8788,
+      "moy_pct": -0.096,
+      "gagnants_pct": 39.9,
+      "total_R": -2897.4
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 5619,
+      "moy_pct": -0.088,
+      "gagnants_pct": 41.5,
+      "total_R": -487.4
+     },
+     "examen": {
+      "trades": 9184,
+      "moy_pct": -0.08,
+      "gagnants_pct": 41.4,
+      "total_R": -1573.7
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 7121,
+      "moy_pct": -0.076,
+      "gagnants_pct": 40.8,
+      "total_R": -1277.9
+     },
+     "examen": {
+      "trades": 8967,
+      "moy_pct": -0.098,
+      "gagnants_pct": 39.5,
+      "total_R": -3283.5
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 7253,
+      "moy_pct": -0.085,
+      "gagnants_pct": 39.6,
+      "total_R": -1450.5
+     },
+     "examen": {
+      "trades": 9094,
+      "moy_pct": -0.091,
+      "gagnants_pct": 39.9,
+      "total_R": -2413.1
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

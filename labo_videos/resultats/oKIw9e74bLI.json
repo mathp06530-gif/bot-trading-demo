@@ -1,0 +1,141 @@
+[
+ {
+  "video_id": "oKIw9e74bLI",
+  "titre": "I Tested This Resistance 100 TIMES... but this happened",
+  "n": 0,
+  "nom": "All-Time High Resistance Short",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "All-Time High Resistance Short",
+   "marches_montres": [
+    "S&P 500"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 100,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 2.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La définition précise du mouvement baissier préalable et la détection exacte du point haut historique reposent sur un jugement visuel discrétionnaire."
+  },
+  "resultat": {
+   "unite": "1d",
+   "developpement_2018_2022": {
+    "trades": 208,
+    "moy_pct": -0.888,
+    "gagnants_pct": 30.3,
+    "total_R": -92.4
+   },
+   "examen_2023_2026": {
+    "trades": 158,
+    "moy_pct": -0.708,
+    "gagnants_pct": 34.8,
+    "total_R": -55.9
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 987,
+    "moy_pct": -0.641,
+    "gagnants_pct": 36.5,
+    "total_R": -316.3
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 51,
+      "moy_pct": -0.453,
+      "gagnants_pct": 41.2,
+      "total_R": -11.5
+     },
+     "examen": {
+      "trades": 39,
+      "moy_pct": -0.049,
+      "gagnants_pct": 51.3,
+      "total_R": -0.9
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 54,
+      "moy_pct": -0.915,
+      "gagnants_pct": 29.6,
+      "total_R": -24.7
+     },
+     "examen": {
+      "trades": 38,
+      "moy_pct": -0.732,
+      "gagnants_pct": 34.2,
+      "total_R": -13.9
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 32,
+      "moy_pct": -1.6,
+      "gagnants_pct": 12.5,
+      "total_R": -25.6
+     },
+     "examen": {
+      "trades": 29,
+      "moy_pct": -1.272,
+      "gagnants_pct": 20.7,
+      "total_R": -18.5
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 55,
+      "moy_pct": -0.573,
+      "gagnants_pct": 38.2,
+      "total_R": -15.8
+     },
+     "examen": {
+      "trades": 36,
+      "moy_pct": -0.767,
+      "gagnants_pct": 33.3,
+      "total_R": -13.8
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 16,
+      "moy_pct": -1.85,
+      "gagnants_pct": 6.2,
+      "total_R": -14.8
+     },
+     "examen": {
+      "trades": 16,
+      "moy_pct": -1.1,
+      "gagnants_pct": 25.0,
+      "total_R": -8.8
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

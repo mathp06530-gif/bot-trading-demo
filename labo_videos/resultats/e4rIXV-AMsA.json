@@ -1,0 +1,189 @@
+[
+ {
+  "video_id": "e4rIXV-AMsA",
+  "titre": "The Reality Of A 60% Win Rate Trading Strategy",
+  "n": 0,
+  "nom": "MACD Pullback Trend Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "MACD Pullback Trend Strategy",
+   "marches_montres": [
+    "Forex",
+    "Stocks"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Identification précise des pullbacks et des road blocks (supports/résistances) basée sur l'analyse visuelle."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 5204,
+    "moy_pct": 0.123,
+    "gagnants_pct": 42.4,
+    "total_R": 43.9
+   },
+   "examen_2023_2026": {
+    "trades": 4568,
+    "moy_pct": -0.012,
+    "gagnants_pct": 41.4,
+    "total_R": -220.2
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 29117,
+    "moy_pct": -0.164,
+    "gagnants_pct": 38.1,
+    "total_R": -3425.9
+   },
+   "marches_positifs_dev": 5,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 1125,
+      "moy_pct": 0.036,
+      "gagnants_pct": 41.8,
+      "total_R": -17.2
+     },
+     "examen": {
+      "trades": 866,
+      "moy_pct": -0.137,
+      "gagnants_pct": 40.8,
+      "total_R": -68.9
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 1302,
+      "moy_pct": 0.162,
+      "gagnants_pct": 42.8,
+      "total_R": 24.7
+     },
+     "examen": {
+      "trades": 874,
+      "moy_pct": -0.125,
+      "gagnants_pct": 40.4,
+      "total_R": -58.9
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 753,
+      "moy_pct": 0.33,
+      "gagnants_pct": 44.2,
+      "total_R": 50.5
+     },
+     "examen": {
+      "trades": 1220,
+      "moy_pct": 0.149,
+      "gagnants_pct": 41.9,
+      "total_R": -20.3
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 1329,
+      "moy_pct": 0.019,
+      "gagnants_pct": 41.4,
+      "total_R": -25.4
+     },
+     "examen": {
+      "trades": 861,
+      "moy_pct": -0.09,
+      "gagnants_pct": 41.2,
+      "total_R": -68.2
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 695,
+      "moy_pct": 0.168,
+      "gagnants_pct": 42.4,
+      "total_R": 11.3
+     },
+     "examen": {
+      "trades": 747,
+      "moy_pct": 0.09,
+      "gagnants_pct": 42.6,
+      "total_R": -3.8
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

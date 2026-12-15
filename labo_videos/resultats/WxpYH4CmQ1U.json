@@ -1,0 +1,154 @@
+[
+ {
+  "video_id": "WxpYH4CmQ1U",
+  "titre": "I TESTED Parabolic SAR Strategy 200 TIMES (Win Rate?) ",
+  "n": 0,
+  "nom": "Parabolic SAR + Alligator + 200 EMA Trend Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Parabolic SAR + Alligator + 200 EMA Trend Strategy",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Les calculs spécifiques d'inversion du Parabolic SAR et le croisement/écartement précis des 3 lignes de l'Alligator ne sont pas modélisables par un simple indicateur standard dans ce format JSON."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 11851,
+    "moy_pct": -0.117,
+    "gagnants_pct": 35.9,
+    "total_R": -4092.6
+   },
+   "examen_2023_2026": {
+    "trades": 10558,
+    "moy_pct": -0.099,
+    "gagnants_pct": 35.6,
+    "total_R": -20672.7
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 57675,
+    "moy_pct": -0.243,
+    "gagnants_pct": 30.0,
+    "total_R": -26654042566990.4
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 2558,
+      "moy_pct": -0.13,
+      "gagnants_pct": 34.7,
+      "total_R": -1272.4
+     },
+     "examen": {
+      "trades": 2001,
+      "moy_pct": -0.083,
+      "gagnants_pct": 35.6,
+      "total_R": -16543.7
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 2661,
+      "moy_pct": -0.121,
+      "gagnants_pct": 36.9,
+      "total_R": -689.4
+     },
+     "examen": {
+      "trades": 2210,
+      "moy_pct": -0.06,
+      "gagnants_pct": 36.5,
+      "total_R": -1135.2
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 1390,
+      "moy_pct": -0.136,
+      "gagnants_pct": 34.2,
+      "total_R": -389.9
+     },
+     "examen": {
+      "trades": 2134,
+      "moy_pct": -0.059,
+      "gagnants_pct": 35.3,
+      "total_R": -825.4
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 2786,
+      "moy_pct": -0.117,
+      "gagnants_pct": 35.5,
+      "total_R": -1143.8
+     },
+     "examen": {
+      "trades": 2161,
+      "moy_pct": -0.134,
+      "gagnants_pct": 34.5,
+      "total_R": -1437.8
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 2456,
+      "moy_pct": -0.089,
+      "gagnants_pct": 37.3,
+      "total_R": -597.1
+     },
+     "examen": {
+      "trades": 2052,
+      "moy_pct": -0.16,
+      "gagnants_pct": 36.0,
+      "total_R": -730.7
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

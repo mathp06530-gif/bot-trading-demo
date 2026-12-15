@@ -1,0 +1,179 @@
+[
+ {
+  "video_id": "byeFLx1_Wzk",
+  "titre": "THIS SIMPLE INDICATOR IS WAY BETTER THAN BOLLINGER BANDS (1/30)",
+  "n": 0,
+  "nom": "Keltner Channels Trend Following",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Keltner Channels Trend Following",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "bb_haut",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "bb_bas",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La règle exacte de sortie n'est pas définie, et le stop loss est basé sur une interprétation visuelle du pullback."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 64,
+    "moy_pct": 99.239,
+    "gagnants_pct": 6.2,
+    "total_R": 977.8
+   },
+   "examen_2023_2026": {
+    "trades": 4,
+    "moy_pct": 9.123,
+    "gagnants_pct": 25.0,
+    "total_R": 0.7
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 909,
+    "moy_pct": 8.436,
+    "gagnants_pct": 2.6,
+    "total_R": 963.5
+   },
+   "marches_positifs_dev": 4,
+   "marches_positifs_examen": 1,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 5,
+      "moy_pct": 53.191,
+      "gagnants_pct": 20.0,
+      "total_R": 201.6
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 8,
+      "moy_pct": 5.019,
+      "gagnants_pct": 12.5,
+      "total_R": 0.8
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 14,
+      "moy_pct": 147.508,
+      "gagnants_pct": 7.1,
+      "total_R": 59.2
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 25,
+      "moy_pct": 163.555,
+      "gagnants_pct": 4.0,
+      "total_R": 728.3
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 12,
+      "moy_pct": -9.065,
+      "gagnants_pct": 0.0,
+      "total_R": -12.2
+     },
+     "examen": {
+      "trades": 4,
+      "moy_pct": 9.123,
+      "gagnants_pct": 25.0,
+      "total_R": 0.7
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

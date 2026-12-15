@@ -1,0 +1,63 @@
+[
+ {
+  "video_id": "8DY59qAj2ZA",
+  "titre": "I TESTED Ichimoku Cloud Strategy 200 TIMES (Best Messy Indicator EVER) ",
+  "n": 0,
+  "nom": "Ichimoku Cloud + 200 EMA Strategy",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Ichimoku Cloud + 200 EMA Strategy",
+   "marches_montres": [
+    "XAUUSD",
+    "EURJPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": "Base Line (Kijun-sen 26)"
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Les conditions exactes de croisement Tenkan/Kijun et de position par rapport au Kumo Cloud nécessitent des primitives Ichimoku dédiées non représentables directement par de simples indicateurs scalaires standards dans ce schéma."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: expression illisible : Base Line (Kijun-sen 26)"
+  }
+ }
+]

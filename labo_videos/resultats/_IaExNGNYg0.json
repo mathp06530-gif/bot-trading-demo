@@ -1,0 +1,176 @@
+[
+ {
+  "video_id": "_IaExNGNYg0",
+  "titre": "Testing Trend Indicator 100 Times to see if it actually works - Chaikin Money Flow",
+  "n": 0,
+  "nom": "Chaikin Money Flow + SMA 200",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Chaikin Money Flow + SMA 200",
+   "marches_montres": [
+    "EURUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le CMF n'est pas dans la liste des indicateurs disponibles pour la condition JSON, j'ai utilisé le MACD comme substitut structurel pour représenter le croisement de ligne zéro, mais la règle est basée sur le CMF. Le placement du stop loss sur le 'pullback' est subjectif et non codable précisément sans algorithme de détection de creux/sommets."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 543,
+    "moy_pct": 0.894,
+    "gagnants_pct": 46.8,
+    "total_R": 78.3
+   },
+   "examen_2023_2026": {
+    "trades": 517,
+    "moy_pct": 0.004,
+    "gagnants_pct": 42.4,
+    "total_R": 9.8
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 2730,
+    "moy_pct": -0.397,
+    "gagnants_pct": 38.5,
+    "total_R": -154.5
+   },
+   "marches_positifs_dev": 5,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 121,
+      "moy_pct": 0.323,
+      "gagnants_pct": 46.3,
+      "total_R": 14.9
+     },
+     "examen": {
+      "trades": 105,
+      "moy_pct": 0.059,
+      "gagnants_pct": 44.8,
+      "total_R": 6.1
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 122,
+      "moy_pct": 1.025,
+      "gagnants_pct": 48.4,
+      "total_R": 22.7
+     },
+     "examen": {
+      "trades": 108,
+      "moy_pct": -0.152,
+      "gagnants_pct": 39.8,
+      "total_R": -5.5
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 60,
+      "moy_pct": 2.037,
+      "gagnants_pct": 45.0,
+      "total_R": 6.7
+     },
+     "examen": {
+      "trades": 100,
+      "moy_pct": 0.142,
+      "gagnants_pct": 42.0,
+      "total_R": 2.4
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 120,
+      "moy_pct": 0.722,
+      "gagnants_pct": 50.8,
+      "total_R": 29.8
+     },
+     "examen": {
+      "trades": 95,
+      "moy_pct": -0.009,
+      "gagnants_pct": 41.1,
+      "total_R": -0.8
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 120,
+      "moy_pct": 0.937,
+      "gagnants_pct": 42.5,
+      "total_R": 4.2
+     },
+     "examen": {
+      "trades": 109,
+      "moy_pct": -0.008,
+      "gagnants_pct": 44.0,
+      "total_R": 7.6
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

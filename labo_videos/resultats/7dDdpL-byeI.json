@@ -1,0 +1,180 @@
+[
+ {
+  "video_id": "7dDdpL-byeI",
+  "titre": "I made the BEST Moving Average that Disappears in Range Market - Forex Day Trading Strategies",
+  "n": 0,
+  "nom": "Trading Rush EMA Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Trading Rush EMA Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "bb_haut",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "bb_bas",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'indicateur 'Beep Boop' n'est pas défini mathématiquement dans la vidéo, il est traité comme une boîte noire."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 747,
+    "moy_pct": 1.506,
+    "gagnants_pct": 47.7,
+    "total_R": 132.3
+   },
+   "examen_2023_2026": {
+    "trades": 724,
+    "moy_pct": 0.297,
+    "gagnants_pct": 44.1,
+    "total_R": 57.2
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 4106,
+    "moy_pct": -0.214,
+    "gagnants_pct": 39.8,
+    "total_R": -70.8
+   },
+   "marches_positifs_dev": 5,
+   "marches_positifs_examen": 4,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 173,
+      "moy_pct": 1.026,
+      "gagnants_pct": 46.8,
+      "total_R": 26.4
+     },
+     "examen": {
+      "trades": 157,
+      "moy_pct": 0.337,
+      "gagnants_pct": 43.3,
+      "total_R": 8.4
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 161,
+      "moy_pct": 1.363,
+      "gagnants_pct": 47.8,
+      "total_R": 29.2
+     },
+     "examen": {
+      "trades": 131,
+      "moy_pct": -0.241,
+      "gagnants_pct": 38.9,
+      "total_R": -6.2
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 96,
+      "moy_pct": 4.12,
+      "gagnants_pct": 53.1,
+      "total_R": 30.6
+     },
+     "examen": {
+      "trades": 165,
+      "moy_pct": 0.743,
+      "gagnants_pct": 46.1,
+      "total_R": 22.2
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 165,
+      "moy_pct": 1.538,
+      "gagnants_pct": 47.3,
+      "total_R": 27.6
+     },
+     "examen": {
+      "trades": 134,
+      "moy_pct": 0.344,
+      "gagnants_pct": 47.8,
+      "total_R": 22.5
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 152,
+      "moy_pct": 0.515,
+      "gagnants_pct": 45.4,
+      "total_R": 18.4
+     },
+     "examen": {
+      "trades": 137,
+      "moy_pct": 0.18,
+      "gagnants_pct": 43.8,
+      "total_R": 10.2
+     }
+    }
+   },
+   "verdict": "CONFIRMÉE"
+  }
+ }
+]

@@ -1,0 +1,78 @@
+[
+ {
+  "video_id": "-0FL0l6nk-w",
+  "titre": "1 line Bollinger Bands Trading Strategy %B",
+  "n": 0,
+  "nom": "Percent B Trend Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Percent B Trend Strategy",
+   "marches_montres": [
+    "USDCAD"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "pct_b",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 100
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "pct_b",
+      "decalage": 0
+     },
+     "op": "croise_en_dessous",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La formule exacte du %B n'utilise pas un indicateur standard natif nommé pct_b dans tous les backtesters, et le nombre de bougies exact pour le stop loss sur pullback n'est pas chiffré précisément."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : pct_b"
+  }
+ }
+]

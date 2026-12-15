@@ -1,0 +1,64 @@
+[
+ {
+  "video_id": "H4ACxRjlhp4",
+  "titre": "I took 100 TRADES with (FASTER) BEST Golden Cross Trading Strategy and this happened Day Trading",
+  "n": 0,
+  "nom": "Weighted Golden Cross Strategy",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Weighted Golden Cross Strategy",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "wma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "wma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "wma",
+      "n": 50,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "wma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les périodes exactes des WMA rapides et lentes ne sont pas explicitement chiffrées dans la vidéo, utilisation standard (ex: 50/200) supposée par défaut."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : wma"
+  }
+ }
+]

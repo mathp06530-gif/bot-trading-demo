@@ -1,0 +1,110 @@
+[
+ {
+  "video_id": "dunFrzwhLik",
+  "titre": "This Tweak Got 8% MORE Win Rate with this Trading Strategy",
+  "n": 0,
+  "nom": "CMO Overbought/Oversold",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "CMO Overbought/Oversold",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "cmo",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": -50
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "cmo",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 50
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La période exacte du CMO n'est pas mentionnée, et le stop loss est basé sur un 'pullback' visuel plutôt qu'une règle mathématique fixe."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : cmo"
+  }
+ },
+ {
+  "video_id": "dunFrzwhLik",
+  "titre": "This Tweak Got 8% MORE Win Rate with this Trading Strategy",
+  "n": 1,
+  "nom": "CMO Zero Line",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "CMO Zero Line",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "cmo",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "cmo",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La période exacte du CMO n'est pas mentionnée."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : cmo"
+  }
+ }
+]

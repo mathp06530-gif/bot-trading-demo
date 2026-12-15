@@ -1,0 +1,191 @@
+[
+ {
+  "video_id": "4QRMfBcWGe0",
+  "titre": "TESTING Extreme RSI Strategy 100 TIMES - Does win rate get extremely high?",
+  "n": 0,
+  "nom": "Connor's RSI with 200 MA",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Connor's RSI with 200 MA",
+   "marches_montres": [
+    "GBP/USD",
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 3,
+      "decalage": 1
+     },
+     "op": "<",
+     "b": 10
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 3,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 10
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 3,
+      "decalage": 1
+     },
+     "op": ">",
+     "b": 90
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 3,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 90
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le calcul exact du Connor's RSI (qui inclut UpDown Length et ROC) n'est pas entièrement simulable avec les indicateurs RSI basiques standards de l'énoncé, et le placement exact du stop loss utilise un pullback visuel."
+  },
+  "resultat": {
+   "unite": "1d",
+   "developpement_2018_2022": {
+    "trades": 110,
+    "moy_pct": -1.97,
+    "gagnants_pct": 34.5,
+    "total_R": -17.3
+   },
+   "examen_2023_2026": {
+    "trades": 107,
+    "moy_pct": -0.107,
+    "gagnants_pct": 43.9,
+    "total_R": 7.5
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 647,
+    "moy_pct": -0.065,
+    "gagnants_pct": 38.9,
+    "total_R": -29.2
+   },
+   "marches_positifs_dev": 1,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 23,
+      "moy_pct": -1.706,
+      "gagnants_pct": 34.8,
+      "total_R": -3.7
+     },
+     "examen": {
+      "trades": 23,
+      "moy_pct": 0.77,
+      "gagnants_pct": 52.2,
+      "total_R": 6.1
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 26,
+      "moy_pct": -4.818,
+      "gagnants_pct": 26.9,
+      "total_R": -9.0
+     },
+     "examen": {
+      "trades": 23,
+      "moy_pct": -1.383,
+      "gagnants_pct": 34.8,
+      "total_R": -3.6
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 10,
+      "moy_pct": 1.802,
+      "gagnants_pct": 30.0,
+      "total_R": -2.6
+     },
+     "examen": {
+      "trades": 23,
+      "moy_pct": -0.361,
+      "gagnants_pct": 47.8,
+      "total_R": 4.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 31,
+      "moy_pct": -1.558,
+      "gagnants_pct": 41.9,
+      "total_R": 0.9
+     },
+     "examen": {
+      "trades": 21,
+      "moy_pct": -0.232,
+      "gagnants_pct": 38.1,
+      "total_R": -1.7
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 20,
+      "moy_pct": -1.094,
+      "gagnants_pct": 35.0,
+      "total_R": -2.9
+     },
+     "examen": {
+      "trades": 17,
+      "moy_pct": 0.932,
+      "gagnants_pct": 47.1,
+      "total_R": 2.7
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

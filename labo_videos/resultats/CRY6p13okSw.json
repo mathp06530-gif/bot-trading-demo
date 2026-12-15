@@ -1,0 +1,47 @@
+[
+ {
+  "video_id": "CRY6p13okSw",
+  "titre": "Trading Psychology - How these 5 Trading Habits can ruin your Trading Career? Day Trading Strategies",
+  "n": 0,
+  "nom": "Trading Rush Basic Trend Strategy avec 200 EMA",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Trading Rush Basic Trend Strategy avec 200 EMA",
+   "marches_montres": [
+    "GBP/JPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "aucun"
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "L'indicateur de signal d'entrée exact (autre que la 200 EMA) n'est pas détaillé mathématiquement dans cet extrait, il est représenté par une condition générique."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: stop inconnu : {'type': 'aucun'}"
+  }
+ }
+]

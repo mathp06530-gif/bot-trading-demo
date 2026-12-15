@@ -1,0 +1,157 @@
+[
+ {
+  "video_id": "8BCsRau0d1o",
+  "titre": "Testing 76% Win Rate Price Action Strategy 100 TIMES",
+  "n": 0,
+  "nom": "Extreme Price Level Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Extreme Price Level Strategy",
+   "marches_montres": [
+    "S&P 500",
+    "Nasdaq 100"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "low",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 100,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "high",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 100,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 0.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La détection automatique des 'niveaux extrêmes' sur l'unité de temps journalière est subjective et nécessite une analyse visuelle des sommets/creux majeurs."
+  },
+  "resultat": {
+   "unite": "5m",
+   "developpement_2018_2022": {
+    "trades": 72305,
+    "moy_pct": -0.134,
+    "gagnants_pct": 29.9,
+    "total_R": -468937.9
+   },
+   "examen_2023_2026": {
+    "trades": 101383,
+    "moy_pct": -0.121,
+    "gagnants_pct": 20.3,
+    "total_R": -6452703.7
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 480890,
+    "moy_pct": -0.132,
+    "gagnants_pct": 26.8,
+    "total_R": -332701097700103.3
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 13957,
+      "moy_pct": -0.127,
+      "gagnants_pct": 28.0,
+      "total_R": -319014.1
+     },
+     "examen": {
+      "trades": 20230,
+      "moy_pct": -0.115,
+      "gagnants_pct": 14.8,
+      "total_R": -6167705.7
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 14828,
+      "moy_pct": -0.134,
+      "gagnants_pct": 30.7,
+      "total_R": -50585.4
+     },
+     "examen": {
+      "trades": 18421,
+      "moy_pct": -0.119,
+      "gagnants_pct": 23.5,
+      "total_R": -113932.7
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 13515,
+      "moy_pct": -0.151,
+      "gagnants_pct": 33.5,
+      "total_R": -20097.3
+     },
+     "examen": {
+      "trades": 21196,
+      "moy_pct": -0.13,
+      "gagnants_pct": 27.2,
+      "total_R": -36104.1
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 16285,
+      "moy_pct": -0.134,
+      "gagnants_pct": 25.7,
+      "total_R": -58212.5
+     },
+     "examen": {
+      "trades": 21724,
+      "moy_pct": -0.118,
+      "gagnants_pct": 13.9,
+      "total_R": -95207.7
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 13720,
+      "moy_pct": -0.123,
+      "gagnants_pct": 32.4,
+      "total_R": -21028.7
+     },
+     "examen": {
+      "trades": 19812,
+      "moy_pct": -0.121,
+      "gagnants_pct": 22.7,
+      "total_R": -39753.6
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

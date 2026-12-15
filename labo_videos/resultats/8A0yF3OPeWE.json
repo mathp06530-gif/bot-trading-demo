@@ -1,0 +1,180 @@
+[
+ {
+  "video_id": "8A0yF3OPeWE",
+  "titre": "This Simple Trend Indicator Made Trend Trading So Easy",
+  "n": 0,
+  "nom": "Alligator Crossover Strategy",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Alligator Crossover Strategy",
+   "marches_montres": [
+    "EURUSD"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 5,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "ema",
+      "n": 13,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 8,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 5,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "ema",
+      "n": 13,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 8,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 2.0
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les périodes exactes des 3 moyennes mobiles de l'Alligator ne sont pas explicitement chiffrées dans les menus montrés à l'écran."
+  },
+  "resultat": {
+   "unite": "15m",
+   "developpement_2018_2022": {
+    "trades": 305,
+    "moy_pct": 42.42,
+    "gagnants_pct": 1.0,
+    "total_R": 5537.1
+   },
+   "examen_2023_2026": {
+    "trades": 48,
+    "moy_pct": 1.443,
+    "gagnants_pct": 4.2,
+    "total_R": 52.9
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 3816,
+    "moy_pct": 1.196,
+    "gagnants_pct": 0.6,
+    "total_R": 2848.9
+   },
+   "marches_positifs_dev": 3,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 37,
+      "moy_pct": 5.206,
+      "gagnants_pct": 2.7,
+      "total_R": 324.7
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 85,
+      "moy_pct": 13.25,
+      "gagnants_pct": 1.2,
+      "total_R": 5.2
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 83,
+      "moy_pct": -4.377,
+      "gagnants_pct": 0.0,
+      "total_R": -86.1
+     },
+     "examen": {
+      "trades": 35,
+      "moy_pct": 1.036,
+      "gagnants_pct": 2.9,
+      "total_R": 30.5
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 32,
+      "moy_pct": 381.794,
+      "gagnants_pct": 3.1,
+      "total_R": 5364.7
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 68,
+      "moy_pct": -3.456,
+      "gagnants_pct": 0.0,
+      "total_R": -71.4
+     },
+     "examen": {
+      "trades": 13,
+      "moy_pct": 2.539,
+      "gagnants_pct": 7.7,
+      "total_R": 22.4
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

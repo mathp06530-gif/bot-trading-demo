@@ -1,0 +1,180 @@
+[
+ {
+  "video_id": "GKNVmb82IfE",
+  "titre": "Supertrend Indicator Tested 100 Times so you don't have to...",
+  "n": 0,
+  "nom": "Supertrend avec filtre EMA 200",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Supertrend avec filtre EMA 200",
+   "marches_montres": [
+    "EURUSD",
+    "EURJPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "supertrend_ligne",
+     "n": 10,
+     "mult": 3,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Les paramètres exacts du Supertrend (période ATR et multiplicateur) ne sont pas explicitement cités, bien que les valeurs par défaut soient généralement utilisées."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 324,
+    "moy_pct": 1.482,
+    "gagnants_pct": 46.6,
+    "total_R": 49.4
+   },
+   "examen_2023_2026": {
+    "trades": 334,
+    "moy_pct": -0.647,
+    "gagnants_pct": 35.9,
+    "total_R": -39.8
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 2165,
+    "moy_pct": -0.209,
+    "gagnants_pct": 40.1,
+    "total_R": -23.2
+   },
+   "marches_positifs_dev": 4,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 73,
+      "moy_pct": -1.019,
+      "gagnants_pct": 38.4,
+      "total_R": -4.3
+     },
+     "examen": {
+      "trades": 69,
+      "moy_pct": -1.047,
+      "gagnants_pct": 33.3,
+      "total_R": -13.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 78,
+      "moy_pct": 2.978,
+      "gagnants_pct": 55.1,
+      "total_R": 28.5
+     },
+     "examen": {
+      "trades": 67,
+      "moy_pct": -1.02,
+      "gagnants_pct": 32.8,
+      "total_R": -13.2
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 38,
+      "moy_pct": 4.657,
+      "gagnants_pct": 52.6,
+      "total_R": 11.7
+     },
+     "examen": {
+      "trades": 66,
+      "moy_pct": -0.19,
+      "gagnants_pct": 37.9,
+      "total_R": -4.1
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 75,
+      "moy_pct": 0.529,
+      "gagnants_pct": 41.3,
+      "total_R": 1.7
+     },
+     "examen": {
+      "trades": 70,
+      "moy_pct": -0.774,
+      "gagnants_pct": 37.1,
+      "total_R": -6.6
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 60,
+      "moy_pct": 1.763,
+      "gagnants_pct": 48.3,
+      "total_R": 11.7
+     },
+     "examen": {
+      "trades": 62,
+      "moy_pct": -0.142,
+      "gagnants_pct": 38.7,
+      "total_R": -2.9
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

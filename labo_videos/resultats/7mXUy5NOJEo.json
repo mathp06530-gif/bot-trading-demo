@@ -1,0 +1,152 @@
+[
+ {
+  "video_id": "7mXUy5NOJEo",
+  "titre": "I TESTED Big Spike Trading Strategy, and here’s what happened…",
+  "n": 0,
+  "nom": "CPI ATR News Strategy",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "CPI ATR News Strategy",
+   "marches_montres": [
+    "EURUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "close",
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "close",
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 1.0
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": 8,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La condition exacte de déclenchement dépend de l'heure exacte de la publication de la news CPI extérieure à la plateforme de graphique, impossible à coder purement par indicateur technique sans calendrier économique."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 7281,
+    "moy_pct": -0.066,
+    "gagnants_pct": 37.0,
+    "total_R": 101.1
+   },
+   "examen_2023_2026": {
+    "trades": 6521,
+    "moy_pct": -0.041,
+    "gagnants_pct": 36.8,
+    "total_R": -87.0
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 38471,
+    "moy_pct": -0.195,
+    "gagnants_pct": 34.3,
+    "total_R": -2537.3
+   },
+   "marches_positifs_dev": 1,
+   "marches_positifs_examen": 1,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 1635,
+      "moy_pct": -0.129,
+      "gagnants_pct": 37.2,
+      "total_R": 6.7
+     },
+     "examen": {
+      "trades": 1306,
+      "moy_pct": -0.061,
+      "gagnants_pct": 35.8,
+      "total_R": -16.2
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 1650,
+      "moy_pct": -0.095,
+      "gagnants_pct": 36.5,
+      "total_R": 36.4
+     },
+     "examen": {
+      "trades": 1315,
+      "moy_pct": -0.045,
+      "gagnants_pct": 36.7,
+      "total_R": -15.0
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 816,
+      "moy_pct": -0.185,
+      "gagnants_pct": 36.4,
+      "total_R": -11.5
+     },
+     "examen": {
+      "trades": 1302,
+      "moy_pct": 0.077,
+      "gagnants_pct": 38.9,
+      "total_R": 68.7
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 1671,
+      "moy_pct": -0.002,
+      "gagnants_pct": 36.8,
+      "total_R": -3.2
+     },
+     "examen": {
+      "trades": 1309,
+      "moy_pct": -0.15,
+      "gagnants_pct": 34.6,
+      "total_R": -103.5
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 1509,
+      "moy_pct": 0.025,
+      "gagnants_pct": 38.0,
+      "total_R": 72.7
+     },
+     "examen": {
+      "trades": 1289,
+      "moy_pct": -0.027,
+      "gagnants_pct": 38.2,
+      "total_R": -21.0
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

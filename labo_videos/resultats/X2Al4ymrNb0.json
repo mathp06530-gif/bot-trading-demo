@@ -1,0 +1,176 @@
+[
+ {
+  "video_id": "X2Al4ymrNb0",
+  "titre": "I made a trading indicator and it actually WORKS after testing 100 TIMES - Beep Boop Strategy",
+  "n": 0,
+  "nom": "Beep Boop Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Beep Boop Strategy",
+   "marches_montres": [
+    "GBP/USD"
+   ],
+   "unite_de_temps": "4h",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La logique exacte de la 'barre blanche' de l'indicateur Beep Boop n'est pas fournie en code source complet, seulement décrite comme une sortie."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 1103,
+    "moy_pct": 1.279,
+    "gagnants_pct": 45.9,
+    "total_R": 131.8
+   },
+   "examen_2023_2026": {
+    "trades": 1080,
+    "moy_pct": 0.125,
+    "gagnants_pct": 43.3,
+    "total_R": 51.8
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 6616,
+    "moy_pct": -0.075,
+    "gagnants_pct": 40.6,
+    "total_R": -59.0
+   },
+   "marches_positifs_dev": 5,
+   "marches_positifs_examen": 3,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 247,
+      "moy_pct": 1.044,
+      "gagnants_pct": 47.0,
+      "total_R": 37.0
+     },
+     "examen": {
+      "trades": 229,
+      "moy_pct": 0.12,
+      "gagnants_pct": 42.8,
+      "total_R": 5.2
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 223,
+      "moy_pct": 1.113,
+      "gagnants_pct": 46.2,
+      "total_R": 24.7
+     },
+     "examen": {
+      "trades": 183,
+      "moy_pct": -0.048,
+      "gagnants_pct": 41.5,
+      "total_R": 2.9
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 115,
+      "moy_pct": 3.879,
+      "gagnants_pct": 48.7,
+      "total_R": 23.0
+     },
+     "examen": {
+      "trades": 266,
+      "moy_pct": 0.259,
+      "gagnants_pct": 45.1,
+      "total_R": 25.7
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 295,
+      "moy_pct": 0.994,
+      "gagnants_pct": 43.1,
+      "total_R": 14.1
+     },
+     "examen": {
+      "trades": 191,
+      "moy_pct": 0.539,
+      "gagnants_pct": 48.2,
+      "total_R": 32.2
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 223,
+      "moy_pct": 0.742,
+      "gagnants_pct": 46.6,
+      "total_R": 32.9
+     },
+     "examen": {
+      "trades": 211,
+      "moy_pct": -0.265,
+      "gagnants_pct": 38.9,
+      "total_R": -14.2
+     }
+    }
+   },
+   "verdict": "CONFIRMÉE"
+  }
+ }
+]

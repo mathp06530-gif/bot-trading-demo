@@ -1,0 +1,72 @@
+[
+ {
+  "video_id": "A3xnEIAXvvE",
+  "titre": "Awesome Oscillator Trading Strategy - How an Awesome Indicator can be NOT so... - Forex Day Trading",
+  "n": 0,
+  "nom": "Awesome Oscillator Zero Line Cross with EMA 200",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Awesome Oscillator Zero Line Cross with EMA 200",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ao"
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ao"
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'Awesome Oscillator (ao) n'est pas dans la liste native des indicateurs acceptés de base du JSON mais est clairement décrit dans la vidéo ; le stop loss basé sur le pullback récent est traduit par un extrême sur n bougies."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : ao"
+  }
+ }
+]

@@ -1,0 +1,190 @@
+[
+ {
+  "video_id": "ZOK-sbZnUQU",
+  "titre": "I traded 100 TIMES with the Stochastic Trading Strategy but the win rate was...",
+  "n": 0,
+  "nom": "Stochastic with 200 EMA Trend Filter",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Stochastic with 200 EMA Trend Filter",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "stoch_d",
+      "n": 3
+     }
+    },
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": "<",
+     "b": 20
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "stoch_d",
+      "n": 3
+     }
+    },
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": ">",
+     "b": 80
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "The exact timeframe is not explicitly stated, but 1h is common for these types of backtests."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 59,
+    "moy_pct": -0.32,
+    "gagnants_pct": 30.5,
+    "total_R": -48.3
+   },
+   "examen_2023_2026": {
+    "trades": 71,
+    "moy_pct": 0.033,
+    "gagnants_pct": 39.4,
+    "total_R": -35.8
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 721,
+    "moy_pct": -0.293,
+    "gagnants_pct": 33.0,
+    "total_R": -350.5
+   },
+   "marches_positifs_dev": 1,
+   "marches_positifs_examen": 3,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 4,
+      "moy_pct": 0.17,
+      "gagnants_pct": 25.0,
+      "total_R": -3.0
+     },
+     "examen": {
+      "trades": 14,
+      "moy_pct": -0.052,
+      "gagnants_pct": 35.7,
+      "total_R": -21.8
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 15,
+      "moy_pct": -0.734,
+      "gagnants_pct": 20.0,
+      "total_R": -9.3
+     },
+     "examen": {
+      "trades": 7,
+      "moy_pct": 0.112,
+      "gagnants_pct": 42.9,
+      "total_R": -0.7
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 10,
+      "moy_pct": -0.058,
+      "gagnants_pct": 30.0,
+      "total_R": -3.5
+     },
+     "examen": {
+      "trades": 15,
+      "moy_pct": 0.069,
+      "gagnants_pct": 33.3,
+      "total_R": -5.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 19,
+      "moy_pct": -0.204,
+      "gagnants_pct": 36.8,
+      "total_R": -27.1
+     },
+     "examen": {
+      "trades": 19,
+      "moy_pct": -0.273,
+      "gagnants_pct": 31.6,
+      "total_R": -11.2
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 11,
+      "moy_pct": -0.369,
+      "gagnants_pct": 36.4,
+      "total_R": -5.4
+     },
+     "examen": {
+      "trades": 16,
+      "moy_pct": 0.401,
+      "gagnants_pct": 56.2,
+      "total_R": 2.8
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

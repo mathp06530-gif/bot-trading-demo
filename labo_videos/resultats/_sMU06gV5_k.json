@@ -1,0 +1,59 @@
+[
+ {
+  "video_id": "_sMU06gV5_k",
+  "titre": "my 10 years of trading (not what I expected)",
+  "n": 0,
+  "nom": "VWAP Pullback Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "VWAP Pullback Strategy",
+   "marches_montres": [
+    "Stocks"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "vwap",
+      "n": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "vwap",
+      "n": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "The exact candlestick pattern definition is subjective; the video mentions 'strong bullish candlestick entry pattern'."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: indicateur inconnu : vwap"
+  }
+ }
+]
