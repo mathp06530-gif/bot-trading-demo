@@ -1,0 +1,123 @@
+{
+ "titre": "The Beep Boop Indicator",
+ "resume": "L'auteur présente une version améliorée de son indicateur 'Beep Boop', basé sur le MACD et une moyenne mobile exponentielle (EMA) de 50 périodes. Il détaille les règles d'entrée et de sortie pour le trading, ainsi que les résultats d'un backtest sur 100 trades.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite de 48% sur 100 trades, avec un ratio risque/récompense de 1,5:1.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : Barre verte sur l'indicateur Beep Boop ET prix au-dessus de l'EMA 200 (02:42)",
+   "Vente : Barre rouge sur l'indicateur Beep Boop ET prix en dessous de l'EMA 200 (02:56)",
+   "Sortie : Barre blanche sur l'indicateur Beep Boop (02:08)"
+  ],
+  "reglages": [
+   "EMA 50 (par défaut pour le calcul de l'indicateur)",
+   "EMA 200 (pour la tendance long terme)",
+   "MACD (rapide 12, lente 26, signal 9)"
+  ],
+  "marches_et_unites": [
+   "GBP/USD (montré dans la vidéo)",
+   "Toutes unités de temps (adaptable)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss placé sous le pullback pour un achat, au-dessus pour une vente (02:52)",
+   "Ratio risque/récompense de 1,5:1 (05:38)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si le marché est en range (04:04)",
+   "Utiliser uniquement quand le marché présente des pullbacks relativement petits dans un marché unidirectionnel (04:11)"
+  ],
+  "exemples_montres": [
+   "Backtest de 100 trades avec un solde initial de 10 000, solde final de 12 000 (05:36)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader en période de range (04:04)",
+   "Ignorer la tendance long terme (02:32)"
+  ],
+  "conseils_generaux": [
+   "L'indicateur est utile pour identifier la direction de la tendance (05:02)",
+   "Peut être utilisé en analyse multi-timeframe (05:14)"
+  ],
+  "idees_a_tester": [
+   "Tester l'indicateur sur d'autres paires de devises ou actifs",
+   "Ajuster les périodes de l'EMA pour optimiser les entrées"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Beep Boop Strategy",
+   "marches_montres": [
+    "GBP/USD"
+   ],
+   "unite_de_temps": "4h",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La logique exacte de la 'barre blanche' de l'indicateur Beep Boop n'est pas fournie en code source complet, seulement décrite comme une sortie."
+  }
+ ],
+ "video_id": "X2Al4ymrNb0",
+ "titre_youtube": "I made a trading indicator and it actually WORKS after testing 100 TIMES - Beep Boop Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:56Z"
+}

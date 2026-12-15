@@ -1,0 +1,122 @@
+{
+ "titre": "Trading Rush: Bollinger Bands + RSI Strategy Test",
+ "resume": "Cette vidéo teste une stratégie combinant les bandes de Bollinger et le RSI pour déterminer si leur association améliore les performances. L'auteur conclut que cette combinaison n'est pas rentable et génère de nombreux faux signaux, contrairement à l'utilisation isolée de chaque indicateur.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Testée 100 fois, taux de réussite d'environ 35%, profit global négatif.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : RSI croise au-dessus de 30 (01:42), bougie clôture au-dessus de la bande de Bollinger médiane (01:44).",
+   "Vente : RSI croise au-dessous de 70 (02:06), bougie clôture au-dessous de la bande de Bollinger médiane (02:04)."
+  ],
+  "reglages": [
+   "Bandes de Bollinger : non précisé (standard par défaut)",
+   "RSI : non précisé (standard par défaut)",
+   "Niveaux RSI : 30 et 70"
+  ],
+  "marches_et_unites": [
+   "EUR/USD, unité de temps 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Stop loss achat : en dessous de la bande de Bollinger inférieure (02:31)",
+   "Stop loss vente : au-dessus de la bande de Bollinger supérieure (02:44)",
+   "Objectif : ratio risque/récompense de 1.5:1 (00:17)"
+  ],
+  "filtres_et_exceptions": [
+   "Une simple mèche touchant la bande médiane est considérée comme invalide, une bonne portion de la bougie doit clôturer au-delà (01:58, 02:15)."
+  ],
+  "exemples_montres": [
+   "Plusieurs exemples de trades perdants et gagnants montrés via l'application Trading Rush Backtester (04:00 - 07:00)."
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser cette stratégie dans un marché en tendance forte, car elle est conçue pour le retournement et génère trop de faux signaux en tendance (06:13)."
+  ],
+  "conseils_generaux": [
+   "Toujours backtester une stratégie avant de l'utiliser en conditions réelles (06:39).",
+   "La combinaison d'indicateurs ne garantit pas de meilleurs résultats."
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie avec un filtre de tendance (ex: EMA 200) pour éviter les faux signaux en tendance."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Bollinger Bands + RSI",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 30
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "bb_milieu",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 70
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "bb_milieu",
+      "n": 20,
+      "k": 2,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "bb_bas",
+     "n": 20,
+     "k": 2,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le réglage exact des périodes des indicateurs n'est pas explicitement mentionné, les standards (20, 2 pour BB et 14 pour RSI) ont été supposés."
+  }
+ ],
+ "video_id": "yBjk9r9igcQ",
+ "titre_youtube": "Taking 100 Trades with Bollinger Bands + RSI Trading Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:57Z"
+}
