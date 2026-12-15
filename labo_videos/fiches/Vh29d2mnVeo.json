@@ -1,0 +1,114 @@
+{
+ "titre": "The $100 Million Strategy",
+ "resume": "Cette vidéo présente une stratégie de trading basée sur le suivi de tendance avec une moyenne mobile exponentielle (EMA) de 200 périodes et l'indicateur Supertrend pour identifier les points de retournement. L'auteur a testé cette stratégie 100 fois pour en déterminer le taux de réussite.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "41% de taux de réussite sur 100 tests, ratio risque/récompense de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Utiliser l'EMA 200 pour déterminer la tendance (01:03)",
+   "Achat : Prix au-dessus de l'EMA 200, attendre un retournement du Supertrend (01:07)",
+   "Vente : Prix en dessous de l'EMA 200, attendre un retournement du Supertrend (01:07)",
+   "Entrée : Cassure du point de pivot (niveau de retournement) (01:39)"
+  ],
+  "reglages": [
+   "EMA 200",
+   "Supertrend (réglages par défaut non spécifiés)"
+  ],
+  "marches_et_unites": [
+   "Non spécifiés, graphiques en chandeliers"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss placé au niveau du point de pivot (01:15)",
+   "Ratio risque/récompense de 1.5:1 (01:53)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre de trade si le prix n'est pas du bon côté de l'EMA 200 (01:07)"
+  ],
+  "exemples_montres": [
+   "Plusieurs exemples de trades longs et courts montrés sur le backtester (01:48)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas trader sans regarder la tendance globale (00:47)"
+  ],
+  "conseils_generaux": [
+   "Utiliser des indicateurs pour rendre les décisions moins subjectives"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie avec différents ratios risque/récompense"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "The $100 Million Strategy",
+   "marches_montres": [],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Les réglages exacts du Supertrend (période et multiplicateur) ne sont pas explicitement mentionnés, et l'unité de temps n'est pas précisée."
+  }
+ ],
+ "video_id": "Vh29d2mnVeo",
+ "titre_youtube": "I tested $100 MILLION Strategy 100 TIMES",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T18:13Z"
+}
