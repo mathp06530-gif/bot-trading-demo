@@ -1,0 +1,122 @@
+{
+ "titre": "The Moving Average Channel Trading Strategy",
+ "resume": "Cette vidéo présente une stratégie de trading basée sur un canal de moyennes mobiles (SMA High et SMA Low) combinée à une moyenne mobile de plus longue période (comme l'EMA 200) pour filtrer la tendance de fond. L'auteur explique comment configurer les deux moyennes mobiles et utiliser les cassures de bougies pour entrer en position à l'achat ou à la vente.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Pour créer un canal de moyenne mobile, tracer une SMA avec length 20 calculée sur le high, et une SMA avec length 20 calculée sur le low (00:34)",
+   "Dans une tendance haussière, un signal d'achat est déclenché quand le prix s'ouvre et se ferme au-dessus du canal de moyenne mobile (01:52)",
+   "Dans une tendance baissière, un signal de vente est déclenché quand le prix s'ouvre et se ferme en dessous du canal de moyenne mobile (02:14)",
+   "Utiliser une moyenne mobile à plus long terme comme la 200 EMA pour définir la direction de la tendance à long terme (01:57)",
+   "En tendance haussière, ignorer tous les signaux de vente (02:09)",
+   "En tendance baissière, ignorer tous les signaux d'achat (02:29)",
+   "Pour un achat, placer le stop-loss en dessous du pullback (02:05)",
+   "Pour une vente, placer le stop-loss au-dessus du pullback (02:20)"
+  ],
+  "reglages": [
+   "Première SMA (haut) : longueur 20, source high (00:34)",
+   "Seconde SMA (bas) : longueur 20, source low (00:34)",
+   "Moyenne mobile de tendance à long terme : 200 EMA (01:57)"
+  ],
+  "marches_et_unites": [
+   "Graphiques de trading montrés sur diverses unités de temps, souvent la période 20 pour les mouvements à court terme (01:42)"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss placé en dessous du pullback pour un achat (02:05)",
+   "Stop-loss placé au-dessus du pullback pour une vente (02:20)"
+  ],
+  "filtres_et_exceptions": [
+   "Ignorer les entrées lorsque le prix se trouve entre les deux moyennes mobiles du canal (01:47)",
+   "Filtrer les faux signaux en utilisant une EMA 200 pour s'aligner avec la tendance de fond (02:37)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Ne pas trader lorsque le prix est coincé entre les deux moyennes mobiles du canal (01:49)",
+   "Ne pas prendre de positions contraires à la tendance de fond définie par la 200 EMA (02:09)"
+  ],
+  "conseils_generaux": [
+   "Ajuster la période des moyennes mobiles selon la réactivité souhaitée : une période plus courte réagit plus vite, une période plus longue réagit plus lentement (01:26)"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie sur 100 trades pour trouver son taux de réussite (02:54)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Moving Average Channel Strategy",
+   "marches_montres": [],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 20,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 20,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le positionnement exact du stop loss par rapport aux pullbacks est décrit de manière textuelle sans formule mathématique rigoureuse, et l'utilisation de SMA High et Low combinées n'est pas entièrement formalisable via les indicateurs standards basiques."
+  }
+ ],
+ "video_id": "sftRqlaYVMA",
+ "titre_youtube": "These Ridiculously Simple Moving Averages that NEVER touch each other... Day Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:16Z"
+}

@@ -1,0 +1,96 @@
+{
+ "titre": "McGinley Dynamic Crossover Strategy Test",
+ "resume": "Cette vidéo teste la stratégie de croisement à 100 reprises en comparant la moyenne mobile McGinley Dynamic avec des moyennes mobiles exponentielles (EMA) et simples (SMA). L'auteur analyse les performances et les différences de comportement sur les unités de temps de 30 minutes.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, winrate de 43%, ratio reward-risk de 1.5 à 1 sur le compte-rendu",
+ "notes": {
+  "regles_exactes": [
+   "Entrée en achat lorsque la ligne McGinley Dynamic rapide croise au-dessus de la ligne McGinley Dynamic lente (01:28)",
+   "Entrée en vente lorsque la ligne McGinley Dynamic rapide croise en dessous de la ligne McGinley Dynamic lente (01:28)"
+  ],
+  "reglages": [
+   "Stratégie testée avec McGinley Dynamic 9 et 21 (comparée aux EMA 9/21, EMA 18/42, SMA 9/21)",
+   "100 trades backtestés"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY",
+   "Unité de temps : 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Ratio reward-risk 1.5 : 1"
+  ],
+  "filtres_et_exceptions": [
+   "Les moyennes mobiles plus lentes réagissent plus lentement au prix, générant moins de faux signaux mais aussi des entrées plus tardives."
+  ],
+  "exemples_montres": [
+   "Graphiques de backtest avec affichage des trades gagnants et perdants sur interface Trading Rush"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser des longueurs inadaptées sur des unités de temps où l'indicateur se comporte comme une demi-longueur d'EMA."
+  ],
+  "conseils_generaux": [
+   "Tester les indicateurs sur un grand nombre de trades avant de tirer des conclusions définitives."
+  ],
+  "idees_a_tester": [
+   "Comparer les performances du McGinley Dynamic avec d'autres périodes de moyennes mobiles."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "McGinley Dynamic Crossover 9/21",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "ema",
+      "n": 21,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "ema",
+      "n": 21,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "L'indicateur McGinley Dynamic n'est pas disponible directement dans la syntaxe standard, les EMA sont utilisées comme approximation pédagogique dans le JSON."
+  }
+ ],
+ "video_id": "lAKarWoMGXs",
+ "titre_youtube": "EMA vs DYNAMIC Moving Average tested 100 TIMES and this happened? Day Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:20Z"
+}

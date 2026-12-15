@@ -1,0 +1,43 @@
+{
+ "titre": "The McGinley Dynamic Indicator Compared to Normal Moving Averages",
+ "resume": "Analyse comparative du dynamisme du filtre McGinley Dynamic par rapport à l'EMA classique sur différentes unités de temps et marchés, montrant que les différences s'estompent sur les petites unités de temps mais se distinguent nettement sur les unités journalières et supérieures.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "00:04 Comparaison 50 EMA et 50 McGinley Dynamic sur graphique 30 minutes.",
+   "01:40 Comparaison 50 McGinley Dynamic et 100 EMA sur graphique 30 minutes montrant des courbes quasi identiques.",
+   "03:52 Sur le graphique journalier (1D), le McGinley Dynamic s'ajuste mieux aux mouvements de prix (ranging, trending, mouvements soudains) par rapport à une EMA de longueur double."
+  ],
+  "reglages": [
+   "EMA 50, EMA 100",
+   "McGinley Dynamic 50",
+   "EMA 40, McGinley Dynamic 20"
+  ],
+  "marches_et_unites": [
+   "Forex (EUR/JPY)",
+   "Stock",
+   "Unités de temps : 1m, 30m, 4h, 1D"
+  ],
+  "gestion_du_risque": [],
+  "filtres_et_exceptions": [
+   "Le McGinley Dynamic se comporte quasiment comme une EMA double longueur sur les petites unités de temps (30m et inférieures sur Forex/Stock)."
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Penser que le McGinley Dynamic offre un avantage majeur sur les unités de temps courtes (30m et en dessous) face à une EMA de longueur doublée."
+  ],
+  "conseils_generaux": [
+   "Utiliser le McGinley Dynamic de préférence sur les unités de temps supérieures (journalier et plus) pour bénéficier de son adaptation à la vitesse de déplacement du prix."
+  ],
+  "idees_a_tester": [
+   "Tester une stratégie de suivi de tendance basée sur le McGinley Dynamic sur le graphique journalier (1D) en comparant avec un double EMA."
+  ]
+ },
+ "strategies": [],
+ "video_id": "g3lgW2itn1E",
+ "titre_youtube": "McGinley Dynamic Indicator is a LIE!! How to actually use McGinley Dynamic Trading Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:20Z"
+}
