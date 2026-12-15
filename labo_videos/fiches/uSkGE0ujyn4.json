@@ -1,0 +1,142 @@
+{
+ "titre": "RSI + ADX Trading Strategy Tested 100 Times",
+ "resume": "Vidéo de test de la stratégie combinant RSI, ADX et EMA 200 sur 100 trades, concluant à un très mauvais taux de réussite (36%).",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades, taux de réussite de 36%, 13 pertes d'affilée, TR Score 16.5 sur 50",
+ "notes": {
+  "regles_exactes": [
+   "Entrée achat : le RSI (14) croise au-dessus de 70, le prix est au-dessus de l'EMA 200, l'ADX est au-dessus de 25 (04:09)",
+   "Entrée vente : le RSI (14) croise au-dessous de 30, le prix est au-dessous de l'EMA 200, l'ADX est au-dessus de 25 (04:43)",
+   "Stop loss achat : sous l'EMA 21 (04:36)",
+   "Stop loss vente : au-dessus de l'EMA 21 (05:03)"
+  ],
+  "reglages": [
+   "RSI : période 14, niveaux 70 et 30",
+   "ADX : période 14, niveau 25",
+   "EMA tendance : période 200",
+   "EMA stop-loss : période 21"
+  ],
+  "marches_et_unites": [
+   "US Dollar / Canadian Dollar (USD/CAD)",
+   "Unité de temps montrée : 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Stop loss basé sur l'EMA 21",
+   "Ratio risque/récompense non fixe mentionné à 1.5 pour 1 de façon générale (07:49)"
+  ],
+  "filtres_et_exceptions": [
+   "L'ADX doit être supérieur à 25 pour filtrer les marchés en range",
+   "L'EMA 200 sert de filtre de tendance long terme"
+  ],
+  "exemples_montres": [
+   "Trade long gagnant (05:15)",
+   "Trade court gagnant (05:32)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser le RSI en surachat/survente de manière classique dans un marché en range avec prise de contre-tendance"
+  ],
+  "conseils_generaux": [
+   "Mélanger des indicateurs sans logique adaptée donne de mauvais résultats",
+   "Le RSI seul donne de faux signaux en tendance et en range"
+  ],
+  "idees_a_tester": [
+   "Combiner RSI, ADX et EMA 200 pour trader dans le sens de la tendance"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "RSI + ADX + EMA 200",
+   "marches_montres": [
+    "USDCAD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 70
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "adx",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 25
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 30
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "adx",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 25
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "ema",
+     "n": 21,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": null
+  }
+ ],
+ "video_id": "uSkGE0ujyn4",
+ "titre_youtube": "I tested RSI + ADX Trading Strategy 100 TIMES and you should... ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:25Z"
+}

@@ -1,0 +1,113 @@
+{
+ "titre": "Chaikin Oscillator Trading Strategy Test",
+ "resume": "Cette vidéo teste une stratégie basée sur l'oscillateur de Chaikin, modifiée par l'ajout d'une moyenne mobile exponentielle (EMA) 200 pour filtrer la tendance. L'auteur effectue un backtest sur 100 trades pour évaluer la performance, le taux de réussite et la fiabilité de cette approche.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, taux de réussite de 47%, ratio risque/récompense de 1.5:1, timeframe 30 minutes, paire EUR/JPY",
+ "notes": {
+  "regles_exactes": [
+   "Achat : Chaikin Oscillator croise au-dessus de 0 ET prix au-dessus de l'EMA 200 (02:12, 03:08)",
+   "Vente : Chaikin Oscillator croise au-dessous de 0 ET prix au-dessous de l'EMA 200 (02:17, 03:19)",
+   "Condition supplémentaire : La bougie entière doit être au-dessus ou au-dessous de l'EMA 200 (03:30)"
+  ],
+  "reglages": [
+   "EMA 200",
+   "Chaikin Oscillator (réglages par défaut non spécifiés, généralement 3 et 10)"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY, 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Stop loss : en dessous du pullback pour un achat, au-dessus du pullback pour une vente (03:15, 03:25)",
+   "Ratio risque/récompense : 1.5:1 (05:42)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si le prix n'est pas clairement au-dessus ou au-dessous de l'EMA 200",
+   "Éviter les marchés en range (utiliser l'indicateur Alligator pour filtrer)"
+  ],
+  "exemples_montres": [
+   "Trade d'achat EUR/JPY : entrée à la clôture de la bougie, stop sous le swing low, objectif 1.5x le risque (03:40)",
+   "Trade de vente EUR/JPY : entrée à la clôture de la bougie, stop au-dessus du swing high, objectif 1.5x le risque (03:52)"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre tous les signaux sans filtrer la tendance (02:54)",
+   "Trader dans des marchés en range sans filtre de volatilité"
+  ],
+  "conseils_generaux": [
+   "La discipline est cruciale pour suivre les règles de backtest",
+   "Utiliser des indicateurs de tendance pour éviter les faux signaux dans les marchés latéraux"
+  ],
+  "idees_a_tester": [
+   "Combiner le Chaikin Oscillator avec l'indicateur Alligator pour filtrer les périodes de range"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Chaikin Oscillator + 200 EMA",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "chaikin_oscillator",
+      "n": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "chaikin_oscillator",
+      "n": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Les paramètres exacts du Chaikin Oscillator ne sont pas explicités, les valeurs par défaut de TradingView sont supposées."
+  }
+ ],
+ "video_id": "FGZVQwR9SuQ",
+ "titre_youtube": "BEST CHAIKIN Trading Strategy that actually makes MONEY after 100 TRADES !! - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:37Z"
+}
