@@ -1,0 +1,121 @@
+{
+ "titre": "Does Fibonacci Trading Strategy Even Work?",
+ "resume": "Cette vidéo analyse la pertinence de l'outil de retracement de Fibonacci en le testant 100 fois sur des données historiques. L'auteur conclut que Fibonacci n'a pas de valeur prédictive intrinsèque et que ses niveaux ne fonctionnent que par prophétie autoréalisatrice, recommandant plutôt des indicateurs basés sur des données de marché réelles.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 tests effectués, résultats : 23.6% (6%), 38.2% (18%), 50% (14%), 61.8% (15%), 78.6% (14%), 100%+ (33%).",
+ "notes": {
+  "regles_exactes": [
+   "Utiliser l'indicateur ZigZag pour identifier les swings (05:20)",
+   "Tracer Fibonacci du swing low au swing high (05:22)",
+   "Entrer en trade si le prix revient vers un niveau Fibonacci (06:12)",
+   "Considérer un niveau Fibonacci valide si le prix rebondit à +/- 5% du niveau (06:15)",
+   "Utiliser une EMA 200 pour déterminer la tendance (06:24)",
+   "Le swing high doit être plus haut que le précédent en tendance haussière (06:38)"
+  ],
+  "reglages": [
+   "EMA 200 (06:24)",
+   "Niveaux Fibonacci : 23.6, 38.2, 50, 61.8, 78.6, 100 (02:04)"
+  ],
+  "marches_et_unites": [
+   "Euro/Yen (EUR/JPY) en unité de temps 30 minutes (00:16)"
+  ],
+  "gestion_du_risque": [
+   "Non spécifié"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si le prix ne réagit pas à moins de 5% du niveau Fibonacci (06:15)",
+   "Ignorer les swings qui ne suivent pas la tendance de l'EMA 200 (06:30)"
+  ],
+  "exemples_montres": [
+   "Plusieurs exemples de tracés Fibonacci sur EUR/JPY 30m (05:40)"
+  ],
+  "erreurs_a_eviter": [
+   "Croire que Fibonacci a une valeur mathématique intrinsèque dans les marchés financiers (03:13)",
+   "Se fier à des niveaux trop nombreux qui créent de la confusion (04:30)",
+   "Backtester manuellement sans règles strictes de swing (04:50)"
+  ],
+  "conseils_generaux": [
+   "Privilégier des indicateurs basés sur le volume ou des données réelles comme le VWAP (03:28)",
+   "La discipline et le backtesting rigoureux sont essentiels (08:10)"
+  ],
+  "idees_a_tester": [
+   "Combiner le ZigZag avec des zones de support/résistance classiques plutôt que Fibonacci"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Fibonacci Retracement Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "plus_bas",
+      "n": 5
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "plus_haut",
+      "n": 5
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La définition exacte du swing high/low via ZigZag n'est pas paramétrée numériquement, et la sortie n'est pas explicitement définie par un RR fixe dans la vidéo."
+  }
+ ],
+ "video_id": "26s8e-92AzY",
+ "titre_youtube": "I tested Fibonacci Trading Strategy 100 TIMES to find the truth about Fibonacci Retracements",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:07Z"
+}

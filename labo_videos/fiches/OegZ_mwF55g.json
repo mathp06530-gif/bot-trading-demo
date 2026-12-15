@@ -1,0 +1,46 @@
+{
+ "titre": "Test de la stratégie de l'Englobante Baissière",
+ "resume": "Cette vidéo teste la fiabilité du pattern en chandelier 'Englobante Baissière' sur 100 trades. L'auteur conclut que ce pattern seul n'est pas une stratégie complète, mais qu'il est plus efficace lorsqu'il est utilisé dans le sens d'une tendance forte ou après un pullback.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Taux de réussite de 56% sur 100 trades testés sur l'Euro/JPY en unité de temps journalière.",
+ "notes": {
+  "regles_exactes": [
+   "Le pattern est une bougie baissière (rouge) dont le corps englobe totalement le corps de la bougie précédente (verte) (01:04)",
+   "Le pattern est utilisé pour prédire un mouvement baissier à court terme (01:07)"
+  ],
+  "reglages": [
+   "Moyenne mobile exponentielle (EMA) 200 périodes pour déterminer la tendance (01:58)"
+  ],
+  "marches_et_unites": [
+   "Euro/JPY (EURJPY)",
+   "Unité de temps : Journalier (Daily)"
+  ],
+  "gestion_du_risque": [
+   "Aucune règle de stop-loss ou de take-profit précise n'est fournie, l'auteur précise que ce n'est pas une stratégie complète (00:55)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader lorsque l'action des prix est 'hachée' (choppy) (03:07)",
+   "Le pattern est plus efficace lorsqu'il est formé près ou juste après un pullback dans une tendance baissière (02:30)",
+   "Utiliser la moyenne mobile 200 pour confirmer la tendance (01:58)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Trader le pattern dans un marché sans tendance claire ou 'haché' (03:07)",
+   "Considérer le pattern seul comme une stratégie de trading complète (00:55)"
+  ],
+  "conseils_generaux": [
+   "Les patterns en chandeliers ne sont que des indicateurs de direction à court terme et non des systèmes de trading complets (00:55)",
+   "La discipline et la compréhension du contexte de marché (tendance) sont essentielles (02:10)"
+  ],
+  "idees_a_tester": [
+   "Combiner l'englobante baissière avec un indicateur de tendance comme l'EMA 200 pour filtrer les signaux (02:05)",
+   "Ne prendre que les signaux d'englobante baissière qui surviennent après un pullback dans une tendance baissière confirmée (02:30)"
+  ]
+ },
+ "strategies": [],
+ "video_id": "OegZ_mwF55g",
+ "titre_youtube": "I took 100 Trades with Bearish Engulfing Candlestick Pattern",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:08Z"
+}

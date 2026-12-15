@@ -1,0 +1,51 @@
+{
+ "titre": "What is the Best Timeframe for Day Trading? (Forex and Stocks)",
+ "resume": "Cette vidéo analyse le meilleur time frame pour le day trading sur le forex et les actions. L'auteur explique pourquoi les petites unités de temps (1-2 minutes) comportent du bruit et des spreads importants, recommande 5, 10 et 15 minutes pour l'intraday, et 30 minutes ou plus pour identifier la tendance globale.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Regle 1 (02:46): Regarder la tendance à long terme sur l'unité de temps 30 minutes en utilisant une EMA 200.",
+   "Regle 2 (02:56): Marquer les zones de support et résistance clairement visibles sur le 30 minutes.",
+   "Regle 3 (04:27): Une fois la tendance trouvée sur le 30 minutes, basculer sur le 15 minutes (ou 10 min, ou 5 min) pour chercher des signaux d'entrée dans la direction de la tendance 30 min.",
+   "Regle 4 (05:25): Calculer le take profit avant d'entrer en position pour s'assurer qu'il est atteignable avant la clôture du marché.",
+   "Regle 5 (05:41): Pour le Forex, si l'on trade pendant une session spécifique ou un overlap, réduire le ratio risque/récompense si le prix manque de temps pour faire un grand mouvement."
+  ],
+  "reglages": [
+   "EMA 200 (02:52)",
+   "Unités de temps testées / conseillées : 5 minutes, 10 minutes, 15 minutes, 30 minutes (03:22)"
+  ],
+  "marches_et_unites": [
+   "Forex et Actions",
+   "1 minute, 2 minutes, 5 minutes, 10 minutes, 15 minutes, 30 minutes, 1 heure, 4 heures, 1 jour"
+  ],
+  "gestion_du_risque": [
+   "Calculer le take profit avant d'entrer (05:26)",
+   "Ne pas placer les objectifs de profit trop loin sous peine de ne pas être atteints avant la clôture (05:32)",
+   "Réduire le ratio risque/récompense sur le Forex si le trade se fait pendant une session spécifique ou un overlap court (05:41)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les unités de temps 1 minute et 2 minutes sur le Forex en raison du bruit excessif et des spreads importants lors des changements de session (01:00, 01:23, 01:38)",
+   "Ne pas acheter à la résistance du 30 minutes si l'on trade sur une unité inférieure (03:02)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Trader sur des time frames trop faibles (1-2 min) avec du bruit et des spreads élevés (01:00)",
+   "Rester bloqué dans un trade trop longtemps sur des unités trop élevées (01:52)",
+   "Placer des objectifs de profit trop éloignés (05:31)"
+  ],
+  "conseils_generaux": [
+   "Il n'y a pas de meilleur time frame unique, mais 5, 10 et 15 minutes sont les plus confortables pour l'intraday (00:03, 06:04)",
+   "Utiliser une unité supérieure (30 min) pour déterminer la tendance globale et des unités inférieures pour exécuter (04:27)"
+  ],
+  "idees_a_tester": [
+   "Utiliser l'indicateur MACD sur les unités 15m, 10m ou 5m dans le sens de la tendance de l'EMA 200 en 30m"
+  ]
+ },
+ "strategies": [],
+ "video_id": "QKx8XZONwMI",
+ "titre_youtube": "Best Day Trading Timeframe That Actually Gets High Win Rate",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:03Z"
+}
