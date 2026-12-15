@@ -1,0 +1,119 @@
+{
+ "titre": "Test de la stratégie MACD 200 fois dans un bon vs mauvais marché (Trading Rush)",
+ "resume": "L'auteur teste la stratégie de trading MACD 100 fois dans un marché fortement haussier et 100 fois dans un marché en range ou haché. Les résultats montrent un taux de réussite de 60% dans un marché très favorable contre seulement 32% dans un marché défavorable, démontrant l'importance du filtrage des conditions de marché.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades testés sur Gold (XAUUSD) en 30m. Marché favorable : 60% de réussite (60 gagnés / 40 perdus). Marché défavorable : 32% de réussite (32 gagnés / 68 perdus). Ratio R/R 1:1,5.",
+ "notes": {
+  "regles_exactes": [
+   "02:29 - Unité de temps d'entrée : 30 minutes",
+   "02:32 - Filtre de tendance 30m : Le prix doit être au-dessus de la 200 EMA pour un signal d'achat",
+   "02:37 - Signal d'entrée : La ligne MACD doit croiser au-dessus de la ligne de signal",
+   "02:41 - Condition supplémentaire MACD : Le croisement doit avoir lieu sous la ligne zero du MACD",
+   "01:26 - Filtre macro (bon marché) : Sur le graphique journalier (1D), le prix doit rester au-dessus de la 9 EMA et former des plus hauts/plus bas plus hauts",
+   "02:54 - Le Stop Loss est placé sous le dernier plus bas du pullback (creux de la tendance)",
+   "02:57 - Le Take Profit est fixé à 1.5 fois la distance du Stop Loss (Ratio Risk/Reward 1.5:1)"
+  ],
+  "reglages": [
+   "MACD : Rapide 12, Lente 26, Signal 9",
+   "EMA 200 (sur 30m)",
+   "EMA 9 (sur 1D)"
+  ],
+  "marches_et_unites": [
+   "Gold Spot / U.S. Dollar (XAUUSD) en 30m (entrée) et 1D (filtre de tendance)"
+  ],
+  "gestion_du_risque": [
+   "Stop Loss au niveau du pullback précédent",
+   "Take Profit à 1.5x la valeur du Stop Loss (RR 1.5:1)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre de trade d'achat si le croisement MACD se produit au-dessus de la ligne zéro",
+   "Éviter de trader lorsque le marché est en range, plat ou sous la 9 EMA Daily (marché choppy)"
+  ],
+  "exemples_montres": [
+   "03:44 - Test en Bon Marché : 60% win rate (60 gagnés / 40 perdus), profit net important",
+   "05:04 - Test en Mauvais Marché : 32% win rate (32 gagnés / 68 perdus), perte du capital"
+  ],
+  "erreurs_a_eviter": [
+   "Appliquer une stratégie de suivi de tendance (MACD) dans un marché sans tendance ou en consolidation",
+   "Ne pas tenir compte de la tendance sur l'unité de temps supérieure"
+  ],
+  "conseils_generaux": [
+   "Le filtrage des marchés sans tendance est crucial pour maintenir un taux de réussite élevé",
+   "Un ratio Risk/Reward de 1.5:1 nécessite un taux de victoire supérieur à 40% pour être à l'équilibre"
+  ],
+  "idees_a_tester": [
+   "Utiliser la 9 EMA Daily pour filtrer l'accès aux stratégies de suivi de tendance en 30 minutes"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Stratégie MACD 30m + Filtre 200 EMA",
+   "marches_montres": [
+    "Gold Spot / U.S. Dollar (XAUUSD)"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le filtre de tendance macro 1D (Prix > 9 EMA Daily + absence de range visuel) requiert une analyse multi-timeframe."
+  }
+ ],
+ "video_id": "B7jrlVeis6k",
+ "titre_youtube": "I Tested MACD 200 TIMES (Brutal Test) ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:09Z"
+}

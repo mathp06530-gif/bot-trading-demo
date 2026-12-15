@@ -1,0 +1,117 @@
+{
+ "titre": "I Tested %B Bollinger Bands Strategy 200 Times",
+ "resume": "L'auteur teste la stratégie de cassure des bandes de Bollinger (%B) 200 fois sur l'Or (XAUUSD) : 100 fois dans un marché fortement haussier et 100 fois dans un marché indécis/défavorable. La stratégie consiste à acheter lorsque le prix clôture au-dessus de la bande de Bollinger supérieure en tendance haussière (prix au-dessus de la 200 EMA).",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades testés sur Gold (XAUUSD). Marché très favorable : 76% de réussites (+90% de profit sans compounding). Marché très défavorable : 42% de réussites (proche du seuil de rentabilité de 40%). Ratio Risque/Rendement fixe de 1:1.5.",
+ "notes": {
+  "regles_exactes": [
+   "01:19 - Filtre marché 1D : le prix doit être au-dessus de la MME 9 (9 EMA) sur l'unité 1 jour et afficher des sommets/creux plus hauts.",
+   "02:14 - Unité de temps d'exécution : 30 minutes.",
+   "03:24 - Filtre de tendance 30m : le prix doit être au-dessus de la 200 EMA.",
+   "02:57 - Signal d'achat : prendre position à la clôture de la première bougie qui clôture au-dessus de la bande de Bollinger supérieure (ou lorsque %B > 1.0).",
+   "03:11 - Stop Loss : placé sous le dernier creux de swing / pullback de la tendance.",
+   "03:18 - Objectif de profit : 1,5 fois la distance du Stop Loss (Ratio R/R = 1,5)."
+  ],
+  "reglages": [
+   "Bandes de Bollinger : Période 20, Écart-type 2.0 (réglages par défaut)",
+   "Indicateur %B : Période 20, Écart-type 2.0 (niveau 1.0 correspondant à la bande supérieure)",
+   "Moyenne mobile exponentielle (30m) : 200 EMA",
+   "Moyenne mobile exponentielle (1D) : 9 EMA"
+  ],
+  "marches_et_unites": [
+   "Gold Spot / US Dollar (XAUUSD) en 30m (avec filtre de tendance sur le graphique journalier 1D)"
+  ],
+  "gestion_du_risque": [
+   "Stop Loss sous le dernier creux (swing low)",
+   "Take Profit à 1.5x la distance du Stop Loss",
+   "Ratio Risque/Rendement : 1:1.5"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si le prix n'est pas clairement au-dessus de la 200 EMA.",
+   "Ne pas trader dans un marché latéral, lent ou indécis (range/choppy)."
+  ],
+  "exemples_montres": [
+   "02:16 - Trade d'achat sur XAUUSD 30m lors d'une forte impulsion haussière franchissant la bande supérieure de Bollinger au-dessus de la 200 EMA."
+  ],
+  "erreurs_a_eviter": [
+   "Prendre trop de signaux rapprochés au sommet d'une tendance qui commence à s'épuiser (spam de signaux).",
+   "Utiliser cette stratégie de cassure dans des marchés sans tendance nette."
+  ],
+  "conseils_generaux": [
+   "L'indicateur %B permet de repérer plus facilement et sans ambiguïté la bougie exacte qui clôture hors des bandes de Bollinger.",
+   "La sélection de la condition de marché (marché en tendance forte) est le facteur numéro 1 pour obtenir un taux de réussite élevé."
+  ],
+  "idees_a_tester": [
+   "Ajouter un filtre temporel ou un nombre minimal de bougies entre deux signaux pour éviter les entrées consécutives trop rapprochées."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Bollinger Bands %B Breakout Strategy",
+   "marches_montres": [
+    "Gold Spot / US Dollar (XAUUSD)"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "bb_haut",
+      "n": 20,
+      "k": 2.0,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 1
+     },
+     "op": "<",
+     "b": {
+      "ind": "bb_haut",
+      "n": 20,
+      "k": 2.0,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le filtre supérieur sur le graphique 1D (prix au-dessus de la 9 EMA journalière en tendance haussière) est un filtre visuel et multi-timeframe."
+  }
+ ],
+ "video_id": "8_QWC2KzRUA",
+ "titre_youtube": "I TESTED Highest Win Rate Strategy 200 TIMES (Unbelievable) ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:06Z"
+}

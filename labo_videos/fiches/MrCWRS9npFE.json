@@ -1,0 +1,159 @@
+{
+ "titre": "Test du Trailing Stop-Loss vs Objectif Fixe (Stratégie MACD)",
+ "resume": "L'auteur teste l'impact de l'utilisation d'un Trailing Stop-Loss (basé sur le Parabolic SAR) sur une stratégie de suivi de tendance MACD sur 100 trades (BTC/USD 30m). Les résultats montrent que le trailing stop réduit le taux de réussite (de 62% à 46%) et le profit global (de 55% à 35%) dans une tendance à long terme en raison des retracements de court terme. Le trailing stop reste néanmoins efficace pour capturer le momentum rapide sur de plus petites unités de temps.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés sur BTC/USD 30m. Stratégie classique (objectif fixe RR 1.5:1) : 62% winrate, +55% de profit. Stratégie avec Trailing Stop (Parabolic SAR) : 46% winrate, +35% de profit. Risque par trade : 1%.",
+ "notes": {
+  "regles_exactes": [
+   "00:55 : Tendance définie par la 200 EMA. Si le prix est au-dessus -> Tendance haussière (achats uniquement). Si le prix est en-dessous -> Tendance baissière (ventes uniquement).",
+   "01:03 : Signal d'achat : la ligne MACD croise au-dessus de la ligne Signal en-dessous de la ligne zéro.",
+   "01:13 : Signal de vente : la ligne MACD croise en-dessous de la ligne Signal au-dessus de la ligne zéro.",
+   "01:11 : Stop-loss initial placé au niveau du dernier pullback (swing low / swing high).",
+   "01:27 : Déplacement du stop-loss en mode Trailing Stop au niveau des points du Parabolic SAR à chaque nouvelle bougie.",
+   "02:02 : Pas d'objectif de profit fixe lorsque le trailing stop est actif : la sortie se fait quand le prix touche le trailing stop."
+  ],
+  "reglages": [
+   "EMA : 200 périodes",
+   "MACD : 12 (rapide), 26 (lente), 9 (signal)",
+   "Parabolic SAR : 0.02 (step), 0.2 (max)"
+  ],
+  "marches_et_unites": [
+   "BTC/USD en unité de temps 30 minutes (30m)"
+  ],
+  "gestion_du_risque": [
+   "Risque fixe de 1% du capital par trade.",
+   "Stop-loss initial sous le pullback.",
+   "Pas d'objectif fixe en version trailing stop, sortie sur toucher du Parabolic SAR.",
+   "En version classique : objectif avec un ratio risque/récompense de 1.5:1."
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas appliquer systématiquement un trailing stop sur les stratégies de suivi de tendance long terme : le bruit de court terme fait sortir prématurément.",
+   "Réserver le trailing stop pour le trading de momentum court terme ou sur des UT plus petites."
+  ],
+  "exemples_montres": [
+   "00:20 : Backtest 100 trades MACD objectif fixe 1.5:1 -> Winrate 62%, Profit +55%",
+   "02:18 : Backtest 100 trades MACD Trailing Stop SAR -> Winrate 46%, Profit +35%",
+   "02:40 : Comparaison stratégie RSI(2) -> Winrate 46%, Profit +15%"
+  ],
+  "erreurs_a_eviter": [
+   "Placer un trailing stop trop serré dans un marché tendance mais volatil qui réalise des respirations normales."
+  ],
+  "conseils_generaux": [
+   "Adapter le mode de sortie à l'objectif : profit fixe pour capter les grands mouvements de tendance sans se faire sortir par la volatilité, trailing stop pour sécuriser les mouvements de momentum explosifs."
+  ],
+  "idees_a_tester": [
+   "Utiliser le Parabolic SAR comme trailing stop uniquement après le franchissement d'un premier niveau de profit (ex: 1:1 RR)."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD Trend + Trailing Stop Parabolic SAR",
+   "marches_montres": [
+    "BTC/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le stop loss initial est placé sous le pullback (swing low/high). Une fois en position, le stop est actualisé à chaque bougie en suivant le Parabolic SAR (0.02, 0.2)."
+  }
+ ],
+ "video_id": "MrCWRS9npFE",
+ "titre_youtube": "I TESTED Trailing Stop Loss 100 TIMES... but this happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:11Z"
+}
