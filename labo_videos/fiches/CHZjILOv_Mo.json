@@ -1,0 +1,128 @@
+{
+ "titre": "Bullish Engulfing Pattern Tested 100 Times",
+ "resume": "Test de la figure de chandelier Englobant Haussier (Bullish Engulfing) 100 fois sur le marché des changes en unité journalière (1d), filtré avec une EMA 200.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Winrate de 54% sur 100 trades testés (54 gagnants, 46 perdants), avec 8 gains d'affilée max et 5 pertes max d'affilée.",
+ "notes": {
+  "regles_exactes": [
+   "Le pattern Englobant Haussier est composé de 2 chandeliers : une petite bougie rouge suivie d'une grande bougie verte qui englobe entièrement le corps de la précédente (00:27)",
+   "Entrée à l'ouverture du jour suivant après la formation du pattern Englobant Haussier (06:18)",
+   "Filtre de tendance : le prix doit être au-dessus de la moyenne mobile exponentielle 200 périodes (EMA 200) (03:15)"
+  ],
+  "reglages": [
+   "EMA 200 (200 périodes)",
+   "Unité de temps : Journalier (1d)"
+  ],
+  "marches_et_unites": [
+   "Forex / Actions",
+   "Unité de temps : Journalier (1d)"
+  ],
+  "gestion_du_risque": [
+   "Pas de stop loss ni d'objectif fixes définis explicitement dans la vidéo, sortie basée sur le jour suivant (durée 1 bougie) (02:54)",
+   "Gestion via une application de backtest (Trading Rush Back-Tester) avec un capital de départ de 10000"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader si la bougie englobante est trop grande (mouvement déjà fait, risque de stop loss important) (04:00)",
+   "Ne pas trader sans confirmation d'un retournement de tendance à long terme (utiliser EMA 200 ou supports/résistances)"
+  ],
+  "exemples_montres": [
+   "Backtests multiples montrant des winrates variables selon les filtres (100% sur 1 trade, 80% sur 5 trades, 54% au total sur 100 trades)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader le pattern d'englobement haussier seul sans filtre de tendance à long terme",
+   "Ignorer le volume : un volume élevé sur la bougie englobante augmente la probabilité de succès mais peut causer un stop loss plus large",
+   "Ne pas placer de take profit ou stop loss précis puisque le pattern est à court terme"
+  ],
+  "conseils_generaux": [
+   "Toujours combiner les chandeliers japonais avec un indicateur de tendance à long terme (comme l'EMA 200 ou des zones de support/résistance) pour de meilleurs résultats"
+  ],
+  "idees_a_tester": [
+   "Combiner l'englobant haussier avec l'indicateur Alligator ou des zones de support/résistance",
+   "Vérifier si le volume de la bougie englobante est supérieur à la moyenne et si le chandelier englobe également la mèche de la bougie précédente"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Bullish Engulfing avec EMA 200",
+   "marches_montres": [
+    "Forex",
+    "Actions"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 1
+     },
+     "op": "<",
+     "b": {
+      "ind": "open",
+      "decalage": 1
+     }
+    },
+    {
+     "a": {
+      "ind": "open",
+      "decalage": 0
+     },
+     "op": "<=",
+     "b": {
+      "ind": "close",
+      "decalage": 1
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "open",
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">=",
+     "b": {
+      "ind": "open",
+      "decalage": 1
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": null,
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": 1,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La gestion précise du stop loss et du take profit n'est pas spécifiée, le test est basé sur une sortie à la bougie suivante (1 période)."
+  }
+ ],
+ "video_id": "CHZjILOv_Mo",
+ "titre_youtube": "Bullish Engulfing Pattern Tested 100 TIMES so you can master your Candlestick Trading Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:09Z"
+}

@@ -1,0 +1,136 @@
+{
+ "titre": "Connor's RSI Trading Strategy Tested 100 Times",
+ "resume": "Cette vidéo teste 100 fois la stratégie de trading basée sur le Connor's RSI combiné à une moyenne mobile à 200 périodes. L'auteur analyse les performances et conclut que le RSI classique donne de meilleurs résultats.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite de 39% sur 100 trades testés avec un ratio gain/risque de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Signal d'achat : Prix de la bougie entièrement au-dessus de la moyenne mobile 200 périodes et Connor's RSI sort de la zone de survente (10 ou en-dessous) [03:03]",
+   "Signal de vente : Prix de la bougie entièrement en-dessous de la moyenne mobile 200 périodes et Connor's RSI sort de la zone de surachat (90 ou au-dessus) [03:12]"
+  ],
+  "reglages": [
+   "Connor's RSI : RSI Length 3, UpDown Length 2, ROC Length 100 [01:13]",
+   "Niveaux de surachat / survente Connor's RSI : 90 et 10 [02:04]",
+   "Moyenne mobile : 200 périodes [02:37]"
+  ],
+  "marches_et_unites": [
+   "Marchés : Graphiques présentés incluent GBP/USD, EUR/JPY",
+   "Unité de temps : Non explicitement mentionnée dans la description textuelle des règles, mais illustrée sur graphiques journaliers/intraday"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss placé légèrement en dessous du pullback pour l'achat, et légèrement au-dessus du pullback pour la vente [04:00]",
+   "Ratio gain/risque : 1.5:1 (1.5 fois le risque en objectif de profit) [05:43]"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader sans stop-loss (particulièrement pour les débutants) [03:36]",
+   "Éviter d'entrer trop tôt par rapport au retournement de prix"
+  ],
+  "exemples_montres": [
+   "100 trades testés automatiquement via l'application Trading Rush [04:16]"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser de stop-loss est une très mauvaise idée [03:36]",
+   "Entrer trop tôt sur les signaux du Connor's RSI avant le vrai retournement de prix [05:53]"
+  ],
+  "conseils_generaux": [
+   "Utiliser la moyenne mobile à 200 périodes pour filtrer les faux signaux selon la tendance long terme [02:36]",
+   "Le RSI classique offre un meilleur taux de réussite (~49%) que le Connor's RSI (~39%) dans ces tests [07:23]"
+  ],
+  "idees_a_tester": [
+   "Tester le Connor's RSI avec d'autres filtres de tendance ou différents niveaux de surachat/survente"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Connor's RSI with 200 MA",
+   "marches_montres": [
+    "GBP/USD",
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 3,
+      "decalage": 1
+     },
+     "op": "<",
+     "b": 10
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 3,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 10
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 3,
+      "decalage": 1
+     },
+     "op": ">",
+     "b": 90
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 3,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 90
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le calcul exact du Connor's RSI (qui inclut UpDown Length et ROC) n'est pas entièrement simulable avec les indicateurs RSI basiques standards de l'énoncé, et le placement exact du stop loss utilise un pullback visuel."
+  }
+ ],
+ "video_id": "4QRMfBcWGe0",
+ "titre_youtube": "TESTING Extreme RSI Strategy 100 TIMES - Does win rate get extremely high?",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:10Z"
+}
