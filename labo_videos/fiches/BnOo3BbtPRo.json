@@ -1,0 +1,154 @@
+{
+ "titre": "SuperTrend Indicator Tested 200 Times in Good and Bad Markets",
+ "resume": "L'auteur teste la stratégie du SuperTrend combiné à une EMA 200 sur 200 trades au total (100 trades en marché très haussier et 100 trades en marché difficile/en range) sur l'or en unité 30 minutes. En conditions de tendance très favorables, la stratégie atteint 57 % de victoires avec un ratio risque/rendement de 1:1,5, tandis qu'en marché sans tendance le taux de réussite chute à 36 %, en dessous du seuil de rentabilité.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades testés (100 en 'Extreme Good Market', 100 en 'Extreme Bad Market') sur Gold/USD (30m) avec R:R de 1:1.5. Résultats : 57% de winrate en marché très favorable (+42.8% de profit théorique), 36% en marché très défavorable (-10% de perte), et 46% lors d'un test antérieur en marché moyen.",
+ "notes": {
+  "regles_exactes": [
+   "01:18 - Pour éviter de prendre des positions vendeuses dans une tendance haussière long terme, utiliser l'EMA 200.",
+   "01:24 - Règle d'achat : si le prix est au-dessus de l'EMA 200, on achète uniquement lorsque le SuperTrend passe en tendance haussière (ligne verte sous le prix).",
+   "01:28 - Le Stop Loss est placé au niveau de la ligne du SuperTrend.",
+   "01:29 - L'objectif de profit (Take Profit) est placé à 1,5 fois la distance du Stop Loss (Ratio R:R de 1:1,5).",
+   "01:34 - Règle de vente : si le prix est en-dessous de l'EMA 200, on vend uniquement lorsque le SuperTrend passe en tendance baissière (ligne rouge au-dessus du prix).",
+   "01:40 - Le Stop Loss est placé sur la ligne du SuperTrend et le Take Profit à 1,5 fois le risque.",
+   "00:40 - L'auteur mentionne aussi la possibilité d'utiliser la ligne SuperTrend comme trailing stop (sortie quand le prix clôture de l'autre côté de la ligne), mais pour le test statistique chiffré il utilise un TP fixe à 1.5R et SL fixe au SuperTrend."
+  ],
+  "reglages": [
+   "EMA : période 200",
+   "SuperTrend : paramètres standards de TradingView (typiquement période ATR 10, multiplicateur 3)",
+   "EMA journalière de filtrage de contexte (Daily) : période 9",
+   "Ratio Risque / Récompense : 1:1,5"
+  ],
+  "marches_et_unites": [
+   "Marché testé : Gold Spot / U.S. Dollar (XAU/USD)",
+   "Unité de temps de trading : 30 minutes (30m)",
+   "Unité de temps d'analyse de contexte de marché : Daily (1D)"
+  ],
+  "gestion_du_risque": [
+   "Stop Loss placé précisément sur la valeur de la ligne SuperTrend au moment de l'entrée.",
+   "Take Profit fixé à 1,5 fois la distance de stop.",
+   "Risque fixe par trade (ex. 100 $ de risque pour 150 $ de gain)."
+  ],
+  "filtres_et_exceptions": [
+   "Filtre EMA 200 sur le graphique 30m : pas d'achat sous l'EMA 200, pas de vente au-dessus de l'EMA 200.",
+   "Filtrage du régime de marché testé avec l'EMA 9 Daily : si le cours oscille autour de la moyenne sans direction claire, les performances s'effondrent."
+  ],
+  "exemples_montres": [
+   "Achat sur l'or (30m) au passage du SuperTrend au vert au-dessus de l'EMA 200, SL sur la ligne verte, TP atteint à 1.5R.",
+   "Vente sur l'or (30m) au passage du SuperTrend au rouge sous l'EMA 200, SL sur la ligne rouge, TP atteint à 1.5R."
+  ],
+  "erreurs_a_eviter": [
+   "Prendre chaque signal de retournement du SuperTrend sans filtre de tendance de fond (cela génère trop de faux signaux à contre-tendance).",
+   "Utiliser cette stratégie en marché en range ou haché (choppy), car le SuperTrend donne alors des signaux tardifs et perdants en boucle."
+  ],
+  "conseils_generaux": [
+   "Le SuperTrend est un indicateur suiveur de tendance pur : ses performances dépendent entièrement de la qualité de la tendance.",
+   "Il est primordial d'identifier si le marché est en tendance ou en consolidation avant d'appliquer le SuperTrend."
+  ],
+  "idees_a_tester": [
+   "Tester une sortie en trailing stop basée directement sur la ligne du SuperTrend plutôt qu'un R:R fixe à 1.5.",
+   "Ajouter un filtre ADX supérieur à 20 ou 25 pour éliminer automatiquement les périodes de range sans nécessiter de jugement visuel sur le Daily."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "SuperTrend + EMA 200 Trend Following",
+   "marches_montres": [
+    "Gold Spot / U.S. Dollar"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3.0,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3.0,
+      "decalage": 1
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3.0,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3.0,
+      "decalage": 1
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "supertrend_ligne",
+     "n": 10,
+     "mult": 3.0,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": null
+  }
+ ],
+ "video_id": "BnOo3BbtPRo",
+ "titre_youtube": "I TESTED SuperTrend Trading Strategy 200 TIMES (Win Rate?)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.7-flash",
+ "lu_le": "2026-12-15T16:49Z"
+}

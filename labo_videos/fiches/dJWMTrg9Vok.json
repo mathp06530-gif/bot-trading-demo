@@ -1,0 +1,114 @@
+{
+ "titre": "Stratégie de trading Aroon testée 200 fois (Trading Rush)",
+ "resume": "Trading Rush teste la stratégie avec l'indicateur Aroon combiné au Parabolic SAR et à l'EMA 200 sur l'or (XAUUSD) en unité 30 minutes. Le test est divisé en 100 trades dans un marché extrêmement favorable et 100 trades dans un marché défavorable, définis par la position du cours par rapport à l'EMA 9 journalière. La stratégie obtient un taux de réussite exceptionnel de 64 % en tendance forte et 44 % en marché difficile, lui permettant d'éviter les pertes massives habituelles.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades testés sur Gold Spot / US Dollar en 30m avec ratio R:R de 1.5:1. Marché très haussier (Good Market) : 64 % de winrate (64 gagnés, 36 perdus). Marché difficile/range (Bad Market) : 44 % de winrate (44 gagnés, 56 perdus). Test antérieur (Mostly Good) : 40 % de winrate sur 100 trades (point mort).",
+ "notes": {
+  "regles_exactes": [
+   "02:14 : Condition Aroon Achat : La ligne Aroon Up atteint 100 % et la ligne Aroon Down est à 0 % pour la première fois.",
+   "02:21 : Entrée long au cours de clôture de la bougie validant la condition.",
+   "02:54 : Filtre de tendance haussière : Le cours de clôture doit être strictement au-dessus de l'EMA 200 sur l'unité d'entrée.",
+   "03:00 : Règle Vente (théorique) : Le cours est sous l'EMA 200, Aroon Down atteint 100 % et Aroon Up est à 0 %.",
+   "03:10 : Stop loss placé au niveau du point de l'indicateur Parabolic SAR sous la bougie d'entrée.",
+   "03:17 : Objectif de profit fixé à 1.5 fois la distance du stop loss (Risk-Reward 1:1.5).",
+   "04:14 : Filtre de régime de marché : Sur l'unité Daily (1D), utilisation d'une EMA 9. Si le prix reste au-dessus de l'EMA 9, marché considéré comme 'Extremely Good' ; sinon 'Bad Market'.",
+   "04:41 : Seuls les achats (longs) ont été pris durant le backtest car l'or était en tendance haussière de fond en unité 1D."
+  ],
+  "reglages": [
+   "Aroon : Période 14 (Aroon Up orange, Aroon Down bleu)",
+   "Moyenne mobile exponentielle (EMA) : Période 200 (sur 30m)",
+   "Moyenne mobile exponentielle (EMA) : Période 9 (sur 1D pour filtrer les régimes)",
+   "Parabolic SAR : Paramètres standard (0.02, 0.2)",
+   "Ratio Risque/Rendement (R:R) : 1:1.5"
+  ],
+  "marches_et_unites": [
+   "Marché testé : Gold Spot / U.S. Dollar (XAU/USD)",
+   "Unité de temps de trading : 30 minutes (30m)",
+   "Unité de temps de filtre de régime : Daily (1D)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss dynamique positionné sur le point du Parabolic SAR correspondant au signal",
+   "Take profit fixe à 1.5x le risque (R:R de 1.5:1)",
+   "Risque constant par trade (100 $ risqués par position pour 150 $ de gain dans le simulateur)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas acheter si le prix est en-dessous de l'EMA 200",
+   "Ne pas entrer si Aroon Up n'est pas à 100 % ou si Aroon Down n'est pas à 0 % pour la première fois (éviter les signaux tardifs)",
+   "Attention aux marchés sans tendance nette où l'indicateur génère des signaux consécutifs rapprochés"
+  ],
+  "exemples_montres": [
+   "04:56 : Exemple de trades gagnants consécutifs lors d'une forte impulsion haussière au-dessus de l'EMA 200",
+   "05:08 : Entrée prise proche du sommet d'un mouvement d'impulsion (style breakout)",
+   "06:40 : Exemples de trades en marché difficile (Bad Market) avec alternance de pertes et gains"
+  ],
+  "erreurs_a_eviter": [
+   "Placer le stop loss trop près ou n'importe où : l'entrée se faisant souvent sur un sommet d'impulsion, il faut un stop adapté comme le Parabolic SAR.",
+   "Spammer les trades : l'Aroon génère souvent des signaux à répétition à quelques bougies d'intervalle, ce qui augmente le risque si le momentum s'essouffle.",
+   "Prendre des trades à contre-tendance par rapport à la tendance globale 1D."
+  ],
+  "conseils_generaux": [
+   "L'indicateur Aroon est très efficace pour identifier la force d'un momentum unilatéral et les phases de range (quand les deux lignes sont parallèles).",
+   "Même en marché dégradé, cette stratégie a su maintenir un profil équilibré proche du point mort sans faire exploser le compte."
+  ],
+  "idees_a_tester": [
+   "Ajouter un filtre de distance minimale entre deux entrées consécutives pour éviter le surtrading (anti-spam).",
+   "Tester un trailing stop basé sur le Parabolic SAR au lieu d'un TP fixe à 1.5R."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Aroon Momentum Breakout 30m",
+   "marches_montres": [
+    "Gold Spot / U.S. Dollar (XAUUSD)"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "L'indicateur Aroon (Aroon Up = 100 et Aroon Down = 0) et le Parabolic SAR (utilisé pour placer le stop loss exact) ne font pas partie de la liste fermée des indicateurs autorisés pour EXPR/STOP. Le stop loss a été approximé par le plus bas récent (extreme 3) et le filtre Daily EMA 9 ne peut pas être combiné multi-timeframe."
+  }
+ ],
+ "video_id": "dJWMTrg9Vok",
+ "titre_youtube": "I TESTED High Win Rate Strategy 200 TIMES (Broke Win Rate Record)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.8-flash",
+ "lu_le": "2026-12-15T16:29Z"
+}

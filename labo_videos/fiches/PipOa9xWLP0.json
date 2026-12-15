@@ -1,0 +1,92 @@
+{
+ "titre": "Money Flow Index (MFI) Strategy Tested 200 Times - Trading Rush",
+ "resume": "Trading Rush teste l'indicateur Money Flow Index (MFI) sur l'or (XAUUSD) en unité 30 minutes, en utilisant les seuils extrêmes 90 et 10 recommandés par son créateur. L'auteur constate que dans un marché très haussier, l'indicateur ne donne presque aucun signal (seulement 37 trades trouvés en 20 ans), et que dans un marché stagnant/mauvais, il produit 35 % de réussite pour un ratio 1.5:1, entraînant une perte nette. L'auteur déconseille fortement cette stratégie.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Marché 'Extreme Good' : 67.57 % de réussite sur 37 trades seulement (échantillon insuffisant). Marché 'Extreme Bad' : 35 % de réussite sur 100 trades (perte nette). Test précédent 'Mostly Good' : 42 % de réussite sur 100 trades. Ratio risque-récompense 1:1.5 (seuil de rentabilité à 40 %).",
+ "notes": {
+  "regles_exactes": [
+   "02:08 : L'unité journalière (1D) avec une EMA 9 sert de filtre de tendance pour déterminer l'environnement de marché.",
+   "02:24 : MFI configuré avec une période de 14 et des niveaux de surachat à 90 et survente à 10 (au lieu des 80/20 par défaut).",
+   "03:03 : Acheter à la clôture de la bougie lorsque la ligne du MFI repasse au-dessus du niveau 10 (croisement haussier après survente).",
+   "03:08 : Placer le stop loss en dessous du swing low récent ou du point d'inversion du prix.",
+   "03:14 : Fixer l'objectif de profit à 1.5 fois la distance du stop loss (ratio risque/rendement de 1:1.5)."
+  ],
+  "reglages": [
+   "MFI : période 14",
+   "MFI Surachat : 90",
+   "MFI Survente : 10",
+   "EMA de tendance (filtre 1D) : 9 périodes",
+   "Ratio Risque/Rendement (RR) : 1:1.5"
+  ],
+  "marches_et_unites": [
+   "Marché testé : Gold Spot / U.S. Dollar (XAU/USD)",
+   "Unité de temps de filtre : 1D (Journalier)",
+   "Unité de temps d'exécution : 30m"
+  ],
+  "gestion_du_risque": [
+   "Stop loss sous le swing low récent.",
+   "Take profit fixé à 1.5x le risque (RR 1:1.5).",
+   "Pas de déplacement de stop ni de prise partielle mentionnés."
+  ],
+  "filtres_et_exceptions": [
+   "Seuls les achats (longs) ont été pris car la tendance journalière de fond était haussière.",
+   "Éviter les marchés en range/hachés où la stratégie sous-performe largement (35 % de taux de réussite contre 40 % requis)."
+  ],
+  "exemples_montres": [
+   "03:05 : Exemple d'achat sur XAUUSD 30m : MFI passe sous 10 puis recroise au-dessus, entrée à la clôture de la bougie verte, stop sous le creux local, sortie gagnante au ratio 1.5.",
+   "03:20 : Plusieurs trades de backtest montrés avec l'outil BackTester de Trading Rush."
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser le MFI avec les niveaux 90/10 dans les tendances fortes, car les replis profonds sous 10 sont rarissimes, privant le trader de signaux pendant des années.",
+   "Ne pas trader avec le MFI en marché plat/haché car les faux signaux sont trop fréquents."
+  ],
+  "conseils_generaux": [
+   "Un indicateur qui donne un bon winrate mais très peu de trades n'est pas viable pour tirer des conclusions statistiques ou générer des profits réguliers.",
+   "Comparer les indicateurs dans différentes conditions de marché (bonnes, extrêmes, mauvaises) avant de les adopter."
+  ],
+  "idees_a_tester": [
+   "Tester le MFI avec les bandes traditionnelles 80/20 pour obtenir plus d'opportunités de trade en tendance.",
+   "Ajouter un oscillateur de confirmation de momentum ou tester sur d'autres paires du Forex ou indices."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MFI Extreme Oversold Pullback",
+   "marches_montres": [
+    "XAUUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 10
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'indicateur MFI (Money Flow Index) intègre le volume contrairement au RSI classique. Le filtre multi-timeframe 1D avec l'EMA 9 (prix nettement au-dessus) nécessite un jugement visuel ou une règle multi-timeframe."
+  }
+ ],
+ "video_id": "PipOa9xWLP0",
+ "titre_youtube": "I TESTED Money Flow Indicator 200 TIMES... But This Happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.7-flash",
+ "lu_le": "2026-12-15T16:52Z"
+}
