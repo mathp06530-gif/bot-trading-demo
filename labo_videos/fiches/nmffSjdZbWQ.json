@@ -1,0 +1,140 @@
+{
+ "titre": "Backtesting de la stratégie de croisement MACD",
+ "resume": "Cette vidéo présente un backtest rigoureux de la stratégie de croisement MACD combinée à une moyenne mobile exponentielle (EMA) 200 périodes pour filtrer la tendance. L'auteur démontre l'importance du backtesting et de la gestion du risque pour valider la rentabilité d'une stratégie.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "62% de taux de réussite sur 100 trades, 62 gagnants et 38 perdants, gain total de 50% sur le capital initial.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : Le prix doit être au-dessus de l'EMA 200 (01:44). Le MACD doit croiser au-dessus de la ligne de signal (01:16). Le croisement doit se produire en dessous de la ligne zéro de l'histogramme (01:24).",
+   "Vente : Le prix doit être en dessous de l'EMA 200 (04:48). Le MACD doit croiser en dessous de la ligne de signal (04:52). Le croisement doit se produire au-dessus de la ligne zéro de l'histogramme (04:56)."
+  ],
+  "reglages": [
+   "EMA 200 périodes",
+   "MACD par défaut (12, 26, 9)"
+  ],
+  "marches_et_unites": [
+   "Euro/USD, Euro/JPY",
+   "Unité de temps : 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Risque par trade : 1% du capital",
+   "Stop loss : en dessous du pullback de la tendance (02:12)",
+   "Prise de profit partielle : 25% de la position fermée à 1 fois le risque (RR 1:1), puis passage du stop loss au point d'entrée (break even) (02:27)",
+   "Objectif final : 2 fois le risque initial (RR 1:2) (02:34)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si le signal est confus ou peu clair (06:48)",
+   "Toujours trader dans le sens de la tendance définie par l'EMA 200 (01:40)"
+  ],
+  "exemples_montres": [
+   "Plusieurs trades gagnants montrés sur le graphique Euro/JPY 30m avec des zones de profit en vert et de perte en rouge (02:47, 04:16)"
+  ],
+  "erreurs_a_eviter": [
+   "Se fier à des setups choisis manuellement par des youtubeurs sans backtest complet (03:16)",
+   "Ne pas gérer son risque (03:24)",
+   "Paniquer quand le prix approche du stop loss (07:36)"
+  ],
+  "conseils_generaux": [
+   "Le trading est un jeu de probabilités (03:30)",
+   "La gestion du risque est plus importante que la stratégie elle-même (09:31)",
+   "Le backtesting est indispensable pour avoir confiance en sa stratégie (09:04)"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie sur d'autres unités de temps (1h, 4h, 1d)",
+   "Tester avec d'autres indicateurs de tendance que l'EMA 200"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Stratégie de croisement MACD avec filtre EMA 200",
+   "marches_montres": [
+    "EURUSD",
+    "EURJPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "n": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "n": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "n": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "n": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "n": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "n": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le stop loss est décrit comme étant sous le 'pullback', ce qui est une interprétation visuelle. J'ai utilisé 'extreme' comme approximation."
+  }
+ ],
+ "video_id": "nmffSjdZbWQ",
+ "titre_youtube": "I risked MACD Trading Strategy 100 TIMES Here’s What Happened... - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:47Z"
+}

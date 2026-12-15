@@ -1,0 +1,157 @@
+{
+ "titre": "Moving Average Crossover Strategy",
+ "resume": "Cette vidéo présente une stratégie de trading basée sur le croisement de deux moyennes mobiles exponentielles (EMA 9 et 21). Elle inclut également un filtre de tendance utilisant une EMA 200 pour éviter les faux signaux.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "L'auteur annonce qu'il va tester cette stratégie 100 fois dans une prochaine vidéo pour en déterminer le taux de réussite réel.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : EMA 9 croise au-dessus de l'EMA 21 (01:28, 02:08)",
+   "Vente : EMA 9 croise au-dessous de l'EMA 21 (02:16)",
+   "Filtre de tendance : Si le prix est au-dessus de l'EMA 200, ne chercher que des achats. Si le prix est en dessous de l'EMA 200, ne chercher que des ventes (06:25)"
+  ],
+  "reglages": [
+   "EMA rapide : 9",
+   "EMA lente : 21",
+   "EMA de tendance : 200"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY (montré sur le graphique)",
+   "Unité de temps non précisée"
+  ],
+  "gestion_du_risque": [
+   "Stop loss : sous le swing low (pour achat) ou au-dessus du swing high (pour vente), ou juste en dessous/au-dessus du croisement (02:46)",
+   "Objectif : 2 fois le risque (RR 2) ou sortie lors du croisement inverse (03:48, 04:06)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si le signal est trop éloigné du croisement (07:41)",
+   "Éviter les marchés en range (08:13)",
+   "Privilégier les trades proches des zones de support et résistance (07:15)"
+  ],
+  "exemples_montres": [
+   "Exemple d'achat : EUR/JPY, croisement EMA 9/21, stop sous swing low, sortie sur croisement inverse (05:04)",
+   "Exemple de vente : EUR/JPY, croisement EMA 9/21, stop au-dessus du swing high, sortie sur croisement inverse (05:28)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader dans un marché en range",
+   "Prendre un signal trop éloigné du croisement",
+   "Ne pas utiliser de filtre de tendance"
+  ],
+  "conseils_generaux": [
+   "La tendance est votre amie",
+   "Utiliser des EMA plutôt que des SMA pour une meilleure réactivité aux nouvelles"
+  ],
+  "idees_a_tester": [
+   "Combiner le croisement EMA 9/21 avec l'indicateur ATR pour identifier les ranges"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "EMA Crossover avec filtre EMA 200",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "ema",
+      "n": 21,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "ema",
+      "n": 21,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 10
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "ema",
+      "n": 21,
+      "decalage": 0
+     }
+    }
+   ],
+   "sortie_vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "ema",
+      "n": 21,
+      "decalage": 0
+     }
+    }
+   ],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "La définition exacte du 'swing high/low' pour le stop loss est visuelle."
+  }
+ ],
+ "video_id": "sm4CHgiNiog",
+ "titre_youtube": "Moving Average Crossover Strategy - You Need To Know",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:47Z"
+}

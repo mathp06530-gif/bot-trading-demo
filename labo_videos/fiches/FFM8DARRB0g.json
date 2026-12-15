@@ -1,0 +1,107 @@
+{
+ "titre": "The 5 Stages of a Trading Journey",
+ "resume": "L'auteur présente une progression en 5 étapes pour devenir un trader rentable, en insistant sur l'importance de commencer petit, de tester ses stratégies et de gérer son risque. Il souligne que chaque étape nécessite des priorités différentes, allant de l'apprentissage de base à la maîtrise de la psychologie et de la gestion du risque.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite de 60% pour la stratégie de support et résistance.",
+ "notes": {
+  "regles_exactes": [
+   "Étape 1 : Apprendre une stratégie simple (ex: support et résistance) (03:01)",
+   "Étape 1 : Trader en live avec un petit compte (03:45)",
+   "Étape 1 : Risquer 0.1% du capital par trade (10:08)",
+   "Étape 2 : Devenir consistant (08:38)",
+   "Étape 3 : Ajouter du capital et augmenter le risque à 1% (12:32)",
+   "Étape 4 : Optimiser la qualité des trades (13:56)",
+   "Étape 5 : Gérer le risque et les émotions (15:44)"
+  ],
+  "reglages": [
+   "Risque par trade : 0.1% (étape 2), 1% (étape 3)"
+  ],
+  "marches_et_unites": [
+   "S&P 500 (00:32)",
+   "Toutes unités de temps (adaptable)"
+  ],
+  "gestion_du_risque": [
+   "Risque initial : 0.1% du capital par trade",
+   "Risque après progression : 1% du capital par trade",
+   "Ajout de capital seulement après 30% de profit"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si le marché est trop volatil sans ajuster le stop loss",
+   "Ne pas utiliser de levier excessif"
+  ],
+  "exemples_montres": [
+   "Support et résistance sur S&P 500 (03:13)"
+  ],
+  "erreurs_a_eviter": [
+   "Commencer avec un capital trop important (04:28)",
+   "Utiliser un compte démo avec trop de capital (04:40)",
+   "Vouloir devenir riche trop vite (09:25)",
+   "Ne pas avoir de stratégie avec un avantage statistique (09:55)",
+   "Compounding (réinvestissement) trop agressif (11:55)"
+  ],
+  "conseils_generaux": [
+   "Le trading est un business, pas un jeu (09:34)",
+   "La discipline est plus importante que la stratégie (07:44)",
+   "La patience est la clé de la réussite à long terme"
+  ],
+  "idees_a_tester": [
+   "Test de l'opposé de sa stratégie pour vérifier l'existence d'un avantage statistique (06:57)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Support et Résistance",
+   "marches_montres": [
+    "S&P 500"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "low",
+      "n": 20,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "high",
+      "n": 20,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 20
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La définition exacte du support et de la résistance est visuelle et subjective dans la vidéo."
+  }
+ ],
+ "video_id": "FFM8DARRB0g",
+ "titre_youtube": "Try this after blowing up your trading account",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:48Z"
+}
