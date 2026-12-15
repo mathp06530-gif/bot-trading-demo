@@ -1,0 +1,43 @@
+{
+ "titre": "Test du Benner Cycle Chart (S&P 500)",
+ "resume": "La vidéo analyse et teste l'efficacité du graphique des cycles de Benner créés en 1875 par Samuel Benner. En testant ses prédictions d'années de sommet/panique et d'années de bas de marché sur l'indice S&P 500 de 1924 à 2023, l'auteur démontre que le taux de réussite global du modèle n'est que de 38 %.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Test réalisé sur le S&P 500 de 1924 à 2023. 18 prédictions au total : 6 d'années de panique/sommet (1/6 correcte) et 12 d'années de bas de marché (6/12 correctes). Taux de réussite global de 38% (7/18).",
+ "notes": {
+  "regles_exactes": [
+   "00:02 - Présentation du Benner Cycle Chart conçu en 1875 par Samuel Benner.",
+   "00:50 - Ligne A : Années de panique / sommets de marché où il faut vendre.",
+   "00:56 - Ligne C : Années de bas de marché / opportunités d'achat à bas prix.",
+   "01:01 - Ligne B : Années de bonnes périodes pour revendre les actifs précédemment achetés.",
+   "01:25 - Test des prédictions sur le S&P 500 entre 1924 et 2023 à l'aide d'un graphique en échelle logarithmique."
+  ],
+  "reglages": [],
+  "marches_et_unites": [
+   "S&P 500 Index (Données historiques annuelles / long terme)"
+  ],
+  "gestion_du_risque": [
+   "Non mentionnée"
+  ],
+  "filtres_et_exceptions": [],
+  "exemples_montres": [
+   "01:43 - Prédictions d'années de panique (Ligne A) : 1/6 réussie (1989 valide, 1927, 1945, 1965, 2005, 2019 manquées).",
+   "01:50 - Prédictions d'années d'achat à bas prix (Ligne C) : 6/12 réussies.",
+   "01:56 - Analyse du cas de 2005 : le prix était plus bas que le sommet de 2000 mais en hausse depuis 2002, comptabilisé comme échec."
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas suivre aveuglément des modèles de prédiction cycliques rigides datant du XIXe siècle sans vérification empirique."
+  ],
+  "conseils_generaux": [
+   "Employer une échelle logarithmique lors de l'analyse des prix sur plusieurs décennies pour garder une proportionnalité dans les variations."
+  ],
+  "idees_a_tester": [
+   "Tester si accorder une tolérance de +/- 1 an autour des dates théoriques de Benner améliore significativement le taux de réussite."
+  ]
+ },
+ "strategies": [],
+ "video_id": "qv-lJwZFDPc",
+ "titre_youtube": "I TESTED Stock Market Predictions from 1875 (created by a farmer)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:22Z"
+}

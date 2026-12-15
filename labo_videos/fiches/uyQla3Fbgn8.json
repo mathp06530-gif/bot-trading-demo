@@ -1,0 +1,174 @@
+{
+ "titre": "Ranking the Best Price Action Strategies (Tier List)",
+ "resume": "Dans cette vidéo, l'auteur classe les principales stratégies de trading basées sur l'action des prix (Price Action) selon ses 8 à 9 ans d'expérience et des backtests intensifs. La stratégie de rebond sur support et résistance horizontale obtient le rang S avec un taux de réussite supérieur à 60 %. Le rebond sur ancien sommet/creux de swing en tendance est classé au rang A, tandis que les chandeliers japonais seuls (rang C), les cassures et les figures chartistes (rang D) sont déconseillés comme stratégies autonomes.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Support/Résistance Horizontale : environ 60% à 63% de taux de réussite sur 100 trades testés. Retest de cassure de range : 58% de taux de réussite (contre 64% de perte si entrée immédiate sans retest). Motif d'englobante seule : 44% à 51% de réussite.",
+ "notes": {
+  "regles_exactes": [
+   "00:23 - Identifier la direction de la tendance : des sommets/creux plus hauts indiquent une tendance haussière, des sommets/creux plus bas indiquent une tendance haussière.",
+   "01:03 - Rebond de swing en tendance (Rang A) : En tendance haussière, attendre que le prix casse le précédent sommet de swing puis revienne retester ce niveau devenu support pour acheter.",
+   "01:14 - Placer le stop loss de l'autre côté du support/résistance.",
+   "01:51 - Motif de chandeliers (Rang C) : À utiliser comme confirmation supplémentaire à proximité d'un support/résistance, pas de manière isolée.",
+   "03:15 - Cassures (Rang D) : Les cassures de range sont nettement meilleures lorsqu'elles sont tradées après un retest du niveau cassé.",
+   "03:48 - Support/Résistance Horizontale Majeure (Rang S) : Tracer les zones horizontales où le prix a fortement rejeté/inversé sur plusieurs unités de temps. Entrer en retournement sur ces zones."
+  ],
+  "reglages": [
+   "Temps de test des stratégies : 100 trades par test de stratégie."
+  ],
+  "marches_et_unites": [
+   "Multi-timeframes mentionné pour la validation des zones de support/résistance majeures (ex: 1h)."
+  ],
+  "gestion_du_risque": [
+   "Placer le stop loss juste derrière la zone de support ou de résistance horizontale.",
+   "Ne pas trop élargir les stop loss sur les cassures sous peine de dégrader l'espérance de gain."
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de prendre des trades de cassure de range immédiatement sans attendre de retest.",
+   "Ne pas traiter les chandeliers japonais ou les figures chartistes seuls sans contexte ni confirmation supplémentaire."
+  ],
+  "exemples_montres": [
+   "Test de 100 cassures de range : Entrée sur retest = 58% de gain, entrée immédiate = 64% de perte.",
+   "Test de 100 niveaux de support/résistance : Taux de réussite de 63% (63 gagnés, 37 perdus)."
+  ],
+  "erreurs_a_eviter": [
+   "Se fier aveuglément aux figures chartistes (tête et épaules, canaux, etc.) qui sont souvent des illusions visuelles.",
+   "Trader les motifs de bougies en ignorant le contexte de tendance et les niveaux clés."
+  ],
+  "conseils_generaux": [
+   "Combiner les chandeliers japonais avec des niveaux clés de support/résistance pour maximiser les probabilités.",
+   "Privilégier les zones de support/résistance qui ont provoqué un fort rejet visible sur plusieurs unités de temps."
+  ],
+  "idees_a_tester": [
+   "Tester le taux de réussite du retest sur cassure de ligne de tendance en tendance haussière."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Support et Résistance Horizontale Majeure (S-Tier)",
+   "marches_montres": [
+    "Forex / Actions / Crypto"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "low",
+      "decalage": 0
+     },
+     "op": "<=",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "high",
+      "decalage": 0
+     },
+     "op": ">=",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La sélection de la zone horizontale forte et multi-timeframe nécessite une identification visuelle des rejets passés importants."
+  },
+  {
+   "nom": "Rebond Swing High/Low en Tendance (A-Tier)",
+   "marches_montres": [
+    "Forex / Actions / Crypto"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 1
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 10,
+      "decalage": 2
+     }
+    },
+    {
+     "a": {
+      "ind": "low",
+      "decalage": 0
+     },
+     "op": "<=",
+     "b": {
+      "ind": "plus_haut",
+      "n": 10,
+      "decalage": 2
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 1
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 10,
+      "decalage": 2
+     }
+    },
+    {
+     "a": {
+      "ind": "high",
+      "decalage": 0
+     },
+     "op": ">=",
+     "b": {
+      "ind": "plus_bas",
+      "n": 10,
+      "decalage": 2
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La détection précise du Swing High précédent repose sur une analyse visuelle du sommet."
+  }
+ ],
+ "video_id": "uyQla3Fbgn8",
+ "titre_youtube": "Ranking Best Price Action Only Trading Strategies (Tier List)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:19Z"
+}

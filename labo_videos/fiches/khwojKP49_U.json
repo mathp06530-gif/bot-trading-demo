@@ -1,0 +1,53 @@
+{
+ "titre": "Ranking the BEST and WORST Trading Charts (Tier List)",
+ "resume": "Dans cette vidéo, l'auteur établit une Tier List des meilleures et pires structures de marché après 8 à 9 ans de trading. Les marchés en range et les tendances régulières à vagues saines sont classés au rang S, tandis que les marchés hachés et les pics de volatilité dus aux annonces économiques se retrouvent au rang D.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Amélioration jusqu'à +10% à +12% du taux de victoire en filtrant les marchés hachés (selon les tests précédents de la chaîne).",
+ "notes": {
+  "regles_exactes": [
+   "00:20 - Éviter de trader les stratégies de croisement d'indicateurs quand les bougies alternent fréquemment de direction.",
+   "02:00 - Suspendre les prises de position par indicateurs juste après un pic de volatilité majeur provoqué par une annonce économique.",
+   "03:20 - Sur une tendance lente à retracements profonds, combiner les croisements d'indicateurs avec un niveau majeur de support/résistance.",
+   "03:52 - Prioriser les marchés effectuant des sommets plus hauts et creux plus hauts (ou sommets/creux plus bas) de manière fluide et lisible."
+  ],
+  "reglages": [
+   "Indicateur MACD (paramètres standards montrés visuellement sur le graphique)"
+  ],
+  "marches_et_unites": [
+   "Marchés globaux (Forex, Actions, Crypto), unités de temps variées (5m, 30m, 1h, 4h montrées à l'écran)"
+  ],
+  "gestion_du_risque": [
+   "Utilisation de stop-loss classiques touchés prématurément lors des faux signaux en marché haché ou en tendance lente."
+  ],
+  "filtres_et_exceptions": [
+   "Rang D : Marchés hachés avec alternance de bougies rouges/vertes.",
+   "Rang D : Mouvements violents et soudains post-news.",
+   "Rang B : Tendances paraboliques trop fortes sans aucun retracement exploitable.",
+   "Rang A : Tendances lentes avec retracements profonds.",
+   "Rang S : Zones de range bien délimitées et tendances saines avec swing highs / swing lows."
+  ],
+  "exemples_montres": [
+   "Démonstration visuelle de faux signaux MACD générés dans un marché haché.",
+   "Exemple visuel de cassure de support/résistance en range (S-tier).",
+   "Exemple de tendance haussière classique avec creux et sommets plus hauts (S-tier)."
+  ],
+  "erreurs_a_eviter": [
+   "Acheter au sommet d'une impulsion sans attendre de retracement.",
+   "Suivre aveuglément les indicateurs après une grande bougie de news qui fausse les calculs des moyennes mobiles ou du MACD.",
+   "Reprendre position immédiatement après s'être fait stopper dans une tendance lente à retracements profonds sans confirmation supplémentaire."
+  ],
+  "conseils_generaux": [
+   "Le type de mouvement de prix du graphique influe directement sur le taux de réussite de votre stratégie.",
+   "Une stratégie même simple peut devenir rentable si elle est appliquée sur le bon type de marché (Rang S)."
+  ],
+  "idees_a_tester": [
+   "Filtrer l'exécution des signaux de croisement MACD à l'aide d'un indicateur de détection de marché haché (Choppy Market Index)."
+  ]
+ },
+ "strategies": [],
+ "video_id": "khwojKP49_U",
+ "titre_youtube": "Ranking High Win Rate Trading Charts (Tier List)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:24Z"
+}
