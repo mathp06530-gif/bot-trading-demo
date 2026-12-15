@@ -2062,9 +2062,9 @@
  },
  "levier_regle_le": "2026-12-15",
  "compte": {
-  "solde": 971.29,
-  "latent": 59.75,
-  "disponible": 194.39,
+  "solde": 971.3,
+  "latent": 59.76,
+  "disponible": 194.4,
   "devise": "EUR"
  },
  "depart": {
@@ -2072,19 +2072,6 @@
   "solde": 90.53
  },
  "positions": [
-  {
-   "marche": "GOLD",
-   "nom": "Gold",
-   "sens": "SELL",
-   "taille": 0.02,
-   "prix_entree": 3764.71,
-   "stop": 3971.81,
-   "objectif": null,
-   "latent": 1.12,
-   "ouverte_le": "2026-12-10T14:45:25.229",
-   "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
-   "soldat": "tendance"
-  },
   {
    "marche": "EURUSD",
    "nom": "EUR/USD",
@@ -2136,6 +2123,19 @@
    "ouverte_le": "2026-12-10T02:00:24.556",
    "deal_id": "00000000-79fa-7431-04a3-8b320015549e",
    "soldat": "supertrend"
+  },
+  {
+   "marche": "GOLD",
+   "nom": "Gold",
+   "sens": "SELL",
+   "taille": 0.02,
+   "prix_entree": 3764.71,
+   "stop": 3971.81,
+   "objectif": null,
+   "latent": 1.12,
+   "ouverte_le": "2026-12-10T14:45:25.229",
+   "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
+   "soldat": "tendance"
   }
  ],
  "fermes": [
@@ -2513,7 +2513,7 @@
   }
  ],
  "recrues": 11,
- "maj": "2026-12-15T22:00:25Z",
+ "maj": "2026-12-15T22:01:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
