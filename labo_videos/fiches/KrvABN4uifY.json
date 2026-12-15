@@ -1,0 +1,40 @@
+{
+ "titre": "Fisher Transform Trading Strategy Backtested 100 Times",
+ "resume": "Cette vidéo présente un test de 100 trades de la stratégie de l'indicateur Fisher Transform. L'indicateur réagit très vite aux mouvements de prix, ce qui donne un excellent taux de réussite à court terme dans les tendances fortes, mais génère beaucoup de faux signaux lors des phases de range.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "100 trades testés, taux de réussite de 42%, 42 gagnants, 58 perdants, ratio gain/risque 1.5:1, profit net +500, max gagnants d'affilée 8, max perdants d'affilée 15",
+ "notes": {
+  "regles_exactes": [
+   "Utiliser l'indicateur Fisher Transform comme confirmation de retournement au niveau des zones de support et de résistance (00:05)"
+  ],
+  "reglages": [
+   "100 trades effectués sur la stratégie Fisher Transform (00:13)"
+  ],
+  "marches_et_unites": [
+   "Graphique de trading visible dans la vidéo (00:01)"
+  ],
+  "gestion_du_risque": [
+   "Ratio gain/risque de 1.5 à 1 (02:31)",
+   "Capital de départ 10000, solde final 10500 (01:52)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter d'utiliser le Fisher Transform dans les marchés en range/chappy, car cela génère de nombreux faux signaux (02:13)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser seul sur des marchés sans tendance claire car l'indicateur est très bruyant (02:02)"
+  ],
+  "conseils_generaux": [
+   "Utiliser le Fisher Transform de préférence avec d'autres indicateurs comme confirmation, en raison de sa nature bruyante (01:54)"
+  ],
+  "idees_a_tester": [
+   "Utiliser le Fisher Transform uniquement pour confirmer des retournements sur les supports et résistances majeurs lorsque la tendance est claire (02:05)"
+  ]
+ },
+ "strategies": [],
+ "video_id": "KrvABN4uifY",
+ "titre_youtube": "I took 100 TRADES with FAST FISHER TRANSFORM Trading Strategy. Here’s What Happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:43Z"
+}

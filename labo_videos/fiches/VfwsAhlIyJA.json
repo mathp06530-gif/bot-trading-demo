@@ -1,0 +1,40 @@
+{
+ "titre": "Percentage Price Oscillator (PPO) Indicator Strategy & Comparison with MACD",
+ "resume": "Cette vidéo présente le Percentage Price Oscillator (PPO), un indicateur de momentum similaire au MACD mais exprimé en pourcentage. L'auteur explique que le PPO résout un problème majeur du MACD : sa valeur dépend de l'actif testé (en centaines sur un forex/stock, en unités sur d'autres), ce qui rend la comparaison inter-actifs difficile, alors que le PPO utilise des pourcentages et permet de comparer facilement le momentum de deux actions ou paires forex.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Le PPO calcule le pourcentage de différence entre deux moyennes mobiles exponentielles (01:13)",
+   "Le PPO montre les valeurs en pourcentage contrairement au MACD (00:22)",
+   "Masquer la ligne de signal du MACD et plotter le PPO sur le MACD montre qu'ils affichent exactement la même chose (00:58)"
+  ],
+  "reglages": [
+   "MACD défaut : 12, 26, 9 (00:44)",
+   "PPO TradingView défaut : 10, 21 (00:44)"
+  ],
+  "marches_et_unites": [
+   "Actions et Forex (01:23)"
+  ],
+  "gestion_du_risque": [],
+  "filtres_et_exceptions": [],
+  "exemples_montres": [
+   "Deux graphiques en tendance baissière avec pullback montrant le PPO croisant au-dessus de 0 (02:06)"
+  ],
+  "erreurs_a_eviter": [
+   "Comparer les valeurs absolues du MACD entre deux actifs différents car les échelles changent (01:21)"
+  ],
+  "conseils_generaux": [
+   "Utiliser le PPO à la place du MACD si vous souhaitez comparer le momentum de plusieurs actifs différents de manière standardisée (02:01)"
+  ],
+  "idees_a_tester": [
+   "Utiliser les stratégies MACD basées sur le croisement de la ligne zéro ou du signal avec le PPO pour trader sur n'importe quel marché sans se soucier de l'échelle de prix"
+  ]
+ },
+ "strategies": [],
+ "video_id": "VfwsAhlIyJA",
+ "titre_youtube": "Better MACD Indicator that you are not using to do this",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:43Z"
+}

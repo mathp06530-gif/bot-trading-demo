@@ -1,0 +1,111 @@
+{
+ "titre": "PPO Trading Strategy - 100 Trades Backtest",
+ "resume": "L'auteur teste la stratégie PPO (Percentage Price Oscillator) sur 100 trades avec une moyenne mobile exponentielle 200 pour identifier la tendance, obtenant un taux de réussite de 48% et un TR Score de 32.6/50.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades, win rate 48%, ratio risque/rendement 1.5:1, TR Score 32.6/50 (rang 9)",
+ "notes": {
+  "regles_exactes": [
+   "00:40 Acheter quand la ligne PPO croise au-dessus de la ligne zéro",
+   "00:43 Vendre quand la ligne PPO croise en dessous de la ligne zéro",
+   "00:53 Prendre uniquement les cross haussiers quand le prix est au-dessus de la EMA 200",
+   "01:02 Prendre uniquement les cross baissiers quand le prix est en dessous de la EMA 200"
+  ],
+  "reglages": [
+   "PPO réglages par défaut (10, 21)",
+   "EMA 200"
+  ],
+  "marches_et_unites": [
+   "Forex, EUR/JPY, unité de temps 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Stop loss placé en dessous du pullback pour un achat",
+   "Stop loss placé au-dessus du pullback pour une vente",
+   "Ratio risque/rendement 1.5:1"
+  ],
+  "filtres_et_exceptions": [
+   "Pas de signal line, uniquement le croisement de la ligne zéro du PPO"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Le PPO donne des signaux tardifs car la ligne zéro est croisée après un mouvement déjà amorcé, ce qui éloigne le stop loss"
+  ],
+  "conseils_generaux": [
+   "Utiliser la EMA 200 pour filtrer la direction de la tendance"
+  ],
+  "idees_a_tester": [
+   "Tester le PPO avec d'autres réglages ou filtres de tendance"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "PPO Zero Line Crossover with EMA 200",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 10,
+      "lente": 21,
+      "signal": 9
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 10,
+      "lente": 21,
+      "signal": 9
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le PPO utilise les mêmes calculs que le MACD en pourcentage, codé ici via l'indicateur MACD avec les réglages 10 et 21. Le stop loss sur le pullback est approximé par un extreme n."
+  }
+ ],
+ "video_id": "wFawEQ60Dx4",
+ "titre_youtube": "Took 100 trades with this unique PPO Indicator and this happened... Day Trading Strategies Forex",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:43Z"
+}
