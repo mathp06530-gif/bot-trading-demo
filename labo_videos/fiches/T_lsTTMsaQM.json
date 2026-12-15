@@ -1,0 +1,49 @@
+{
+ "titre": "Anti-Martingale Trading Strategy Test",
+ "resume": "L'auteur teste la stratégie Anti-Martingale (Reverse Martingale) à l'aide d'un simulateur de trading exécutant 1 000 bots sur 1 000 trades. La vidéo compare la Martingale classique (doubler après une perte), l'Anti-Martingale (doubler après un gain) et une gestion de risque fixe/compounding. Les résultats montrent que la Martingale finit par cramer le compte et que l'Anti-Martingale entraîne une perte médiane continue du capital, confirmant que le risque fixe (% du capital) reste la meilleure méthode.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "1 000 simulations parallèles sur 1 000 trades avec 55% de taux de réussite et un ratio risque/récompense de 1:1.",
+ "notes": {
+  "regles_exactes": [
+   "00:36 - Martingale classique : Doubler le montant risqué après chaque perte ($10 -> $20 -> $40 -> $80). Réinitialiser au montant initial après un gain.",
+   "01:12 - Anti-Martingale : Doubler le montant risqué après chaque gain ($10 -> $20 -> $40). Réinitialiser immédiatement au montant de départ ($10) dès la première perte.",
+   "01:58 - Risque fixe (Baseline) : Risquer un pourcentage fixe ($10 / 1%) du capital de départ à chaque trade sans modifier la taille selon la suite de résultats.",
+   "03:26 - Compounding recommandé : Risquer un pourcentage fixe (ex: 2%) du solde courant du compte à chaque trade."
+  ],
+  "reglages": [
+   "Capital de départ : $1 000",
+   "Risque initial de base : 1% ($10)",
+   "Ratio Risque/Récompense : 1:1",
+   "Taux de réussite simulé : 55%",
+   "Nombre de bots / simulations : 1 000"
+  ],
+  "marches_et_unites": [],
+  "gestion_du_risque": [
+   "Martingale : Doubler la taille de position à chaque perte.",
+   "Anti-Martingale : Doubler la taille de position à chaque gain et réinitialiser après une perte.",
+   "Risque fixe : Risquer un montant fixe en dollar ou un % fixe du capital de départ.",
+   "Compounding dynamique : Ajuster la taille de position en risquant un pourcentage fixe du solde courant du compte."
+  ],
+  "filtres_et_exceptions": [],
+  "exemples_montres": [
+   "00:36 - Exemple Martingale : Trade 1 Perte (-$10), Trade 2 Perte (-$20), Trade 3 Perte (-$40), Trade 4 Gain (+$80, couvre toutes les pertes précédentes + $10 de profit).",
+   "01:12 - Exemple Anti-Martingale : Trade 1 Gain (+$10), Trade 2 Gain (+$20), Trade 3 Perte (-$40, efface les gains précédents et remet le risque à $10)."
+  ],
+  "erreurs_a_eviter": [
+   "Éviter la Martingale : Bien qu'elle permette de faire croître le compte à court terme, elle entraîne une faillite à 100% à long terme.",
+   "Éviter l'Anti-Martingale : La médiane des résultats décline régulièrement car une seule perte détruit toute la série de gains accumulés."
+  ],
+  "conseils_generaux": [
+   "Utiliser le compounding normal (% du solde courant du compte) pour obtenir la meilleure performance globale et préserver son capital."
+  ],
+  "idees_a_tester": [
+   "Comparer le compounding ajusté à chaque trade vs ajusté de manière périodique."
+  ]
+ },
+ "strategies": [],
+ "video_id": "T_lsTTMsaQM",
+ "titre_youtube": "I tested Anti Martingale Trading Strategy... and this happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:17Z"
+}

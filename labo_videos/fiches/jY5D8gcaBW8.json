@@ -1,0 +1,55 @@
+{
+ "titre": "Ranking Best Chart Patterns Tier List",
+ "resume": "Trading Rush classe les principales figures chartistes dans une Tier List allant de S à D selon leur pertinence en trading. Les figures basées sur les niveaux majeurs de support/résistance et les continuations de tendance (Rectangle, Double/Triple Top, Drapeau) se voient attribuer le rang S, tandis que les figures courbes peu fiables comme la Tasse avec Anse sont classées en D.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "00:26 - Epaule-Tête-Epaule (Head & Shoulders) : Indique un changement de structure, le marché passe d'un plus haut plus haut (Higher High) à un plus bas plus bas (Lower Low). Classé en rang B.",
+   "01:28 - Triangles : Compression du prix montrant l'accumulation d'ordres Stop-Loss de part et d'autre des lignes de tendance. Le breakout déclenche les stops. Utile comme signal de continuation sur petites unités de temps ou signal d'abstention pendant la compression. Classé en rang A.",
+   "02:55 - Tasse avec Anse (Cup and Handle) : Figure courbe jugée peu fiable et arbitraire, présente dans du bruit de marché. Classé en rang D.",
+   "03:30 - Drapeau (Flag) : Cassure de la ligne de tendance de retracement d'un mouvement fort, signal de continuation de momentum. Classé en rang S.",
+   "04:09 - Double Top / Double Bottom : Réaction du prix sur des zones clés de support ou résistance. Classé en rang S.",
+   "04:23 - Triple Top / Triple Bottom : Confirmation supplémentaire de la réaction sur support/résistance. Classé en rang S.",
+   "04:42 - Rectangle / Range : Marché latéral réagissant plusieurs fois aux bornes. Trading de rebond sur les bornes ou cassure avec retest. Classé en rang S."
+  ],
+  "reglages": [],
+  "marches_et_unites": [
+   "Actions (petites unités de temps pour les triangles et drapeaux de momentum)",
+   "Forex",
+   "Marchés en range / tendance"
+  ],
+  "gestion_du_risque": [
+   "Placement des Stop-Loss juste à l'extérieur des figures de compression (triangles) ou sous/sur les niveaux de support/résistance."
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader à l'intérieur d'un triangle en cours de formation car le prix ne bouge pas assez.",
+   "Éviter de prendre des cassures directes de range sans attendre un retest (64% de chances d'échec selon les tests de la chaîne)."
+  ],
+  "exemples_montres": [
+   "Exemple de Head & Shoulders montrant la perte de contrôle des acheteurs.",
+   "Exemple de Triangle de compression de prix et cassure.",
+   "Exemple de Drapeau haussier (Bullish Flag) comme cassure de trendline de pullback.",
+   "Exemple de Double et Triple Top rejetant une zone de résistance.",
+   "Exemple de Range/Rectangle montrant des opportunités d'achat au support et de vente à la résistance."
+  ],
+  "erreurs_a_eviter": [
+   "Chercher des figures courbes complexes (ex: Cup and Handle) dans du bruit de marché.",
+   "Trader les cassures de range immédiatement sans attendre de confirmation ou retest."
+  ],
+  "conseils_generaux": [
+   "Comprendre l'histoire derrière le prix (buyers vs sellers, Higher High / Lower Low) est plus important que de simples noms de figures.",
+   "Les meilleures figures chartistes sont celles qui s'appuient directement sur des supports/résistances horizontaux ou des lignes de tendance de pullback."
+  ],
+  "idees_a_tester": [
+   "Tester la cassure de trendline de pullback (Flag pattern) dans le sens de la tendance principale.",
+   "Comparer les performances des entrées sur rebond en range vs cassure après retest."
+  ]
+ },
+ "strategies": [],
+ "video_id": "jY5D8gcaBW8",
+ "titre_youtube": "Ranking Best Chart Patterns In Trading (Tier List)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:16Z"
+}
