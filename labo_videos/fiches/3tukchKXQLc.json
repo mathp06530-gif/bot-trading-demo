@@ -1,0 +1,46 @@
+{
+ "titre": "I tested Fibonacci Trading Strategy 100 TIMES to find the truth",
+ "resume": "L'auteur teste la stratégie de retracement de Fibonacci à 100 reprises sur le marché boursier S&P 500 en unités journalières afin de vérifier sa rentabilité réelle. Les résultats montrent que les niveaux de Fibonacci n'ont pas de valeur statistique significative et fonctionnent aléatoirement, de la même manière qu'un niveau tracé au hasard.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Testé 100 fois sur le marché Forex et 100 fois sur le S&P 500 (actions), soit 200 fois au total. Les niveaux de Fibonacci (23.6, 38.2, 50, 61.8, 78.6) ont montré un taux de réussite aléatoire d'environ 6% à 18% chacun, sans supériorité statistique.",
+ "notes": {
+  "regles_exactes": [
+   "Identifier un swing bas et un swing haut dans une tendance haussière (00:48)",
+   "Tracer l'outil de Fibonacci du swing low au swing high (01:06)",
+   "Attendre que le prix se replie sur un niveau de Fibonacci (23.6%, 38.2%, 50%, 61.8%, 78.6%) (01:14)",
+   "Prendre une position longue (buy) lorsque le prix touche un niveau (01:16)"
+  ],
+  "reglages": [
+   "Niveaux de Fibonacci par défaut : 0.00%, 23.60%, 38.20%, 50.00%, 61.80%, 78.60%, 100.00%"
+  ],
+  "marches_et_unites": [
+   "S&P 500 Stock Market Index",
+   "Unité de temps : 1 jour (1D)"
+  ],
+  "gestion_du_risque": [
+   "Pas de stop loss ou take profit rigoureux mentionné dans les règles de test, l'analyse se base sur le niveau exact où le pullback s'arrête"
+  ],
+  "filtres_et_exceptions": [
+   "Testé uniquement dans un marché orienté à la hausse (uptrend)"
+  ],
+  "exemples_montres": [
+   "Pullback s'arrête au niveau 61.8% de Fibonacci sur le graphique journalier du S&P 500 (02:04)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser la stratégie de Fibonacci simplement parce qu'un gourou du trading l'utilise (03:07)",
+   "Ne pas prendre de trades basés sur les niveaux de Fibonacci car ils n'ont aucune valeur prédictive (03:05)"
+  ],
+  "conseils_generaux": [
+   "Se fier aux données statistiques réelles plutôt qu'aux croyances populaires en trading (03:11)"
+  ],
+  "idees_a_tester": [
+   "Utiliser l'outil de Fibonacci uniquement pour mesurer le pourcentage de pullback visuellement, et non pour exécuter des trades (03:02)"
+  ]
+ },
+ "strategies": [],
+ "video_id": "3tukchKXQLc",
+ "titre_youtube": "I TESTED Fibonacci Trading Strategy 100 TIMES (again), and this happened…",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:30Z"
+}

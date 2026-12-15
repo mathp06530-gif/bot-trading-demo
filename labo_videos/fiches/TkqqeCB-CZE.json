@@ -1,0 +1,206 @@
+{
+ "titre": "Test de la Stratégie Trend Breakout (300 Trades)",
+ "resume": "L'auteur teste 3 déclinaisons de la stratégie de cassure de tendance (Trend Breakout) 100 fois chacune sur l'EUR/JPY en unité 30 minutes avec l'EMA 200. Il compare les entrées sur bougie en cours versus à la clôture, ainsi que le positionnement du stop loss au niveau du support/résistance cassé ou sous la bougie de signal.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Test 1 : 52% de victoires sur 100 trades (R:R 1.5:1). Test 2 : 40% de victoires. Test 3 : 39% de victoires. Tests réalisés sur EUR/JPY 30m.",
+ "notes": {
+  "regles_exactes": [
+   "Filtre de tendance : EMA 200. Si le prix est au-dessus de l'EMA 200, rechercher uniquement des achats (01:06). Si le prix est en dessous, rechercher uniquement des ventes (01:12).",
+   "Attendre un pullback dans la tendance (01:16).",
+   "Test 1 (02:36) : Acheter immédiatement dès que le prix dépasse la résistance du dernier sommet (ou vendre si cassure du support). Stop Loss placé juste sous la résistance cassée (ou au-dessus du support).",
+   "Test 2 (02:43) : Entrée immédiate lors de la cassure, mais le Stop Loss est placé au-delà du plus bas (ou plus haut) de la bougie d'entrée.",
+   "Test 3 (02:53) : Entrée à la clôture de la bougie si celle-ci clôture en cassure de la résistance/du support. Stop Loss placé sous le niveau de résistance/support cassé."
+  ],
+  "reglages": [
+   "EMA : période 200",
+   "Ratio Risque/Rendement (R:R) : 1.5 pour 1"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY en graphique 30 minutes (30m)"
+  ],
+  "gestion_du_risque": [
+   "Ratio Gain/Risque fixe de 1.5:1 (Profit Target = 1.5x la distance du Stop Loss).",
+   "Le Stop Loss dépend du test : sous le niveau de cassure (Test 1 et 3) ou sous le plus bas de la bougie de cassure (Test 2)."
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre de cassures simples dans un marché en range sans retest (00:18).",
+   "Ne trader les cassures directes que si le marché est en tendance définie par l'EMA 200 (01:04)."
+  ],
+  "exemples_montres": [
+   "EUR/JPY 30m : Achat sur cassure de swing high au-dessus de l'EMA 200 (01:20).",
+   "EUR/JPY 30m : Vente sur cassure de swing low en dessous de l'EMA 200 (01:28)."
+  ],
+  "erreurs_a_eviter": [
+   "Trader les cassures de range immédiatement sans attendre un retest (64% de chance de perdre selon les tests précédents) (00:18).",
+   "Placer un stop loss trop large sur une bougie de cassure étendue, ce qui dégrade le win rate (04:46)."
+  ],
+  "conseils_generaux": [
+   "Les entrées en cours de bougie sur backtest peuvent être trompeuses si le stop loss est touché avant la clôture de la bougie (02:11).",
+   "Les stratégies de retest de cassure restent statistiquement supérieures aux cassures directes."
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie de Trend Breakout en marché réel (live) pour valider la faisabilité des entrées sur bougie en cours."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Trend Breakout - Test 1 (Entrée immédiate & SL étroit)",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "plus_haut",
+      "n": 10,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "plus_bas",
+      "n": 10,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "plus_haut",
+     "n": 10,
+     "decalage": 1
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'entrée exacte dans le Test 1 se fait en cours de bougie dès l'effraction du sommet/creux, ce qui ne peut être parfait sur des bougies de clôture."
+  },
+  {
+   "nom": "Trend Breakout - Test 3 (Entrée à la clôture & SL sous résistance)",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 10,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 10,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "plus_haut",
+     "n": 10,
+     "decalage": 1
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le nombre de bougies exact pour définir le sommet/creux du swing (pullback) est évalué visuellement."
+  }
+ ],
+ "video_id": "TkqqeCB-CZE",
+ "titre_youtube": "I TESTED Trend Breakout Strategy 100 TIMES and this happened…",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T17:25Z"
+}

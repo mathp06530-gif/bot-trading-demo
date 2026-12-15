@@ -1,0 +1,49 @@
+{
+ "titre": "Ranking 6 Moving Average Settings in Tier List",
+ "resume": "L'auteur classe 6 configurations de moyennes mobiles exponentielles (EMA) dans une tier list de S à D en fonction de son expérience en trading, expliquant les avantages et inconvénients de chaque période (9, 21, 50, 100, 200, 500).",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Utiliser la période 9 pour voir la direction du momentum sur de plus petites unités de temps (00:20)",
+   "Utiliser la période 21 pour identifier la tendance court à moyen terme (01:49)",
+   "Utiliser la période 50 pour voir le terme moyen (01:32)",
+   "Utiliser la période 200 pour le long terme, support et résistance, et placer le stop loss en dessous (02:55)"
+  ],
+  "reglages": [
+   "EMA 9",
+   "EMA 21",
+   "EMA 50",
+   "EMA 100",
+   "EMA 200",
+   "EMA 500"
+  ],
+  "marches_et_unites": [
+   "Petites unités de temps (scalping/day trading)",
+   "1 heure (forex time frame)"
+  ],
+  "gestion_du_risque": [
+   "Placer le stop loss en dessous de l'EMA 200 lors d'un trade long avec d'autres raisons d'entrée (03:10)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les moyennes mobiles supérieures à 200 (comme 500) sur des unités de temps d'une heure car elles correspondent à de trop grandes périodes et manquent d'utilité (01:00)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Utiliser des moyennes mobiles trop élevées sur des unités de temps courtes (ex: EMA 500 sur le 1h) (01:00)"
+  ],
+  "conseils_generaux": [
+   "Garder les graphiques propres avec des indicateurs simples et utiles",
+   "L'EMA 200 reste l'un des indicateurs les plus fiables à long terme"
+  ],
+  "idees_a_tester": [
+   "Utiliser EMA 200 comme filtre de tendance long terme et placer le stop loss en dessous"
+  ]
+ },
+ "strategies": [],
+ "video_id": "we9et0xmmVY",
+ "titre_youtube": "Ranking Best Moving Average Settings (Tier List)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:28Z"
+}
