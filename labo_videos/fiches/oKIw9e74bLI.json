@@ -1,0 +1,85 @@
+{
+ "titre": "All-Time High Resistance Strategy Backtest",
+ "resume": "La vidéo teste l'efficacité d'utiliser les points hauts historiques (all-time high) comme niveaux de résistance pour prendre des positions vendeuses (short) sur le S&P 500, en concluant que cette stratégie donne un taux de réussite de 42%, inférieur au seuil de rentabilité.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Testé 100 fois sur le S&P 500, taux de réussite de 42.00%",
+ "notes": {
+  "regles_exactes": [
+   "Attendre que le prix fasse un mouvement baissier important (00:41)",
+   "Attendre que le prix revienne près du point haut historique (all-time high) (00:45)",
+   "Compter comme résistance fonctionnelle si le prix réagit, descend, ralentit ou range (00:49)",
+   "Ignorer la résistance si le prix l'ignore et monte sans réagir (00:57)"
+  ],
+  "reglages": [
+   "100 tests (00:21)",
+   "Unité de temps : 1 jour (1D) (00:39)"
+  ],
+  "marches_et_unites": [
+   "S&P 500",
+   "1 jour (1D)"
+  ],
+  "gestion_du_risque": [
+   "Capital de départ : 10000 (01:20)",
+   "Taille de position fixe de 100 (01:20)"
+  ],
+  "filtres_et_exceptions": [
+   "Si le mouvement de baisse précédent est trop petit, le point haut historique ne compte pas comme bonne résistance (01:08)",
+   "Éviter de prendre un short sur l'all-time high car le marché a tendance à monter la plupart du temps (01:52)"
+  ],
+  "exemples_montres": [
+   "100 trades testés sur le backtester Trading Rush (01:22)"
+  ],
+  "erreurs_a_eviter": [
+   "Shorté un all-time high en ignorant la tendance haussière générale du marché (01:37)"
+  ],
+  "conseils_generaux": [
+   "Ne pas utiliser l'all-time high comme résistance pour trader à la baisse car le taux de réussite est de 42% (inférieur au seuil de 50%) (01:31)"
+  ],
+  "idees_a_tester": [
+   "Tester des stratégies de support/résistance sur d'autres horizons de temps ou marchés (02:07)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "All-Time High Resistance Short",
+   "marches_montres": [
+    "S&P 500"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 100,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 2.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La définition précise du mouvement baissier préalable et la détection exacte du point haut historique reposent sur un jugement visuel discrétionnaire."
+  }
+ ],
+ "video_id": "oKIw9e74bLI",
+ "titre_youtube": "I Tested This Resistance 100 TIMES... but this happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:37Z"
+}

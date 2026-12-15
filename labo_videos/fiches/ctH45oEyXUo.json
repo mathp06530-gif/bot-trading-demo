@@ -1,0 +1,43 @@
+{
+ "titre": "Top 5 MACD Use Cases You Probably Don't Use",
+ "resume": "La video liste cinq cas d'utilisation avances de l'indicateur MACD pour eviter les faux signaux et ameliorer la qualite des trades en tant que debutant.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "7.8/10 win rate tested 100 times on Trading Rush channel",
+ "notes": {
+  "regles_exactes": [
+   "00:56 Use MACD histogram to check trend momentum and tiredness (00:58)",
+   "01:33 Use MACD histogram during pullbacks in a trend (01:44)",
+   "02:20 Look at histogram bar size for buying/selling pressure strength (02:27)",
+   "02:33 Wait for MACD histogram to show upward moving bars near support/resistance instead of buying instantly (02:56)",
+   "03:18 Swing trading market: compare swing high of price with swing high of MACD histogram (03:42)"
+  ],
+  "reglages": [
+   "MACD 12 26 close 0.00094 0.00133 0.00039"
+  ],
+  "marches_et_unites": [
+   "Graphiques de prix en chandeliers japonais avec indicateur MACD"
+  ],
+  "gestion_du_risque": [],
+  "filtres_et_exceptions": [
+   "Ne pas acheter si le prix monte mais que l'histogramme MACD descend (tendance fatiguee) (01:15)",
+   "Ne pas acheter directement sur un support si l'histogramme continue de descendre, attendre que l'histogramme montre des barres en hausse (02:53)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Prendre des trades directement sur un support sans confirmation de l'indicateur MACD (02:45)",
+   "Entrer en position acheteuse sur une tendance forte sans verifier si le momentum s'essouffle (00:40)"
+  ],
+  "conseils_generaux": [
+   "Eviter les mauvais setups est la chose la plus importante pour un debutant (00:17)"
+  ],
+  "idees_a_tester": [
+   "Utiliser la direction de l'histogramme MACD pour confirmer la force d'une tendance en cours (01:04)"
+  ]
+ },
+ "strategies": [],
+ "video_id": "ctH45oEyXUo",
+ "titre_youtube": "Hidden Power of MACD Histogram (90% Traders Miss This)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:37Z"
+}

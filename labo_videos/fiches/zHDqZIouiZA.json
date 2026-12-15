@@ -1,0 +1,46 @@
+{
+ "titre": "Trading News Inflation (CPI)",
+ "resume": "Analyse de 100 événements de publication de l'inflation US (CPI) pour voir le mouvement des prix et le taux de réussite sur EURUSD selon différents horizons de temps.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "100 tests faits sur l'inflation US (CPI) YoY, taux de réussite testés à 5 min, 30 min et 4 heures selon que l'inflation est supérieure/inférieure au précédent ou au consensus.",
+ "notes": {
+  "regles_exactes": [
+   "Regarder les publications de l'indice des prix à la consommation américain (CPI) YoY sur investing.com (00:44)",
+   "Comparer l'inflation 'Actual' avec le taux 'Previous' ou 'Forecast' (02:27)"
+  ],
+  "reglages": [
+   "Unités de temps testées : 5 minutes, 30 minutes, 4 heures"
+  ],
+  "marches_et_unites": [
+   "EURUSD",
+   "USDJPY",
+   "5min",
+   "30min",
+   "4hour"
+  ],
+  "gestion_du_risque": [
+   "Aucun stop-loss ou profit target chiffré dans cette vidéo de test de données de news"
+  ],
+  "filtres_et_exceptions": [
+   "Attention aux données déjà pricées par le marché si elles correspondent aux prévisions (forecast)"
+  ],
+  "exemples_montres": [
+   "EURUSD 5m, 30m, 4h sur publication CPI US"
+  ],
+  "erreurs_a_eviter": [
+   "Trader des données de news sans vérifier si elles sont déjà anticipées par les prévisions (forecast)"
+  ],
+  "conseils_generaux": [
+   "Préférer des horizons de temps plus longs (4 heures) pour réduire le bruit par rapport aux 5 premières minutes."
+  ],
+  "idees_a_tester": [
+   "Trader l'EURUSD lors de la publication de l'inflation CPI US quand l'actual est différent du forecast"
+  ]
+ },
+ "strategies": [],
+ "video_id": "zHDqZIouiZA",
+ "titre_youtube": "I Tested News Trading Strategy 100 Times... and This Happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:40Z"
+}
