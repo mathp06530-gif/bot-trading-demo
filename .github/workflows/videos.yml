@@ -21,7 +21,7 @@ concurrency:
 jobs:
   labo:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 340
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
@@ -38,10 +38,10 @@ jobs:
         run: |
           git config user.name "labo-videos"
           git config user.email "labo-videos@users.noreply.github.com"
-          total=${{ github.ref_name == 'main' && '60' || '2' }}
+          total=${{ github.ref_name == 'main' && '200' || '2' }}
           debut=$(date +%s)
           for tour in $(seq 1 $(( (total + 2) / 3 ))); do
-            reste=$(( 150 - ($(date +%s) - debut) / 60 ))
+            reste=$(( 270 - ($(date +%s) - debut) / 60 ))
             [ "$reste" -le 5 ] && break
             avant=$(ls labo_videos/fiches/*.json 2>/dev/null | wc -l)
             LIMITE_MINUTES=$reste python -m labo_videos.regarder 3 || true
@@ -54,7 +54,7 @@ jobs:
                 sleep $((essai * 5))
               done
             fi
-            [ "$apres" -le "$avant" ] && break   # quota atteint ou plus rien à regarder
+            [ "$apres" -le "$avant" ] && break   # tous les quotas du jour atteints ou plus rien à regarder
           done
       - name: Tester chaque stratégie + fabriquer la stratégie mère
         env:

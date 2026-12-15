@@ -64,11 +64,23 @@ OBJECTIF = {"type": "rr", "valeur": float} | {"type": "pct", "valeur": float} | 
 """
 
 
-def _post(url, corps, essais=3):
-    for i in range(essais):
-        r = requests.post(url, params={"key": CLE}, json=corps, timeout=600)
-        if r.status_code in (429, 500, 503):
-            time.sleep(30 * (i + 1))
+EPUISES = os.environ.get("GEMINI_EPUISES", "/tmp/gemini_epuises.txt")
+
+
+def _post(url, corps):
+    """429 = quota : un seul nouvel essai (au cas où c'est la limite par minute).
+    503/500 = Google surchargé : on attend et on réessaie quelques fois."""
+    for i in range(4):
+        try:
+            r = requests.post(url, params={"key": CLE}, json=corps, timeout=900)
+        except requests.RequestException:
+            time.sleep(30)
+            continue
+        if r.status_code == 429 and i == 0:
+            time.sleep(65)
+            continue
+        if r.status_code in (500, 503) and i < 3:
+            time.sleep(40 * (i + 1))
             continue
         return r
     return r
@@ -91,17 +103,26 @@ def modeles():
 def regarder(video_id, nom_modele):
     corps = {
         "contents": [{"parts": [
-            {"file_data": {"file_uri": f"https://www.youtube.com/watch?v={video_id}"}},
+            # 1 image toutes les 4 s en basse résolution (+ le son) : ~3x moins de jetons par vidéo,
+            # donc beaucoup plus de vidéos dans le quota gratuit. Le son porte l'essentiel des règles.
+            {"file_data": {"file_uri": f"https://www.youtube.com/watch?v={video_id}"},
+             "video_metadata": {"fps": 0.25}},
             {"text": CONSIGNE}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0,
                              "mediaResolution": "MEDIA_RESOLUTION_LOW"},
     }
     r = _post(f"{API}/{nom_modele}:generateContent", corps)
+    if r.status_code == 400:  # modèle qui refuse le réglage d'images/seconde : on réessaie sans
+        corps["contents"][0]["parts"][0].pop("video_metadata", None)
+        r = _post(f"{API}/{nom_modele}:generateContent", corps)
     if r.status_code != 200:
         return {"erreur": f"{r.status_code} {r.text[:300]}"}
     texte = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
     try:
-        return json.loads(texte)
+        fiche = json.loads(texte)
+        if isinstance(fiche, list):  # parfois Gemini renvoie [ {...} ]
+            fiche = next((x for x in fiche if isinstance(x, dict)), {"erreur": "réponse vide"})
+        return fiche
     except json.JSONDecodeError:
         return {"erreur": "réponse non JSON", "brut": texte[:2000]}
 
@@ -109,8 +130,12 @@ def regarder(video_id, nom_modele):
 def main():
     if not CLE:
         sys.exit("Pas de clé : ajoute le secret GitHub GEMINI_API_KEY.")
-    liste = modeles()
-    print("Modèles (dans l'ordre) :", ", ".join(liste))
+    epuises = set(open(EPUISES).read().split()) if os.path.exists(EPUISES) else set()
+    liste = [m for m in modeles() if m not in epuises]
+    print("Modèles encore disponibles aujourd'hui :", ", ".join(liste) or "aucun")
+    if not liste:
+        print("Tous les quotas gratuits du jour sont épuisés : la suite demain.")
+        sys.exit(0)
     nom = liste.pop(0)
     if "--test" in sys.argv:
         r = _post(f"{API}/{nom}:generateContent", {"contents": [{"parts": [{"text": "Réponds juste : OK"}]}]})
@@ -133,12 +158,18 @@ def main():
             continue
         print("Regarde", v["id"], v["titre"])
         fiche = regarder(v["id"], nom)
-        while "erreur" in fiche and fiche["erreur"][:3] == "429" and liste:
-            print(f"  -> quota gratuit de {nom} épuisé, on passe au modèle suivant")
+        while "erreur" in fiche and fiche["erreur"][:3] in ("429", "500", "503") and liste:
+            if fiche["erreur"][:3] == "429":
+                print(f"  -> quota gratuit de {nom} épuisé pour aujourd'hui, modèle suivant")
+                open(EPUISES, "a").write(nom + "\n")
+            else:
+                print(f"  -> {nom} surchargé chez Google, modèle suivant")
             nom = liste.pop(0)
             fiche = regarder(v["id"], nom)
         if "erreur" in fiche and fiche["erreur"][:3] in ("429", "500", "503"):
-            print("  -> quota du jour atteint ou Google occupé : on reprendra au prochain passage.", fiche["erreur"][:150])
+            if fiche["erreur"][:3] == "429":
+                open(EPUISES, "a").write(nom + "\n")
+            print("  -> plus de modèle disponible pour l'instant : la suite au prochain passage.", fiche["erreur"][:150])
             break
         fiche.update(video_id=v["id"], titre_youtube=v["titre"], chaine=v["chaine"], modele=nom,
                      lu_le=time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()))
