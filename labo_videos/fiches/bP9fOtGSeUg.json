@@ -1,0 +1,147 @@
+{
+ "titre": "Tester l'indicateur MACD sur le S&P 500 avant et après l'an 2000",
+ "resume": "L'auteur teste la stratégie MACD sur le S&P 500 en unité journalière sur plus de 100 transactions avant l'an 2000 et après l'an 2000 pour voir si le taux de réussite a baissé comme les chandeliers.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 transactions avant 2000 : 55% de réussite (break-even à 40%). 83 transactions après 2000 : 44.58% de réussite (break-even à 40%).",
+ "notes": {
+  "regles_exactes": [
+   "Entrée achat : MACD line croise au-dessus de la Signal line ET le croisement a lieu en dessous de la ligne zéro 00:56",
+   "Filtre de tendance : Le prix doit également être supérieur à la moyenne mobile exponentielle 200 périodes 00:59",
+   "Stop-loss : Placé sous la fin du pullback 01:30",
+   "Objectif de profit : 1.5 fois la distance du stop-loss (Ratio Risque/Récompense 1.5:1) 01:33",
+   "Entrée vente : MACD line croise en dessous de la Signal line ET le croisement a lieu au-dessus de la ligne zéro 01:52",
+   "Stop-loss (vente) : Placé au-dessus de la fin du pullback 02:00",
+   "Objectif de profit (vente) : 1.5 fois la distance du stop-loss 02:05"
+  ],
+  "reglages": [
+   "MACD : Rapide 12, Lente 26, Signal 9 (01:13)",
+   "Moyenne mobile : EMA 200 périodes (00:59)",
+   "Unité de temps : 1 Jour (1D) (00:53)",
+   "Ratio Risque/Récompense : 1.5 à 1 (01:37)"
+  ],
+  "marches_et_unites": [
+   "Marché : S&P 500 Index (00:53), Cryptos, Forex pairs, Stocks (04:23)",
+   "Unité de temps : 1 Jour (1D) (00:53)"
+  ],
+  "gestion_du_risque": [
+   "Ratio Risque/Récompense fixe de 1.5:1 (01:37)",
+   "Stop-loss basé sur le pullback récent (01:30)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne prendre un trade d'achat que si le prix est au-dessus de l'EMA 200 (01:25)",
+   "Le taux de réussite baisse lorsque le marché n'est pas en tendance claire (04:31)"
+  ],
+  "exemples_montres": [
+   "Trade d'achat validé par croisement MACD sous zéro avec prix au-dessus de l'EMA 200 (01:24)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser la stratégie MACD sans filtre de tendance dans les marchés modernes moins efficaces."
+  ],
+  "conseils_generaux": [
+   "Les indicateurs classiques fonctionnent moins bien dans les marchés modernes plus efficients qu'auparavant."
+  ],
+  "idees_a_tester": [
+   "Tester l'indicateur MACD avec un ratio 1.5:1 et EMA 200 sur d'autres marchés."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD Trend Following Strategy",
+   "marches_montres": [
+    "S&P 500"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le nombre exact de bougies pour identifier le pullback du stop-loss n'est pas spécifié numériquement."
+  }
+ ],
+ "video_id": "bP9fOtGSeUg",
+ "titre_youtube": "I Tested MACD Indicator for 60 Years... but This Happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:42Z"
+}

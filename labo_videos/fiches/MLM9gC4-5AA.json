@@ -1,0 +1,104 @@
+{
+ "titre": "Analyse d'une stratégie de trading en grille (Grid Trading)",
+ "resume": "L'auteur analyse les trades d'un trader ayant réalisé 1000% de profit en 3-4 ans. Il identifie une stratégie de 'Grid Trading' basée sur des inversions de tendance, sans stop-loss fixe, utilisant des entrées multiples et une gestion du risque basée sur le nombre de trades ouverts et la perte totale du compte.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "1000% de profit en 3-4 ans, 200% en un mois",
+ "notes": {
+  "regles_exactes": [
+   "Trader uniquement les inversions de tendance (01:08)",
+   "Utiliser des unités de temps courtes, ex: 5min (01:15)",
+   "Pas de stop-loss normal (02:08)",
+   "Vendre à des niveaux de grille supérieurs (07:12)",
+   "Acheter à des niveaux de grille inférieurs (07:26)",
+   "Ajuster la distance de la grille selon la volatilité (07:40)",
+   "Limiter le risque à environ 10 trades ouverts simultanément (07:17)",
+   "Fermer tous les trades si la perte totale atteint environ 10% du compte (08:24)"
+  ],
+  "reglages": [
+   "Nombre de trades simultanés : ~10",
+   "Seuil de fermeture de sécurité : ~10% de perte totale du compte"
+  ],
+  "marches_et_unites": [
+   "EUR/USD",
+   "Unité de temps : 5min"
+  ],
+  "gestion_du_risque": [
+   "Très petite taille de position par trade",
+   "Utilisation d'un levier élevé pour multiplier les trades",
+   "Risque par trade non défini, mais perte totale limitée à 10% du compte"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de prendre des trades si le prix est inférieur au précédent prix d'entrée (pour les ventes)",
+   "Le marché doit présenter des mouvements en 'vague' (up/down) pour que la grille soit efficace"
+  ],
+  "exemples_montres": [
+   "Plusieurs trades de vente sur une tendance haussière (01:56)",
+   "Fermeture de trades en profit lors d'un retournement (04:04)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas trader sans limite de risque (le trader ferme tout à -10%)",
+   "Ne pas ignorer la volatilité (ajuster la grille en conséquence)"
+  ],
+  "conseils_generaux": [
+   "Le Grid Trading est efficace dans les marchés en range",
+   "La discipline est cruciale pour fermer les positions perdantes avant qu'elles ne deviennent trop lourdes"
+  ],
+  "idees_a_tester": [
+   "Automatiser le placement des ordres d'achat/vente à intervalles fixes basés sur l'ATR"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Grid Trading avec ajustement de volatilité",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": null,
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La distance exacte entre les niveaux de la grille n'est pas chiffrée, elle est dynamique selon la volatilité."
+  }
+ ],
+ "video_id": "MLM9gC4-5AA",
+ "titre_youtube": "Trader made 200% profit in a month... so I found his strategy!",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T17:47Z"
+}

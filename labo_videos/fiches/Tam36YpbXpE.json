@@ -1,0 +1,84 @@
+{
+ "titre": "Ranking Fast Growth Trading Strategies",
+ "resume": "L'auteur teste et classe plusieurs stratégies et méthodes de croissance rapide de compte de trading (règle du 1%, méthode par étapes, $20 à $52,400, Martingale, effet de levier, moyennage à la baisse et méthode Turtle de Richard Dennis) afin d'identifier les meilleures et les pires.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Plusieurs stratégies testées sur des milliers de bots et de comptes virtuels (ex: 1% par jour, Martingale sur 100 000 trades, 87% de win rate, méthode Turtle de Richard Dennis $5000 à $100M).",
+ "notes": {
+  "regles_exactes": [
+   "Règle du 1% : Visquer 1% de profit par jour, puis s'arrêter pour la journée. Recalculer le risque et la taille de position chaque jour sur la base du nouveau solde. (00:46)",
+   "Méthode par étapes (Stage-based) : Risquer 1% du capital fixe sur chaque trade jusqu'à ce que le compte grandisse de 30%. Ensuite, augmenter le montant du risque pour correspondre au nouveau solde supérieur de 30%, et répéter. (02:40)",
+   "Défi $20 à $52,400 : Système basé sur 30 niveaux avec des exigences de taille de compte différentes à chaque niveau. (03:45)",
+   "Système Martingale : Doubler le pourcentage de risque après chaque trade perdant (-1%, -2%, -4%, -8%, etc.), et revenir à 1% après un trade gagnant. (06:03)",
+   "Effet de levier : Utiliser un effet de levier élevé (jusqu'à 500x) pour prendre des positions plus grandes que son compte avec un risque de stop-loss faible (autour de 1%). (06:30)",
+   "Moyennage à la baisse (Averaging down) : Entrer à plusieurs reprises à des prix inférieurs lorsque le marché baisse pour baisser le prix d'entrée moyen. (07:17)",
+   "Méthode Turtle (Richard Dennis) : Utiliser le solde actuel du compte pour calculer le risque et la position size à chaque modification du solde (hausse ou baisse). (09:10)"
+  ],
+  "reglages": [
+   "Règle du 1% : 1% de profit ou de risque quotidien",
+   "Méthode par étapes : paliers de 30% de croissance du compte",
+   "Défi $20 à $52,400 : 30 niveaux",
+   "Martingale : x2 du risque après chaque perte",
+   "Levier : jusqu'à 500x",
+   "Méthode Turtle : 2% de risque par trade basé sur le solde actuel"
+  ],
+  "marches_et_unites": [
+   "Forex (ex: EUR/USD)",
+   "Petites unités de temps et échelles de temps variées (scalping et day trading)"
+  ],
+  "gestion_du_risque": [
+   "Règle du 1% : 1% du compte par jour",
+   "Méthode par étapes : 1% de risque par trade, ajusté par paliers de 30%",
+   "Martingale : Double le risque après chaque perte",
+   "Méthode Turtle : 2% de risque basé sur le solde courant (hausse ou baisse)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas utiliser la Martingale sur le long terme car risque de ruine de 100%",
+   "Le levier élevé et le défi $20 à $52,400 nécessitent de bonnes conditions de marché et un taux de réussite élevé pour ne pas exploser le compte."
+  ],
+  "exemples_montres": [
+   "Tableau de croissance de la règle du 1% de Janvier 2025 à Janvier 2027",
+   "Tableau de la méthode par étapes avec des comptes de 10 000 $ à 16 900 $",
+   "Graphiques de tests de bots pour la stratégie Martingale montrant des gains initiaux suivis d'un effondrement total"
+  ],
+  "erreurs_a_eviter": [
+   "Croire que tout le monde peut trouver des trades de qualité chaque jour pour la règle du 1%",
+   "Utiliser la Martingale en trading à long terme",
+   "Faire trop d'achats en moyennant à la baisse sans limite dans un marché en tendance baissière forte"
+  ],
+  "conseils_generaux": [
+   "Privilégier les méthodes qui réduisent le risque tout en faisant croître le compte comme la méthode Turtle",
+   "L'echelle des risques doit s'adapter dynamiquement au capital réel"
+  ],
+  "idees_a_tester": [
+   "Tester l'ajustement dynamique du risque en pourcentage du solde actuel (méthode Turtle)",
+   "Tester la méthode par paliers de croissance de capital"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Regle_Du_1_Pourcent",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [],
+   "vente": [],
+   "stop": null,
+   "objectif": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Pas de conditions techniques d'entrée précises, uniquement une règle de gestion monétaire."
+  }
+ ],
+ "video_id": "Tam36YpbXpE",
+ "titre_youtube": "Ranking $1000 to $180,000 Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:43Z"
+}
