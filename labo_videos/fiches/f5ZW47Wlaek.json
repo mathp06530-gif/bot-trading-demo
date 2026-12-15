@@ -1,0 +1,98 @@
+{
+ "titre": "Fractal Breakout Trading Strategy Tested 100 Times",
+ "resume": "Cette vidéo teste une stratégie de cassure de fractales combinée à une EMA 200 sur 100 trades, pour améliorer un indicateur de fractales classique aux performances médiocres.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, taux de réussite d'environ 48%",
+ "notes": {
+  "regles_exactes": [
+   "Entrée achat : un up arrow apparait sur une bougie et le prix casse à la clôture au-dessus du haut de cette bougie avec l'arrow, tout en étant au-dessus de la 200 EMA (03:56)",
+   "Entrée vente : un down arrow apparait sur une bougie et le prix casse à la clôture en-dessous du bas de cette bougie avec l'arrow, tout en étant en-dessous de la 200 EMA (04:13)",
+   "Stop loss : sous la bougie avec le down fractal pour un achat, et au-dessus de la bougie avec l'up fractal pour une vente (04:09, 04:27)"
+  ],
+  "reglages": [
+   "200 EMA (03:42)"
+  ],
+  "marches_et_unites": [
+   "Forex et marchés boursiers, unité de temps 30 minutes (00:08, 00:30)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss placé sur le pullback indiqué par le fractal (04:36)",
+   "Objectif non spécifiquement chiffré dans les règles de base, dépend du risk reward ou sortie par signal"
+  ],
+  "filtres_et_exceptions": [
+   "Ne trader que dans la direction de la tendance de long terme donnée par la 200 EMA (03:38)",
+   "Éviter le marché en range où la 200 EMA est plate et les fractales alternent de part et d'autre (05:08)"
+  ],
+  "exemples_montres": [
+   "Exemple 1 : Achat sur EUR/JPY au-dessus de la 200 EMA avec cassure de bougie à fractale (04:31)",
+   "Exemple 2 : Vente sur EUR/JPY en-dessous de la 200 EMA avec cassure de bougie à fractale (04:43)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas prendre les trades contre la tendance de la 200 EMA (03:38)",
+   "Ne pas trader dans un marché en range avec une EMA plate (05:08)"
+  ],
+  "conseils_generaux": [
+   "Suivre la tendance donne de meilleures probabilités de succès (03:37)",
+   "Ne prendre que les trades où la fractale et la bougie d'entrée sont du même côté de la moyenne mobile (05:03)"
+  ],
+  "idees_a_tester": [
+   "Ajouter une moyenne mobile pour filtrer les faux signaux des fractales (03:41)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Fractal Breakout Strategy",
+   "marches_montres": [
+    "EUR/CAD",
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La détection précise des up/down arrows des fractales n'est pas un indicateur standard simple dans les primitives de la liste, nécessite une approximation par niveau ou extrême."
+  }
+ ],
+ "video_id": "f5ZW47Wlaek",
+ "titre_youtube": "I tested FRACTAL Breakout Trading Strategy 100 TIMES and then this happened... - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:52Z"
+}

@@ -1,0 +1,97 @@
+{
+ "titre": "The Beep Boop Trading Strategy Backtested 100 Times with 0.5/1 Reward/Risk Ratio",
+ "resume": "Cette vidéo teste l'indicateur personnalisé Beep Boop sur 100 trades en combinant un ratio Reward/Risk de 0.5/1 avec un filtre de tendance, atteignant un taux de réussite de 71%.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, taux de réussite de 71%, ratio Reward/Risk de 0.5/1, capital de départ de 10000.",
+ "notes": {
+  "regles_exactes": [
+   "Prendre un trade d'achat lorsque l'indicateur Beep Boop donne un signal haussier en phase de tendance haussière (00:24)",
+   "Utiliser un ratio récompense/risque de 0.5/1 (02:22)",
+   "Filtrer les trades en suivant la tendance globale (02:08)"
+  ],
+  "reglages": [
+   "Ratio Reward/Risk : 0.5/1",
+   "Capital initial : 10000"
+  ],
+  "marches_et_unites": [
+   "Forex (British Pound / Japanese Yen)"
+  ],
+  "gestion_du_risque": [
+   "Ratio Reward/Risk de 0.5/1",
+   "Prendre moins de profit que le risque potentiel"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les marchés en range ou appliquer des ratios adaptés aux phases de marché"
+  ],
+  "exemples_montres": [
+   "Backtest sur paire Forex avec 100 trades, 71 gagnants, 29 perdants, profit final 10632"
+  ],
+  "erreurs_a_eviter": [
+   "Utiliser un ratio Reward/Risk supérieur à 1 en marché de range",
+   "Trader sans filtre de tendance"
+  ],
+  "conseils_generaux": [
+   "Suivre la tendance améliore les résultats",
+   "Un ratio R/R inférieur à 1 augmente le taux de réussite en marché en range"
+  ],
+  "idees_a_tester": [
+   "Tester l'indicateur Beep Boop avec un ratio de 0.5/1 combiné au filtre de tendance de la moyenne mobile"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Beep Boop Trend Strategy 0.5 R/R",
+   "marches_montres": [
+    "GBP/JPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 0.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Paramètres exacts de l'indicateur Beep Boop non détaillés dans la vidéo"
+  }
+ ],
+ "video_id": "7lWMAe8P4N0",
+ "titre_youtube": "How this Trading Strategy has MORE than 70% WIN RATE with Proof... Intraday Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:50Z"
+}
