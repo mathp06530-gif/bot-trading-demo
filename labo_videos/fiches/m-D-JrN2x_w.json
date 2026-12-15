@@ -1,0 +1,112 @@
+{
+ "titre": "Trading Rush - CMO Indicator Strategy",
+ "resume": "Cette vidéo présente et explique l'indicateur CMO (Chande Momentum Oscillator) à travers une métaphore visuelle, puis donne des règles de trading pour l'utiliser en tendance avec le filtre EMA 200.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Entrée achat : CMO croise au-dessus de 0 et le prix est au-dessus de la 200 EMA (02:26)",
+   "Stop loss achat : Placé en dessous du pullback (02:32)",
+   "Entrée vente : CMO croise en dessous de 0 et le prix est en dessous de la 200 EMA (02:35)",
+   "Stop loss vente : Placé au-dessus du pullback (02:41)"
+  ],
+  "reglages": [
+   "EMA 200 : période 200",
+   "CMO (Chande Momentum Oscillator) : période non explicitement chiffrée à l'écran mais réglage standard évoqué"
+  ],
+  "marches_et_unites": [
+   "Graphique de forex / crypto / actions montré en exemple (New Zealand Dollar / US Dollar)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss placé sous le pullback pour un achat",
+   "Stop loss placé au-dessus du pullback pour une vente"
+  ],
+  "filtres_et_exceptions": [
+   "Utiliser la 200 EMA pour filtrer la direction de la tendance (au-dessus = achat, en dessous = vente)"
+  ],
+  "exemples_montres": [
+   "Trade d'achat montrés sur graphique avec croisement de la ligne 0 du CMO au-dessus de zéro et cours au-dessus de la 200 EMA",
+   "Trade de vente montré avec croisement de la ligne 0 du CMO en dessous de zéro et cours en dessous de la 200 EMA"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas trader contre la tendance principale de fond (utiliser la 200 EMA)"
+  ],
+  "conseils_generaux": [
+   "Attendre que le momentum se dissipe et que la direction soit confirmée pour entrer dans le trade"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie de l'oscillateur de momentum CMO combinée avec la moyenne mobile exponentielle 200 100 fois"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "CMO et 200 EMA",
+   "marches_montres": [
+    "NZDUSD"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "cmo",
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "cmo",
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La période exacte du CMO n'est pas précisée numériquement, valeur standard utilisée par défaut. Le stop loss utilise le pullback visuel traduit par un extreme sur 5 bougies."
+  }
+ ],
+ "video_id": "m-D-JrN2x_w",
+ "titre_youtube": "The Ultimate Guide To CMO Trading Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:54Z"
+}

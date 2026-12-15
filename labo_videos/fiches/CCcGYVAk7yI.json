@@ -1,0 +1,108 @@
+{
+ "titre": "Williams %R Strategy - The Big Experiment 5/30",
+ "resume": "Cette vidéo présente l'indicateur Williams %R, un oscillateur qui mesure le niveau du prix actuel par rapport au plus haut des 14 dernières bougies. L'auteur propose une stratégie de suivi de tendance en utilisant le Williams %R combiné à une moyenne mobile exponentielle (EMA) 200 périodes pour filtrer les signaux.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "L'auteur prévoit de tester cette stratégie 100 fois dans une prochaine vidéo pour déterminer son taux de réussite.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : Williams %R croise au-dessus de -80 ET prix au-dessus de l'EMA 200 (01:30, 02:16)",
+   "Vente : Williams %R croise au-dessous de -20 ET prix au-dessous de l'EMA 200 (01:38, 02:36)"
+  ],
+  "reglages": [
+   "Williams %R : longueur 14",
+   "EMA : 200 périodes",
+   "Niveaux Williams %R : -20 (surachat), -80 (survente)"
+  ],
+  "marches_et_unites": [
+   "Australian Dollar (AUD/USD) 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Stop loss : en dessous du récent pullback pour un achat, au-dessus du récent pullback pour une vente (02:32, 02:51)"
+  ],
+  "filtres_et_exceptions": [
+   "Ignorer les signaux d'achat si le prix est en dessous de l'EMA 200 (02:25)",
+   "Ignorer les signaux de vente si le prix est au-dessus de l'EMA 200 (02:45)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Ne pas trader contre la tendance définie par l'EMA 200"
+  ],
+  "conseils_generaux": [
+   "Le Williams %R est mieux utilisé dans un marché en range, mais l'ajout de l'EMA 200 améliore les résultats en tendance."
+  ],
+  "idees_a_tester": []
+ },
+ "strategies": [
+  {
+   "nom": "Williams %R Trend Following",
+   "marches_montres": [
+    "AUD/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": -80
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": -20
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La définition exacte du 'récent pullback' pour le stop loss est subjective et non chiffrée."
+  }
+ ],
+ "video_id": "CCcGYVAk7yI",
+ "titre_youtube": "RSI's long-distance cousin... Williams %R",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T19:00Z"
+}

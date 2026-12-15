@@ -1,0 +1,92 @@
+{
+ "titre": "Williams %R Strategy Backtest",
+ "resume": "Cette vidéo présente un backtest de 100 trades de l'indicateur Williams %R. L'auteur analyse sa capacité à détecter la fin des pullbacks et conclut qu'il est efficace dans les marchés en tendance mais génère de faux signaux lors de mouvements latéraux.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, taux de réussite de 44%, ratio risque/récompense de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Entrée à l'achat : signal Williams %R après un pullback dans une tendance haussière (00:50)",
+   "Entrée à la vente : signal Williams %R après un pullback dans une tendance baissière (00:50)"
+  ],
+  "reglages": [
+   "Moyenne mobile 200 périodes (SMA) utilisée pour filtrer la tendance (00:50)"
+  ],
+  "marches_et_unites": [
+   "Non spécifié, graphiques de trading standards"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/récompense de 1.5:1 (02:00)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les marchés latéraux car l'indicateur génère de faux signaux (02:05)"
+  ],
+  "exemples_montres": [
+   "Trade de vente montré à 00:50 avec prix sous la SMA 200 et signal Williams %R sur bougie rouge"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas trader aveuglément chaque signal de l'indicateur sans tenir compte de la tendance globale"
+  ],
+  "conseils_generaux": [
+   "La performance dépend fortement de la qualité du marché (tendance vs latéral)"
+  ],
+  "idees_a_tester": [
+   "Combiner Williams %R avec d'autres filtres de tendance plus robustes que la simple SMA 200"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Williams %R Trend Following",
+   "marches_montres": [
+    "Non spécifié"
+   ],
+   "unite_de_temps": "1m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les conditions exactes de déclenchement du signal Williams %R (niveaux de surachat/survente) ne sont pas explicitement chiffrées dans la vidéo."
+  }
+ ],
+ "video_id": "_QuzEybPwM0",
+ "titre_youtube": "I took 100 TRADES with Williams %R Trading Strategy and here's what happened... Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T18:59Z"
+}
