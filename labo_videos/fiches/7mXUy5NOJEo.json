@@ -1,0 +1,99 @@
+{
+ "titre": "I Tested News Trading Strategy 100 Times... and This Happened",
+ "resume": "L'auteur teste une stratégie de trading basée sur les annonces de l'indice des prix à la consommation (CPI) aux États-Unis, combinant l'indicateur ATR pour l'entrée et le stop-loss, et une sortie après 4 heures de maintien du trade.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "69% win rate annoncé dans la vidéo sur 100 tests, puis ~49% de win rate après test approfondi sur l'EURUSD entre 2017 et 2025 avec frais compris",
+ "notes": {
+  "regles_exactes": [
+   "02:03 - Connaître l'heure et la date exacte de la publication de l'inflation CPI sur Investing.com",
+   "02:11 - Juste avant la publication, placer des ordres d'achat et de vente (stop/trigger) à une distance de 1 ATR du prix de clôture de la bougie",
+   "02:23 - Quand la news arrive, le prix déclenche l'un des ordres d'entrée",
+   "02:26 - Fermer l'ordre non déclenché et le transformer en stop-loss",
+   "02:37 - Maintenir le trade pendant 4 heures après la publication de la news"
+  ],
+  "reglages": [
+   "02:01 - Indicateur ATR avec période par défaut (ex: 14)",
+   "01:08 - Unité de temps 30 minutes",
+   "02:45 - Période testée : 2017 à 2025 sur EURUSD"
+  ],
+  "marches_et_unites": [
+   "EURUSD en unité de temps 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Risque de 1% par trade",
+   "Stop-loss initial basé sur la distance d'un ATR ou sur l'ordre opposé non déclenché",
+   "Sortie fixe après 4 heures"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si la donnée CPI réelle correspond exactement aux prévisions (pas de mouvement fort garanti)"
+  ],
+  "exemples_montres": [
+   "03:12 - Trade gagnant avec ratio 6x supérieur à la perte",
+   "03:24 - Trade perdant dû au bruit de marché avant le mouvement directionnel"
+  ],
+  "erreurs_a_eviter": [
+   "Entrer trop tard après la publication de la news (les algorithmes institutionnels prennent l'or avant les particuliers)",
+   "Le bruit de marché initial (up-and-down) qui peut déclencher l'entrée et le stop-loss dans la même bougie"
+  ],
+  "conseils_generaux": [
+   "Le timing d'entrée est crucial : plus l'entrée est proche de l'ouverture de la bougie de la news, meilleur est le win rate et le profit."
+  ],
+  "idees_a_tester": [
+   "Créer un bot ou script pour automatiser la pose des ordres déclenchés par ATR juste avant la news CPI."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "CPI ATR News Strategy",
+   "marches_montres": [
+    "EURUSD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "close",
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "close",
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 1.0
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": 8,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La condition exacte de déclenchement dépend de l'heure exacte de la publication de la news CPI extérieure à la plateforme de graphique, impossible à coder purement par indicateur technique sans calendrier économique."
+  }
+ ],
+ "video_id": "7mXUy5NOJEo",
+ "titre_youtube": "I TESTED Big Spike Trading Strategy, and here’s what happened…",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:37Z"
+}

@@ -1,0 +1,104 @@
+{
+ "titre": "Extreme Support Resistance Strategy",
+ "resume": "Cette vidéo présente une stratégie de trading de prix simple en cinq étapes basée sur les extrêmes de retournement (supports et résistances majeurs), idéale pour les débutants en forex, actions et cryptomonnaies.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Step 1: Open the chart you want to trade (forex, stocks, crypto) (00:11)",
+   "Step 2: Take note of the extreme reversal points on the chart where price moved strongly in the opposite direction (00:30)",
+   "Step 3: At the end of the reversal, draw a horizontal line called the extreme reversal price point / extreme support resistance line (00:46)",
+   "Step 4: Take trades when price breaks or rejects the extreme edge (01:12)",
+   "Step 5: Set the stop loss on the opposite side of the extreme edge and the candle, use 1:1 or 0.5:1 risk reward ratio (02:30)"
+  ],
+  "reglages": [
+   "Risk reward ratio: 1:1 or 0.5:1"
+  ],
+  "marches_et_unites": [
+   "Forex",
+   "Stocks",
+   "Crypto"
+  ],
+  "gestion_du_risque": [
+   "Stop loss on the opposite side of the extreme edge and the candle",
+   "Reward risk ratio 1:1 (historically used) or 0.5:1 (preferred nowadays for reversal setups)"
+  ],
+  "filtres_et_exceptions": [
+   "Wait for the candle to close so you know sellers/buyers are still strong before taking the trade",
+   "If price moved up/down again before the candle closed, sellers/buyers were not strong enough, do not take the trade"
+  ],
+  "exemples_montres": [
+   "Extreme support reversal trade setup (01:20)",
+   "Extreme resistance short trade setup upon rejection (01:36)"
+  ],
+  "erreurs_a_eviter": [
+   "Not waiting for the candle to close to confirm strong momentum",
+   "Taking trades when the price moves against the rejection before candle close"
+  ],
+  "conseils_generaux": [
+   "Simple 5-step process for beginner traders",
+   "Draw horizontal lines on big reversals only so they are noticeable to many traders"
+  ],
+  "idees_a_tester": [
+   "Trading extreme support and resistance level rejections with candle close confirmation"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Extreme Support Resistance Strategy",
+   "marches_montres": [
+    "Forex",
+    "Stocks",
+    "Crypto"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_bas",
+      "n": 50,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_haut",
+      "n": 50,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 0.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les niveaux de support et résistance extrêmes nécessitent un jugement visuel humain pour identifier les grands points de retournement et tracer les lignes horizontales."
+  }
+ ],
+ "video_id": "_zsCPiPxdcU",
+ "titre_youtube": "5 Steps Beginner Trading Strategy that worked for me",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T17:36Z"
+}
