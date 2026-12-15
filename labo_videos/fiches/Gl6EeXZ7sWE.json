@@ -1,0 +1,53 @@
+{
+ "titre": "Renko vs Candlestick Charts: Are Renko Charts Worth It?",
+ "resume": "Cette vidéo analyse l'utilisation des graphiques Renko par rapport aux graphiques en chandeliers traditionnels. Elle montre que si les graphiques Renko offrent une lecture épurée de la tendance et filtrent le bruit, ils manquent de données temporelles précises, ce qui peut fausser les prix d'entrée et de sortie. L'auteur explique comment utiliser les graphiques Renko pour identifier les zones de support et de résistance, tout en conseillant de privilégier les chandeliers pour une exécution optimale.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Un nouveau bloc Renko (brick) se forme uniquement lorsque le prix bouge d'un montant spécifique (ex: 5$ vers le haut ou le bas) (01:57)",
+   "Si le prix ne bouge pas du montant requis, aucun nouveau bloc n'est formé et le bloc en cours reste ouvert (02:08)",
+   "La taille des blocs Renko est généralement calculée et définie automatiquement par la plateforme à l'aide de l'indicateur ATR (02:27)",
+   "Pour trader avec les graphiques Renko, utiliser les changements de couleur des blocs pour identifier la tendance ou repérer des zones de support et de résistance (06:08)"
+  ],
+  "reglages": [
+   "Taille de brique Renko basée sur l'ATR (02:28)",
+   "Exemple de taille de brique : 5$ (03:26)",
+   "Exemple d'unité de temps de graphique de référence : 2 minutes (03:45)"
+  ],
+  "marches_et_unites": [
+   "Actions, Forex (ex: EUR/USD, GBP/USD)",
+   "Unités de temps : graphiques 1 minute, 2 minutes, journalier (1D)"
+  ],
+  "gestion_du_risque": [
+   "Utiliser un trailing stop avec une moyenne mobile pour capturer les grands mouvements sur les graphiques en chandeliers (05:20)"
+  ],
+  "filtres_et_exceptions": [
+   "Les graphiques Renko ne montrent pas les points hauts et bas exacts d'un mouvement de prix (05:29)",
+   "Les graphiques Renko ne signalent pas si le prix stagne dans une range pendant une longue période (05:34)",
+   "Si le prix devient très bruyant avec de mauvais réglages, aucun nouveau bloc Renko ne s'affiche (02:36)"
+  ],
+  "exemples_montres": [
+   "Comparaison EUR/USD 30 min chandelier vs Renko montrant un décalage sur le prix d'entrée (04:35)"
+  ],
+  "erreurs_a_eviter": [
+   "Penser que l'on peut entrer et sortir exactement au changement de couleur d'un bloc Renko sans vérifier le prix réel sur un graphique en chandeliers (04:26)",
+   "Utiliser les graphiques Renko sans comprendre qu'ils dépendent tout de même de l'unité de temps sous-jacente pour la clôture des bougies (03:43)"
+  ],
+  "conseils_generaux": [
+   "Les graphiques Renko sont utiles pour les débutants pour identifier la tendance et filtrer le bruit (02:18)",
+   "Le support et la résistance sont des zones et non une simple ligne sur un graphique (06:25)",
+   "Tout ce que les graphiques Renko offrent peut être accompli sur les graphiques en chandeliers normaux (06:01)"
+  ],
+  "idees_a_tester": [
+   "Utiliser les graphiques Renko pour identifier rapidement les zones de support et de résistance en raison de leur clarté (06:14)",
+   "Utiliser les graphiques en chandeliers avec une moyenne mobile pour le suivi de tendance et la gestion du stop loss (05:19)"
+  ]
+ },
+ "strategies": [],
+ "video_id": "Gl6EeXZ7sWE",
+ "titre_youtube": "Renko Charts Techniques that can MAKE you MONEY in Trading - Day Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:44Z"
+}

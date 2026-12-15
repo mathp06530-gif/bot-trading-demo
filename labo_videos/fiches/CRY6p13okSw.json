@@ -1,0 +1,87 @@
+{
+ "titre": "Trading Psychology and Rules App",
+ "resume": "Cette vidéo explique l'importance de la psychologie en trading, de la gestion du risque et comment l'utilisation de règles strictes formalisées dans une application ou un carnet aide à éviter les erreurs émotionnelles et les pertes excessives.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "90% des traders perdent de l'argent ; stratégie testée 100 fois sur la chaîne Trading Rush",
+ "notes": {
+  "regles_exactes": [
+   "Règle 1 : La prix est-il au-dessus de la 200 EMA ? Si oui, appuyer sur le bouton, sinon ne rien faire (04:12)",
+   "Règle 2 : L'indicateur donne-t-il un signal ? Si oui, appuyer sur le bouton pour voir la règle suivante (04:30)"
+  ],
+  "reglages": [
+   "200 EMA"
+  ],
+  "marches_et_unites": [
+   "Forex",
+   "Actions / Stock Market",
+   "British Pound / Japanese Yen (GBP/JPY) vu dans l'exemple"
+  ],
+  "gestion_du_risque": [
+   "Suivre un bon money management",
+   "Ne pas sur-risquer après une perte",
+   "Ne pas tenter de récupérer immédiatement un trade perdant par revenge trading"
+  ],
+  "filtres_et_exceptions": [
+   "Filtrer les mauvais marchés (marchés en range / sideways)",
+   "Ne pas trader en continu (jouer le waiting game)"
+  ],
+  "exemples_montres": [
+   "Exemple de tendance haussière avec la 200 EMA et signaux d'achat (05:40)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader chaque fois que l'on ouvre les graphiques",
+   "Vouloir devenir riche rapidement (get rich quick mindset)",
+   "Prendre des trades impulsifs pour compenser une perte précédente",
+   "Ne pas utiliser de règles claires et trader par pure émotion"
+  ],
+  "conseils_generaux": [
+   "Le trading est une profession qui nécessite de l'apprentissage et du temps",
+   "Écrire ses règles de stratégie sous forme de conditions si/sinon (if/else) dans un carnet",
+   "Attendre et filtrer les mauvaises conditions de marché fait partie du trading"
+  ],
+  "idees_a_tester": [
+   "Créer une application ou utiliser un carnet avec des questions conditionnelles basées sur les règles de la stratégie"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Trading Rush Basic Trend Strategy avec 200 EMA",
+   "marches_montres": [
+    "GBP/JPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "aucun"
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "L'indicateur de signal d'entrée exact (autre que la 200 EMA) n'est pas détaillé mathématiquement dans cet extrait, il est représenté par une condition générique."
+  }
+ ],
+ "video_id": "CRY6p13okSw",
+ "titre_youtube": "Trading Psychology - How these 5 Trading Habits can ruin your Trading Career? Day Trading Strategies",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:49Z"
+}

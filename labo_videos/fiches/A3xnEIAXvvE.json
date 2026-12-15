@@ -1,0 +1,111 @@
+{
+ "titre": "Awesome Oscillator vs MACD Strategy 100 Times",
+ "resume": "L'auteur teste 100 fois la stratégie de croisement de la ligne zéro de l'Awesome Oscillator modifiée avec une EMA 200, la compare au MACD, et conclut que l'Awesome Oscillator donne des signaux trop tardifs et est moins performant que le MACD.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Awesome Oscillator (zéro line cross modifié par EMA 200) : 42% de taux de réussite sur 100 trades (1,5:1 R/R). MACD (simplifié) : ~60% de taux de réussite sur 100 trades.",
+ "notes": {
+  "regles_exactes": [
+   "Achat (Stratégie de base zéro line cross) : L'Awesome Oscillator croise au-dessus de la ligne zéro (02:46)",
+   "Vente (Stratégie de base zéro line cross) : L'Awesome Oscillator croise en dessous de la ligne zéro (02:51)",
+   "Achat (Modifié EMA 200) : L'Awesome Oscillator croise au-dessus de la ligne zéro ET la bougie d'entrée est au-dessus de l'EMA 200 ET stop loss en dessous du pullback (03:23)",
+   "Vente (Modifié EMA 200) : L'Awesome Oscillator croise en dessous de la ligne zéro ET la bougie d'entrée est en dessous de l'EMA 200 ET stop loss au-dessus du pullback (03:32)"
+  ],
+  "reglages": [
+   "Awesome Oscillator : calculé sur la différence de 34 et 5 périodes de Moyennes Mobiles Simples utilisant le point médian (01:19)",
+   "EMA 200 : période 200 (03:09)",
+   "Reward Risk Ratio : 1.5 à 1 (04:28)"
+  ],
+  "marches_et_unites": [
+   "Paire : EUR/JPY (04:24)",
+   "Unité de temps : 30 minutes (04:24)"
+  ],
+  "gestion_du_risque": [
+   "Reward Risk Ratio : 1.5:1 (04:28)",
+   "Stop loss en dessous du pullback pour un achat, au-dessus du pullback pour une vente (03:52)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader contre la tendance long terme (utilisation de l'EMA 200) (03:08)",
+   "L'Awesome Oscillator donne des signaux trop tardifs par rapport au MACD (05:29)"
+  ],
+  "exemples_montres": [
+   "Exemple d'achat modifié avec EMA 200 et Awesome Oscillator sur EUR/JPY 30m (03:44)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader les signaux de l'Awesome Oscillator sans filtre de tendance à long terme (03:00)",
+   "Fier aux signaux tardifs de l'Awesome Oscillator qui réduisent la probabilité d'atteindre le ratio 1.5:1 (06:49)"
+  ],
+  "conseils_generaux": [
+   "Tester les indicateurs plusieurs fois avant de risquer de l'argent réel (00:15)",
+   "Préférer des stratégies avec un taux de réussite supérieur à 60% (07:30)"
+  ],
+  "idees_a_tester": [
+   "Utiliser l'indicateur ATR pour affiner la taille du stop loss (07:11)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Awesome Oscillator Zero Line Cross with EMA 200",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ao"
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ao"
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'Awesome Oscillator (ao) n'est pas dans la liste native des indicateurs acceptés de base du JSON mais est clairement décrit dans la vidéo ; le stop loss basé sur le pullback récent est traduit par un extrême sur n bougies."
+  }
+ ],
+ "video_id": "A3xnEIAXvvE",
+ "titre_youtube": "Awesome Oscillator Trading Strategy - How an Awesome Indicator can be NOT so... - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T19:49Z"
+}
