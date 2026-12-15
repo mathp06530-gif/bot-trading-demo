@@ -1,0 +1,122 @@
+{
+ "titre": "Alligator Indicator Trading Strategy Explained",
+ "resume": "Cette vidéo présente l'indicateur Alligator de Bill Williams, détaille son fonctionnement basé sur trois moyennes mobiles (mâchoire, dents, lèvres) pour identifier les tendances et les phases de range, et met en garde contre l'utilisation directe de l'Alligator pour des signaux d'entrée sans gestion rigoureuse des risques.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Achat (04:19) : la ligne des lèvres croise au-dessus de la mâchoire et des dents, et le prix est au-dessus de toutes les 3 lignes de l'Alligator.",
+   "Vente (04:28) : la ligne des lèvres croise en dessous de toutes les autres lignes, et le prix est en dessous des lignes de l'Alligator."
+  ],
+  "reglages": [
+   "Indicateur Alligator : 3 lignes (Jaw, Teeth, Lips)",
+   "Indicateur ATR pour le stop loss : multiplicateur par 2"
+  ],
+  "marches_et_unites": [
+   "Graphiques Forex / Crypto / Actions",
+   "Unités de temps multiples conseillées pour filtrer la tendance (ex: 15m, 1h, 4h)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss basé sur l'indicateur ATR multiplié par 2",
+   "Pas de stop loss satisfaisant basé uniquement sur l'Alligator"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader quand les lignes de l'Alligator sont serrées (marché en range, alligator endormi)",
+   "Utiliser des unités de temps supérieures ou une moyenne mobile à 200 périodes pour valider la direction de la tendance long terme"
+  ],
+  "exemples_montres": [
+   "Exemple de calcul de stop loss avec l'ATR (06:12)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas utiliser l'Alligator seul comme générateur de signaux d'entrée en raison de l'absence de stop loss logique et du caractère très retardé de l'indicateur."
+  ],
+  "conseils_generaux": [
+   "Prendre des trades dans la direction de la tendance long terme pour améliorer le ratio risque/récompense."
+  ],
+  "idees_a_tester": [
+   "Combiner l'Alligator avec l'indicateur MACD ou l'Ichimoku Cloud pour confirmer les signaux de tendance."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Alligator Crossover Strategy",
+   "marches_montres": [
+    "EURUSD"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 5,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "ema",
+      "n": 13,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 8,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 5,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "ema",
+      "n": 13,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 8,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 2.0
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les périodes exactes des 3 moyennes mobiles de l'Alligator ne sont pas explicitement chiffrées dans les menus montrés à l'écran."
+  }
+ ],
+ "video_id": "8A0yF3OPeWE",
+ "titre_youtube": "This Simple Trend Indicator Made Trend Trading So Easy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:41Z"
+}

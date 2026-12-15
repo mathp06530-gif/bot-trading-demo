@@ -1,0 +1,91 @@
+{
+ "titre": "Average True Range (ATR) - Stop Loss Strategy",
+ "resume": "Cette vidéo explique comment utiliser l'indicateur Average True Range (ATR) pour placer correctement les stop loss en tenant compte de la volatilité du marché, afin d'éviter d'être stoppé prématurément par du bruit de prix.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Utiliser l'ATR pour définir le stop loss (01:19)",
+   "Valeur par défaut de l'ATR : longueur 14 (01:21)",
+   "Pour un ordre de vente (short) sur résistance : ajouter la valeur actuelle de l'ATR au prix d'entrée pour placer le nouveau stop loss au-dessus de la résistance (02:35)",
+   "Pour un take profit, multiplier le stop loss par le ratio risque/récompense choisi (par exemple 1:1) (04:36)"
+  ],
+  "reglages": [
+   "ATR Longueur = 14",
+   "Ratio Risque/Récompense = 1.5 ou 1 (ajusté à 1 pour le challenge à 50 dollars)"
+  ],
+  "marches_et_unites": [
+   "Forex (ex: AUD/USD, USD/JPY, EUR/JPY)",
+   "Stocks",
+   "Tous les horizons temporels (timeframes)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss calculé en ajoutant l'ATR au point de résistance (pour un short)",
+   "Take profit basé sur le ratio risque/récompense"
+  ],
+  "filtres_et_exceptions": [
+   "L'ATR mesure uniquement la volatilité, pas la direction de la tendance ou les retournements (06:48)",
+   "Ne pas utiliser l'ATR pour trouver des signaux d'entrée (06:54)"
+  ],
+  "exemples_montres": [
+   "Trade short sur AUD/USD : entrée à 1$, stop initial à 0.50$ au-dessus de la résistance, ATR = 0.30$, nouveau stop loss à 0.80$ (02:39)",
+   "Trade réel sur compte à 50$ sur USD/JPY : entrée sur résistance avec confirmation MACD, stop initial 0.132, ATR = 0.126, nouveau stop à 0.258, TP = 1:1 (03:36)"
+  ],
+  "erreurs_a_eviter": [
+   "Placer le stop loss trop près de la résistance (risque d'être touché par le bruit de prix) (02:12)",
+   "Placer le stop loss trop loin de l'entrée (mauvais ratio risque/récompense) (02:22)",
+   "Utiliser l'ATR pour prédire la direction de la tendance (06:48)"
+  ],
+  "conseils_generaux": [
+   "Tenir compte de la volatilité pour placer ses stops (02:59)",
+   "Préférer MACD ou Bollinger Bands pour les signaux d'entrée (07:11)"
+  ],
+  "idees_a_tester": [
+   "Utiliser l'indicateur ATR Trailing Stop pour suivre les tendances (05:22)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "ATR Stop Loss Strategy for Short",
+   "marches_montres": [
+    "AUD/USD",
+    "USD/JPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "atr",
+     "n": 14,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "L'entrée exacte repose sur des lignes de support/résistance et MACD tracées manuellement, l'automate a besoin de règles d'entrée quantifiées."
+  }
+ ],
+ "video_id": "EaY0-i8jiT4",
+ "titre_youtube": "This is the Best Stop-loss Indicator Out There",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:42Z"
+}
