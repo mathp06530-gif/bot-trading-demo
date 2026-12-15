@@ -1,0 +1,104 @@
+{
+ "titre": "Stratégie Williams Fractal + Alligator testée 200 fois",
+ "resume": "Cette vidéo teste l'indicateur Williams Fractal combiné avec l'indicateur Alligator sur 200 trades (100 en marché à forte tendance et 100 en marché de range). Bien que le Fractal repeigne visuellement en s'appuyant sur 2 bougies futures, la stratégie s'avère rentable en marché fortement haussier (61% de réussite avec RR 1.5) et résiste étonnamment bien en marché défavorable (41% de réussite).",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades testés sur Gold Spot / USD 30m. Extreme Good Market : 61% de taux de réussite (61W / 39L). Extreme Bad Market : 41% de taux de réussite (41W / 59L). Ratio Risque/Rendement : 1:1.5. Risque par trade : 1% du capital.",
+ "notes": {
+  "regles_exactes": [
+   "00:39 - L'indicateur Williams Fractal nécessite 2 bougies à gauche et 2 bougies à droite pour confirmer une pointe ou un creux.",
+   "01:26 - L'entrée en position réelle ne se fait qu'à la clôture de la 2ème bougie suivant la bougie portant la flèche du fractal.",
+   "02:40 - Filtre de tendance Alligator pour un Achat : Mâchoire (Jaw, bleu) < Dents (Teeth, rouge) < Lèvres (Lips, vert).",
+   "02:49 - Filtre de tendance Alligator pour une Vente : Mâchoire (Jaw, bleu) > Dents (Teeth, rouge) > Lèvres (Lips, vert).",
+   "03:00 - Signal d'Achat : L'Alligator est en configuration haussière ET un fractal d'achat (flèche rouge/creux sous la bougie) apparaît.",
+   "03:08 - Le Stop Loss est placé sous le creux du fractal (swing low).",
+   "03:19 - Le Take Profit est réglé à 1.5 fois la distance du Stop Loss (Ratio R:R de 1.5)."
+  ],
+  "reglages": [
+   "Timeframe d'exécution : 30 minutes (30m)",
+   "Timeframe du filtre de tendance majeure : 1 jour (1D) avec EMA 9",
+   "Indicateur Alligator : Williams Alligator par défaut (Jaw 13 lissée décalée de 8, Teeth 8 lissée décalée de 5, Lips 5 lissée décalée de 3)",
+   "Indicateur Fractal : Williams Fractal (période de 2 bougies de chaque côté)"
+  ],
+  "marches_et_unites": [
+   "Gold Spot / U.S. Dollar (XAU/USD) en unité 30m (avec filtre 1D)"
+  ],
+  "gestion_du_risque": [
+   "Risque fixe de 1% du capital par trade",
+   "Stop Loss sous le swing low (pour un achat) ou au-dessus du swing high (pour une vente)",
+   "Take Profit fixe à 1.5 x la taille du Stop Loss (Ratio Risque/Rendement 1:1.5)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre d'achat si les 3 lignes de l'Alligator ne sont pas parfaitement alignées à la hausse (Lips > Teeth > Jaw).",
+   "Ne pas prendre de vente si les 3 lignes de l'Alligator ne sont pas alignées à la baisse (Jaw > Teeth > Lips).",
+   "Filtre de marché global 1D : éviter les phases où le prix croise régulièrement l'EMA 9 ou évolue de manière très choppie/latérale."
+  ],
+  "exemples_montres": [
+   "03:00 - Trade d'achat montré sur XAU/USD 30m : alignement haussier Alligator, creux fractal identifié, entrée à la clôture de la 2ème bougie après le creux, Stop Loss au creux fractal, Take Profit touché avec succès (RR 1.5)."
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas entrer immédiatement sur la bougie du fractal car la flèche peut disparaître si la bougie suivante casse le sommet/creux (repainting temporaire). Attendre la clôture de la 2ème bougie de confirmation.",
+   "Ne pas utiliser le Fractal seul sans filtre de tendance car il génère trop de signaux fréquents (spam de signaux)."
+  ],
+  "conseils_generaux": [
+   "Toujours respecter une gestion du risque rigoureuse (ex: 1% du capital).",
+   "Ne pas juger une stratégie uniquement sur son taux de réussite dans un marché idéal, mais vérifier sa robustesse dans des conditions défavorables."
+  ],
+  "idees_a_tester": [
+   "Combiner le Fractal avec d'autres filtres de tendance comme le Supertrend ou le MACD à la place de l'Alligator."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Williams Fractal + Alligator",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "open",
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "open",
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'indicateur Williams Alligator utilise des moyennes mobiles lissées avec décalage futur spécifique (Jaw 13 offset 8, Teeth 8 offset 5, Lips 5 offset 3). De plus, la détection précise de la flèche Fractal requiert la confirmation du creux/sommet à la bougie i-2."
+  }
+ ],
+ "video_id": "XndJWHeFr_U",
+ "titre_youtube": "I TESTED Fractal Indicator 200 TIMES (Win Rate?) ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T16:58Z"
+}

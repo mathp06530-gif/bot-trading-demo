@@ -1,0 +1,109 @@
+{
+ "titre": "Test du Parabolic SAR 200 Fois (Trading Rush)",
+ "resume": "Trading Rush teste la stratégie de trading Parabolic SAR combinée avec l'indicateur Alligator et une moyenne mobile 200 EMA. La stratégie a été backtestée 200 fois sur la paire XAU/USD (Gold) en unité 30 minutes, 100 fois en marché favorable et 100 fois en marché défavorable.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "200 trades testés sur XAU/USD 30m. Taux de réussite de 52% en marché très favorable et 34% en marché très défavorable avec un ratio Risque/Rendement de 1:1.5.",
+ "notes": {
+  "regles_exactes": [
+   "00:45 - Un signal d'achat se produit lorsque les points du Parabolic SAR passent sous le prix.",
+   "01:03 - Un signal de vente se produit lorsque les points du Parabolic SAR passent au-dessus du prix.",
+   "01:48 - Filtre Alligator à l'achat : la ligne des Lèvres (Verte) doit être au-dessus des Dents (Rouge), et les Dents au-dessus de la Mâchoire (Bleue).",
+   "01:59 - Filtre Alligator à la vente : la ligne des Lèvres doit être sous les Dents, et les Dents sous la Mâchoire.",
+   "02:11 - Filtre EMA 200 : le prix doit être au-dessus de la EMA 200 pour acheter, et en dessous pour vendre.",
+   "02:25 - La bougie du signal d'entrée ne doit pas toucher la ligne de la Mâchoire de l'Alligator ni la EMA 200.",
+   "02:40 - Le Stop Loss est placé au niveau du point du Parabolic SAR.",
+   "02:43 - L'objectif de profit (Take Profit) est défini avec un ratio Risque/Rendement de 1.5 pour 1."
+  ],
+  "reglages": [
+   "Parabolic SAR : Réglages par défaut",
+   "Alligator : Réglages par défaut (Lèvres, Dents, Mâchoire)",
+   "EMA : 200 périodes sur 30m",
+   "EMA de tendance de fond : 9 périodes sur 1D (pour classifier le marché en bon ou mauvais)"
+  ],
+  "marches_et_unites": [
+   "Gold / US Dollar (XAU/USD) en unité de temps 30 minutes (30m)",
+   "Analyse du marché global en Daily (1D)"
+  ],
+  "gestion_du_risque": [
+   "Stop Loss sous/sur le point Parabolic SAR du signal.",
+   "Ratio Risque/Rendement fixe de 1.5:1."
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre de trade si la bougie de signal touche la Mâchoire de l'Alligator ou la EMA 200.",
+   "Ne pas prendre de ventes si le prix est au-dessus de la EMA 200 (et inversement à l'achat)."
+  ],
+  "exemples_montres": [
+   "01:24 - Exemple d'un trade d'achat avec Stop Loss sous le dot Parabolic SAR.",
+   "02:40 - Configuration idéale d'un trade long validé par Alligator, EMA 200 et SAR.",
+   "04:20 - Résultat du test en bon marché : 52% de victoires sur 100 trades.",
+   "05:32 - Résultat du test en mauvais marché : 34% de victoires sur 100 trades."
+  ],
+  "erreurs_a_eviter": [
+   "Utiliser le Parabolic SAR en marché de range sans filtres (génère trop de faux signaux).",
+   "Entrer lorsque la bougie de signal touche l'Alligator (perte de dynamisme du mouvement)."
+  ],
+  "conseils_generaux": [
+   "Le Parabolic SAR est très utile comme Trailing Stop (stop suiveur).",
+   "Le Parabolic SAR a tendance à sur-trader et créer des pertes consécutives en marché latéral."
+  ],
+  "idees_a_tester": [
+   "Tester l'utilisation du Parabolic SAR uniquement comme suiveur de tendance (Trailing Stop) plutôt que comme signal d'entrée."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Parabolic SAR + Alligator + 200 EMA Trend Strategy",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Les calculs spécifiques d'inversion du Parabolic SAR et le croisement/écartement précis des 3 lignes de l'Alligator ne sont pas modélisables par un simple indicateur standard dans ce format JSON."
+  }
+ ],
+ "video_id": "WxpYH4CmQ1U",
+ "titre_youtube": "I TESTED Parabolic SAR Strategy 200 TIMES (Win Rate?) ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T16:56Z"
+}

@@ -1,0 +1,200 @@
+{
+ "titre": "Williams Alligator Indicator Tested 200 Times - Trading Strategy Backtest",
+ "resume": "La vidéo teste la stratégie de l'indicateur Williams Alligator combiné à une moyenne mobile 200 périodes sur le marché de l'or (XAU/USD). Le test est effectué 200 fois (100 fois en marché très porteur et 100 fois en marché très défavorable) avec un ratio risque/récompense de 1:1,5.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 tests en marché haussier fort: 53% de victoires. 100 tests en marché défavorable: 32% de victoires. Backtest initial (100 tests marché normal): ~50% de victoires. Ratio RR: 1:1,5. Pas de frais spécifiés.",
+ "notes": {
+  "regles_exactes": [
+   "01:28 - Ajouter une moyenne mobile de 200 périodes pour identifier la tendance long terme (prix au-dessus = tendance haussière, prix en-dessous = tendance baissière).",
+   "01:38 - Dans une tendance haussière, prendre une position d'achat (Long) lorsque la ligne verte (Lips) croise au-dessus de la ligne bleue (Jaw).",
+   "01:42 - L'entrée se fait à la clôture de la bougie qui a validé le croisement.",
+   "01:46 - Le prix de clôture doit se trouver au-dessus de TOUTES les lignes de l'Alligator et au-dessus de la SMA 200.",
+   "01:52 - Le Stop Loss est placé de l'autre côté des lignes de l'Alligator (sous la ligne la plus basse).",
+   "01:56 - Le Target Profit est fixé à 1,5 fois la distance du Stop Loss (Ratio R:R de 1:1,5)."
+  ],
+  "reglages": [
+   "Alligator : Mâchoire (Jaw) = 13 (bleue), Dents (Teeth) = 8 (rouge), Lèvres (Lips) = 5 (verte).",
+   "Moyenne Mobile Tendance : SMA 200 périodes.",
+   "Filtre de marché (pour le test) : EMA 9 sur l'unité journalière (1D)."
+  ],
+  "marches_et_unites": [
+   "XAU/USD (Gold Spot / US Dollar)",
+   "Unité de temps d'entrée : 30 minutes (30m)",
+   "Unité de temps de filtrage du marché : 1 jour (1D)"
+  ],
+  "gestion_du_risque": [
+   "Ratio Risque / Récompense : 1:1,5",
+   "Stop loss : placé sous les lignes de l'Alligator"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre d'achat si le prix est sous la SMA 200.",
+   "Ne pas entrer si la bougie de signal ne clôture pas au-dessus de toutes les lignes de l'Alligator."
+  ],
+  "exemples_montres": [
+   "01:43 - Exemple d'achat sur Gold 30m : Croisement Lips (verte) au-dessus de Jaw (bleue), bougie clôture au-dessus des lignes et de la SMA 200, SL sous l'Alligator, TP atteint à 1,5x le risque."
+  ],
+  "erreurs_a_eviter": [
+   "Trader l'Alligator dans un marché en range ou choppy (le taux de réussite s'effondre à 32%)."
+  ],
+  "conseils_generaux": [
+   "L'indicateur Alligator nécessite une tendance forte pour être performant, il sous-performe fortement en marché plat ou chaotique."
+  ],
+  "idees_a_tester": [
+   "Ajouter un filtre d'ADX pour éviter de trader l'Alligator quand le marché est sans tendance."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Williams Alligator + SMA 200 Strategy",
+   "marches_montres": [
+    "XAU/USD"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "sma",
+      "n": 5,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "sma",
+      "n": 13,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 5,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 8,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 13,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "sma",
+      "n": 5,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "sma",
+      "n": 13,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 5,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 8,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 13,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Les décalages (shifts) spécifiques des lignes de l'Alligator (5, 3, 2) sont implicites dans l'indicateur standard TradingView. Le placement du stop sous l'Alligator est approximé par un plus bas recent."
+  }
+ ],
+ "video_id": "T3ToiAm5ibQ",
+ "titre_youtube": "I TESTED Alligator Indicator 200 TIMES (Unexpected Win Rate)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-15T16:59Z"
+}
