@@ -1,0 +1,123 @@
+{
+ "titre": "Supertrend Indicator Trading Strategy",
+ "resume": "Cette vidéo présente une stratégie de trading basée sur l'indicateur Supertrend, testée 100 fois. L'auteur propose une version améliorée en ajoutant une moyenne mobile exponentielle (EMA) de 200 périodes pour filtrer les faux signaux.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite de 46% sur 100 tests, avec un ratio risque/récompense de 1,5:1.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : Le Supertrend passe sous le prix et change de couleur (vert) (02:11)",
+   "Vente : Le Supertrend passe au-dessus du prix et change de couleur (rouge) (02:23)",
+   "Filtre : N'acheter que si le prix est au-dessus de l'EMA 200 (04:12)",
+   "Filtre : Ne vendre que si le prix est en dessous de l'EMA 200 (04:25)"
+  ],
+  "reglages": [
+   "EMA 200 périodes",
+   "Supertrend (paramètres par défaut non précisés, mais basés sur l'ATR)"
+  ],
+  "marches_et_unites": [
+   "Euro/JPY (EURJPY)",
+   "Euro/USD (EURUSD)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss placé au niveau de la ligne du Supertrend (02:19)",
+   "Ratio risque/récompense de 1,5:1 utilisé pour les tests (06:42)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre de positions contraires à la tendance de fond définie par l'EMA 200 (03:38)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Prendre tous les signaux sans filtre de tendance (03:27)",
+   "Placer le stop loss trop loin de l'entrée (06:10)"
+  ],
+  "conseils_generaux": [
+   "Utiliser l'EMA 200 pour filtrer les faux signaux (03:38)",
+   "Considérer des niveaux de prix pour le stop loss si le Supertrend est trop éloigné (06:24)"
+  ],
+  "idees_a_tester": [
+   "Combiner le Supertrend avec d'autres indicateurs de momentum"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Supertrend avec filtre EMA 200",
+   "marches_montres": [
+    "EURUSD",
+    "EURJPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "supertrend_sens",
+      "n": 10,
+      "mult": 3,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "supertrend_ligne",
+     "n": 10,
+     "mult": 3,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Les paramètres exacts du Supertrend (période ATR et multiplicateur) ne sont pas explicitement cités, bien que les valeurs par défaut soient généralement utilisées."
+  }
+ ],
+ "video_id": "GKNVmb82IfE",
+ "titre_youtube": "Supertrend Indicator Tested 100 Times so you don't have to...",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:24Z"
+}

@@ -1,0 +1,139 @@
+{
+ "titre": "Aroon Indicator Strategy Tested 100 Times",
+ "resume": "Cette vidéo analyse l'indicateur Aroon pour identifier les tendances et les phases de range. L'auteur teste une stratégie d'entrée basée sur les croisements extrêmes de l'indicateur, combinée à une moyenne mobile 200 périodes pour filtrer la tendance de fond.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite de 40% sur 100 trades, testé sur EUR/JPY en 30 minutes avec un ratio risque/récompense de 1.5.",
+ "notes": {
+  "regles_exactes": [
+   "Achat : Aroon Up touche 100% et Aroon Down est à 0% (03:44)",
+   "Vente : Aroon Down touche 100% et Aroon Up est à 0% (03:52)",
+   "Filtre de tendance : Prix au-dessus de la SMA 200 pour achat, en dessous pour vente (04:40)",
+   "Stop loss : Basé sur le Parabolic SAR (05:19)"
+  ],
+  "reglages": [
+   "Aroon length : 14",
+   "SMA : 200 périodes",
+   "Parabolic SAR : réglages par défaut"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY, 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/récompense de 1.5 (08:04)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si les lignes Aroon sont parallèles (range) (02:49)",
+   "Ne pas trader contre la tendance de fond définie par la SMA 200 (04:25)"
+  ],
+  "exemples_montres": [
+   "Plusieurs trades montrés sur le backtesteur Trading Rush (05:48)"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre des trades basés sur les niveaux 70/30 (génère trop de faux signaux) (04:01)",
+   "Ignorer la tendance de fond (04:25)",
+   "Trader en phase de range (lignes parallèles) (02:58)"
+  ],
+  "conseils_generaux": [
+   "L'indicateur Aroon est excellent pour identifier la force d'une tendance, mais médiocre comme signal d'entrée seul.",
+   "Utiliser un indicateur de tendance de fond (SMA 200) pour améliorer les résultats."
+  ],
+  "idees_a_tester": [
+   "Combiner Aroon avec d'autres indicateurs de momentum pour confirmer les entrées."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Aroon Trend Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "aroon_up",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": ">=",
+     "b": 100
+    },
+    {
+     "a": {
+      "ind": "aroon_down",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "<=",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "aroon_down",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": ">=",
+     "b": 100
+    },
+    {
+     "a": {
+      "ind": "aroon_up",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "<=",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "parabolic_sar",
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le réglage exact du Parabolic SAR n'est pas précisé, l'auteur utilise les réglages par défaut de TradingView."
+  }
+ ],
+ "video_id": "e_sIKV_xA4s",
+ "titre_youtube": "Taking 100 Trades with Indicator that shows Trend & Range Combined - Aroon",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:24Z"
+}

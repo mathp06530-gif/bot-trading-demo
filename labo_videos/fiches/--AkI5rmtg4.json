@@ -1,0 +1,132 @@
+{
+ "titre": "Simple Moving Average Crossover Strategy 100 Times Tested",
+ "resume": "Vidéo de Trading Rush testant 100 fois la stratégie de croisement de moyennes mobiles simples (SMA) avec filtre de tendance sur 200 SMA, pour évaluer son taux de réussite réel.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Testé 100 fois, taux de réussite d'environ 48% avec un risque/rendement de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "01:23 Acheter quand le SMA 9 croise au-dessus du SMA 21",
+   "01:30 Vendre quand le SMA 9 croise au-dessous du SMA 21",
+   "01:54 Stop loss juste en dessous du swing low pour un achat",
+   "02:04 Stop loss juste au-dessus du swing high pour une vente",
+   "03:05 Acheter seulement si le prix est au-dessus du SMA 200 (tendance haussière)",
+   "03:13 Vendre seulement si le prix est au-dessous du SMA 200 (tendance baissière)",
+   "03:56 La bougie donnant le signal d'achat doit être au-dessus du SMA 9 (ou légèrement en contact)",
+   "04:07 La bougie d'achat doit être au-dessus de tous les SMA (9, 21, 200)"
+  ],
+  "reglages": [
+   "SMA 9 (rapide)",
+   "SMA 21 (lent)",
+   "SMA 200 (tendance long terme)",
+   "Ratio risque/rendement de 1.5:1 utilisé dans le test"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY, unité de temps 30 minutes montrée"
+  ],
+  "gestion_du_risque": [
+   "Ratio R:R 1.5:1",
+   "Stop loss basé sur le swing low / swing high récent",
+   "1 trade gagné/perdu consécutif max montré : 6 victoires et 6 pertes d'affilée dans les pires séries"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader si le SMA 200 est plat (pas de tendance)",
+   "Éviter les marchés en range où les moyennes mobiles se croisent constamment",
+   "Le signal doit intervenir à la fin d'un pullback dans une tendance saine"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Prendre des signaux lorsque le marché est en range ou que le SMA 200 est plat",
+   "Entrer sur des bougies qui touchent les moyennes mobiles lors d'un signal faible"
+  ],
+  "conseils_generaux": [
+   "Suivre la tendance à long terme pour améliorer le taux de réussite",
+   "Les moyennes mobiles sont des indicateurs en retard (lagging), elles ne prédisent pas le futur"
+  ],
+  "idees_a_tester": [
+   "Ajouter un filtre de volatilité comme l'ATR pour éliminer les faux signaux",
+   "Combiner avec un indicateur de momentum"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "SMA 9/21 Crossover avec SMA 200",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "sma",
+      "n": 21,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "sma",
+      "n": 21,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le nombre exact de bougies pour le swing low du stop loss n'est pas précisé en chiffre fixe (visuel swing low/high)."
+  }
+ ],
+ "video_id": "--AkI5rmtg4",
+ "titre_youtube": "I Tested Popular OLD Trading Strategy 100 Times - Moving Average Crossover Win Rate",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:19Z"
+}
