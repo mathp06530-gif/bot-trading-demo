@@ -1,0 +1,144 @@
+{
+ "titre": "Stratégie de trading avec l'indicateur Fractal",
+ "resume": "Cette vidéo présente l'indicateur Fractal, qui identifie des points de retournement potentiels basés sur des configurations de 5 bougies. L'auteur propose une stratégie de filtrage utilisant l'indicateur Alligator pour confirmer la tendance avant de prendre position sur les signaux fractals.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Achat : Une flèche rouge apparaît sous une bougie (02:47) ET le prix est au-dessus des trois lignes de l'indicateur Alligator (04:16).",
+   "Vente : Une flèche verte apparaît au-dessus d'une bougie (03:03) ET le prix est en dessous des trois lignes de l'indicateur Alligator (04:28).",
+   "Un fractal haussier (flèche rouge) se forme quand il y a un point bas avec deux bougies ayant un plus haut plus bas de chaque côté (05:44).",
+   "Un fractal baissier (flèche verte) se forme quand il y a un point haut avec deux bougies ayant un plus bas plus haut de chaque côté (05:51)."
+  ],
+  "reglages": [
+   "Fractal : 2 bougies de chaque côté (par défaut 2, total 5 bougies) (00:48)",
+   "Alligator : Réglages par défaut (03:36)"
+  ],
+  "marches_et_unites": [
+   "Euro / Yen Japonais (EURJPY) (00:04)",
+   "Toutes unités de temps (non spécifié, mais testé sur des graphiques standards)"
+  ],
+  "gestion_du_risque": [
+   "Stop loss pour achat : sous le plus bas de la bougie qui a généré le signal fractal (02:53)",
+   "Stop loss pour vente : au-dessus du plus haut de la bougie qui a généré le signal fractal (03:08)",
+   "Stop loss alternatif : utiliser l'indicateur ATR pour définir la distance (06:57)",
+   "Trailing stop : suggéré d'utiliser l'ATR pour suivre la tendance (07:15)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader les signaux fractals seuls car ils génèrent beaucoup de faux signaux (03:20)",
+   "Utiliser l'Alligator pour filtrer : ne pas acheter si le prix est sous l'Alligator, ne pas vendre si le prix est au-dessus (04:00)"
+  ],
+  "exemples_montres": [
+   "Exemple d'achat : prix au-dessus de l'Alligator, signal fractal rouge (04:40)",
+   "Exemple de vente : prix en dessous de l'Alligator, signal fractal vert (04:55)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader les signaux fractals sans filtre de tendance (03:25)",
+   "Entrer trop tôt : le fractal est un indicateur 'lagging', attendre la fermeture de la bougie (06:25)"
+  ],
+  "conseils_generaux": [
+   "L'indicateur Fractal est un indicateur en retard (lagging), il faut attendre que la bougie soit terminée pour confirmer le signal (06:25)",
+   "L'entrée idéale se ferait à l'ouverture de la troisième bougie après le signal (06:35)"
+  ],
+  "idees_a_tester": [
+   "Combiner le signal fractal avec une moyenne mobile simple pour filtrer la tendance (05:10)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Fractal + Alligator",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 13
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 8
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 5
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 13
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 8
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 5
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'indicateur Alligator est composé de 3 moyennes mobiles lissées avec des décalages spécifiques, non modélisables simplement par des SMA standards. Le signal fractal est visuel."
+  }
+ ],
+ "video_id": "bxhvf49dBEk",
+ "titre_youtube": "This Indicator Shows Important Price Levels Easily",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:35Z"
+}

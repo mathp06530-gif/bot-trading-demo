@@ -1,0 +1,102 @@
+{
+ "titre": "PARABOLIC SAR TRADING STRATEGY?",
+ "resume": "Cette vidéo présente la stratégie de trading basée sur le Parabolic SAR (créé par J. Welles Wilder Jr.), son utilisation pour identifier les tendances, les entrées et les sorties, ainsi qu'une méthode de filtrage des faux signaux utilisant la moyenne mobile exponentielle (EMA) sur 200 périodes.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Quand le Parabolic SAR est sous les bougies, le marché est en tendance haussière. Entrée en position longue quand le point apparaît sous la bougie pour la première fois (01:21)",
+   "Quand le Parabolic SAR est au-dessus des bougies, le marché est en tendance baissière. Entrée en position courte quand le point apparaît au-dessus de la bougie pour la première fois (01:32)",
+   "Attendre que la bougie d'entrée soit complètement clôturée avant de prendre position (01:45)",
+   "Filtre de tendance EMA 200 : Acheter uniquement si le prix est au-dessus de l'EMA 200, vendre uniquement si le prix est en dessous de l'EMA 200 (03:47)"
+  ],
+  "reglages": [
+   "Parabolic SAR : Paramètres par défaut (Départ : 0.02, Incrément : 0.02, Max : 0.2) (01:03)",
+   "Moyenne mobile : EMA 200 périodes (03:07)"
+  ],
+  "marches_et_unites": [
+   "Graphique illustré sur TradingView (00:43)",
+   "EUR/USD (00:44)"
+  ],
+  "gestion_du_risque": [
+   "Placer le stop loss juste en dessous/au-dessus du point Parabolic SAR (02:27)",
+   "Le Parabolic SAR peut servir de trailing stop en plaçant le stop loss sous/au-dessus des points successifs (02:37)",
+   "Utilisation possible de l'indicateur ATR pour fixer le stop loss et éviter la volatilité (05:30)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader sur les signaux contraires à l'EMA 200 (03:47)"
+  ],
+  "exemples_montres": [
+   "Trade d'achat filtré par EMA 200 avec entrée au retournement du SAR (04:40)",
+   "Trade de vente filtré par EMA 200 avec entrée au retournement du SAR (05:00)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas entrer avant la clôture de la bougie car le Parabolic SAR est un indicateur en retard (01:45)",
+   "Ne pas utiliser le Parabolic SAR seul sur un marché en range pour éviter les faux signaux (02:58)"
+  ],
+  "conseils_generaux": [
+   "Utiliser la moyenne mobile sur 200 périodes pour trouver la direction de la tendance à long terme et filtrer les faux signaux (03:10)"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie de base Parabolic SAR 100 fois pour connaître son véritable taux de réussite (00:32)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Parabolic SAR avec filtre EMA 200",
+   "marches_montres": [
+    "EURUSD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "close",
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "close",
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "close",
+     "decalage": 1
+    }
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le croisement exact du SAR n'est pas codifiable nativement sans fonction dédiée, l'entrée repose sur le positionnement du SAR par rapport aux bougies."
+  }
+ ],
+ "video_id": "WGwNe_Z3grA",
+ "titre_youtube": "Trailing Stoploss with this indicator is the BEST way to trade - Parabolic SAR Indicator",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:30Z"
+}

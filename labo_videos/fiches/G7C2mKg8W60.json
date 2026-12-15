@@ -1,0 +1,29 @@
+{
+ "titre": "Trading Rush - Why I Back Test Strategies Only 100 Times",
+ "resume": "Cette vidéo explique pourquoi back-tester une stratégie 100 fois est amplement suffisant pour évaluer sa rentabilité, en s'appuyant sur des simulations prouvant qu'un échantillon de 100 tests a près de 94 % de chances d'être très proche du taux de réussite réel.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Simulations sur 10 000 tests de 100 trades (taux de réussite autour de 62-70 %, précision à ~5 % près dans 93.90 % des cas).",
+ "notes": {
+  "regles_exactes": [],
+  "reglages": [],
+  "marches_et_unites": [],
+  "gestion_du_risque": [],
+  "filtres_et_exceptions": [],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Penser qu'un back-test de 100 fois ne donne pas une estimation fiable du taux de réussite (00:06)",
+   "Perdre du temps à coder et tester 10 000 fois alors que 100 tests suffisent pour savoir si une stratégie est rentable (06:25)"
+  ],
+  "conseils_generaux": [
+   "Back-tester une stratégie 100 fois prend environ 1 heure manuellement et suffit pour déterminer sa rentabilité (01:56)",
+   "La réussite en trading dépend majoritairement du money management et de la psychologie du trader (06:36)"
+  ],
+  "idees_a_tester": []
+ },
+ "strategies": [],
+ "video_id": "G7C2mKg8W60",
+ "titre_youtube": "Why I Back Test Trading Strategies ONLY 100 Times?",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T20:30Z"
+}
