@@ -1,0 +1,137 @@
+{
+ "titre": "Pourquoi vos trades vont en consolidation (et comment éviter les pièges)",
+ "resume": "Cette vidéo analyse la fréquence des consolidations sur les marchés (environ 74 % des bougies journalières sont en range) et montre comment adapter sa gestion des stops et des objectifs pour éviter de se faire bloquer dans les phases de range.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "74.5% des 26086 bougies analysées sur plusieurs paires Forex et indices sont en range (total range : 19438 bougies).",
+ "notes": {
+  "regles_exactes": [
+   "Entrer avec la tendance dominante déterminée par la moyenne mobile à 200 périodes des cours de clôture (02:40)",
+   "Si le prix passe en dessous de la MM 200 en tendance haussière, sortir des positions (02:44)",
+   "Fixer le stop-loss sous le swing bas ou sous la résistance/support (07:05)",
+   "Ne pas forcer un ratio 1.5:1 rigide si la résistance est proche ; placer le take-profit avant le prochain point de retournement (swing high/resistance) (07:03)",
+   "Déplacer le stop-loss au break-even en cas de consolidation après l'entrée pour ne pas perdre d'argent (08:06)"
+  ],
+  "reglages": [
+   "Moyenne mobile : 200 périodes (200 SMA/EMA sur les prix de clôture)"
+  ],
+  "marches_et_unites": [
+   "SPX (S&P 500)",
+   "EURUSD",
+   "GBPUSD",
+   "USDJPY",
+   "NZDUSD",
+   "GBPCAD",
+   "Unité de temps principale : 1 jour (1D)"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss placé sous le swing low (achat) ou au-dessus du swing high (vente)",
+   "Objectif de profit placé avant le prochain niveau de retournement (résistance/support) pour éviter les faux rebonds en consolidation",
+   "Déplacement du stop-loss au break-even si le marché entre en consolidation"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de fixer un objectif 1.5:1 ou 2:1 rigide si cela dépasse une zone de résistance majeure en tendance haussière",
+   "Quitter immédiatement la position perdante si elle met mal à l'aise ('Get out, because you can always get back in')"
+  ],
+  "exemples_montres": [
+   "Crash boursier de 1987 (retour de 125.9% avec la stratégie de tendance et MM 200)"
+  ],
+  "erreurs_a_eviter": [
+   "Fixer le take-profit trop loin dans la direction de l'entrée sans tenir compte des résistances proches",
+   "Rester dans une position en consolidation prolongée sans réévaluer le trade",
+   "Croire que la consolidation est de sa faute alors qu'elle survient 74.5% du temps"
+  ],
+  "conseils_generaux": [
+   "Laisser courir la tendance et couper les pertes rapidement",
+   "Ne pas s'obstiner dans un trade bloqué en range"
+  ],
+  "idees_a_tester": [
+   "Utiliser la MM 200 sur les prix de clôture pour filtrer la tendance globale sur les unités journalières"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Tendance MM 200 avec gestion dynamique des profits",
+   "marches_montres": [
+    "SPX",
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "NZDUSD",
+    "GBPCAD"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "sortie_vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le placement exact du take-profit dépend d'une résistance discrétionnaire (swing high) et non d'une formule mathématique fixe."
+  }
+ ],
+ "video_id": "1Dt-5dEO7qA",
+ "titre_youtube": "Moving Average That Saved Millions Of Dollars",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:06Z"
+}

@@ -1,0 +1,155 @@
+{
+ "titre": "Les secrets de trading de Jim Simons et du Medallion Fund",
+ "resume": "Cette vidéo analyse les stratégies et la philosophie de Jim Simons et de son fonds Medallion, soulignant l'importance d'utiliser des modèles mathématiques et scientifiques basés sur une analyse rigoureuse des données plutôt que sur le simple sentiment de marché.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Medallion Fund : 66% de rendement annuel brut, 39% net, de 1988 à 2018, avec un taux de réussite d'environ 51% (proche de 50%+1).",
+ "notes": {
+  "regles_exactes": [
+   "Stratégie 1 (tendance court terme) : (06:08) Si la tendance court terme est haussière sur les X derniers jours (par exemple 10 ou 20 jours), acheter si le prix descend sous la moyenne mobile ou sous la moyenne des derniers jours.",
+   "Stratégie 2 (retour à la moyenne) : (06:36) Si le prix s'éloigne trop de l'Average Price (prix moyen), trader en direction du prix moyen (Mean Reversion).",
+   "Stratégie 3 (arbitrage statistique) : (07:04) Si un actif est moins cher sur un marché et plus cher sur un autre, acheter le moins cher et vendre le plus cher simultanément."
+  ],
+  "reglages": [
+   "Moyenne mobile / tendance court terme : 10 ou 20 jours"
+  ],
+  "marches_et_unites": [
+   "Commodités, devises (Forex)",
+   "Unités de temps journalières (daily) et court terme"
+  ],
+  "gestion_du_risque": [
+   "Utiliser un grand nombre de transactions pour lisser le taux de réussite proche de 51% (avantage statistique cumulé)."
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas chercher de win rates irréalistes (100%), viser des probabilités constantes sur le long terme.",
+   "Éviter de trader sans modèle mathématique."
+  ],
+  "exemples_montres": [
+   "Exemple de la Stratégie 3 : XYZ acheté à 10.00$ et vendu à 10.20$ simultanément, profit de 0.20$ (07:16)."
+  ],
+  "erreurs_a_eviter": [
+   "Chercher à avoir raison à chaque trade (100% de win rate).",
+   "Abandonner un modèle statistiquement prouvé dès qu'il y a quelques pertes.",
+   "Ne pas s'adapter aux changements de marché."
+  ],
+  "conseils_generaux": [
+   "On peut enseigner la finance à un physicien, mais pas la physique à un financier.",
+   "Collecter un maximum de données (prix, météo, rapports, etc.) pour trouver des patterns robustes.",
+   "Privilégier la régularité statistique sur le long terme plutôt que le coup par coup."
+  ],
+  "idees_a_tester": [
+   "Tester l'achat lors d'un repli sous la moyenne mobile des 20 derniers jours dans une tendance haussière.",
+   "Tester une stratégie de mean reversion lorsque le prix s'écarte de son prix moyen sur N périodes."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Tendance court terme (Simons Stratégie 1)",
+   "marches_montres": [
+    "Commodities",
+    "Currencies"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "sma",
+      "n": 20,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 20,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "pct",
+    "valeur": 2.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les paramètres exacts de la moyenne mobile et de la règle de repli ne sont que suggérés à titre d'exemple dans la vidéo."
+  },
+  {
+   "nom": "Mean Reversion (Simons Stratégie 2)",
+   "marches_montres": [
+    "Commodities",
+    "Currencies"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 50,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 2.0
+   },
+   "objectif": {
+    "type": "niveau",
+    "expr": {
+     "ind": "sma",
+     "n": 50,
+     "decalage": 0
+    }
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La distance exacte requise par rapport à la moyenne n'est pas chiffrée dans la vidéo."
+  }
+ ],
+ "video_id": "e3-dmG6EW5Y",
+ "titre_youtube": "The Billion Dollar Trading Strategy",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:08Z"
+}

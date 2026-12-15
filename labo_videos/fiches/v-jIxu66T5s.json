@@ -1,0 +1,92 @@
+{
+ "titre": "La stratégie de Nicolas Darvas : 2 millions en 18 mois testée 100 fois",
+ "resume": "Cette vidéo analyse la stratégie de Nicolas Darvas basée sur la théorie des boîtes et l'utilisation de signaux fournis par des actions sortant de leurs zones de consolidation, testée sur un historique de marché haussier.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Nicolas Darvas a transformé 10 000 $ en 2 000 000 $ en 18 mois (1957-1958). Les tests sur 100 trades donnent un winrate de 45% avec un ratio R:R de 5/1 et de 73% avec un ratio R:R de 1.5/1 (selon les tests sur données de clôture).",
+ "notes": {
+  "regles_exactes": [
+   "Identifier une zone de consolidation (boîte) en connectant les swing high et swing low (03:25)",
+   "Ne pas trader tant que le prix est confiné dans la boîte (03:33)",
+   "Acheter (go long) quand le prix sort par le haut de la boîte (03:38)",
+   "Placer un stop-loss juste sous le plafond de la boîte au moment de l'entrée (03:40)",
+   "Utiliser le high volume pour confirmer les meilleurs setups (03:45)"
+  ],
+  "reglages": [
+   "Moyenne mobile 200 périodes (SMA ou EMA) utilisée pour déterminer la tendance haussière (05:49)",
+   "Ratios testés : 5 pour 1 et 1.5 pour 1 (05:36, 06:13)"
+  ],
+  "marches_et_unites": [
+   "S&P 500, unité de temps 1 jour (Daily) (05:40)"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss très serré juste en dessous du plafond de la boîte (03:41)",
+   "Ratio récompense/risque testé à 5/1 et 1.5/1 (05:36, 06:13)",
+   "Gains potentiels élevés pour des pertes minimes grâce au stop-loss serré (04:06)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne trader que dans les tendances haussières confirmées par la moyenne mobile 200 (05:49)",
+   "La stratégie fonctionne mal en cas de forte volatilité et de bruit de marché si on utilise les prix high/low (07:22)"
+  ],
+  "exemples_montres": [
+   "Backtests sur S&P 500 en 1957-1958 montrant plusieurs trades gagnants et perdants avec boîtes de consolidation (05:36)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader en dehors des tendances haussières saines (04:30)",
+   "Se fier uniquement aux prix high/low sur des marchés bruyants, ce qui déclenche des faux stop-loss (07:36)"
+  ],
+  "conseils_generaux": [
+   "La discipline et la sélection des actions via la lecture de magazines et actualités (Barron's) sont cruciales (02:00)",
+   "Le succès de Darvas reposait sur un marché haussier fort et une gestion stricte du risque (04:30)"
+  ],
+  "idees_a_tester": [
+   "Tester la théorie des boîtes de Darvas avec différents ratios R:R et indicateurs de tendance (05:25)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Darvas Box Strategy",
+   "marches_montres": [
+    "S&P 500"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "plus_haut",
+     "n": 20,
+     "decalage": 1
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 5.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La détection automatique des boîtes de Darvas repose sur une identification visuelle des swing high et swing low qui ne peut pas être formalisée de manière simple sans algorithme de zigzag complexe."
+  }
+ ],
+ "video_id": "v-jIxu66T5s",
+ "titre_youtube": "Trading Strategy That Made $2,000,000 (SUPER FAST)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-15T18:05Z"
+}
