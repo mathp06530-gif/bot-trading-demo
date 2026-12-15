@@ -1,0 +1,142 @@
+{
+ "titre": "MACD + Stochastic Trading Strategy Backtest",
+ "resume": "Cette vidéo teste une stratégie combinant l'indicateur MACD et l'oscillateur Stochastique. L'auteur analyse les résultats de 100 trades sur la paire EUR/JPY en unité de temps 30 minutes pour déterminer si cette combinaison améliore les performances par rapport au MACD seul.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés, paire EUR/JPY, unité de temps 30 minutes, taux de réussite de 53%, ratio risque/récompense de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Achat : K de la Stochastique croise au-dessus de 20 (02:15), suivi d'un croisement haussier du MACD (MACD > Signal) (02:22).",
+   "Vente : K de la Stochastique croise au-dessous de 80 (03:00), suivi d'un croisement baissier du MACD (MACD < Signal) (03:05).",
+   "Filtre de tendance : Le prix doit être au-dessus de la 200 EMA pour un achat (03:51) et en dessous pour une vente (04:01)."
+  ],
+  "reglages": [
+   "Stochastique : 14, 3, 3 (par défaut)",
+   "MACD : 12, 26, 9 (par défaut)",
+   "EMA : 200"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY, 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Stop loss : Juste en dessous du swing low pour un achat (02:55), juste au-dessus du swing high pour une vente (03:33).",
+   "Ratio risque/récompense : 1.5:1 (07:09)"
+  ],
+  "filtres_et_exceptions": [
+   "Le signal MACD doit survenir après le signal de surachat/survente de la Stochastique (02:47, 03:27).",
+   "Ne pas trader contre la tendance définie par la 200 EMA (03:46)."
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Trader sans filtre de tendance (03:37).",
+   "Ignorer l'ordre des signaux (le croisement MACD doit confirmer le signal Stochastique) (02:47)."
+  ],
+  "conseils_generaux": [
+   "Utiliser un backtester pour valider les stratégies (04:44).",
+   "La patience est nécessaire pour attendre la confluence des signaux (05:46)."
+  ],
+  "idees_a_tester": [
+   "Filtrer les trades longs uniquement si la valeur K de la Stochastique est inférieure à 80 (06:46).",
+   "Filtrer les trades courts uniquement si la valeur K de la Stochastique est supérieure à 20 (06:54)."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD + Stochastic Trend Following",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": "croise_au_dessus",
+     "b": 20
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": "croise_au_dessous",
+     "b": 80
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "La définition exacte du 'swing low/high' pour le stop loss est visuelle."
+  }
+ ],
+ "video_id": "ifekTKhtCKU",
+ "titre_youtube": "I took 100 trades with MACD + STOCHASTIC Trading Strategy and the results were...",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:02Z"
+}

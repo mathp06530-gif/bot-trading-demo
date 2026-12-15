@@ -1,0 +1,139 @@
+{
+ "titre": "Stochastic Indicator Trading Strategy Tested 100 Times",
+ "resume": "This video evaluates the performance of a standalone Stochastic indicator trading strategy by backtesting it 100 times. It concludes that the strategy is not profitable on its own due to many false signals and suggests using it with a 200-period EMA to filter trades and identify the trend.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "41% win rate, 1.5:1 reward-to-risk ratio, 100 trades tested.",
+ "notes": {
+  "regles_exactes": [
+   "Buy when the Stochastic K line crosses above the D line while in the oversold zone (below 20).",
+   "Sell when the Stochastic K line crosses below the D line while in the overbought zone (above 80).",
+   "Filter trades using the 200-period EMA: only buy if price is above the 200 EMA, only sell if price is below the 200 EMA (04:03)."
+  ],
+  "reglages": [
+   "Stochastic: 14, 1, 3 (K period, D period, smoothing).",
+   "Overbought level: 80.",
+   "Oversold level: 20.",
+   "EMA: 200."
+  ],
+  "marches_et_unites": [
+   "Euro/Japanese Yen (EURJPY) shown.",
+   "Timeframe not explicitly stated, but implied as intraday."
+  ],
+  "gestion_du_risque": [
+   "Stop loss set below the swing low for buy trades (04:16).",
+   "Stop loss set above the swing high for sell trades (04:32).",
+   "Reward-to-risk ratio of 1.5:1."
+  ],
+  "filtres_et_exceptions": [
+   "Do not trade against the trend defined by the 200 EMA.",
+   "Avoid trading in choppy range markets without trend confirmation."
+  ],
+  "exemples_montres": [
+   "Multiple trades shown on the backtester interface with varying results."
+  ],
+  "erreurs_a_eviter": [
+   "Trading the Stochastic indicator on its own without trend confirmation.",
+   "Entering trades immediately upon crossover without waiting for the indicator to exit the overbought/oversold zone."
+  ],
+  "conseils_generaux": [
+   "Use the 200 EMA to filter false signals.",
+   "Trading a trend is generally easier for beginners than trading reversals."
+  ],
+  "idees_a_tester": [
+   "Combine Stochastic with other trend-following indicators.",
+   "Test different overbought/oversold levels (e.g., 70/30)."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Stochastic with 200 EMA Trend Filter",
+   "marches_montres": [
+    "EURJPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "stoch_d",
+      "n": 3
+     }
+    },
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": "<",
+     "b": 20
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "stoch_d",
+      "n": 3
+     }
+    },
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 14
+     },
+     "op": ">",
+     "b": 80
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "The exact timeframe is not explicitly stated, but 1h is common for these types of backtests."
+  }
+ ],
+ "video_id": "ZOK-sbZnUQU",
+ "titre_youtube": "I traded 100 TIMES with the Stochastic Trading Strategy but the win rate was...",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:02Z"
+}
