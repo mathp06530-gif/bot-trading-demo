@@ -2028,9 +2028,9 @@
  },
  "levier_regle_le": "2026-12-15",
  "compte": {
-  "solde": 939.81,
-  "latent": 22.69,
-  "disponible": 813.43,
+  "solde": 940.63,
+  "latent": 23.51,
+  "disponible": 711.1,
   "devise": "EUR"
  },
  "depart": {
@@ -2046,10 +2046,23 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 1.68,
+   "latent": 1.63,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
+  },
+  {
+   "marche": "DE40",
+   "nom": "Germany 40",
+   "sens": "SELL",
+   "taille": 0.041,
+   "prix_entree": 25138.4,
+   "stop": 25259.36,
+   "objectif": null,
+   "latent": 0.3362,
+   "ouverte_le": "2026-12-15T14:00:23.974",
+   "deal_id": "00000000-7b0c-0a22-04a3-8b320015549e",
+   "soldat": "cassure"
   },
   {
    "marche": "US100",
@@ -2059,7 +2072,7 @@
    "prix_entree": 26114.5,
    "stop": 26365.61,
    "objectif": null,
-   "latent": -1.72,
+   "latent": -1.24,
    "ouverte_le": "2026-12-14T18:00:25.199",
    "deal_id": "00000000-7ab7-9306-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -2072,7 +2085,7 @@
    "prix_entree": 50309.1,
    "stop": 49131.54,
    "objectif": null,
-   "latent": 22.77,
+   "latent": 23.04,
    "ouverte_le": "2026-12-10T02:00:24.556",
    "deal_id": "00000000-79fa-7431-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -2453,7 +2466,7 @@
   }
  ],
  "recrues": 11,
- "maj": "2026-12-15T14:00:24Z",
+ "maj": "2026-12-15T14:01:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
