@@ -1,0 +1,102 @@
+{
+ "titre": "10 Years of Trading Journey",
+ "resume": "The video chronicles the 10-year evolution of a trader, moving from complex, indicator-heavy day trading on small timeframes to a more balanced approach combining technical analysis with fundamental insights. It emphasizes the importance of adapting strategies to market conditions, managing risk, and the power of compounding over time.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "90% of traders lose money; the author achieved 100% annual returns in later stages.",
+ "notes": {
+  "regles_exactes": [
+   "Stage 3/4 Strategy: Wait for stock price to move up strongly, wait for a pullback to the VWAP line, enter a buy trade when a strong bullish candlestick entry pattern forms (05:57)",
+   "Risk Management: Maximum of 2 losing trades in total in a single day, or 2% loss in total (07:24)",
+   "Exit Rule: If a good profit is made on the first trade, stop trading for the day (07:33)"
+  ],
+  "reglages": [
+   "VWAP indicator",
+   "Timeframes: 1m, 2m, 5m (Stage 2), Higher timeframes (Stage 3+)"
+  ],
+  "marches_et_unites": [
+   "Forex (Stage 1-3)",
+   "Stocks (Stage 3-5)",
+   "Stock Options, Index Options (Stage 5-6)"
+  ],
+  "gestion_du_risque": [
+   "Max 2 losing trades per day",
+   "Max 2% loss per day",
+   "Stop trading after a good profit on the first trade"
+  ],
+  "filtres_et_exceptions": [
+   "Avoid trading during high-volatility news events or market crashes if the strategy is not adapted",
+   "Do not trade if market conditions are too risky"
+  ],
+  "exemples_montres": [
+   "Buy trade setup: Strong bullish move, pullback to VWAP, bullish candlestick entry (06:03)"
+  ],
+  "erreurs_a_eviter": [
+   "Using too many indicators (Stage 1)",
+   "Trading on garbage timeframes with random moves (Stage 3)",
+   "Over-trading and not adapting to market conditions (Stage 5)"
+  ],
+  "conseils_generaux": [
+   "Focus on high-quality trade setups",
+   "Compound profits over time",
+   "Stay on the sidelines if the market is not understood",
+   "Combine technicals with fundamentals"
+  ],
+  "idees_a_tester": [
+   "Combine VWAP with bullish/bearish candlestick patterns for entry",
+   "Use fundamental analysis (interest rates, economic data) to filter technical trades"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "VWAP Pullback Strategy",
+   "marches_montres": [
+    "Stocks"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "vwap",
+      "n": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "n": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "vwap",
+      "n": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 3
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "The exact candlestick pattern definition is subjective; the video mentions 'strong bullish candlestick entry pattern'."
+  }
+ ],
+ "video_id": "_sMU06gV5_k",
+ "titre_youtube": "my 10 years of trading (not what I expected)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:59Z"
+}

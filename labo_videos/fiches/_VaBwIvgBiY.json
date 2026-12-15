@@ -1,0 +1,43 @@
+{
+ "titre": "Comment identifier et éviter les marchés agités (choppy markets)",
+ "resume": "Cette vidéo explique pourquoi certains marchés, bien qu'en tendance haussière, présentent des taux de réussite très différents à cause de la volatilité locale. L'auteur propose une méthode basée sur l'observation de la couleur des bougies pour identifier les marchés agités et éviter de trader dans ces conditions.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Test de 100 trades sur deux types de marchés : un marché 'propre' (tendance linéaire) avec un taux de réussite de 41% et un marché 'agité' avec un taux de réussite de 29%.",
+ "notes": {
+  "regles_exactes": [
+   "Ne pas prendre de trades si les bougies alternent fréquemment de couleur (ex: vert, rouge, vert, rouge) (06:23)",
+   "Privilégier les mouvements où les bougies ont la même couleur sur plusieurs périodes consécutives (06:32)"
+  ],
+  "reglages": [
+   "L'indicateur 'Trading Rush Choppy Market' utilise une moyenne mobile basée sur la couleur des bougies (07:34)"
+  ],
+  "marches_et_unites": [
+   "Non spécifié, applicable à tout marché"
+  ],
+  "gestion_du_risque": [
+   "Non spécifié"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les marchés où les bougies changent de couleur trop souvent (06:23)"
+  ],
+  "exemples_montres": [
+   "Comparaison visuelle entre un graphique 'propre' et un graphique 'agité' (00:00 - 02:00)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader dans un marché agité (choppy market) car cela génère de faux signaux et de multiples entrées perdantes (05:12)"
+  ],
+  "conseils_generaux": [
+   "Utiliser la logique visuelle simple : si le marché est vert-rouge-vert-rouge, ne pas trader (06:23)",
+   "L'indicateur 'Trading Rush Choppy Market' peut servir d'aide pour filtrer les mauvais marchés (08:05)"
+  ],
+  "idees_a_tester": [
+   "Créer un filtre basé sur le ratio de bougies de même couleur sur les N dernières bougies"
+  ]
+ },
+ "strategies": [],
+ "video_id": "_VaBwIvgBiY",
+ "titre_youtube": "Stop Trading Immediately When Candlesticks Do THIS",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.1-flash-lite",
+ "lu_le": "2026-12-15T20:57Z"
+}
