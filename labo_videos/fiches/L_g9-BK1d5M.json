@@ -1,0 +1,69 @@
+{
+ "titre": "Aroon 100x Opposite Trades Backtest",
+ "resume": "Cette vidéo teste une stratégie consistant à prendre exactement l'inverse des signaux de l'indicateur Aroon, dans l'espoir d'obtenir un meilleur taux de réussite à partir d'une stratégie perdante.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Aroon original: 40% winrate sur 100 trades. Aroon inversé: 39% winrate sur 100 trades.",
+ "notes": {
+  "regles_exactes": [
+   "Prendre un trade à l'opposé de la stratégie Aroon de base (01:21)"
+  ],
+  "reglages": [
+   "Indicateur Aroon de base",
+   "Indicateur Parabolic SAR utilisé pour le stop loss"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY sur 30 minutes"
+  ],
+  "gestion_du_risque": [
+   "Reward Risk Ratio supérieur à 1",
+   "Stop loss placé à la même distance du côté opposé que le setup Aroon original"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les faux signaux en fin de tendance où le prix évolue en range horizontal"
+  ],
+  "exemples_montres": [
+   "Trades sur EUR/JPY en unité de temps 30 minutes"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas supposer qu'inverser une mauvaise stratégie garantit un bon taux de réussite (00:26)",
+   "Ne pas ignorer les phases de range où le marché stagne avant de changer de direction"
+  ],
+  "conseils_generaux": [
+   "La plupart du temps, le prix est en range et l'argent est fait en tendance"
+  ],
+  "idees_a_tester": [
+   "Tester l'inversion d'autres indicateurs de tendance"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Aroon Opposite Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [],
+   "vente": [],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les conditions exactes des croisements Aroon ne sont pas textuellement listées dans cette vidéo d'inversion, elles proviennent de la vidéo originale Aroon."
+  }
+ ],
+ "video_id": "L_g9-BK1d5M",
+ "titre_youtube": "I took 100 Wrong Trades, but this happened...",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:45Z"
+}
