@@ -1,0 +1,133 @@
+{
+ "titre": "L'expérience des Tortues de Richard Dennis et Richard Donchian",
+ "resume": "Cette vidéo relate le célèbre pari des Tortues mené par Richard Dennis et William Eckhardt dans les années 1980, démontrant qu'une stratégie de cassure de tendance (Donchian) et une rigoureuse gestion du risque permettent d'en faire des traders rentables.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Plus de 175 millions de dollars de profits totaux générés par le groupe des Tortues sur 5 ans après l'expérience.",
+ "notes": {
+  "regles_exactes": [
+   "Achat (position longue) : Quand le prix casse au-dessus du plus haut des 2 derniers (ou 30 derniers) jours (03:35, 06:12)",
+   "Vente (position courte) : Quand le prix casse en dessous du plus bas des 2 derniers (ou 30 derniers) jours (03:41, 06:27)",
+   "Sortie d'un achat : Quand le prix casse le plus bas des 15 derniers jours (06:23)",
+   "Sortie d'une vente : Quand le prix casse le plus haut des 15 derniers jours (06:40)"
+  ],
+  "reglages": [
+   "Période de cassure d'entrée : 2 jours (au début) puis 30 jours",
+   "Période de cassure de sortie : 15 jours",
+   "Risque maximal par trade : 2% du capital total",
+   "Perte maximale avant recalcul du risque : 10% du capital"
+  ],
+  "marches_et_unites": [
+   "Futures, matières premières, actions",
+   "Unité de temps journalière (1d)"
+  ],
+  "gestion_du_risque": [
+   "Ne pas risquer plus de 2% du capital sur un seul trade (05:32)",
+   "Calculer le risque en pourcentage du compte et non en montant fixe",
+   "Si le compte baisse de 10%, recalculer le risque de 2% sur le nouveau capital réduit",
+   "Dissocier l'aspect émotionnel de l'argent et penser en probabilités"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader en se fiant aux actualités ou aux conseils de stock tips",
+   "Si deux traders ont le même compte, ils doivent prendre exactement le même trade optimal"
+  ],
+  "exemples_montres": [
+   "Compte de 10 000 $ avec une perte de 200 $ (2%) (02:11)",
+   "Compte de 10 000 000 $ avec une perte de 200 000 $ (2%) (02:18)"
+  ],
+  "erreurs_a_eviter": [
+   "Agir en fonction des news (02:40)",
+   "Prendre des risques excessifs sur un seul trade provoquant une spirale de pertes",
+   "Ne pas respecter les règles de sortie, entraînant l'effacement d'une grande partie des profits non réalisés"
+  ],
+  "conseils_generaux": [
+   "Le trading est un jeu à somme nulle ; il faut gérer le risque plus que tout autre élément",
+   "Connaître son edge (avantage) sur le marché",
+   "Suivre la tendance (trend following) plutôt que de deviner les retournements"
+  ],
+  "idees_a_tester": [
+   "Système de suivi de tendance Donchian basé sur les cassures de plus hauts et plus bas historiques"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Tortue Breakout Donchian",
+   "marches_montres": [
+    "Futures",
+    "Actions"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 30,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 30,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 2.0
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 15,
+      "decalage": 1
+     }
+    }
+   ],
+   "sortie_vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 15,
+      "decalage": 1
+     }
+    }
+   ],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La gestion précise de la pyramidation (ajout de positions en cours de tendance) n'est pas modélisable simplement via les critères stricts fournis."
+  }
+ ],
+ "video_id": "-Yt1hOfKrYY",
+ "titre_youtube": "How Strangers Made $175 Million With This",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:34Z"
+}
