@@ -1,0 +1,45 @@
+{
+ "titre": "Pourquoi le taux de réussite à 100% ne rend pas riche (Analyse du S&P 500 sur 20 ans)",
+ "resume": "Cette vidéo analyse les performances de l'indice S&P 500 sur 20 ans (du 1er janvier 2000 au 1er janvier 2022) pour montrer pourquoi les investisseurs à long terme réussissent mieux que les day traders malgré les périodes de forte baisse et de stagnation. L'accent est mis sur la psychologie de l'investisseur et l'importance de la vision à long terme par rapport à la recherche de gains rapides.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Analyse de 8036 jours (5537 jours de trading) sur l'indice S&P 500 entre le 1er janvier 2000 et le 1er janvier 2022 : 73% des bougies journalières ont clôturé au-dessus de la moyenne mobile exponentielle à 200 périodes, 27% en dessous.",
+ "notes": {
+  "regles_exactes": [
+   "Achat ou investissement initial dans l'indice S&P 500 sur la base de la moyenne mobile exponentielle 200 périodes (00:32)"
+  ],
+  "reglages": [
+   "Moyenne mobile exponentielle (EMA) 200 périodes (00:32)"
+  ],
+  "marches_et_unites": [
+   "Indice S&P 500 (SPX), unité de temps journalière (1d)"
+  ],
+  "gestion_du_risque": [
+   "Investissement de 100 000 dollars sans stop loss explicite testé à travers les différentes crises (2000, 2008, etc.)"
+  ],
+  "filtres_et_exceptions": [],
+  "exemples_montres": [
+   "Investissement au 1er janvier 2000 : baisse de 10% à la fin de l'année (00:58)",
+   "Investissement le 24 mars 2000 : baisse de 50% au 10 octobre 2002, retour à l'équilibre après environ 8 ans (01:05)",
+   "Krach de 2008 : baisse de 57%, retour à l'équilibre après environ 10 ans (01:44)",
+   "Retour à l'équilibre le 8 mars 2013 après environ 14 ans sans profit net (02:08)"
+  ],
+  "erreurs_a_eviter": [
+   "Avoir un point de vue de day trader basé sur le court terme et abandonner une stratégie après quelques mois de pertes",
+   "Chercher un taux de réussite irréaliste (ex: 90%) au détriment de la rentabilité à long terme"
+  ],
+  "conseils_generaux": [
+   "Jouer le jeu à long terme pour être rentable sur le marché",
+   "Ne pas changer de stratégie après une courte période de pertes (ex: 14 mois)",
+   "Garder sa position malgré les fortes fluctuations et les phases de drawdown importantes"
+  ],
+  "idees_a_tester": [
+   "Investir à long terme sur un indice boursier majeur en ignorant les drawdowns à court terme"
+  ]
+ },
+ "strategies": [],
+ "video_id": "xhH4D54DjtU",
+ "titre_youtube": "I analyzed 20 years of Stock Market and found this",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:30Z"
+}
