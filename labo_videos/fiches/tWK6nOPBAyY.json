@@ -1,0 +1,91 @@
+{
+ "titre": "Best Reward Risk Ratio in Trading? 300 Trades Tested",
+ "resume": "L'auteur teste 300 trades sur le Шафф Trend Cycle pour comparer trois rapports risque/rendement : 1:1, 1.5:1 et 2:1. Il montre que le rapport 1.5:1 offre le meilleur compromis entre taux de réussite et profit global en tendance.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "300 trades testés (100 par ratio 1:1, 1.5:1 et 2:1) sur Шафф Trend Cycle avec un taux de réussite variant de 42% à 55% selon le ratio.",
+ "notes": {
+  "regles_exactes": [
+   "Tester 100 trades avec ratio 1:1 (00:30)",
+   "Tester 100 trades avec ratio 1.5:1 (02:45)",
+   "Tester 100 trades avec ratio 2:1 (04:12)",
+   "Entrer en position selon les signaux du Шафф Trend Cycle dans le sens de la tendance (07:05)"
+  ],
+  "reglages": [
+   "Шафф Trend Cycle par défaut",
+   "Rapports risque/rendement testés : 1:1, 1.5:1, 2:1"
+  ],
+  "marches_et_unites": [
+   "Australian Dollar / Japanese Yen (AUD/JPY)",
+   "EUR/JPY"
+  ],
+  "gestion_du_risque": [
+   "Risque fixe par trade",
+   "Ratio 1:1, 1.5:1 ou 2:1 testés"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas utiliser un ratio 2:1 si le marché n'a pas de mouvements amples"
+  ],
+  "exemples_montres": [
+   "300 trades backtestés sur Шафф Trend Cycle avec les ratios 1:1, 1.5:1 et 2:1"
+  ],
+  "erreurs_a_eviter": [
+   "Éviter le ratio 2:1 dans des marchés sans forte impulsion car le taux de réussite chute trop"
+  ],
+  "conseils_generaux": [
+   "Le ratio 1.5:1 est souvent le meilleur compromis en trading de tendance"
+  ],
+  "idees_a_tester": [
+   "Comparer les rapports risque/rendement sur d'autres indicateurs de tendance"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Schaff Trend Cycle R:R Test",
+   "marches_montres": [
+    "AUD/JPY",
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 10
+     },
+     "op": ">",
+     "b": 20
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 10
+     },
+     "op": "<",
+     "b": 80
+    }
+   ],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les paramètres exacts du Шафф Trend Cycle (MACD, cycles) ne sont pas explicitement chiffrés dans la vidéo, utilisation des valeurs par défaut."
+  }
+ ],
+ "video_id": "tWK6nOPBAyY",
+ "titre_youtube": "I took 300 TRADES to find the BEST Reward/Risk Ratio ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:39Z"
+}

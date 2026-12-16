@@ -1,0 +1,50 @@
+{
+ "titre": "I Took 2500 Trades Worth More Than $38700 And Here's What I Learned",
+ "resume": "L'auteur résume l'analyse de 2500 trades testés sur Trading Rush, expliquant pourquoi les indicateurs fonctionnent, l'importance de la gestion du risque et l'impact psychologique des séries de pertes sur les décisions de trading.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "2500 trades testés sur environ 1 an, taux de réussite entre 35% et 62%, ratio risque/rendement de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Tester chaque stratégie 100 fois pour trouver son taux de réussite (01:03)"
+  ],
+  "reglages": [
+   "Ratio risque/rendement de 1.5 à 1 (01:26)",
+   "Taille de compte initiale de départ : 10000 (01:57)",
+   "Risque par trade : 1% du solde total du compte (03:49)"
+  ],
+  "marches_et_unites": [
+   "Forex (05:22)",
+   "Graphiques en 4H (06:55)"
+  ],
+  "gestion_du_risque": [
+   "Utiliser un ratio risque/rendement de 1.5 à 1",
+   "Risquer 1% de son compte par trade",
+   "Éviter de prendre plusieurs trades en même temps sur des paires corrélées"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas prendre plusieurs trades sur des paires forex corrélées en même temps pour éviter le cumul des pertes"
+  ],
+  "exemples_montres": [
+   "Exemples de backtests avec des winrates affichés entre 35% et 62% sur le tableau Excel (01:10)"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre trop de trades d'affilée après une perte (revenge trading) (05:52)",
+   "Changer de stratégie après quelques pertes alors que la stratégie est statistiquement gagnante (06:06)",
+   "Ne pas utiliser de gestion du risque appropriée (03:41)"
+  ],
+  "conseils_generaux": [
+   "Prendre 1 ou 2 trades par jour pour éviter que les pertes n'influencent les décisions suivantes (05:49)",
+   "Ne pas juger une stratégie sur un seul trade perdant",
+   "Comprendre que les indicateurs mesurent des données passées et servent à identifier des tendances ou la volatilité"
+  ],
+  "idees_a_tester": [
+   "Combiner l'indicateur et l'action des prix pour créer une stratégie de trading"
+  ]
+ },
+ "strategies": [],
+ "video_id": "SjwW-CZaCRA",
+ "titre_youtube": "I took 2500 trades worth more than $38700 and here's what I learned - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:40Z"
+}
