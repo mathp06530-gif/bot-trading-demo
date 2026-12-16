@@ -1,0 +1,108 @@
+{
+ "titre": "Pourquoi les Breakouts échouent et comment les trader correctement",
+ "resume": "Cette vidéo explique pourquoi les faux breakouts (pièges à liquidité) piégent les traders retail, comment les 'Big Banks' profitent de ces ordres stop loss, et comment trader les cassures en attendant un pullback ou une confirmation de tendance pour éviter d'être pris au piège.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Attendre que le prix casse un niveau de support ou résistance (04:22)",
+   "Attendre que le prix revienne tester le niveau cassé qui agit maintenant comme résistance/support (04:30)",
+   "Chercher un signal d'entrée sur le pullback, comme une figure de chandelier engulfing (04:40)",
+   "Ne pas placer les stop loss trop près de l'évident support/résistance, et éviter de trader les cassures directes sans confirmation (04:48)",
+   "Privilégier les breakouts issus de pullbacks dans le sens de la tendance à long terme (au-dessus de la MM200 par exemple) (06:27)"
+  ],
+  "reglages": [
+   "Moyenne mobile 200 (200 MA) mentionnée comme filtre de tendance long terme (06:28)"
+  ],
+  "marches_et_unites": [
+   "Forex (EUR/USD montré sur les graphiques)",
+   "Toutes unités de temps (mention des petits timeframes pour le bruit, et importance d'identifier les supports sur plusieurs timeframes)"
+  ],
+  "gestion_du_risque": [
+   "Ne pas mettre le stop loss juste au-dessus du niveau évident de résistance/support (04:49)",
+   "Ne pas mettre les ordres trop loin pour garder un bon ratio risque/récompense (04:54)",
+   "Utiliser un stop loss adapté pour ne pas se faire stopper par les manipulations des institutions"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader les cassures directes (breakout pur sans pullback) car elles ont un taux d'échec élevé lié aux stop loss des particuliers (04:09)",
+   "Attention aux faux breakouts sur une seule unité de temps, vérifier sur une unité supérieure (07:22)",
+   "Éviter de trader sur les news pures où la panique fausse les cassures (05:43)"
+  ],
+  "exemples_montres": [
+   "Exemple de tendance baissière avec cassure de trendline (05:00)",
+   "Exemple de range avec faux breakout et prise de stop loss par les banques (02:13)",
+   "Exemple de cassure de résistance sur news suivi d'un retournement de panique (05:52)",
+   "Exemple de pullback de tendance haussière au-dessus de la MM200 (06:25)"
+  ],
+  "erreurs_a_eviter": [
+   "Placer son stop loss juste au-dessus/en dessous du niveau évident du range (01:53)",
+   "Trader directement sur la cassure sans attendre de confirmation (04:13)",
+   "Se fier à un seul timeframe sans vérifier les unités de temps supérieures (07:05)",
+   "Trader aveuglément sur les annonces de news (05:44)"
+  ],
+  "conseils_generaux": [
+   "Comprendre que les ordres stop loss des traders particuliers servent de liquidité aux institutions (Big Banks) pour entrer sur le marché (02:14)",
+   "La patience et la bonne gestion du risque sont indispensables pour réussir le trading de breakouts (07:54)"
+  ],
+  "idees_a_tester": [
+   "Attendre un pullback après la cassure d'un support ou d'une résistance avant d'entrer en position (04:14)",
+   "Trader les cassures uniquement dans le sens de la tendance définie par la moyenne mobile 200 (06:26)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Pullback Breakout Strategy",
+   "marches_montres": [
+    "EURUSD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La stratégie est conceptuelle et basée sur l'action des prix et des pullbacks après cassure, nécessitant une discrétion visuelle et une analyse multi-timeframe."
+  }
+ ],
+ "video_id": "zlVX_2WWhBE",
+ "titre_youtube": "Easiest Way To Trade Breakouts Like A PRO",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:43Z"
+}

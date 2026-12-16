@@ -1,0 +1,66 @@
+{
+ "titre": "Best Time To Trade Forex (Trading Sessions & Overlaps)",
+ "resume": "Cette vidéo explique comment identifier les meilleures périodes de la journée pour trader le Forex grâce aux sessions mondiales (Sydney, Tokyo, Londres, New York) et à leurs superpositions. L'auteur détaille les moments de forte volatilité, l'impact des actualités économiques et comment placer ses stops en fonction de la volatilité des sessions.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Sydney : 17h00 - 02h00 EST (00:36)",
+   "Tokyo : 19h00 - 04h00 EST (00:54)",
+   "Londres : 03h00 - 12h00 EST (01:08)",
+   "New York : 08h00 - 17h00 EST (01:28)",
+   "Chevauchement Londres-New York (Meilleure période) : 08h00 - 12h00 EST (02:24)",
+   "Chevauchement Sydney-Tokyo : 02h00 - 04h00 EST (03:40)",
+   "Chevauchement Londres-Tokyo : 03h00 - 04h00 EST (03:52)"
+  ],
+  "reglages": [
+   "Sydney open: 5:00 PM EST",
+   "Sydney close: 2:00 AM EST",
+   "Tokyo open: 7:00 PM EST",
+   "Tokyo close: 4:00 AM EST",
+   "London open: 3:00 AM EST",
+   "London close: 12:00 PM EST",
+   "New York open: 8:00 AM EST",
+   "New York close: 5:00 PM EST",
+   "US/London overlap: 8:00 AM to 12:00 PM EST",
+   "Sydney/Tokyo overlap: 2:00 AM to 4:00 AM EST",
+   "London/Tokyo overlap: 3:00 AM to 4:00 AM EST"
+  ],
+  "marches_et_unites": [
+   "Forex",
+   "Paires USD",
+   "Paires JPY",
+   "Graphique en chandeliers"
+  ],
+  "gestion_du_risque": [
+   "Placer son stop loss à l'avance avant les mouvements soudains (04:22)",
+   "Ne pas utiliser la volatilité de la session précédente pour fixer le stop loss d'une nouvelle session (04:32)",
+   "Utiliser l'indicateur ATR pour adapter le stop loss à la volatilité (05:03)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader pendant les heures de faible volume (Sydney/Tokyo seuls) (02:43)",
+   "Éviter de trader juste au début ou à la fin d'une session Forex à cause du bruit de sortie/entrée des traders (06:30)",
+   "Éviter de prédire la direction du prix avant une publication de news, attendre les premiers mouvements brusques et trader le suivi de tendance à fort volume (05:17)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Trader pendant les heures creuses (Sydney/Tokyo) où le marché est en range et le volume faible (02:43)",
+   "Fixer son stop loss en se basant sur la volatilité de la session précédente (04:37)",
+   "Prendre des positions à l'ouverture ou à la clôture exacte d'une session à cause de la volatilité erratique des sorties d'ordres (06:30)"
+  ],
+  "conseils_generaux": [
+   "Trader pendant les chevauchements de sessions (notamment Londres/New York) pour bénéficier d'une institution financière active et d'un bon ratio rendement/risque",
+   "Connaître les fuseaux horaires et les adapter à l'heure EST sur sa plateforme"
+  ],
+  "idees_a_tester": [
+   "Entrer en position uniquement pendant les heures de chevauchement Londres-New York (08:00 - 12:00 EST)",
+   "Utiliser l'ATR pour dynamiser le placement du stop loss lors du changement de session"
+  ]
+ },
+ "strategies": [],
+ "video_id": "oA87v0km_NQ",
+ "titre_youtube": "Forex Trading Will Be Hard if You Ignore This",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:43Z"
+}
