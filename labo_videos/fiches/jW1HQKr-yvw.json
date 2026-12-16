@@ -1,0 +1,48 @@
+{
+ "titre": "Que faire quand un trade range après un mouvement : déplacer son stop-loss et prendre des profits partiels",
+ "resume": "Cette vidéo explique comment gérer un trade qui commence à ranger après un mouvement initial dans le sens de l'entrée. Elle propose des règles pour déplacer le stop-loss à break-even, placer un stop-loss au-dessus de la zone de range, ou prendre des profits partiels selon la probabilité de retournement.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Quand le prix range en cours de trade, déplacer le stop-loss à break-even (00:27)",
+   "Si le prix continue dans le sens de l'entrée après le range, on fait du profit (00:31)",
+   "Si le prix inverse, on sort sans perte en ayant inclus les frais de courtage dans le point de break-even (00:36)",
+   "Méthode alternative : placer le stop-loss au-dessus (ou en-dessous) de la zone de range (00:58)",
+   "Préférer prendre des profits partiels (25%, 50% ou 75%) et bouger le stop-loss à break-even en cas de range sans zone claire (01:16)",
+   "Prendre des profits partiels est recommandé si le signal de retournement se situe près d'une zone de résistance (01:52)"
+  ],
+  "reglages": [],
+  "marches_et_unites": [],
+  "gestion_du_risque": [
+   "Déplacement du stop-loss à break-even (avec frais) lors d'un range",
+   "Placement du stop-loss au-delà de la zone de range",
+   "Prises de profits partielles (25%, 50% ou 75%) avec stop-loss ramené à break-even"
+  ],
+  "filtres_et_exceptions": [
+   "Adapter la gestion selon la présence ou non d'une zone de support/résistance proche (probabilité de retournement)"
+  ],
+  "exemples_montres": [
+   "Trade long avec prix évoluant en range puis cassure à la baisse touchant le stop-loss à break-even",
+   "Trade long avec prix rangeant et cassure à la hausse atteignant l'objectif",
+   "Prise de profits partiels (25%, 50% ou 75%) lors d'un range avec retournement près d'une résistance"
+  ],
+  "erreurs_a_eviter": [
+   "Ne rien modifier lorsque le marché entre en range",
+   "Ne pas inclure les frais de courtage dans le calcul du break-even"
+  ],
+  "conseils_generaux": [
+   "Utiliser la probabilité de retournement basée sur les zones de support et de résistance pour décider des prises de profits partielles"
+  ],
+  "idees_a_tester": [
+   "Automatiser le déplacement du stop-loss à break-even après x bougies sans mouvement ou dès l'apparition d'un range",
+   "Déclencher des prises de profits partielles de 50% dès qu'un range est détecté"
+  ]
+ },
+ "strategies": [],
+ "video_id": "jW1HQKr-yvw",
+ "titre_youtube": "3 USEFUL Tips That Will Actually Change Your Trading Game",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:28Z"
+}

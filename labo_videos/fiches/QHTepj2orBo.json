@@ -1,0 +1,54 @@
+{
+ "titre": "Ranking 6 Types of Support and Resistance",
+ "resume": "L'auteur teste et classe 6 types de supports et résistances (lignes de tendance, swing high/low, moyennes mobiles, etc.) sur 100 tests pour trouver le meilleur.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "60% de réussite testé sur 100 occurrences de supports/résistances horizontaux clairement visibles",
+ "notes": {
+  "regles_exactes": [
+   "Swing high/low support/resistance : ne fonctionne pas car trop aléatoire et invisible sur les unités de temps supérieures (00:30 à 01:42)",
+   "Extreme edge support/resistance : marquer le point extrême d'un retournement majeur et prendre un trade de retournement lorsque le prix revient tester ce niveau (01:43 à 02:09)",
+   "Trendlines : inefficaces comme support/résistance, utiles uniquement pour analyser la tendance et le momentum (02:10 à 02:54)",
+   "Moving averages : la plupart agissent comme des trendlines, mais la EMA 200 à long terme sert de support/résistance automatique efficace en tendance (02:55 à 03:59)",
+   "Support/resistance lines en général : faux car le support/résistance est une zone et non une ligne (04:00 à 04:39)",
+   "Clearly visible horizontal support/resistance area : zone de support/résistance horizontale clairement visible sur plusieurs unités de temps supérieures, testée à 60% de réussite (04:40 à 05:31)"
+  ],
+  "reglages": [
+   "EMA 21, EMA 50, EMA 100 (02:56)",
+   "EMA 200 (03:19)",
+   "MACD 12, 26, 9 (03:53)"
+  ],
+  "marches_et_unites": [
+   "Graphiques en chandeliers (00:00)",
+   "Unité de temps 1h pour les tests de support/résistance horizontaux (04:40)"
+  ],
+  "gestion_du_risque": [
+   "Utilisation des supports/résistances pour sortir des trades (01:34)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader sur les swing highs/lows de bruit de marché (00:46)",
+   "Ne pas tracer des lignes de support/résistance au milieu de nulle part (04:32)"
+  ],
+  "exemples_montres": [
+   "Support/résistance horizontal testé 100 fois avec 60% de réussite (00:08)",
+   "Croisement MACD près de la EMA 200 (03:44)"
+  ],
+  "erreurs_a_eviter": [
+   "Tracer des supports/résistances à chaque swing high et swing low (00:30)",
+   "Considérer les lignes de tendance comme des supports/résistances parfaits (02:10)",
+   "Tracer des supports/résistances sous forme de lignes simples au milieu du graphique (04:02)"
+  ],
+  "conseils_generaux": [
+   "Basculer sur des unités de temps supérieures pour vérifier si un support/résistance est visible (01:15)",
+   "Les supports et résistances sont des zones et non des lignes (04:13)"
+  ],
+  "idees_a_tester": [
+   "Entrer sur croisement MACD en confluence avec la EMA 200 (03:44)"
+  ]
+ },
+ "strategies": [],
+ "video_id": "QHTepj2orBo",
+ "titre_youtube": "Ranking Best Support Resistance In Trading (Tier List)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:17Z"
+}

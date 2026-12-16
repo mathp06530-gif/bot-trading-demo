@@ -1,0 +1,180 @@
+[
+ {
+  "video_id": "-Yt1hOfKrYY",
+  "titre": "How Strangers Made $175 Million With This",
+  "n": 0,
+  "nom": "Tortue Breakout Donchian",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Tortue Breakout Donchian",
+   "marches_montres": [
+    "Futures",
+    "Actions"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 30,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 30,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 2.0
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 15,
+      "decalage": 1
+     }
+    }
+   ],
+   "sortie_vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 15,
+      "decalage": 1
+     }
+    }
+   ],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La gestion précise de la pyramidation (ajout de positions en cours de tendance) n'est pas modélisable simplement via les critères stricts fournis."
+  },
+  "resultat": {
+   "unite": "1d",
+   "developpement_2018_2022": {
+    "trades": 337,
+    "moy_pct": 3.026,
+    "gagnants_pct": 9.8,
+    "total_R": 510.0
+   },
+   "examen_2023_2026": {
+    "trades": 245,
+    "moy_pct": 3.047,
+    "gagnants_pct": 16.3,
+    "total_R": 373.2
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 1980,
+    "moy_pct": 0.007,
+    "gagnants_pct": 5.0,
+    "total_R": 6.7
+   },
+   "marches_positifs_dev": 4,
+   "marches_positifs_examen": 5,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 54,
+      "moy_pct": 9.701,
+      "gagnants_pct": 16.7,
+      "total_R": 261.9
+     },
+     "examen": {
+      "trades": 51,
+      "moy_pct": 1.213,
+      "gagnants_pct": 19.6,
+      "total_R": 30.9
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 72,
+      "moy_pct": 3.145,
+      "gagnants_pct": 13.9,
+      "total_R": 113.2
+     },
+     "examen": {
+      "trades": 39,
+      "moy_pct": 5.139,
+      "gagnants_pct": 25.6,
+      "total_R": 100.2
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 49,
+      "moy_pct": 1.282,
+      "gagnants_pct": 8.2,
+      "total_R": 31.4
+     },
+     "examen": {
+      "trades": 73,
+      "moy_pct": 2.205,
+      "gagnants_pct": 9.6,
+      "total_R": 80.4
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 92,
+      "moy_pct": 2.654,
+      "gagnants_pct": 7.6,
+      "total_R": 122.1
+     },
+     "examen": {
+      "trades": 41,
+      "moy_pct": 2.437,
+      "gagnants_pct": 17.1,
+      "total_R": 50.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 70,
+      "moy_pct": -0.533,
+      "gagnants_pct": 4.3,
+      "total_R": -18.7
+     },
+     "examen": {
+      "trades": 41,
+      "moy_pct": 5.444,
+      "gagnants_pct": 14.6,
+      "total_R": 111.6
+     }
+    }
+   },
+   "verdict": "CONFIRMÉE"
+  }
+ }
+]

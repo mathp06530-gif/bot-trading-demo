@@ -1,0 +1,142 @@
+[
+ {
+  "video_id": "1FvG-B0lh0g",
+  "titre": "I spent 2 days taking 10000 trades... and this happened",
+  "n": 0,
+  "nom": "Bullish Engulfing avec Support",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Bullish Engulfing avec Support",
+   "marches_montres": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "open",
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La condition exacte de reconnaissance du pattern d'avalement (engulfing) et la zone de support spécifique ne sont pas codables directement via les indicateurs standards basiques du prompt."
+  },
+  "resultat": {
+   "unite": "1d",
+   "developpement_2018_2022": {
+    "trades": 399,
+    "moy_pct": 3.048,
+    "gagnants_pct": 36.6,
+    "total_R": 33.8
+   },
+   "examen_2023_2026": {
+    "trades": 252,
+    "moy_pct": 1.76,
+    "gagnants_pct": 39.3,
+    "total_R": 36.9
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 2534,
+    "moy_pct": 1.335,
+    "gagnants_pct": 35.0,
+    "total_R": 68.2
+   },
+   "marches_positifs_dev": 5,
+   "marches_positifs_examen": 5,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 90,
+      "moy_pct": 0.429,
+      "gagnants_pct": 31.1,
+      "total_R": -7.4
+     },
+     "examen": {
+      "trades": 26,
+      "moy_pct": 3.799,
+      "gagnants_pct": 42.3,
+      "total_R": 7.5
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 90,
+      "moy_pct": 2.874,
+      "gagnants_pct": 38.9,
+      "total_R": 14.1
+     },
+     "examen": {
+      "trades": 52,
+      "moy_pct": 0.258,
+      "gagnants_pct": 34.6,
+      "total_R": 1.7
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 52,
+      "moy_pct": 6.978,
+      "gagnants_pct": 40.4,
+      "total_R": 10.5
+     },
+     "examen": {
+      "trades": 63,
+      "moy_pct": 3.837,
+      "gagnants_pct": 41.3,
+      "total_R": 12.6
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 84,
+      "moy_pct": 5.763,
+      "gagnants_pct": 40.5,
+      "total_R": 16.8
+     },
+     "examen": {
+      "trades": 73,
+      "moy_pct": 0.873,
+      "gagnants_pct": 39.7,
+      "total_R": 10.5
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 83,
+      "moy_pct": 0.866,
+      "gagnants_pct": 33.7,
+      "total_R": -0.2
+     },
+     "examen": {
+      "trades": 38,
+      "moy_pct": 0.682,
+      "gagnants_pct": 39.5,
+      "total_R": 4.6
+     }
+    }
+   },
+   "verdict": "CONFIRMÉE"
+  }
+ }
+]

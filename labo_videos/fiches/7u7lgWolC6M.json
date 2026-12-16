@@ -1,0 +1,134 @@
+{
+ "titre": "I spent 2 days taking 10000 trades... and this happened",
+ "resume": "L'auteur teste la stratégie de l'avalement (engulfing) sur 65 ans de données (S&P 500, plus de 1000 trades). Il conclut que les figures de chandeliers marchent moins bien avec le temps en raison de l'évolution des marchés, et insiste sur la nécessité d'adapter ses stratégies plutôt que de suivre aveuglément de vieux livres.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite initial de 55-67% selon les tests, puis analyse sur 65 ans (1962 à présent) montrant une baisse de l'efficacité des patterns de chandeliers sous les 60%.",
+ "notes": {
+  "regles_exactes": [
+   "Regarder si une bougie haussière avale la bougie précédente (Bullish Engulfing) pour acheter à l'ouverture de la bougie suivante, ou baissière (Bearish Engulfing) pour vendre (00:12)",
+   "Filtrer les patterns avec des niveaux de support et de résistance ou d'autres indicateurs pour espérer de meilleurs résultats (01:04)"
+  ],
+  "reglages": [
+   "Unité de temps : 1 jour (Daily) (02:20)"
+  ],
+  "marches_et_unites": [
+   "Marché : S&P 500 (actions) (00:30)",
+   "Unité de temps : Daily (1D) (02:20)"
+  ],
+  "gestion_du_risque": [
+   "Ajustement des stops loss et passage à une stratégie avec 80% de taux de réussite après adaptation au marché actuel (04:54)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas utiliser les chandeliers seuls sans support/résistance ou contexte de marché actuel (01:06)",
+   "Éviter de trader les anciennes stratégies sans adaptation aux conditions de marché actuelles (03:55)"
+  ],
+  "exemples_montres": [
+   "Bullish Engulfing / Bearish Engulfing sur graphiques historiques S&P 500 (00:13)"
+  ],
+  "erreurs_a_eviter": [
+   "Croire aveuglément aux vieux livres de trading et aux gourous sans tester soi-même (01:13)",
+   "Ne pas adapter sa stratégie lorsque le marché change (04:10)"
+  ],
+  "conseils_generaux": [
+   "Il faut constamment adapter ses stratégies aux nouveaux marchés car ce qui fonctionnait il y a 60 ans ne fonctionne plus forcément aujourd'hui (03:37)",
+   "Ne pas utiliser de stratégies obsolètes sans les tester d'abord (04:00)"
+  ],
+  "idees_a_tester": [
+   "Tester l'avalement haussier et baissier combiné avec des supports/résistances sur 65 ans de données (01:04)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Engulfing Pattern Strategy",
+   "marches_montres": [
+    "S&P 500"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 1
+     },
+     "op": ">",
+     "b": {
+      "ind": "open",
+      "decalage": 1
+     }
+    },
+    {
+     "a": {
+      "ind": "open",
+      "decalage": 1
+     },
+     "op": "<",
+     "b": {
+      "ind": "close",
+      "decalage": 2
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 1
+     },
+     "op": ">",
+     "b": {
+      "ind": "open",
+      "decalage": 2
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 1
+     },
+     "op": "<",
+     "b": {
+      "ind": "open",
+      "decalage": 1
+     }
+    },
+    {
+     "a": {
+      "ind": "open",
+      "decalage": 1
+     },
+     "op": ">",
+     "b": {
+      "ind": "close",
+      "decalage": 2
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 1
+     },
+     "op": "<",
+     "b": {
+      "ind": "open",
+      "decalage": 2
+     }
+    }
+   ],
+   "stop": null,
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La gestion précise du stop loss et du take profit numérique n'est pas explicitée en code dans la vidéo, seulement les règles de détection du pattern d'avalement."
+  }
+ ],
+ "video_id": "7u7lgWolC6M",
+ "titre_youtube": "I analyzed 1000 trades... couldn't believe what I saw",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:20Z"
+}

@@ -1,0 +1,52 @@
+{
+ "titre": "I Took 100 Trades By Spinning A Wheel (Random Trading Experiment)",
+ "resume": "Dans cette vidéo, l'auteur réalise une expérience en prenant 100 trades totalement aléatoires à l'aide d'une roue à tourner sur la paire EUR/JPY en unité de temps 30 minutes. En appliquant une gestion du risque stricte de 1% par trade et un ratio risque/récompense de 1.5:1, il démontre qu'une bonne gestion du capital empêche de cramer son compte, peu importe le point d'entrée.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "100 trades sur EUR/JPY 30m, taux de réussite de 43% (seuil de rentabilité à 40% pour un RR de 1.5:1), profit de +7.5%.",
+ "notes": {
+  "regles_exactes": [
+   "00:32 - Règle 1 : Oublier tout ce qui a été appris des gurus du trading et toutes les stratégies d'entrée.",
+   "00:38 - Règle 2 : Ouvrir n'importe quel graphique et prendre des trades au hasard (pile ou face ou roue à tourner).",
+   "00:48 - Règle 3 : Risquer au maximum 1% de son compte par trade (jamais plus).",
+   "00:56 - Utiliser un ratio risque/récompense d'environ 1:1 à 1.5:1.",
+   "01:15 - Si la roue tombe sur une couleur foncée : prendre un achat (long). Si elle tombe sur une couleur claire : prendre une vente (short)."
+  ],
+  "reglages": [
+   "Risque par trade : 1% maximum du capital de compte.",
+   "Ratio Risque / Récompense (Risk/Reward ratio) : 1.5 pour 1.",
+   "Unité de temps : 30 minutes (30m)."
+  ],
+  "marches_et_unites": [
+   "EUR/JPY, unité de temps 30 minutes (30m)."
+  ],
+  "gestion_du_risque": [
+   "Risque maximal fixé à 1% du compte par trade (peut être inférieur, jamais supérieur).",
+   "Ratio risque/récompense constant fixé à 1.5:1.",
+   "Laisser chaque trade toucher soit son Take Profit, soit son Stop Loss avant de passer au suivant."
+  ],
+  "filtres_et_exceptions": [
+   "Aucun filtre technique ou fondamental (entrées 100% aléatoires)."
+  ],
+  "exemples_montres": [
+   "01:33 - Test de 100 trades aléatoires sur EUR/JPY 30m : 43 gagnés, 57 perdus, Win Rate 43%, Profit +7.5% (solde initial 10 000, solde final 10 750)."
+  ],
+  "erreurs_a_eviter": [
+   "Passer tout son temps à chercher une stratégie d'entrée parfaite au lieu de maîtriser le money management.",
+   "Risquer une part trop importante de son compte par trade, ce qui cause la perte totale du capital."
+  ],
+  "conseils_generaux": [
+   "La gestion du risque (money management) est le facteur clé qui détermine la survie et la rentabilité du trader.",
+   "En maîtrisant la gestion du risque, un trader surpasse automatiquement la majorité des 90% de traders perdants.",
+   "Réaliser cette expérience soi-même sur un compte démo pour réaliser visuellement l'efficacité de la gestion du risque."
+  ],
+  "idees_a_tester": [
+   "Vérifier sur compte démo qu'il est quasiment impossible de vider son compte en respectant la règle des 1% de risque par trade et un RR de 1:1 ou 1.5:1, même avec des entrées tirées au sort."
+  ]
+ },
+ "strategies": [],
+ "video_id": "Y48YjIJL-C0",
+ "titre_youtube": "I took 100 Trades by SPINNING a Wheel... but this happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-16T04:12Z"
+}

@@ -1,0 +1,143 @@
+{
+ "titre": "Binary Options vs Normal Trading: Why Binary Options Are Rigged",
+ "resume": "La vidéo compare le trading classique (forex/actions) et les options binaires à travers des données, des simulations et des tests de stratégies (MACD, Parabolic SAR, Zéro Lag MACD) sur différents horizons de temps, démontrant pourquoi les options binaires mènent mathématiquement à la perte à long terme en raison de taux de rentabilité et de conditions de marché défavorables.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Des simulations sur plus de 6000 trades montrent que les options binaires perdent de l'argent même avec un winrate supérieur au seuil de rentabilité théorique en marché normal, en raison de retours en profit inférieurs à 100% (70-90%) et d'une limite de temps fixe.",
+ "notes": {
+  "regles_exactes": [
+   "Entrée MACD crossover avec 200 EMA dans un marché en tendance (05:52)",
+   "Entrée Parabolic SAR lorsque l'indicateur bascule sous ou au-dessus du prix (10:19)",
+   "Entrée MACD Zero Lag avec SMA ou EMA de confirmation (11:44)"
+  ],
+  "reglages": [
+   "MACD : (12, 26, close, 9, EMA) (06:28)",
+   "200 EMA (05:52)",
+   "Parabolic SAR (0.02, 0.2) (10:42)",
+   "MACD Zero Lag (1, 2020, 1, 7, 26...) (11:56)",
+   "Time limits binaires testés : 1 min, 5 min, 10 min, 15 min, 30 min (06:13)"
+  ],
+  "marches_et_unites": [
+   "Forex (EUR/USD, etc.)",
+   "Unités de temps : 1 min, 5 min, 10 min, 15 min, 30 min"
+  ],
+  "gestion_du_risque": [
+   "Risque/rendement 1.5:1 en trading normal",
+   "Montant fixe par mise en options binaires ($1000)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les marchés sans tendance claire ou en range défavorable",
+   "Ne pas utiliser les options binaires car le break-even winrate est supérieur à 50% (entre 52.63% et 58.82%)"
+  ],
+  "exemples_montres": [
+   "Test MACD sur 1 min, 5 min, 10 min, 15 min, 30 min avec 500 trades au total (06:25)",
+   "Test Parabolic SAR avec 100 trades par unité de temps (10:44)",
+   "Test MACD Zero Lag avec 100 trades par unité de temps (11:56)"
+  ],
+  "erreurs_a_eviter": [
+   "Croire que les options binaires offrent un winrate de 100%",
+   "Ignorer le seuil de rentabilité (breakeven winrate) plus élevé en options binaires",
+   "Trader des options binaires avec des profits inférieurs à 100%"
+  ],
+  "conseils_generaux": [
+   "Préférer le trading normal aux options binaires",
+   "Vérifier les données réelles et les backtests avant de risquer de l'argent"
+  ],
+  "idees_a_tester": [
+   "Tester MACD crossover avec 200 EMA en forex",
+   "Tester Parabolic SAR sur différentes unités de temps",
+   "Tester MACD Zero Lag avec confirmation de tendance"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD Crossover with 200 EMA",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": "1m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Paramètres exacts du stop loss non chiffrés dans la vidéo, utilisation d'un ratio 1.5:1 mentionné."
+  }
+ ],
+ "video_id": "oa-IMY89OE4",
+ "titre_youtube": "Exposing Binary Options Trading (with DATA)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:24Z"
+}

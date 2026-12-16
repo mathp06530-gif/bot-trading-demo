@@ -1,0 +1,122 @@
+{
+ "titre": "Trading Volume? Trading Strategy with Volume Analysis",
+ "resume": "Cette vidéo explique comment combiner l'analyse du volume et de l'action des prix pour identifier les retournements de tendance, éviter les faux signaux et repérer les interventions des gros acteurs institutionnels.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "01:54 1. Prix en hausse et volume en hausse = haussier (bullish).",
+   "02:02 2. Prix en hausse et volume en baisse = haussier mais petits acheteurs uniquement, gros acteurs inactifs.",
+   "02:16 3. Prix en baisse et volume en hausse = baissier (bearish).",
+   "02:23 4. Prix en baisse et volume en baisse = tendance baissière mais seuls les petits vendeurs vendent, gros acteurs inactifs."
+  ],
+  "reglages": [],
+  "marches_et_unites": [
+   "Stocks (actions), Forex"
+  ],
+  "gestion_du_risque": [
+   "Utiliser un stop loss pour se protéger des mouvements soudains sur les petits timeframes."
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader sur les jours à faible volume.",
+   "Éviter de trader pendant l'heure du déjeuner (lunch hours) où le volume est faible."
+  ],
+  "exemples_montres": [
+   "Exemples graphiques sur EUR/JPY en timeframe 15m (00:31, 03:56, 04:28, 05:08, 06:20)."
+  ],
+  "erreurs_a_eviter": [
+   "Penser que le volume à l'achat et à la vente s'additionne faussement (01:07).",
+   "Ne regarder que le volume de la bougie d'entrée sans observer les volumes des bougies voisines (02:46).",
+   "Penser qu'un volume croissant sur une seule bougie d'entrée est une règle infaillible (03:13).",
+   "Trader sur des jours de faible volume (07:47)."
+  ],
+  "conseils_generaux": [
+   "Toujours combiner le volume avec l'action des prix pour repérer les niveaux clés et les acteurs institutionnels (smart money).",
+   "Surveiller les actualités et communiqués économiques qui impactent la volatilité sur les petits timeframes."
+  ],
+  "idees_a_tester": [
+   "Utiliser la divergence de volume pour confirmer les retournements sur niveaux de support/résistance.",
+   "Filtrer les faux breakouts en exigeant un volume supérieur à la moyenne lors de la cassure d'un range."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Support Volume Engulfing Strategy",
+   "marches_montres": [
+    "EUR/JPY",
+    "Forex",
+    "Stocks"
+   ],
+   "unite_de_temps": "15m",
+   "achat": [
+    {
+     "a": {
+      "ind": "low",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 1
+     }
+    },
+    {
+     "a": {
+      "ind": "volume",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "volume_moyen",
+      "n": 20,
+      "decalage": 1
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "open",
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "volume",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "volume_moyen",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La stratégie combine le test d'un support visuel, une baisse du volume lors de l'approche, puis une bougie d'avalement haussière avec un volume supérieur à la moyenne. L'identification visuelle du support et des figures d'avalement nécessite une interprétation subjective."
+  }
+ ],
+ "video_id": "duPbac_fs4k",
+ "titre_youtube": "VOLUME Trading to find the BIG and Smart Traders - Forex Day Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:46Z"
+}

@@ -1,0 +1,161 @@
+[
+ {
+  "video_id": "Wb96Gv2Epko",
+  "titre": "I analyzed 300 TRADES and found this !?",
+  "n": 0,
+  "nom": "Pullback MACD Strategy with Pullback SL",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Pullback MACD Strategy with Pullback SL",
+   "marches_montres": [
+    "BTC"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Paramètres exacts du MACD et définition exacte du pullback visuel non formalisés en code."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 5261,
+    "moy_pct": 0.103,
+    "gagnants_pct": 41.3,
+    "total_R": -201.5
+   },
+   "examen_2023_2026": {
+    "trades": 4647,
+    "moy_pct": -0.0,
+    "gagnants_pct": 41.1,
+    "total_R": -516.8
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 28540,
+    "moy_pct": -0.172,
+    "gagnants_pct": 37.3,
+    "total_R": -11348206321206.5
+   },
+   "marches_positifs_dev": 5,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 1054,
+      "moy_pct": 0.127,
+      "gagnants_pct": 41.8,
+      "total_R": -26.3
+     },
+     "examen": {
+      "trades": 837,
+      "moy_pct": -0.038,
+      "gagnants_pct": 41.5,
+      "total_R": -79.2
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 1308,
+      "moy_pct": 0.122,
+      "gagnants_pct": 41.4,
+      "total_R": -37.6
+     },
+     "examen": {
+      "trades": 884,
+      "moy_pct": -0.04,
+      "gagnants_pct": 42.0,
+      "total_R": -74.5
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 771,
+      "moy_pct": 0.098,
+      "gagnants_pct": 42.0,
+      "total_R": -14.6
+     },
+     "examen": {
+      "trades": 1218,
+      "moy_pct": 0.091,
+      "gagnants_pct": 40.7,
+      "total_R": -116.1
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 1333,
+      "moy_pct": 0.061,
+      "gagnants_pct": 40.7,
+      "total_R": -84.3
+     },
+     "examen": {
+      "trades": 955,
+      "moy_pct": -0.132,
+      "gagnants_pct": 39.0,
+      "total_R": -208.7
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 795,
+      "moy_pct": 0.116,
+      "gagnants_pct": 40.8,
+      "total_R": -38.7
+     },
+     "examen": {
+      "trades": 753,
+      "moy_pct": 0.108,
+      "gagnants_pct": 43.0,
+      "total_R": -38.4
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

@@ -1,0 +1,92 @@
+{
+ "titre": "Advanced Profit Booking Techniques",
+ "resume": "La vidéo présente des techniques avancées de gestion des profits et de suivi du stop-loss (stop-loss serré sur les bougies, indicateur ATR, et prise de profit partielle au ratio 1:1) pour maximiser les gains lors de mouvements de marché forts.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "21 Green Days in a row with a win-rate of ~70 percent",
+ "notes": {
+  "regles_exactes": [
+   "01:07 Fix stop-loss and profit target for beginner traders, switch to advanced trade management methods for higher probability of making more money",
+   "01:44 Move stoploss below the candle that is making the new high (aggressive stoploss trailing technique)",
+   "03:35 Use the ATR indicator to set the stop loss when price movement is noisy",
+   "04:31 Take partial profit (e.g. 25%) as the trade moves higher and move your stoploss to breakeven when price reaches 1:1 reward-to-risk ratio"
+  ],
+  "reglages": [
+   "25% partial profit taking at 1:1 RR",
+   "50% or 75% partial profit taking options depending on conviction"
+  ],
+  "marches_et_unites": [
+   "Forex pairs",
+   "Stock market",
+   "Intraday charts"
+  ],
+  "gestion_du_risque": [
+   "Fixed stop-loss and profit targets for beginners",
+   "Trailing stop-loss candle by candle (aggressive)",
+   "ATR stop-loss for volatile/noisy price action",
+   "Partial profit booking (25%, 50%, or 75%) at 1:1 reward-to-risk ratio and move stop-loss to breakeven"
+  ],
+  "filtres_et_exceptions": [
+   "Aggressive stop-loss trailing is most effective when price is less noisy",
+   "ATR stop-loss is better when price movement is noisy",
+   "Partial profit taking is recommended when there is a strong resistance level ahead and uncertainty about reversal"
+  ],
+  "exemples_montres": [
+   "Example 1: EUR/JPY 45m chart with candle trailing stop-loss resulting in 4.5:1 reward-to-risk ratio",
+   "Example 2: ATR indicator trailing stop-loss on the same entry, resulting in 4.2:1 reward-to-risk ratio",
+   "Example 3: Partial profit taking 25% at 1:1 RR with breakeven stop-loss and final target hit"
+  ],
+  "erreurs_a_eviter": [
+   "Using a fixed stop-loss and profit target when experience is gained and trends can be ridden further",
+   "Not moving stop loss to breakeven after partial profit booking when a resistance level is near"
+  ],
+  "conseils_generaux": [
+   "Gain enough experience before switching from fixed stop loss to advanced profit booking techniques",
+   "Subscribe to Trading Rush channel for tested trading strategies"
+  ],
+  "idees_a_tester": [
+   "Candle trailing stop-loss technique on trending markets",
+   "ATR indicator stop-loss trailing on noisy markets",
+   "Partial profit taking at 1:1 risk ratio with breakeven stop adjustment"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Aggressive Candle Trailing Strategy",
+   "marches_montres": [
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "45m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 5
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 1
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'entrée exacte repose sur une stratégie de cassure non détaillée dans cette vidéo axée uniquement sur la sortie."
+  }
+ ],
+ "video_id": "65EjO2MGz-U",
+ "titre_youtube": "This is the best way to book BIG Profits in Trading",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:42Z"
+}

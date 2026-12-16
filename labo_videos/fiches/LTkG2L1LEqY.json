@@ -1,0 +1,143 @@
+{
+ "titre": "Bill the Bot tests the Best MACD Strategy for 24 Hours",
+ "resume": "Un robot de trading (Bill) teste pendant 24 heures la meilleure stratégie MACD (basée sur une évaluation de 100 tests sur la chaîne Trading Rush) sur différentes paires de devises en unité de temps 5 minutes, en prenant en compte les erreurs de spread et de timing.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 tests sur la chaîne Trading Rush, test de la stratégie MACD classée parmi les meilleures, test pendant 24 heures en live avec un risque d'environ 1% par trade sur 10 paires de devises.",
+ "notes": {
+  "regles_exactes": [
+   "Entrée Achat (Long) : Signal MACD croise au-dessus de la ligne de signal (MACD line crosses above Signal line) [08:14]",
+   "Entrée Vente (Short) : Signal MACD croise en-dessous de la ligne de signal [08:14]",
+   "Filtre de Tendance : Utiliser la moyenne mobile 240 périodes (200 period MA, corrigée à 240 dans la vidéo) pour identifier la tendance globale (achat si au-dessus, vente si en-dessous) [08:08]"
+  ],
+  "reglages": [
+   "Unité de temps : 5 minutes [01:18]",
+   "Indicateur MACD : paramètres par défaut (généralement 12, 26, 9) [01:16]",
+   "Moyenne mobile : 200 ou 240 périodes (SMA / EMA) [08:08]",
+   "Risque par trade : environ 1% du capital disponible [01:12]"
+  ],
+  "marches_et_unites": [
+   "Paires de devises testées : USD/CAD, AUD/USD, AUD/JPY, GBP/JPY, USD/CHF [00:36, 01:18, 05:40]",
+   "Unité de temps : 5 minutes [01:18]"
+  ],
+  "gestion_du_risque": [
+   "Risque d'environ 1% par trade [01:12]",
+   "Stop Loss placé à une bonne distance de l'entrée, par exemple au-dessus/en-dessous de la moyenne mobile de référence ou de la résistance/support [02:22, 08:21]",
+   "Take Profit fixé à une distance égale ou proportionnelle au Stop Loss (RR 1:1 ou similaire) [06:08]"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les heures de marché creuses ou les périodes de forte volatilité de fin/début de session où les spreads sont trop larges et entraînent de mauvaises exécutions [03:42]",
+   "Ne pas trader en range ou lorsque le marché est trop choppy (sans direction claire) [08:50]"
+  ],
+  "exemples_montres": [
+   "Trade 1 : USD/CAD, Perte de 200$ puis 400$ [00:37]",
+   "Trade sur AUD/USD : Perte de 500$ (mauvais timing de retournement) [00:48]",
+   "Trade sur AUD/JPY : Entrée en dehors des bonnes heures, perte de 515$ [03:25]",
+   "Trade sur GBP/JPY : Gain de 900$ à 1000$ (malgré un décalage de prix par le broker) [05:41]"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre des trades 24h/24 sans filtrer les heures de faible liquidité (élargissement des spreads et déclenchement intempestif des stops) [03:36]",
+   "Oublier de configurer le bot pour utiliser le prix Ask ou Bid approprié selon le sens du trade (long/short), provoquant des pertes de slippage [06:27]"
+  ],
+  "conseils_generaux": [
+   "La gestion du risque et le contrôle des marges protègent le compte contre l'ouverture simultanée de trop nombreux trades corrélés [01:57]",
+   "Le choix du timing (heures de trading actives vs heures creuses) impacte significativement le taux de réussite à cause des spreads [03:34]"
+  ],
+  "idees_a_tester": [
+   "Lancer le robot MACD pendant une semaine entière avec un filtrage horaire strict pour éviter les heures de mauvais spreads [09:52]"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD Strategy with 200 MA Filter",
+   "marches_montres": [
+    "USDCAD",
+    "AUDUSD",
+    "AUDJPY",
+    "GBPJPY",
+    "USDCHF"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": " extreme",
+    "n": 200
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La distance exacte du Stop Loss en Pips ou en ATR n'est pas codée numériquement de façon fixe dans la vidéo, elle est placée au niveau de la moyenne mobile ou de la résistance/support la plus proche."
+  }
+ ],
+ "video_id": "LTkG2L1LEqY",
+ "titre_youtube": "I Ran A Trading Bot For 24hrs Straight",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:37Z"
+}

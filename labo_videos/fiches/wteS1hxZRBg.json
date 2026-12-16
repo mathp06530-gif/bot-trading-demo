@@ -1,0 +1,53 @@
+{
+ "titre": "Testing Fast Small Account Growth Methods 1000 TIMES",
+ "resume": "L'auteur teste l'application de méthodes de croissance rapide de compte (compoundage 'tortue' basé sur le pourcentage du capital actuel, risque à 1% ou 2%, multiplication des trades) sur 100 stratégies testées 100 fois chacune (soit des milliers de tests). Il conclut que le compoundage n'aide pas les stratégies proches du seuil de rentabilité (breakeven) et peut même aggraver les pertes, mais qu'il amplifie fortement les gains des stratégies à bon taux de réussite, surtout si le risque est monté à 2% et que le nombre de trades augmente.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "100 stratégies testées 100 fois chacune (plus de 5000 trades en test 1, et jusqu'à 35 000+ trades calculés en totalisant les tests de compoundage et de volume de trades).",
+ "notes": {
+  "regles_exactes": [
+   "Risque par trade fixé à 1% du capital de départ (puis 2% dans les tests 3 et 4) (01:19)",
+   "Objectif de profit par trade fixé à 1.5% (soit un ratio Reward/Risk de 1.5 à 1) (01:23)",
+   "Méthode de compoundage 'Tortue' : utiliser un pourcentage (ex: 1% ou 2%) du compte actuel pour calculer le montant risqué du prochain trade (03:02)",
+   "Augmenter le nombre de trades par 2x (soit en prenant plus de trades dans le même temps, soit en augmentant l'horizon temporel) (09:34)"
+  ],
+  "reglages": [
+   "Risque par trade : 1% ou 2%",
+   "Reward/Risk ratio : 1.5 à 1",
+   "Winrate de breakeven pour ce RR : 40%"
+  ],
+  "marches_et_unites": [
+   "Paire EUR/JPY en unité de temps 30 minutes (utilisée pour la majorité des tests backtestés)",
+   "Paire EUR/USD (utilisée en cas de manque de données sur EUR/JPY)"
+  ],
+  "gestion_du_risque": [
+   "Risque basé sur le pourcentage du capital (1% ou 2%)",
+   "Ratio 1.5:1 (gain visé = 1.5x le risque)",
+   "Compoundage basé sur le solde actuel du compte ('Turtle Compounding')"
+  ],
+  "filtres_et_exceptions": [
+   "Le compoundage 'tortue' dégrade les performances des stratégies proches du seuil de rentabilité (breakeven winrate autour de 40% ± 5%)",
+   "Le compoundage 'tortue' n'améliore que les stratégies qui ont un taux de réussite nettement supérieur ou nettement inférieur au breakeven"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Utiliser le compoundage avec des stratégies au taux de réussite proche du breakeven (ralentit la croissance ou aggrave les pertes)",
+   "Risquer des montants fixes en dollars au lieu d'un pourcentage du capital actuel",
+   "Sur-itérer des tests manuels complexes sans automatisation"
+  ],
+  "conseils_generaux": [
+   "Une augmentation de seulement 1% du winrate (ex: passer de 45% à 46%) peut augmenter considérablement le profit global avec le compoundage",
+   "Privilégier les zones de support/résistance de haute qualité pour améliorer naturellement le winrate"
+  ],
+  "idees_a_tester": [
+   "Appliquer le compoundage 'tortue' (1% ou 2% du capital actuel) sur des stratégies à bon winrate",
+   "Doubler le nombre de trades pris par semaine ou doubler l'horizon temporel pour amplifier les profits",
+   "Chercher à augmenter le taux de réussite de 1% via des zones de support/résistance"
+  ]
+ },
+ "strategies": [],
+ "video_id": "wteS1hxZRBg",
+ "titre_youtube": "Testing 5000 trades to 13x trading profits (with proof)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:22Z"
+}

@@ -1,0 +1,87 @@
+{
+ "titre": "What Happens If You Trade Without A Stop-Loss? (100% Win Rate Tested)",
+ "resume": "Cette vidéo teste l'absence de stop-loss sur 100 trades en utilisant une stratégie de croisement de moyennes mobiles exponentielles (EMA 9 et EMA 21) avec un objectif de profit de 1% sur un graphique journalier. L'auteur montre que bien que le taux de réussite puisse atteindre 100% sur un marché en range, l'absence de stop-loss conduit à des pertes catastrophiques (drawdowns importants ou pertes infinies) lorsque le marché évolue fortement dans le sens opposé.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés sans stop-loss, 100% de taux de réussite théorique en range, mais avec des drawdowns dépassant 50% et des pertes potentiellement illimitées sur des mouvements de prix extrêmes.",
+ "notes": {
+  "regles_exactes": [
+   "Entrer en position d'achat (Cross Buy) lorsque l'EMA 9 croise au-dessus de l'EMA 21 (01:08)",
+   "Fixer le profit target à un mouvement de prix de 1% (01:10)",
+   "Ne pas utiliser de stop-loss (01:18)"
+  ],
+  "reglages": [
+   "EMA 9 (01:06)",
+   "EMA 21 (01:06)",
+   "Profit target de 1% (01:10)"
+  ],
+  "marches_et_unites": [
+   "Paires Forex aléatoires (01:26, 02:17)",
+   "Marché Crypto (02:38)",
+   "Unité de temps : 1 jour (1D) (01:13)"
+  ],
+  "gestion_du_risque": [
+   "Aucun stop-loss utilisé (01:18)",
+   "Objectif de profit fixé à un gain de 1% du prix (01:10)",
+   "Risque de drawdown important (>50%) ou de perte totale du capital en l'absence de stop-loss (02:27, 02:51)"
+  ],
+  "filtres_et_exceptions": [
+   "Attention aux marchés en tendance forte inverse où le prix ne revient jamais au profit target et entraîne des drawdowns massifs (02:00)"
+  ],
+  "exemples_montres": [
+   "Test sur 100 trades de paires forex en journalier (01:24)",
+   "Test sur le marché crypto avec un trade atteignant une perte non réalisée de 1489126% sans stop-loss (02:46)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne jamais trader sans stop-loss, particulièrement sur de petites unités de temps ou sur des marchés très volatils comme la crypto (02:57, 03:48)"
+  ],
+  "conseils_generaux": [
+   "Ne pas écouter les prétendus traders ayant un taux de réussite de 100% sans stop-loss (00:51)",
+   "Utiliser impérativement un stop-loss pour protéger son capital (03:48)"
+  ],
+  "idees_a_tester": [
+   "Tester la stratégie de croisement EMA 9 et EMA 21 avec un stop-loss strict et un objectif de 1% sur le Forex journalier"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "EMA 9/21 Cross without Stop-Loss",
+   "marches_montres": [
+    "Forex",
+    "Crypto"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "ema",
+      "n": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "ema",
+      "n": 21,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": null,
+   "objectif": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Aucune règle de vente à découvert n'est spécifiée dans la vidéo, uniquement des achats."
+  }
+ ],
+ "video_id": "E62-o3OXBEQ",
+ "titre_youtube": "I didn't set Stop-loss 100 TIMES and this happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:23Z"
+}

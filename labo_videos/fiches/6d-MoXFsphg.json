@@ -1,0 +1,59 @@
+{
+ "titre": "Trading Rush - Tier List des 10 meilleurs et pires concepts de trading",
+ "resume": "L'auteur classe 10 outils et concepts de trading du pire (D Tier) au meilleur (S Tier) sur la base de ses 8 à 9 ans d'expérience. La gestion du risque et l'utilisation de données statistiques issues du backtest arrivent au sommet de la liste, tandis que l'utilisation du volume et la recherche frénétique d'un taux de réussite élevé sont considérées comme peu utiles.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "00:36 - Rang 10 (D Tier) : Le volume (utilisé uniquement comme confirmation secondaire, n'aide que très peu).",
+   "01:00 - Rang 9 (A Tier) : Price Action (lecture des swing highs, swing lows et structures de marché directement sur les bougies).",
+   "01:24 - Rang 8 (C Tier) : Indicateurs techniques (utiles mais insuffisants à eux seuls sans la lecture du prix).",
+   "01:50 - Rang 7 (A Tier) : Analyse fondamentale (calendrier économique, CPI, taux d'inflation pour comprendre les vrais moteurs du marché).",
+   "02:15 - Rang 6 (D Tier) : Taux de réussite élevé / Win Rate (rechercher un haut taux de réussite est une perte de temps sans une bonne gestion du risque).",
+   "02:43 - Rang 5 (A Tier) : Suivi de tendance / Trading avec la tendance (prendre des trades uniquement dans le sens de la tendance principale).",
+   "03:08 - Rang 4 (A Tier) : Adaptation aux conditions de marché (savoir identifier les marchés hachés et s'abstenir de trader).",
+   "03:30 - Rang 3 (B Tier) : Checklist d'entrée et Journal de trading (définir des règles strictes avant chaque trade et tout enregistrer sur Excel).",
+   "04:03 - Rang 2 (S Tier) : Données de probabilités / Backtesting (baser toutes ses décisions sur des données statistiques vérifiées sur au moins 100 trades).",
+   "04:28 - Rang 1 (S Tier) : Money Management et Gestion du risque (gérer scrupuleusement le risque sur chaque trade et ajuster la taille de position)."
+  ],
+  "reglages": [],
+  "marches_et_unites": [
+   "Marchés généraux (Forex, Actions, Indices)."
+  ],
+  "gestion_du_risque": [
+   "04:28 - Gestion du risque et Money Management classés en S Tier.",
+   "04:40 - Appliquer une gestion stricte du risque sur chaque trade.",
+   "04:48 - Adapter la taille des positions (position sizing) afin d'éviter la ruine du compte même durant une série noire (drawdown).",
+   "04:58 - L'expérience montrée indique qu'ajuster/réduire la taille de position après une perte réduit considérablement la perte maximale du compte."
+  ],
+  "filtres_et_exceptions": [
+   "03:08 - Ne pas trader lorsque les bougies sont hachées, désordonnées et sans direction claire (choppy market).",
+   "01:36 - Ne pas prendre un trade sur simple croisement d'indicateur sans confirmation du price action."
+  ],
+  "exemples_montres": [
+   "01:30 - Captures d'écran de tests sur 100 trades pour plusieurs indicateurs (Donchian, Aroon, MACD, etc.).",
+   "02:20 - Comparaison entre 100 trades normaux et 100 trades opposés montrant des taux de réussite de 39% et 40% proches de l'équilibre."
+  ],
+  "erreurs_a_eviter": [
+   "Perdre du temps à analyser le volume au début de sa carrière de trader.",
+   "Se concentrer uniquement sur les indicateurs sans apprendre à lire le prix.",
+   "Chercher une stratégie miracle ayant 90%+ de win rate au lieu de maîtriser le ratio risque/récompense et le money management.",
+   "Prendre des trades sans checklist précise et sans tenir un journal de trading."
+  ],
+  "conseils_generaux": [
+   "Utiliser une checklist visuelle et écrite pour éliminer l'émotivité lors des prises de position.",
+   "Tenir un journal de trading détaillé sur Excel pour comprendre d'où viennent les gains et les pertes.",
+   "Toujours privilégier la prise de décision basée sur des données de probabilité de backtest."
+  ],
+  "idees_a_tester": [
+   "Comparer les résultats de trading avec et sans filtre de suivi de tendance.",
+   "Tester la réduction progressive de la taille du lot après chaque trade perdant."
+  ]
+ },
+ "strategies": [],
+ "video_id": "6d-MoXFsphg",
+ "titre_youtube": "After 9 Years of Trading, This is What ACTUALLY Matters (Tier List)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-16T04:13Z"
+}

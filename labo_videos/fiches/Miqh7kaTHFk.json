@@ -1,0 +1,126 @@
+{
+ "titre": "Winning Winrate Vs Winning Reward Risk Ratio Trade Strategy Backtest",
+ "resume": "Cette vidéo analyse l'impact du ratio gain/risque et des méthodes d'entrée (entrée immédiate sur MACD, entrée sur pullback ou entrée retardée après 50% de mouvement) sur les performances d'une stratégie basée sur le MACD, en comparant les taux de réussite et l'accumulation de pertes consécutives.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés sur chaque variante de stratégie sur Bitcoin / BTCUSD et indices (S&P 500 / Dow Jones), montrant les taux de réussite et les gains cumulés sur des périodes de backtest.",
+ "notes": {
+  "regles_exactes": [
+   "03:49 - Attendre le croisement long du MACD pour prendre une position longue",
+   "03:55 - Placer le stop-loss sous le pullback de la tendance",
+   "03:59 - Utiliser un ratio gain/risque de 1.5 à 1 pour le premier test (stratégie principale)",
+   "04:06 - Varianta 50% late entry : attendre que le prix se déplace de 50% de la distance du stop-loss dans la direction opposée avant d'entrer"
+  ],
+  "reglages": [
+   "EMA 200 (200 period moving average)",
+   "MACD (12, 26, 9)",
+   "Ratio gain/risque 1.5:1 ou 3:1 selon les variantes",
+   "Unité de temps : 30m ou graphique journalier"
+  ],
+  "marches_et_unites": [
+   "Bitcoin (BTCUSD)",
+   "S&P 500",
+   "Dow Jones",
+   "Unités de temps : 30 minutes et journalier (1d)"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss initial placé sous le pullback de la tendance",
+   "Objectif de profit basé sur le ratio gain/risque (1.5:1, 3:1 ou 4:1)",
+   "Variante avec stop-loss 50% plus petit",
+   "Variante avec entrée retardée (50% late entry)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les entrées immédiates si le marché évolue en sens inverse (bruit de marché)",
+   "Ne pas utiliser un stop-loss trop grand si la série de pertes consécutives ne peut pas être supportée psychologiquement"
+  ],
+  "exemples_montres": [
+   "03:20 - Trade de Bill sur support EMA 200 avec effet de levier (résultat perdant en février 2020)",
+   "03:25 - Trade d'Emma en position longue tardive avec effet de levier élevé (+300% en décembre 2021)",
+   "06:12 - Backtest MACD sur Bitcoin avec 50% small SL (100 trades, 25% de winrate)",
+   "06:21 - Backtest MACD sur Bitcoin avec 1.5:1 (100 trades, 62% de winrate)"
+  ],
+  "erreurs_a_eviter": [
+   "Utiliser un effet de levier élevé sans expérience (risque de liquidation totale lors des krachs)",
+   "Suivre des conseils aléatoires sur les réseaux sociaux sans gestion du risque",
+   "Prendre des entrées trop tardives qui augmentent la série de pertes consécutives (max loss in a row)"
+  ],
+  "conseils_generaux": [
+   "Le ratio gain/risque et le taux de réussite sont inversement proportionnels",
+   "Une stratégie avec un taux de réussite élevé et un risque faible est plus facile à supporter psychologiquement pour les débutants",
+   "Éviter les séries de pertes trop longues qui peuvent vider un compte de trading"
+  ],
+  "idees_a_tester": [
+   "Tester l'impact de la réduction de la taille du stop-loss de 50% sur le taux de réussite",
+   "Tester l'attente d'un mouvement de 50% en sens inverse après un signal MACD (late entry)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD Crossover Strategy",
+   "marches_montres": [
+    "BTCUSD",
+    "S&P 500"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "plus_bas",
+     "n": 5
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le positionnement exact du stop-loss utilise le pullback de la tendance visualisé sur le graphique."
+  }
+ ],
+ "video_id": "Miqh7kaTHFk",
+ "titre_youtube": "Profit Illusion: That Makes 90% Lose Money",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:34Z"
+}

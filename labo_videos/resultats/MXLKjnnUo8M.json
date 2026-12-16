@@ -1,0 +1,148 @@
+[
+ {
+  "video_id": "MXLKjnnUo8M",
+  "titre": "I analyzed 100 Breakouts and this happened",
+  "n": 0,
+  "nom": "Breakout Retest Strategy",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Breakout Retest Strategy",
+   "marches_montres": [],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La condition exacte de reconnaissance du chandelier japonais de retournement et le retest précis du niveau ne peuvent pas être traduits en code simple de manière déterministe."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 4357,
+    "moy_pct": 0.062,
+    "gagnants_pct": 51.5,
+    "total_R": -14.5
+   },
+   "examen_2023_2026": {
+    "trades": 4096,
+    "moy_pct": -0.153,
+    "gagnants_pct": 50.4,
+    "total_R": -180.9
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 24716,
+    "moy_pct": -0.147,
+    "gagnants_pct": 49.3,
+    "total_R": -1024.6
+   },
+   "marches_positifs_dev": 2,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 852,
+      "moy_pct": -0.036,
+      "gagnants_pct": 50.5,
+      "total_R": -27.2
+     },
+     "examen": {
+      "trades": 815,
+      "moy_pct": -0.221,
+      "gagnants_pct": 49.0,
+      "total_R": -70.3
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 1008,
+      "moy_pct": -0.042,
+      "gagnants_pct": 51.2,
+      "total_R": -7.6
+     },
+     "examen": {
+      "trades": 756,
+      "moy_pct": -0.146,
+      "gagnants_pct": 49.9,
+      "total_R": -39.1
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 531,
+      "moy_pct": 0.491,
+      "gagnants_pct": 53.3,
+      "total_R": 23.9
+     },
+     "examen": {
+      "trades": 901,
+      "moy_pct": 0.0,
+      "gagnants_pct": 53.1,
+      "total_R": 22.3
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 1111,
+      "moy_pct": 0.111,
+      "gagnants_pct": 51.7,
+      "total_R": 1.1
+     },
+     "examen": {
+      "trades": 869,
+      "moy_pct": -0.116,
+      "gagnants_pct": 50.3,
+      "total_R": -53.9
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 855,
+      "moy_pct": -0.047,
+      "gagnants_pct": 51.3,
+      "total_R": -4.8
+     },
+     "examen": {
+      "trades": 755,
+      "moy_pct": -0.311,
+      "gagnants_pct": 49.7,
+      "total_R": -39.9
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

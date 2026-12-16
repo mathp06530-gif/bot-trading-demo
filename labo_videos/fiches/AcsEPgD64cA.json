@@ -1,0 +1,43 @@
+{
+ "titre": "The Double Exponential Moving Average (DEMA) Experiment - Trading Rush",
+ "resume": "Présentation de la moyenne mobile exponentielle double (DEMA), de son calcul et de son fonctionnement plus rapide et moins réactif au lag qu'une EMA classique, avant un test sur 100 trades dans la prochaine vidéo.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Sortie d'un trade long lorsque le prix clôture en dessous de la DEMA (02:30)",
+   "Sortie d'un trade short lorsque le prix croise et clôture au dessus de la DEMA (02:36)"
+  ],
+  "reglages": [
+   "DEMA 200 (utilisée pour identifier la tendance ou sortir des positions)",
+   "DEMA 50 (utilisée pour des mouvements plus serrés, génère de faux signaux si trop proche du prix)",
+   "EMA 60 (comparée à la DEMA 200)"
+  ],
+  "marches_et_unites": [
+   "EUR/USD",
+   "Unité de temps: 30 minutes (00:00)"
+  ],
+  "gestion_du_risque": [
+   "Utiliser une DEMA de période supérieure (ex: 200) pour sortir de la position sur cassure du prix afin de capturer les grands mouvements"
+  ],
+  "filtres_et_exceptions": [
+   "Les petites périodes de DEMA (ex: 50) restent trop proches du prix et génèrent de faux signaux"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Utiliser une DEMA avec une période trop faible (ex: 50) ce qui provoque de faux signaux de retournement par rapport au prix"
+  ],
+  "conseils_generaux": [
+   "La DEMA réduit le retard (lag) d'une moyenne mobile classique en combinant deux EMA"
+  ],
+  "idees_a_tester": [
+   "Créer une stratégie basée sur la DEMA et la tester 100 fois"
+  ]
+ },
+ "strategies": [],
+ "video_id": "AcsEPgD64cA",
+ "titre_youtube": "MOST EFFECTIVE WAY TO BOOK FASTER BETTER PROFITS WITH NO LAG ",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:39Z"
+}

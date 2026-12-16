@@ -1,0 +1,152 @@
+[
+ {
+  "video_id": "UrSc9L0Y58c",
+  "titre": "I analyzed 100 Support Resistance and found this",
+  "n": 0,
+  "nom": "Support et Resistance Trading Rush",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Support et Resistance Trading Rush",
+   "marches_montres": [],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 20
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Le tracé exact des zones de support et résistance repose sur une analyse visuelle et subjective des points de réversion et de fusion des zones, non traduisible en formule mathématique stricte."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 2107,
+    "moy_pct": 0.562,
+    "gagnants_pct": 54.2,
+    "total_R": 127.6
+   },
+   "examen_2023_2026": {
+    "trades": 1999,
+    "moy_pct": 0.111,
+    "gagnants_pct": 52.8,
+    "total_R": 34.6
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 13747,
+    "moy_pct": -0.217,
+    "gagnants_pct": 48.7,
+    "total_R": -695.9
+   },
+   "marches_positifs_dev": 5,
+   "marches_positifs_examen": 2,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 439,
+      "moy_pct": 0.971,
+      "gagnants_pct": 56.7,
+      "total_R": 44.5
+     },
+     "examen": {
+      "trades": 391,
+      "moy_pct": -0.127,
+      "gagnants_pct": 52.7,
+      "total_R": 1.8
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 488,
+      "moy_pct": 0.658,
+      "gagnants_pct": 54.9,
+      "total_R": 39.0
+     },
+     "examen": {
+      "trades": 378,
+      "moy_pct": 0.17,
+      "gagnants_pct": 53.2,
+      "total_R": 9.7
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 342,
+      "moy_pct": 0.715,
+      "gagnants_pct": 51.8,
+      "total_R": 5.4
+     },
+     "examen": {
+      "trades": 509,
+      "moy_pct": 0.762,
+      "gagnants_pct": 55.6,
+      "total_R": 40.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 486,
+      "moy_pct": 0.213,
+      "gagnants_pct": 53.3,
+      "total_R": 20.4
+     },
+     "examen": {
+      "trades": 336,
+      "moy_pct": -0.201,
+      "gagnants_pct": 53.9,
+      "total_R": 13.2
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 352,
+      "moy_pct": 0.251,
+      "gagnants_pct": 53.7,
+      "total_R": 18.2
+     },
+     "examen": {
+      "trades": 385,
+      "moy_pct": -0.292,
+      "gagnants_pct": 48.1,
+      "total_R": -30.2
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

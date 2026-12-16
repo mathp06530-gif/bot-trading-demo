@@ -1,0 +1,232 @@
+[
+ {
+  "video_id": "87h2i57FFSY",
+  "titre": "I taught my computer to Trade with EMOTIONS!",
+  "n": 0,
+  "nom": "Beep Boop Strategy Test 2",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Beep Boop Strategy Test 2",
+   "marches_montres": [
+    "AUDUSD",
+    "EURUSD"
+   ],
+   "unite_de_temps": "1m",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 50,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 0.0
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "sortie_vente": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "La règle exacte de déclenchement de la colère (durée exacte en nombre de barres en perte avant multiplication par 10) n'est pas chiffrée précisément dans la vidéo, elle est basée sur un état de perte prolongée."
+  },
+  "resultat": {
+   "unite": "1m",
+   "developpement_2018_2022": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   },
+   "examen_2023_2026": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 0,
+    "moy_pct": 0.0,
+    "gagnants_pct": 0.0,
+    "total_R": 0.0
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

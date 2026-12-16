@@ -1,0 +1,63 @@
+{
+ "titre": "Pourquoi le biais rétrospectif ruine le trading et comment identifier les faux marchés en tendance",
+ "resume": "La vidéo analyse la question d'un abonné qui n'obtient pas plus de 50% de taux de réussite avec un ratio risque/rendement de 1:1 en suivant la tendance avec une moyenne mobile exponentielle à 9 périodes (9 EMA). L'auteur démontre que le marché testé (EUR/USD en journalier) était en fait dans un range large secoué par des actualités économiques, créant l'illusion d'une tendance en rétrospection alors que les moyennes mobiles donnaient de mauvais signaux.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "00:08 L'abonné testait un ratio risque/rendement 1:1 en attendant au moins 60% de win rate.",
+   "00:51 Utilisation d'une 9 EMA pour déterminer la tendance (attendre que les bougies 1D clôturent au-dessus de la 9 EMA).",
+   "01:05 Avertissement : le prix peut rester temporairement d'un côté de la moyenne mobile même en plein range ou dans un marché haché, créant de faux signaux de tendance.",
+   "01:31 Données de Trading Rush : les moyennes mobiles indiquent de mauvaises tendances et le win rate s'effondre lorsque l'unité de temps supérieure est en range."
+  ],
+  "reglages": [
+   "Moyenne mobile exponentielle (EMA) : période 9 (utilisée par l'abonné sur 1D)",
+   "Ratio risque/récompense : 1:1"
+  ],
+  "marches_et_unites": [
+   "EUR/USD (1D / Journalier)",
+   "EUR/GBP (1D)",
+   "AUD/USD (4H)",
+   "AUD/CAD (4H)",
+   "GBP/USD (1D)",
+   "NZD/USD (1D)",
+   "USD/CAD (1D)",
+   "Actions : NVIDIA (NVDA en mensuel/annuel)"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/rendement fixé à 1:1 dans le test de l'abonné.",
+   "Avoir un taux de réussite légèrement supérieur à 50% avec un ratio 1:1 suffit pour être profitable sur le long terme."
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de trader les stratégies de suivi de tendance quand l'unité supérieure est en range ou en mouvement latéral lent.",
+   "Ne pas se fier uniquement au fait que le prix est au-dessus/en-dessous d'une moyenne mobile courte (comme la 9 EMA) pour définir une tendance saine si les balancements font partie d'une consolidation plus large.",
+   "Faire attention aux mouvements dictés par des annonces macroéconomiques / news majeures sur les devises (USD), qui créent des fluctuations erratiques non adaptées à l'analyse technique classique."
+  ],
+  "exemples_montres": [
+   "00:08 Graphique de backtest de l'abonné sur EUR/USD en tendance simulée avec stop et take profit 1:1.",
+   "00:16 EUR/USD en 1D montrant un faux démarrage haussier qui n'était qu'un swing dans un grand range.",
+   "01:28 Rappel d'un test Trading Rush : stratégie v1 passant de 45% (bon marché) à 33% (mauvais marché), et v2 passant de 79% à 64%."
+  ],
+  "erreurs_a_eviter": [
+   "Biais rétrospectif (hindsight bias) : croire qu'il était évident qu'un marché était en tendance ou en range après coup.",
+   "Penser que l'analyse technique prédit le futur avec certitude ; elle sert seulement à trouver une structure de prix favorable offrant une probabilité supérieure à 50% de continuation.",
+   "Appliquer un système de tendance sur un actif dont les swings sont larges mais bornés dans un range global.",
+   "Regretter après coup de ne pas être entré (exemple de l'action Nvidia en 1999)."
+  ],
+  "conseils_generaux": [
+   "L'analyse technique n'est pas une boule de cristal mais une recherche d'asymétrie de probabilités (plus de 50% de chances de poursuivre le mouvement).",
+   "Classer ses paires dans des listes de surveillance selon leur état : mouvements latéraux (sideways) vs mouvements lents vs tendances fortes.",
+   "Reconnaître le biais rétrospectif pour éviter la frustration psychologique et les mauvaises conclusions lors des revues de trades."
+  ],
+  "idees_a_tester": [
+   "Filtrer toute stratégie de tendance sur UT inférieure en vérifiant que l'UT journalière n'est pas en consolidation ou comprise dans un range majeur.",
+   "Tester la différence de win rate d'un croisement/rebond 9 EMA en marché directionnel vs marché en range."
+  ]
+ },
+ "strategies": [],
+ "video_id": "V8vk0mS7u3A",
+ "titre_youtube": "Biggest ILLUSION In Trading - You have fallen for it!",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.8-flash",
+ "lu_le": "2026-12-16T03:51Z"
+}

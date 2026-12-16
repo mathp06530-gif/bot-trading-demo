@@ -1,0 +1,42 @@
+{
+ "titre": "Pourquoi le Trading en Petites Unités de Temps est une Illusion (Bruit de Marché)",
+ "resume": "Cette vidéo démontre, à l'aide d'un simulateur de marché générant du bruit aléatoire calqué sur les mouvements de haute unité de temps, que les figures chartistes et indicateurs sur les petites unités de temps (comme 1 minute) ne sont que du bruit et mènent à des faux signaux systématiques.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [],
+  "reglages": [
+   "Unité de temps simulée : 1 minute (00:28)",
+   "Unités de temps comparées : de 45 secondes à 1 semaine (00:28)",
+   "Paramètres du simulateur : Tick Speed, Price Move 0.05, Chart Update, Candles to Show 100 (00:00)"
+  ],
+  "marches_et_unites": [
+   "Marché : EUR/USD (Forex) (00:01)",
+   "Unité de temps : 1 minute (et petites unités de temps en général)"
+  ],
+  "gestion_du_risque": [],
+  "filtres_et_exceptions": [
+   "Ne pas trader sur les petites unités de temps (inférieures à 5 minutes) (04:02)"
+  ],
+  "exemples_montres": [
+   "10 exemples de graphiques présentés comme des configurations de trading classiques (range, cassure, tendance, MACD crossover, support/résistance) révélés comme du pur bruit aléatoire (01:56 à 02:59)"
+  ],
+  "erreurs_a_eviter": [
+   "Croire que les mouvements et figures sur les petites unités de temps (ex: 1 minute) sont des mouvements de prix réels (01:42)",
+   "Utiliser l'analyse technique sur les petites unités de temps (01:26)",
+   "Trader des figures chartistes ou des croisements d'indicateurs (MACD, supports/résistances) sur des unités inférieures à 5 minutes"
+  ],
+  "conseils_generaux": [
+   "Ne pas trader sur les petites unités de temps.",
+   "Ne pas trader le bruit de marché.",
+   "Le bruit de marché sur les petites unités de temps imite des tendances, des figures de retournement et des cassures, créant une illusion de profitabilité."
+  ],
+  "idees_a_tester": []
+ },
+ "strategies": [],
+ "video_id": "EgXtEiW9x1Y",
+ "titre_youtube": "I Built a Trading Simulator to Destroy Your Trading Beliefs",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:18Z"
+}

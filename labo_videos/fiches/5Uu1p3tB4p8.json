@@ -1,0 +1,53 @@
+{
+ "titre": "The Best Compounding Method in Trading",
+ "resume": "La vidéo analyse différentes méthodes de capitalisation (compound) et de gestion du risque à travers des simulations informatiques. L'auteur démontre que réduire la position (taille du risque) après une perte permet d'éviter l'effondrement du capital, contrairement au compound simple ou à l'absence de gestion.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "5 expériences, 600 à 9000 trades simulés, winrate testé de 33% à 62%, ratio risk/reward de 1.5/1",
+ "notes": {
+  "regles_exactes": [
+   "Reinvestir les profits (compounding) quand le compte augmente (02:44)",
+   "Risquer 2% de la taille du compte actuel (02:44)",
+   "Reduire la taille de position lorsque le compte diminue (03:00)",
+   "Methode testée 1 : Aucun ajustement après une perte, risque fixe sur le capital initial (04:16)",
+   "Methode testée 2 : Réduction de la position après une perte (risque de 1% du capital actuel) (04:36)",
+   "Methode testée 3 : Compounding et ajustement après chaque trade (07:22)"
+  ],
+  "reglages": [
+   "Compte de depart : 10 000",
+   "Risque par trade : 1% à 2%",
+   "Ratio Reward/Risk : 1.5 à 1",
+   "Seuil de compounding / ajustement : 10% de variation ou après chaque trade"
+  ],
+  "marches_et_unites": [
+   "Indicateurs de trading testés sur simulateur (Trading Rush App)"
+  ],
+  "gestion_du_risque": [
+   "Risque par trade initial à 1% ou 2%",
+   "Ajustement dynamique de la taille de position en fonction du solde actuel (réduction en cas de perte, augmentation en cas de gain)"
+  ],
+  "filtres_et_exceptions": [
+   "Eviter de garder une taille de position fixe en pourcentage du capital initial en cas de forte baisse (risque de faillite)"
+  ],
+  "exemples_montres": [
+   "Test 1 avec winrate 30%, 1000 trades : Compte sans réduction de position détruit, compte avec réduction de position conserve 40% du capital (05:18)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas réduire la taille de la position après une série de pertes",
+   "Ne pas sur-risquer en utilisant toujours le capital initial"
+  ],
+  "conseils_generaux": [
+   "Le compounding et l'ajustement de la position après chaque trade maximisent les gains sur le long terme si le winrate est bon.",
+   "Réduire la position après une perte protège l'ensemble du capital contre le drawdown sévère."
+  ],
+  "idees_a_tester": [
+   "Comparer le compounding fixe à 10% avec le compounding après chaque trade",
+   "Simuler l'impact du winrate sur la méthode de compound"
+  ]
+ },
+ "strategies": [],
+ "video_id": "5Uu1p3tB4p8",
+ "titre_youtube": "$0 to $100,000 Trading Rule: That Most Traders Get Wrong",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:32Z"
+}

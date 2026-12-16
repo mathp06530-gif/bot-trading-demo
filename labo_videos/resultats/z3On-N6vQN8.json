@@ -1,0 +1,192 @@
+[
+ {
+  "video_id": "z3On-N6vQN8",
+  "titre": "Wrong Trend Trading: That Keeps The 90% in 90%",
+  "n": 0,
+  "nom": "Stratégie Trend Filtered MACD",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "Stratégie Trend Filtered MACD",
+   "marches_montres": [
+    "AUD/USD",
+    "GBP/JPY"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "plus_bas",
+     "n": 20
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'analyse visuelle du timeframe supérieur (30m) pour exclure les phases de range ne peut pas être intégralement automatisée sans règle mathématique précise sur les sommets/creux."
+  },
+  "resultat": {
+   "unite": "5m",
+   "developpement_2018_2022": {
+    "trades": 18449,
+    "moy_pct": -0.092,
+    "gagnants_pct": 46.2,
+    "total_R": -9859.2
+   },
+   "examen_2023_2026": {
+    "trades": 24820,
+    "moy_pct": -0.095,
+    "gagnants_pct": 44.7,
+    "total_R": -24030.0
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 97157,
+    "moy_pct": -0.102,
+    "gagnants_pct": 46.0,
+    "total_R": -4157640057543.5
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 3656,
+      "moy_pct": -0.117,
+      "gagnants_pct": 44.8,
+      "total_R": -3107.3
+     },
+     "examen": {
+      "trades": 4831,
+      "moy_pct": -0.09,
+      "gagnants_pct": 43.6,
+      "total_R": -9142.4
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 3790,
+      "moy_pct": -0.082,
+      "gagnants_pct": 48.0,
+      "total_R": -2272.1
+     },
+     "examen": {
+      "trades": 4914,
+      "moy_pct": -0.094,
+      "gagnants_pct": 44.7,
+      "total_R": -5598.5
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 3162,
+      "moy_pct": -0.106,
+      "gagnants_pct": 46.3,
+      "total_R": -1250.4
+     },
+     "examen": {
+      "trades": 5085,
+      "moy_pct": -0.068,
+      "gagnants_pct": 47.4,
+      "total_R": -2147.5
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 4001,
+      "moy_pct": -0.077,
+      "gagnants_pct": 45.7,
+      "total_R": -1845.9
+     },
+     "examen": {
+      "trades": 5144,
+      "moy_pct": -0.109,
+      "gagnants_pct": 44.2,
+      "total_R": -4306.5
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 3840,
+      "moy_pct": -0.083,
+      "gagnants_pct": 46.2,
+      "total_R": -1383.5
+     },
+     "examen": {
+      "trades": 4846,
+      "moy_pct": -0.115,
+      "gagnants_pct": 43.6,
+      "total_R": -2835.1
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

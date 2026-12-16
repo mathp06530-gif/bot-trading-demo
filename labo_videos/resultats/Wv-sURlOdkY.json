@@ -1,0 +1,159 @@
+[
+ {
+  "video_id": "Wv-sURlOdkY",
+  "titre": "Turning Useless Fibonacci Tool Into Something Useful",
+  "n": 0,
+  "nom": "Fibonacci Trend Pullback Strategy with MACD and EMAs",
+  "fidelite": 5,
+  "strategie": {
+   "nom": "Fibonacci Trend Pullback Strategy with MACD and EMAs",
+   "marches_montres": [
+    "EURUSD",
+    "BTCUSD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 50
+     }
+    },
+    {
+     "a": {
+      "ind": "macd"
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal"
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le tracé exact du swing low/high de Fibonacci dépend d'une détection de pivot visuelle, non traduisible en règle simple sans fonction de zigzag."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 1893,
+    "moy_pct": -0.04,
+    "gagnants_pct": 40.0,
+    "total_R": -93.6
+   },
+   "examen_2023_2026": {
+    "trades": 1640,
+    "moy_pct": -0.093,
+    "gagnants_pct": 40.4,
+    "total_R": -108.8
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 8781,
+    "moy_pct": -0.077,
+    "gagnants_pct": 40.0,
+    "total_R": -305.5
+   },
+   "marches_positifs_dev": 2,
+   "marches_positifs_examen": 1,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 406,
+      "moy_pct": -0.094,
+      "gagnants_pct": 38.4,
+      "total_R": -45.6
+     },
+     "examen": {
+      "trades": 331,
+      "moy_pct": 0.077,
+      "gagnants_pct": 42.9,
+      "total_R": -8.1
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 453,
+      "moy_pct": -0.221,
+      "gagnants_pct": 39.1,
+      "total_R": -32.6
+     },
+     "examen": {
+      "trades": 327,
+      "moy_pct": -0.117,
+      "gagnants_pct": 38.5,
+      "total_R": -36.8
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 189,
+      "moy_pct": 0.465,
+      "gagnants_pct": 44.4,
+      "total_R": 16.3
+     },
+     "examen": {
+      "trades": 305,
+      "moy_pct": -0.134,
+      "gagnants_pct": 39.0,
+      "total_R": -22.7
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 478,
+      "moy_pct": 0.048,
+      "gagnants_pct": 40.0,
+      "total_R": -22.4
+     },
+     "examen": {
+      "trades": 381,
+      "moy_pct": -0.1,
+      "gagnants_pct": 42.3,
+      "total_R": -12.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 367,
+      "moy_pct": -0.133,
+      "gagnants_pct": 40.9,
+      "total_R": -9.2
+     },
+     "examen": {
+      "trades": 296,
+      "moy_pct": -0.204,
+      "gagnants_pct": 38.5,
+      "total_R": -29.3
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

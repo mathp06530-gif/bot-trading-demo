@@ -1,0 +1,152 @@
+[
+ {
+  "video_id": "iv4YXmPhVYM",
+  "titre": "Best Chart Ever Made To Analyze Like A Pro Trader - Heikin Ashi",
+  "n": 0,
+  "nom": "Heikin-Ashi Support/Resistance ATR Strategy",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Heikin-Ashi Support/Resistance ATR Strategy",
+   "marches_montres": [
+    "EURUSD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "open",
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "open",
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 1.0
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Niveaux de support et résistance graphiques non formalisables automatiquement en code."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 343,
+    "moy_pct": 28.551,
+    "gagnants_pct": 1.2,
+    "total_R": 1360.2
+   },
+   "examen_2023_2026": {
+    "trades": 77,
+    "moy_pct": -0.079,
+    "gagnants_pct": 1.3,
+    "total_R": -57.5
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 3100,
+    "moy_pct": 3.45,
+    "gagnants_pct": 0.8,
+    "total_R": 6654.2
+   },
+   "marches_positifs_dev": 4,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 35,
+      "moy_pct": 5.919,
+      "gagnants_pct": 2.9,
+      "total_R": 212.4
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 31,
+      "moy_pct": 0.516,
+      "gagnants_pct": 3.2,
+      "total_R": 34.6
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 59,
+      "moy_pct": 61.462,
+      "gagnants_pct": 1.7,
+      "total_R": 838.9
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 103,
+      "moy_pct": 60.806,
+      "gagnants_pct": 1.0,
+      "total_R": 396.1
+     },
+     "examen": {
+      "trades": 0,
+      "moy_pct": 0.0,
+      "gagnants_pct": 0.0,
+      "total_R": 0.0
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 115,
+      "moy_pct": -2.779,
+      "gagnants_pct": 0.0,
+      "total_R": -121.9
+     },
+     "examen": {
+      "trades": 77,
+      "moy_pct": -0.079,
+      "gagnants_pct": 1.3,
+      "total_R": -57.5
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

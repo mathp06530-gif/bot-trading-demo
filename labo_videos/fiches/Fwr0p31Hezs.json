@@ -1,0 +1,48 @@
+{
+ "titre": "I took OPPOSITE Trades of a Trading Strategy (To see what happens)",
+ "resume": "Cette vidéo est une expérience de backtest visant à vérifier l'idée populaire selon laquelle prendre systématiquement l'opposé des signaux d'une stratégie perdante permettrait de devenir gagnant. L'auteur teste la prise de positions inverses sur l'indicateur Aroon à travers différents régimes de marché (marché en tendance forte et marché haché/range). Les résultats démontrent qu'inverser les signaux ne transforme pas une stratégie en martingale : en marché de range le résultat reste médiocre autour du point mort, et en marché très directionnel cela mène à la ruine en tradant systématiquement contre la tendance.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Backtests de 100 trades par scénario (total 200 trades testés dans cette vidéo, s'ajoutant aux précédents) avec un ratio Risque/Rendement de 1:1.5 (gain 150, perte 100, seuil de rentabilité à 40%). Résultats des trades inverses : 39% de winrate en marché modérément bon, 20% en marché haussier extrême (vs 64% pour la stratégie normale), et 42% en marché mauvais/haché (vs 44% pour la stratégie normale).",
+ "notes": {
+  "regles_exactes": [
+   "00:20 : Prise de position opposée au signal normal généré par l'indicateur Aroon (ex. Vente à découvert lorsqu'un signal d'Achat Aroon apparaît, et vice versa).",
+   "00:43 : Ratio risque/rendement fixé à 1.5 pour 1 (objectif 150$, stop 100$).",
+   "02:13 : Test de 100 trades opposés dans un marché fortement haussier/tendance extrême.",
+   "02:58 : Test de 100 trades opposés dans un marché très mauvais / consolidant / choppy."
+  ],
+  "reglages": [
+   "Indicateur Aroon : période 14 (Aroon Up / Aroon Down)",
+   "Ratio Risque/Rendement : 1:1.5 (seuil de rentabilité mathématique à 40%)"
+  ],
+  "marches_et_unites": [
+   "Gold Spot / U.S. Dollar (XAU/USD) sur unité de temps 30 minutes (30m) visible sur TradingView"
+  ],
+  "gestion_du_risque": [
+   "Stop loss fixe de 100 $ et take profit de 150 $ (R:R 1.5:1)."
+  ],
+  "filtres_et_exceptions": [
+   "Ne jamais prendre de positions inverses contre une tendance forte établie : cela provoque une série catastrophique de pertes (11 pertes d'affilée observées)."
+  ],
+  "exemples_montres": [
+   "Backtest 1 (Marché haussier extrême) : 100 trades opposés -> 20 victoires, 80 pertes (Winrate 20%, solde en chute libre constante).",
+   "Backtest 2 (Marché choppy/mauvais) : 100 trades opposés -> 42 victoires, 58 pertes (Winrate 42%, solde oscillant en range sans profit net)."
+  ],
+  "erreurs_a_eviter": [
+   "Croire que si une stratégie a un winrate de 40%, prendre l'opposé donnera 60% : avec un ratio R:R supérieur à 1, l'inversion des positions sans ajuster les stops et cibles détruit la logique statistique.",
+   "Prendre des positions vendeuses (short) en pleine tendance haussière puissante en espérant battre le marché."
+  ],
+  "conseils_generaux": [
+   "La logique pure ne fonctionne pas de manière linéaire sur les marchés financiers en raison des asymétries de gains/pertes et de la structure du marché.",
+   "Comprendre l'impact du ratio risque/rendement : le point mort d'un R:R de 1:1.5 est 40%, ce qui explique pourquoi beaucoup de stratégies oscillent naturellement autour de 40% dans les marchés sans direction claire."
+  ],
+  "idees_a_tester": [
+   "Tester l'inversion d'une stratégie en inversant également les distances de Stop Loss et Take Profit (inverser l'asymétrie du R:R)."
+  ]
+ },
+ "strategies": [],
+ "video_id": "Fwr0p31Hezs",
+ "titre_youtube": "I took Opposite Trades 200 TIMES... but this happened!",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.8-flash",
+ "lu_le": "2026-12-16T03:55Z"
+}

@@ -1,0 +1,53 @@
+{
+ "titre": "What is Divergence in Trading? (How to use it)",
+ "resume": "Cette vidéo explique ce qu'est une divergence (désaccord entre le prix et un indicateur comme le RSI ou MACD), comment repérer les divergences haussières et baissières, et comment les utiliser principalement pour gérer le risque et éviter de trader contre la tendance, plutôt que comme signal d'entrée unique.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "La divergence est le désaccord entre un indicateur et le mouvement du prix (00:28)",
+   "Divergence négative (bearish) : le prix fait des plus hauts croissants tandis que l'oscillateur fait un plus haut décroissant en tendance haussière (01:29)",
+   "Divergence positive (bullish) : le prix fait des plus bas décroissants tandis que l'oscillateur fait un plus haut croissant en tendance baissière (01:38)",
+   "En tendance haussière, une divergence négative indique que l'uptrend peut se retourner ou devenir erratique, il faut envisager de clôturer ou de remonter son stop loss (02:03)",
+   "En tendance baissière, une divergence positive indique que le downtrend peut se terminer bientôt et amorcer un nouveau trend haussier, attention aux shorts et ajuster les stop loss (02:30)",
+   "Ne pas trader en sens inverse de la tendance uniquement sur divergence car le prix peut continuer dans la même direction avant de changer (03:03)",
+   "Utiliser la divergence pour éviter de prendre de nouveaux trades dans le sens de la tendance et ajuster le stop loss des positions ouvertes (03:51)"
+  ],
+  "reglages": [
+   "Indicateurs mentionnés pour repérer les divergences : RSI, MACD, CCI, Money Flow Index (MFI), Awesome Oscillator (04:27)",
+   "Indicateurs recommandés pour simplifier : RSI ou MACD (04:36)"
+  ],
+  "marches_et_unites": [
+   "Graphiques de trading forex montrés (ex: Euro / US Dollar en UT 4h)"
+  ],
+  "gestion_du_risque": [
+   "En cas de divergence négative en tendance haussière : fermer la position longue ou remonter le stop loss à break-even (04:12)",
+   "En cas de divergence positive en tendance baissière : surveiller les shorts, ajuster le stop loss prudemment ou attendre la fin du mouvement (02:40)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas utiliser la divergence seule pour prendre des trades (05:04)",
+   "Ne pas acter sur des divergences repérées dans un marché en range (05:46)",
+   "La divergence n'est pas un générateur de signal d'entrée (05:51)"
+  ],
+  "exemples_montres": [
+   "Exemple de divergence négative sur graphique 4h EUR/USD avec RSI (01:08)",
+   "Exemple de divergence positive sur graphique 4h EUR/USD avec RSI (01:40)"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre des trades directement dans la direction opposée à la tendance dès l'apparition d'une divergence, car le prix peut continuer longtemps dans le même sens (03:03)"
+  ],
+  "conseils_generaux": [
+   "Traiter la divergence comme l'indicateur de vitesse d'une voiture (ex: accélération vs compteur de vitesse) (05:56)",
+   "Utiliser la divergence pour la gestion du risque, la clôture ou l'ajustement des stops des positions existantes plutôt que pour ouvrir de nouvelles positions (03:50)"
+  ],
+  "idees_a_tester": [
+   "Utiliser l'apparition d'une divergence RSI ou MACD pour sécuriser les profits d'une position ouverte (passer le stop à break-even ou fermer partiellement)"
+  ]
+ },
+ "strategies": [],
+ "video_id": "NFdGBExZJ2g",
+ "titre_youtube": "Find Trend Reversals Before Everyone Else Like A Pro",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:46Z"
+}

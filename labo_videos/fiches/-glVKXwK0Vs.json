@@ -1,0 +1,107 @@
+{
+ "titre": "18 Signs You Are Doing Better Than 90% Traders",
+ "resume": "La video presente 18 signes revelant si un trader se comporte mieux que 90% des traders, bases sur l'experience de l'auteur. Chaque signe est note de 1 a 10 et detaille : trader moins souvent, ecrire des regles d'entree exactes, connaitre son win rate, ne pas perdre gros, prendre des screenshots, utiliser excel et son graphe, accepter les pertes annuelles, ne pas controller le marche, gerer le black swan event, ne pas trader par vengeance ou FOMO, accepter les profits realistes, ne pas changer d'indicateur trop souvent, et s'adapter au marche.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "1. Ne pas trader tous les jours (00:43)",
+   "2. Ecrire des regles d'entree exactes et detaillees (02:11)",
+   "3. Connaitre ses raisons avant l'entree (03:55)",
+   "4. Connaitre son win rate par le backtest (04:24)",
+   "5. Ne pas perdre gros apres 100 trades (gestion du risque et emotions) (05:23)",
+   "6. Prendre des screenshots et analyser les patterns gagnants/perdants (06:04)",
+   "7. Suivre ses trades dans un tableur (Excel) (06:36)",
+   "8. Utiliser un graphe de profits dans Excel (07:27)",
+   "9. Accepter les pertes annuelles (08:29)",
+   "10. Ne pas essayer de controller le marche (09:14)",
+   "11. Gerer le risque d'un Black Swan Event (11:03)",
+   "12. Ne pas trader par vengeance ou hindsight (11:39)",
+   "13. Ne pas viser systematiquement de 'big fat profit' (12:28)",
+   "14. Etre ennuye en trading (absence d'emotion excessive) (13:12)",
+   "15. Deplacer le stop-loss uniquement dans le sens de l'entree (13:44)",
+   "16. Avoir des objectifs realistes (14:04)",
+   "17. Ne pas changer d'indicateurs trop souvent (14:51)",
+   "18. S'adapter aux nouveaux marches (15:27)"
+  ],
+  "reglages": [],
+  "marches_et_unites": [
+   "Marches actions",
+   "Marches crypto",
+   "Marches generaux"
+  ],
+  "gestion_du_risque": [
+   "Risque de 2% par trade mentionne dans l'exemple Excel (06:36)",
+   "Stop-loss place sous la zone de support pour un achat (02:50)",
+   "Objectif de profit place a la meme distance que le stop-loss (RR 1:1) (02:53)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader quand le marche n'est pas propice (01:20)",
+   "Ne pas trader sans regles exactes verifiees (03:49)"
+  ],
+  "exemples_montres": [
+   "Exemple d'entree sur support avec pattern d'engulfing candlestick (02:35)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader tous les jours sans filtre de marche",
+   "Avoir des regles d'entree trop simples ou vagues",
+   "Ne pas connaitre le taux de reussite (win rate)",
+   "Changer d'indicateurs sans cesse",
+   "Vouloir controler le marche ou refuser les pertes annuelles",
+   "Viser des ratios risque/rendement aberrants sur chaque trade"
+  ],
+  "conseils_generaux": [
+   "Le trading doit etre ennuyeux si la discipline est respectee",
+   "Tenir un journal de bord avec captures d'ecran",
+   "Accepter que meme les meilleures strategies aient des periodes de pertes"
+  ],
+  "idees_a_tester": [
+   "Backtester toutes ses strategies pour connaitre le win rate reel",
+   "Creer une liste de controle (checklist) d'entree rigoureuse"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Strategie de Rebond sur Support avec Candlestick Engulfing",
+   "marches_montres": [],
+   "unite_de_temps": null,
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "low",
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "low",
+     "n": 1,
+     "decalage": 0
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les regles exactes du support et de l'indicateur de momentum ne sont pas formalisees mathematiquement dans la video, basees sur un exemple visuel."
+  }
+ ],
+ "video_id": "-glVKXwK0Vs",
+ "titre_youtube": "18 Signs You Are Doing Better Than 90% Traders",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:25Z"
+}

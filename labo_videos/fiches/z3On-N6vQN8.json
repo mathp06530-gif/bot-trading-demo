@@ -1,0 +1,143 @@
+{
+ "titre": "Tester une stratégie de tendance 100 fois pour améliorer son taux de réussite",
+ "resume": "Vidéo testant l'impact du choix des graphiques (tendance claire vs marché en range) sur le taux de réussite d'une stratégie de trading basique (croisement de moyenne mobile / tendance sur 48h). L'auteur montre que filtrer les graphiques selon la structure de la tendance sur une unité de temps supérieure (timeframe supérieur) permet d'augmenter significativement le win rate.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Test de stratégies sur 48h, 2 trades par minute, comparaison entre graphiques en tendance et en range.",
+ "notes": {
+  "regles_exactes": [
+   "Entrée toutes les 60 secondes dans la direction de la tendance de l'EMA 50 (01:06)",
+   "Stop loss à 10 fois la distance du take profit initial, soit ratio RR 1/10 au départ (01:19)",
+   "Utilisation de l'EMA 200 sur l'unité de temps d'entrée (08:46)",
+   "Vérification que le graphique supérieur (30 minutes) ne montre pas un mouvement en range ou en zig-zag horizontal (08:52)",
+   "Entrée à l'achat sur signal MACD court cross (croisement de la ligne MACD au-dessus du signal) en zone de support sur l'unité d'entrée (12:25)",
+   "Entrée à la vente sur signal MACD cross négatif en zone de résistance sur l'unité d'entrée (13:12)"
+  ],
+  "reglages": [
+   "EMA période 50 pour la tendance (01:06)",
+   "EMA période 200 pour la tendance sur l'unité d'entrée (08:46)",
+   "Unités de temps testées : 1 minute (bot), 5 minutes (entrée) et 30 minutes (timeframe supérieur) (08:36)"
+  ],
+  "marches_et_unites": [
+   "Paires de devises forex (ex: AUD/USD, GBP/JPY)",
+   "Unités de temps : 1m, 5m, 30m"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/récompense initial de 1/10 modifié ensuite pour de meilleurs ratios 1/1 (01:19, 09:43)",
+   "Stop loss basé sur le support/résistance ou la structure des prix"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les graphiques dont le timeframe supérieur (30m) est en range ou en zig-zag horizontal (05:05)",
+   "Ne pas trader quand le prix a déjà fait un grand mouvement dans la direction de l'entrée (12:45)"
+  ],
+  "exemples_montres": [
+   "Experiment 1 : bot testé sur AUD/USD et GBP/JPY pendant 48h (01:04)",
+   "Experiment 3 : trades manuels avec MACD sur timeframes 5m/30m avec filtrage des graphiques en range (08:34)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader des graphiques où le timeframe supérieur est en range (07:58)",
+   "Entrer en position trop tard après un fort mouvement (12:45)",
+   "Confondre un graphique qui tend actuellement avec un graphique qui va continuer à driver en tendance (05:35)"
+  ],
+  "conseils_generaux": [
+   "Filtrer les mauvais graphiques (le choix du graphique est le secret d'un bon win rate) (15:11)",
+   "La majorité du temps, les marchés sont en range et non en tendance (14:53)"
+  ],
+  "idees_a_tester": [
+   "Sélectionner les paires sur un timeframe supérieur non en range avant d'appliquer une stratégie de tendance (06:50)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Stratégie Trend Filtered MACD",
+   "marches_montres": [
+    "AUD/USD",
+    "GBP/JPY"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "plus_bas",
+     "n": 20
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "L'analyse visuelle du timeframe supérieur (30m) pour exclure les phases de range ne peut pas être intégralement automatisée sans règle mathématique précise sur les sommets/creux."
+  }
+ ],
+ "video_id": "z3On-N6vQN8",
+ "titre_youtube": "Wrong Trend Trading: That Keeps The 90% in 90%",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:36Z"
+}

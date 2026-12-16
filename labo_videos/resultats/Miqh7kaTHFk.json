@@ -1,0 +1,168 @@
+[
+ {
+  "video_id": "Miqh7kaTHFk",
+  "titre": "Profit Illusion: That Makes 90% Lose Money",
+  "n": 0,
+  "nom": "MACD Crossover Strategy",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "MACD Crossover Strategy",
+   "marches_montres": [
+    "BTCUSD",
+    "S&P 500"
+   ],
+   "unite_de_temps": "30m",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "plus_bas",
+     "n": 5
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le positionnement exact du stop-loss utilise le pullback de la tendance visualisé sur le graphique."
+  },
+  "resultat": {
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 1232,
+    "moy_pct": 0.46,
+    "gagnants_pct": 41.1,
+    "total_R": -44.4
+   },
+   "examen_2023_2026": {
+    "trades": 936,
+    "moy_pct": -0.218,
+    "gagnants_pct": 37.5,
+    "total_R": -124.8
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 7413,
+    "moy_pct": -0.15,
+    "gagnants_pct": 37.5,
+    "total_R": -1834.4
+   },
+   "marches_positifs_dev": 4,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 281,
+      "moy_pct": 0.097,
+      "gagnants_pct": 39.1,
+      "total_R": -26.8
+     },
+     "examen": {
+      "trades": 161,
+      "moy_pct": -0.179,
+      "gagnants_pct": 40.4,
+      "total_R": -6.9
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 299,
+      "moy_pct": 0.135,
+      "gagnants_pct": 41.8,
+      "total_R": -5.3
+     },
+     "examen": {
+      "trades": 192,
+      "moy_pct": -0.473,
+      "gagnants_pct": 37.0,
+      "total_R": -27.4
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 128,
+      "moy_pct": 1.601,
+      "gagnants_pct": 41.4,
+      "total_R": -1.2
+     },
+     "examen": {
+      "trades": 198,
+      "moy_pct": -0.137,
+      "gagnants_pct": 37.9,
+      "total_R": -22.5
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 260,
+      "moy_pct": 1.187,
+      "gagnants_pct": 43.5,
+      "total_R": 2.2
+     },
+     "examen": {
+      "trades": 186,
+      "moy_pct": -0.039,
+      "gagnants_pct": 39.8,
+      "total_R": -22.1
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 264,
+      "moy_pct": -0.057,
+      "gagnants_pct": 39.8,
+      "total_R": -13.1
+     },
+     "examen": {
+      "trades": 199,
+      "moy_pct": -0.249,
+      "gagnants_pct": 33.2,
+      "total_R": -45.8
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

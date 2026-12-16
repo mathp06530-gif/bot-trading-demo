@@ -1,0 +1,50 @@
+{
+ "titre": "The Best Time to Day Trade (Backed by 14,000 Candles Data)",
+ "resume": "L'auteur a analysé plus de 14 000 bougies en unité 5 minutes sur les indices SPY, IWM et QQQ pour mesurer la force du momentum intrajournalier. L'étude montre que le momentum et la volatilité sont maximaux durant les 60 à 90 premières minutes (ou les 1 à 2 premières heures) après l'ouverture du marché. Trader les stratégies de momentum l'après-midi entraîne un taux de réussite plus faible et des faux signaux fréquents car le marché stagne.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Analyse de 14 040 bougies en 5m sur SPY, IWM et QQQ. Montre un pic massif de momentum dans les 60-90 premières minutes après l'ouverture.",
+ "notes": {
+  "regles_exactes": [
+   "00:22 Analysé les mouvements de prix en unité 5 minutes sur plusieurs indices majeurs.",
+   "01:00 Éviter de prendre des trades de momentum l'après-midi, en particulier après les 2 à 3 premières heures suivant l'ouverture du marché.",
+   "01:35 Prendre la plupart de ses trades de momentum dans la première heure ou les deux premières heures suivant l'ouverture du marché.",
+   "01:47 Le momentum est significativement plus fort dans les premières 60 à 90 minutes par rapport au reste de la journée.",
+   "01:54 Le momentum ne remonte généralement qu'à proximité immédiate de la clôture du marché."
+  ],
+  "reglages": [
+   "Unité de temps analysée : 5 minutes",
+   "Filtre horaire optimal : 0 à 90 minutes après l'ouverture du marché (généralement 9h30 à 11h00 EST pour les marchés US)",
+   "Période creuse à éviter : après 120 à 180 minutes de marché ouvert"
+  ],
+  "marches_et_unites": [
+   "SPY, IWM, QQQ (actions / ETF indices US)",
+   "Unité 5 minutes (5m)"
+  ],
+  "gestion_du_risque": [
+   "Non spécifiée (l'auteur mentionne que sans momentum, le risque de toucher le stop loss augmente en raison de retournements fréquents)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les configurations de momentum l'après-midi (marché plat, faux départs, retournements fréquents vers le stop loss).",
+   "Exception : pic de momentum possible l'après-midi en cas d'annonce économique ou d'événement majeur imprévu."
+  ],
+  "exemples_montres": [
+   "Graphique de momentum intrajournalier combiné (médiane absolue de la variation du prix par 5 minutes)."
+  ],
+  "erreurs_a_eviter": [
+   "Trader des cassures ou du momentum durant la session de l'après-midi (volume et amplitude faibles, risque accru de whipsaw).",
+   "S'attendre à de grandes amplitudes de prix après les 2-3 premières heures de cotation."
+  ],
+  "conseils_generaux": [
+   "Concentrer son activité de day trading de momentum sur les 60 à 120 premières minutes de la séance pour maximiser le taux de réussite et le ratio gain/perte."
+  ],
+  "idees_a_tester": [
+   "Appliquer un filtre horaire strict interdisant toute nouvelle entrée de momentum au-delà de 90 à 120 minutes après l'ouverture (ex: 9h30 à 11h00 EST)."
+  ]
+ },
+ "strategies": [],
+ "video_id": "Tf7yLUdPZuU",
+ "titre_youtube": "I analyzed 14000 Day Trading Candles… and found this!",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.8-flash",
+ "lu_le": "2026-12-16T04:05Z"
+}

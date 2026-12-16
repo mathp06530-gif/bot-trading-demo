@@ -1,0 +1,84 @@
+{
+ "titre": "I analyzed 100x breakouts",
+ "resume": "Analyse de 100 faux et vrais breakouts en range, démontrant qu'attendre un retest de la zone de cassure avec une configuration de chandelier japonais augmente le taux de réussite (de 36% à 58%).",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 breakouts testés : 41% échec immédiat, 23% faux mouvement puis échec, 36% mouvement correct au départ. Après application de la règle du retest : 58% de réussite (taux de gain passé de 36% à 58%).",
+ "notes": {
+  "regles_exactes": [
+   "Ne pas prendre le trade immédiatement dès la cassure du range (00:47)",
+   "Attendre que le prix revienne tester la zone de cassure (01:46)",
+   "Entrer en position uniquement si un motif de chandelier japonais de retournement apparaît près de la zone de cassure (01:49)",
+   "Placer le stop loss de l'autre côté de la zone de cassure (02:06)"
+  ],
+  "reglages": [],
+  "marches_et_unites": [],
+  "gestion_du_risque": [
+   "Ratio risque/récompense de 1:1 facilement possible (01:25)",
+   "Stop loss placé de l'autre côté de la zone de cassure (02:06)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter d'entrer immédiatement lors de la cassure brute (64% de chance de perdre selon la vidéo)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Entrer en position dès la cassure du range sans attendre de confirmation (64% de chance de perte)"
+  ],
+  "conseils_generaux": [
+   "Utiliser un indicateur de chandelier japonais pour garder les données non biaisées lors des tests",
+   "La patience et l'attente du retest transforment un trader débutant en trader rentable"
+  ],
+  "idees_a_tester": [
+   "Tester l'attente d'un retest de niveau horizontal combiné avec des figures de chandeliers"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Breakout Retest Strategy",
+   "marches_montres": [],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La condition exacte de reconnaissance du chandelier japonais de retournement et le retest précis du niveau ne peuvent pas être traduits en code simple de manière déterministe."
+  }
+ ],
+ "video_id": "MXLKjnnUo8M",
+ "titre_youtube": "I analyzed 100 Breakouts and this happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:30Z"
+}

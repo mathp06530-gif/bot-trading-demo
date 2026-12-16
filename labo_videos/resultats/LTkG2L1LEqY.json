@@ -1,0 +1,100 @@
+[
+ {
+  "video_id": "LTkG2L1LEqY",
+  "titre": "I Ran A Trading Bot For 24hrs Straight",
+  "n": 0,
+  "nom": "MACD Strategy with 200 MA Filter",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "MACD Strategy with 200 MA Filter",
+   "marches_montres": [
+    "USDCAD",
+    "AUDUSD",
+    "AUDJPY",
+    "GBPJPY",
+    "USDCHF"
+   ],
+   "unite_de_temps": "5m",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "sma",
+      "n": 200,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": " extreme",
+    "n": 200
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "La distance exacte du Stop Loss en Pips ou en ATR n'est pas codée numériquement de façon fixe dans la vidéo, elle est placée au niveau de la moyenne mobile ou de la résistance/support la plus proche."
+  },
+  "resultat": {
+   "verdict": "illisible",
+   "erreur": "ValueError: stop inconnu : {'type': ' extreme', 'n': 200}"
+  }
+ }
+]
