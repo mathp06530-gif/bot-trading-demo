@@ -1,0 +1,88 @@
+{
+ "titre": "Why Big Profit Targets Ruin Trading Accounts",
+ "resume": "Cette vidéo analyse, à l'aide d'un outil de simulation basé sur plus de 100 000 transactions, l'impact négatif de viser des objectifs de profits disproportionnés (ratio RR élevé) par rapport au stop-loss. Elle démontre que les 'trading gurus' conseillent souvent des stratégies inadaptées aux débutants provoquant des séries de pertes intenables, et compare ces résultats avec une stratégie de support/résistance horizontale plus équilibrée.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Plus de 100 000 trades et données de probabilité analysés via le TR Analyzer.",
+ "notes": {
+  "regles_exactes": [
+   "Suivre les conseils des trading gurus avec un objectif de profit 5 fois supérieur au stop-loss (RR 5:1) à 01:12",
+   "Fixer le risque à 1% de la taille du compte à 01:06",
+   "Tester la stratégie de support et résistance horizontale avec un ratio risque/récompense de 1:1 à 05:22"
+  ],
+  "reglages": [
+   "Compte de départ de 10 000 à 01:04",
+   "Risque de 1% du compte (100) à 01:07",
+   "Objectif de profit à 500 pour le test gourou (RR 5:1) à 01:21",
+   "Stratégie de support et résistance avec un ratio RR de 1:1 (100 de risque pour 100 de profit) à 05:21"
+  ],
+  "marches_et_unites": [
+   "Graphiques de chandeliers (Forex, actions ou crypto génériques montrés dans l'introduction)"
+  ],
+  "gestion_du_risque": [
+   "Risque initial de 1% du capital par trade",
+   "Stop-loss serré comparé à un objectif de profit très large (RR 5:1)",
+   "Comparaison avec un ratio RR de 1:1"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les ratios risque/récompense trop élevés (ex: 5:1) qui nécessitent des win rates irréalistes pour un débutant"
+  ],
+  "exemples_montres": [
+   "Trade avec profit target élevé (5X) et stop-loss serré (1X) se soldant par une perte à 00:36",
+   "Stratégie de support et résistance horizontale avec un win rate de 63% et un ratio RR 1:1 à 05:16"
+  ],
+  "erreurs_a_eviter": [
+   "Viser des profits 5 fois supérieurs au stop loss sans un win rate suffisant",
+   "Subir des séries de pertes consécutives (jusqu'à 35 à 61 pertes d'affilée en RR 5:1)",
+   "Venger le trade (revenge trade) après une série de pertes importantes"
+  ],
+  "conseils_generaux": [
+   "La psychologie du trading est détruite par les séries de pertes et les drawdowns massifs",
+   "Préférer des objectifs de taille moyenne (ratio 1:1) avec un taux de réussite autour de 60% pour réduire drastiquement le risque de ruine et le temps de récupération"
+  ],
+  "idees_a_tester": [
+   "Tester l'impact de différents ratios risque/récompense sur la probabilité de drawdown et de perte totale du compte",
+   "Tester la stratégie de support et résistance horizontale avec un ratio 1:1"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Support et Resistance Horizontal 1:1",
+   "marches_montres": [],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Le tracé exact des supports et résistances repose sur une détection visuelle non codée formellement dans la vidéo."
+  }
+ ],
+ "video_id": "u7QaGRe27e0",
+ "titre_youtube": "I made a Free Trade Analyzer Tool!",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:22Z"
+}

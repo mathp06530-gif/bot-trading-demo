@@ -1,0 +1,94 @@
+{
+ "titre": "Do Candlestick Patterns Actually Work? (Engulfing tested 10,000+ times)",
+ "resume": "L'auteur teste statistiquement le pattern Engulfing (avalement) sur plus de 10 000 trades à travers différents marchés et unités de temps. Il démontre que le pattern seul n'a pas de bord statistique fiable (~50%), et que le succès apparent provient de la tendance générale du marché (effet de marché haussier).",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Plus de 10 000 trades testés sur des graphiques journaliers (1 day) sur divers indices, forex et crypto sur 2 jours de test via indicateur automatique.",
+ "notes": {
+  "regles_exactes": [
+   "Entrer en Achat (Bullish Engulfing) lorsque le pattern d'avalement haussier se produit (00:52)",
+   "Entrer en Vente (Bearish Engulfing) lorsque le pattern d'avalement baissier se produit (00:52)",
+   "Filtrer les trades avec la tendance ou une zone de support/résistance pour améliorer la réussite (00:30, 03:13)"
+  ],
+  "reglages": [
+   "Moyenne mobile 200 (SMA/EMA) pour déterminer la tendance (00:32)",
+   "Unité de temps : 1 jour (1 day) (01:04)"
+  ],
+  "marches_et_unites": [
+   "S&P 500 (SPY)",
+   "Nasdaq-100 (QQQ)",
+   "Russell 2000 (IWM)",
+   "UKX",
+   "Nifty50",
+   "Japan Nikkei 225",
+   "Bitcoin USD",
+   "EURUSD",
+   "EURJPY",
+   "USDJPY",
+   "EURGBP"
+  ],
+  "gestion_du_risque": [
+   "Utiliser un support/résistance comme niveau d'entrée combiné (03:13)",
+   "Placer le stop loss sous le support ou sous le pattern (03:12)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas utiliser les chandeliers isolément sans contexte de tendance ou de support/résistance (04:16)"
+  ],
+  "exemples_montres": [
+   "Backtest automatisé sur S&P 500 affichant des taux de réussite de 60.7% pour Bullish Engulfing et 45% pour Bearish Engulfing (00:59)"
+  ],
+  "erreurs_a_eviter": [
+   "Croire qu'un pattern de chandelier fonctionne tout seul sans contexte de marché (02:49)"
+  ],
+  "conseils_generaux": [
+   "Toujours tester les stratégies sur un grand nombre de données avant de les utiliser",
+   "Privilégier l'analyse de la tendance et des supports/résistances plutôt que les figures de chandeliers seules"
+  ],
+  "idees_a_tester": [
+   "Tester l'inversion des signaux (acheter sur pattern baissier et vendre sur pattern haussier dans un marché haussier) (02:00)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Bullish Engulfing avec Support",
+   "marches_montres": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "open",
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La condition exacte de reconnaissance du pattern d'avalement (engulfing) et la zone de support spécifique ne sont pas codables directement via les indicateurs standards basiques du prompt."
+  }
+ ],
+ "video_id": "1FvG-B0lh0g",
+ "titre_youtube": "I spent 2 days taking 10000 trades... and this happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:21Z"
+}
