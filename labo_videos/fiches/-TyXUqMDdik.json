@@ -1,0 +1,50 @@
+{
+ "titre": "I Took 100 Trades Using AI (Gemini 2.5 Pro) - Trading Rush",
+ "resume": "Trading Rush teste l'intelligence artificielle Gemini 2.5 Pro en lui soumettant 100 captures d'écran de graphiques en unité 30 minutes sur l'EUR/JPY. L'IA détermine le sens du trade (achat/vente) et le niveau d'invalidation (stop loss) en analysant l'action des prix, tandis que le ratio risque/rendement est fixé à 1:1,5. Sur 100 trades, l'IA obtient un taux de réussite de 48 %, surpassant le seuil de rentabilité de 40 % et égalant plusieurs stratégies traditionnelles par indicateurs.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Taux de réussite de 48 % sur 100 trades (48 gagnés, 52 perdus) avec un ratio risque/rendement de 1:1,5 (seuil de rentabilité théorique à 40 %) sur EUR/JPY en 30 minutes. Frais non détaillés.",
+ "notes": {
+  "regles_exactes": [
+   "01:58 : Prompt donné à l'IA : 'I'm going to give you screenshots of trading charts. You tell me which direction the price is more likely to go next, up or down. Think of it like a trade entry direction. Just answer in the following format: Direction: Long/Short, Stoploss: Narrow or Wide or above/below some price structure you see, Reward/Risk Ratio: I want to use a fixed 1.5 to 1 Reward Risk Ratio, Reason: Also give a short Reason for taking that direction trade.'",
+   "02:21 : L'IA préconise de positionner le stop loss au-delà du swing high ou swing low récent, ou à l'extérieur des zones de consolidation identifiées.",
+   "02:00 : Ratio risque/rendement fixe de 1:1,5 pour chaque trade."
+  ],
+  "reglages": [
+   "Ratio risque/rendement : 1:1,5 (Risk 1, Reward 1.5)",
+   "Modèle d'IA utilisé : Google Gemini 2.5 Pro"
+  ],
+  "marches_et_unites": [
+   "EUR/JPY en unité de temps 30 minutes (30m)"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/rendement fixe de 1:1,5 (gain potentiel 150 pour perte 100)",
+   "Stop loss placé derrière les récents swing highs/lows ou en dehors des zones d'indécision/consolidation",
+   "Seuil de rentabilité mathématique : 40 % de win rate"
+  ],
+  "filtres_et_exceptions": [
+   "L'IA a privilégié des prises de position dans le sens de la tendance ou du momentum et a évité de poursuivre les mouvements paraboliques en surchauffe."
+  ],
+  "exemples_montres": [
+   "00:13 : Graphique montrant une forte poussée parabolique haussière. L'IA identifie un épuisement de tendance et recommande une vente (Short) avec stop au-dessus du sommet.",
+   "01:28 : Graphique montrant un creux et le début d'une structure haussière (higher high, higher low). L'IA recommande un achat (Long) avec stop sous le creux récent."
+  ],
+  "erreurs_a_eviter": [
+   "Entrer en poursuite sur des mouvements paraboliques insoutenables (risque fort d'épuisement ou de pullback).",
+   "Placer son stop loss au milieu d'une zone de congestion ou trop serré sans respecter la structure du marché."
+  ],
+  "conseils_generaux": [
+   "L'analyse visuelle de l'IA moderne sur l'action des prix est déjà comparable ou supérieure à celle d'un trader débutant.",
+   "Fournir des contextes multi-timeframes ou davantage de bougies d'historique pourrait potentiellement améliorer la performance de l'IA."
+  ],
+  "idees_a_tester": [
+   "Tester l'analyse par IA avec une vue multi-unités de temps (ex: 4h et 30m simultanés) pour évaluer si le taux de réussite dépasse 48 %.",
+   "Automatiser l'envoi de captures graphiques via API vers un LLM multimodal avec exécution automatique d'ordres."
+  ]
+ },
+ "strategies": [],
+ "video_id": "-TyXUqMDdik",
+ "titre_youtube": "I let AI take 100 Trades… and this happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.7-flash",
+ "lu_le": "2026-12-16T04:10Z"
+}

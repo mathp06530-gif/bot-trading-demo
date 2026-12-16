@@ -1,0 +1,67 @@
+{
+ "titre": "Top 9 des Méthodes de Stop Loss Classées en Tier List",
+ "resume": "Dans cette vidéo, le trader de Trading Rush classe 9 méthodes courantes de placement de stop loss de la pire (D) à la meilleure (S). Il explique pourquoi les stops basés uniquement sur l'ATR ou placés au hasard échouent souvent, tandis que les stops basés sur les structures de marché (pullbacks, supports horizontaux) sont bien plus fiables. La meilleure méthode absolue (Tier S) consiste à combiner plusieurs niveaux de confluence (pullback, support horizontal, EMA 200) avec une marge de sécurité calculée par l'ATR pour éviter le bruit de marché.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Mention d'un backtest de 100 trades (04:36) comparant différentes approches de stop loss avec un ratio risque/rendement de 1:1.5 : le stop sous le pullback a obtenu 62% de winrate, contre 49% pour un stop serré et 42% pour une sortie MACD. L'utilisation d'un stop purement ATR sur le prix d'entrée réduit le taux de réussite de 10% (02:08).",
+ "notes": {
+  "regles_exactes": [
+   "00:21 - Méthode 9 : Stop loss placé derrière une ligne de tendance (trendline) ou une moyenne mobile. Classé en B tier car ces niveaux ne sont pas visibles sur toutes les unités de temps et représentent des supports/résistances faibles.",
+   "00:56 - L'EMA 200 périodes offre généralement un meilleur niveau de support/résistance dynamique que les autres moyennes mobiles.",
+   "01:16 - Méthode 8 : Stop loss calculé directement en ajoutant/soustrayant la valeur de l'ATR au prix d'entrée (ex: Entrée - 1x ATR ou 2x ATR). Classé en D tier car il ignore la structure du marché.",
+   "01:42 - Méthode ATR améliorée : Utiliser la valeur de l'ATR non pas depuis l'entrée, mais comme marge de sécurité (buffer) ajoutée sous un niveau de support structurel existant pour éviter d'être déclenché par le bruit de marché.",
+   "02:22 - Méthode 7 : Stop loss placé directement sous la mèche de la bougie d'entrée et suivi de bougie en bougie (trailing candle-by-candle). Utile uniquement en momentum court terme pour sortir dès l'affaiblissement du mouvement. Classé en C tier.",
+   "03:00 - Méthode 6 : Stop loss placé derrière l'indicateur VWAP. Fonctionne bien sur les actions lors de tendances unilatérales fortes. Classé en B tier.",
+   "03:27 - Méthode 5 : Stop loss placé de manière arbitraire/aléatoire sans regarder la structure de marché. Classé en D tier.",
+   "03:37 - Méthode 4 : Stop loss basé sur des données statistiques précises (ex: multiple de distance ou distance fixe validée par backtest algorithmique), sans structure de marché. Classé en A tier.",
+   "04:05 - Méthode 3 : Stop loss placé derrière une zone horizontale de support/résistance majeure où le prix a déjà fortement rebondi par le passé. Classé en A tier.",
+   "04:36 - Méthode 2 : Stop loss placé sous le creux d'un pullback dans une tendance haussière. Classé en A tier (62% de réussite testé).",
+   "04:57 - Méthode 1 (Tier S) : Stop loss combinant la structure de creux de pullback + un support horizontal + une EMA 200 + une marge ATR (buffer) sous le niveau clé pour filtrer la volatilité."
+  ],
+  "reglages": [
+   "EMA : 200 périodes (00:56)",
+   "ATR : 14 périodes RMA (01:16)",
+   "VWAP : Session VWAP (03:00)",
+   "Multiplicateur ATR typique : 1x, 2x ou 3x (01:30)"
+  ],
+  "marches_et_unites": [
+   "Actions (Stock market cité à 02:26 et 03:03)",
+   "Forex et Day Trading montrés sur les captures",
+   "Unités de temps non restreintes, mais le VWAP est particulièrement adapté à l'intraday"
+  ],
+  "gestion_du_risque": [
+   "Ne jamais placer un stop loss trop près du niveau de support sans prévoir de marge pour le bruit de marché (market noise).",
+   "Utiliser l'ATR pour dimensionner la distance tampon sous le support.",
+   "Trailing stop sous le plus bas de chaque nouvelle bougie fermée en trading de momentum.",
+   "Ratio risque/rendement montré à 1:1.5 lors du test à 62% de winrate (04:36)."
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de faire confiance au VWAP lorsque le marché est en range ou sans impulsion directionnelle forte (le prix traverse alors le VWAP fréquemment) (03:10).",
+   "Ne pas utiliser le trailing stop sous bougie en dehors des configurations de momentum rapide (02:45)."
+  ],
+  "exemples_montres": [
+   "Exemple de pullback en tendance haussière avec stop placé sous le creux (04:47).",
+   "Exemple idéal avec confluence : support horizontal + rejet de pullback + EMA 200 en soutien + buffer ATR (05:27)."
+  ],
+  "erreurs_a_eviter": [
+   "Placer son stop loss à un niveau arbitraire ou à une distance fixe en pips/cents sans lien avec la structure du marché (03:27).",
+   "Coller son stop loss exactement sur la ligne de support : le bruit de marché viendra déclencher le stop avant le rebond (01:48).",
+   "Placer un stop uniquement basé sur l'ATR depuis le prix d'entrée, ce qui dégrade les résultats de backtest de 10% (02:08).",
+   "Se reposer uniquement sur une trendline ou une moyenne mobile sur petite unité de temps sans confirmation de support horizontal majeur (00:43)."
+  ],
+  "conseils_generaux": [
+   "Les niveaux visibles sur les unités de temps supérieures attirent plus de traders institutionnels et offrent donc des réactions plus fiables.",
+   "La confluence de plusieurs facteurs techniques indépendants (support statique, moyenne mobile dynamique, creux de pullback) crée les setups de la plus haute qualité.",
+   "Un bon stop loss doit invalider la thèse du trade : s'il est touché, c'est que la tendance ou le rebond attendu a réellement échoué."
+  ],
+  "idees_a_tester": [
+   "Tester systématiquement l'ajout d'une marge ATR (0.5x ou 1x ATR) sous les swing lows par rapport à un stop collé au plus bas.",
+   "Comparer les performances d'un stop sous swing low vs trailing stop bougie par bougie lors de phases de breakout de momentum."
+  ]
+ },
+ "strategies": [],
+ "video_id": "ry6w8A4fUVQ",
+ "titre_youtube": "Ranking Best Stoploss That Doesn’t Get Triggered (Tier list)",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.7-flash",
+ "lu_le": "2026-12-16T04:08Z"
+}
