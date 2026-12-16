@@ -1,0 +1,113 @@
+{
+ "titre": "3 Fibonacci Trading Strategies That Actually Work (Modified)",
+ "resume": "L'auteur teste 100 fois la stratégie de retracement de Fibonacci classique et montre qu'elle n'a pas d'avantage statistique. Il propose donc de modifier l'outil en masquant la plupart des niveaux, en ajoutant des niveaux négatifs (basés sur la hauteur du mouvement), et en combinant Fibonacci avec la 200 EMA, la 50 EMA et le MACD pour trader les tendances.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés sur des stratégies de référence (MACD, support/résistance, etc.) avec environ 60% à 63% de win rate, RR de 1.5:1",
+ "notes": {
+  "regles_exactes": [
+   "Étape 1 (03:43) : Identifier si le prix est en tendance haussière ou baissière avec la 200 EMA (au-dessus = tendance haussière, en-dessous = tendance baissière).",
+   "Étape 2 (03:59) : Identifier si la tendance est forte ou lente avec une EMA plus courte (50 ou 21 EMA). Au-dessus de la 50 EMA = forte tendance haussière.",
+   "Étape 3 (04:14) : Placer l'outil de Fibonacci du swing low au swing high de la tendance haussière.",
+   "Étape 4 (04:21) : Si tendance forte, entrée sur le retracement au niveau 23.6%. Si tendance lente/faible, entrée au niveau 50%.",
+   "Étape 5 (05:02) : Entrée validée par le croisement du MACD au-dessus de sa ligne de signal et sous la ligne zéro (ou pattern de chandelier en support/résistance).",
+   "Étape 6 (05:11) : Stop-loss sous le bas du pullback. Objectif de profit au niveau 0% de Fibonacci (haut du swing)."
+  ],
+  "reglages": [
+   "Niveaux de Fibonacci conservés : 1, 0.5, 0.236, 0, et ajout des niveaux négatifs : -0.236, -0.5, -1",
+   "EMA 200 (tendance principale)",
+   "EMA 50 ou EMA 21 (force de la tendance)",
+   "MACD (paramètres standards non précisés)"
+  ],
+  "marches_et_unites": [
+   "Tous marchés (Forex, Crypto, Actions)",
+   "Unités de temps adaptées au trend trading (graphique en chandeliers)"
+  ],
+  "gestion_du_risque": [
+   "Risque par trade réduit (ex: 1% au lieu de 2%) pour les petits pullbacks risqués (23.6%).",
+   "Risque normal (ex: 2%) pour les grands pullbacks (50%).",
+   "Stop-loss placé sous le pullback.",
+   "Prise de profit au niveau 0% de Fibonacci, ou aux niveaux négatifs -23.6% / -50% en cas de forte tendance."
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader avec les retracements de Fibonacci traditionnels sans filtre de tendance.",
+   "Éviter les trades de Fibonacci lorsque le prix casse en dessous du niveau 100% (signe de fin de tendance)."
+  ],
+  "exemples_montres": [
+   "Trade haussier sur le Forex (EURUSD) avec la 200 EMA, 50 EMA, Fibonacci, MACD et croisement validé."
+  ],
+  "erreurs_a_eviter": [
+   "Croire que les nombres de Fibonacci sont une formule magique universelle de retournement de prix.",
+   "Placer le stop-loss arbitrairement sur un niveau de Fibonacci sans tenir compte de la structure du marché (pullback).",
+   "Ignorer la force de la tendance et trader tous les retracements de la même manière."
+  ],
+  "conseils_generaux": [
+   "Utiliser Fibonacci dans les marchés en tendance uniquement.",
+   "Combiner Fibonacci avec des indicateurs testés (MACD, EMA) pour obtenir un avantage statistique.",
+   "Placer le profit target avant le swing high en tendance pour sécuriser le gain si le marché est en range."
+  ],
+  "idees_a_tester": [
+   "Stratégie de Fibonacci modifiée avec niveaux négatifs pour étendre les objectifs de profit dans les tendances fortes."
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Fibonacci Trend Pullback Strategy with MACD and EMAs",
+   "marches_montres": [
+    "EURUSD",
+    "BTCUSD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 50
+     }
+    },
+    {
+     "a": {
+      "ind": "macd"
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal"
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "Le tracé exact du swing low/high de Fibonacci dépend d'une détection de pivot visuelle, non traduisible en règle simple sans fonction de zigzag."
+  }
+ ],
+ "video_id": "Wv-sURlOdkY",
+ "titre_youtube": "Turning Useless Fibonacci Tool Into Something Useful",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:23Z"
+}

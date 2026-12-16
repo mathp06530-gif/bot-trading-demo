@@ -1,0 +1,65 @@
+{
+ "titre": "1000 Traders Simulation Results",
+ "resume": "Simulation de 1000 traders virtuels sur 8 tests différents (taux de réussite, nombre de trades, risque par trade, gestion du risque) pour analyser statistiquement ce qui fait croître un petit compte le plus rapidement.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Simulation de 1000 traders virtuels sur 1 à 2 ans de données de marché (environ 250 à 260 jours par an). Test de plusieurs variantes : baseline (45% win rate, 1% risque, 1 trade/jour, 1.5:1 RR), test 2 (2 trades/jour), test 3 (3 trades/jour), test 4 (risque 2%), test 5 (win rate 50%), test 6 (win rate 55%), test 7 (risque basé sur le solde actuel 'stage based', 30%), test 8 (méthode de gestion du risque Turtle, 2% du solde actuel), tests ultimes avec combinaisons.",
+ "notes": {
+  "regles_exactes": [
+   "Baseline Test 1 (02:11) : 45% Win Rate, 1.5:1 Reward/Risk, 1.0% Risk per trade, 1 trade per day, Starting Account balance method.",
+   "Test 2 (04:25) : 2 trades per day, everything else same as baseline.",
+   "Test 3 (04:55) : 3 trades per day, everything else same as baseline.",
+   "Test 4 (05:51) : 1 trade per day, 2% risk per trade.",
+   "Test 5 (07:23) : 50% win rate, 1% risk, 1 trade per day.",
+   "Test 6 (08:45) : 55% win rate, 1% risk, 1 trade per day.",
+   "Test 7 (09:36) : Stage-based risk method (risk 1% of the newly increased/decreased account balance every time account grows by 30%).",
+   "Test 8 / Turtle Method (11:15) : Risk 2% of the current account balance (compounding risk on current balance).",
+   "Ultimate Tests (12:20) : Combining multiple growth methods (e.g., 55% win rate, 2% risk, 2 trades per day, Turtle method)."
+  ],
+  "reglages": [
+   "Taux de réussite baseline : 45%",
+   "Ratio Reward/Risk baseline : 1.5 à 1",
+   "Risque par trade baseline : 1.0%",
+   "Nombre de trades par jour baseline : 1",
+   "Méthode de risque de base : Starting Account (compte de départ)",
+   "Méthode Stage-based : Augmentation du risque de 1% sur le nouveau solde à chaque palier de +30%",
+   "Méthode Turtle : Risque de 2% (puis testé à 1%) du solde courant"
+  ],
+  "marches_et_unites": [
+   "Stock and Forex market simulation data"
+  ],
+  "gestion_du_risque": [
+   "Risque par trade fixé à 1% ou 2% du capital de départ ou du capital courant",
+   "Ratio Reward/Risk fixe de 1.5:1",
+   "Méthode d'accumulation (compounding) : Turtle method (risque sur le solde courant), Stage-based risk (risque basé sur des paliers de croissance), et augmentation du nombre de trades ou du risque unitaire."
+  ],
+  "filtres_et_exceptions": [
+   "Éviter l'overtrading en conditions de marché poubelle (garbage market conditions)",
+   "Ne pas prendre de trades de mauvaise qualité juste pour augmenter le volume"
+  ],
+  "exemples_montres": [
+   "Graphiques de simulation montrant 1000 courbes de traders (best, worst, median/current median)",
+   "Comparaison visuelle de la ligne médiane de chaque test (Baseline vs Test 2, Test 3, Test 4, Test 5, Test 6, Test 7, Test 8, Ultimate tests)"
+  ],
+  "erreurs_a_eviter": [
+   "Croire qu'un taux de réussite extrêmement élevé est indispensable pour réussir",
+   "Faire de l'overtrading sans qualité de trade",
+   "Risquer trop par trade en espérant devenir riche rapidement (risque de blowing up)"
+  ],
+  "conseils_generaux": [
+   "La croissance exponentielle (compounding) avec un nombre suffisant de trades et une gestion du risque adaptée est la clé de la réussite",
+   "Augmenter légèrement le risque par trade (ex: de 1% à 2%) ou le nombre de trades de manière raisonnable compense un win rate moyen",
+   "La qualité des trades prime sur la quantité"
+  ],
+  "idees_a_tester": [
+   "Tester l'augmentation du nombre de trades par jour (1 à 3 trades)",
+   "Tester l'augmentation du risque par trade de 1% à 2%",
+   "Tester la méthode de composition Turtle (risque en % du solde courant)"
+  ]
+ },
+ "strategies": [],
+ "video_id": "M66nSSD_wa8",
+ "titre_youtube": "Testing Fastest Small Account Growth Methods 1000 TIMES",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:23Z"
+}
