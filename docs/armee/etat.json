@@ -2079,9 +2079,9 @@
  },
  "levier_regle_le": "2026-12-16",
  "compte": {
-  "solde": 983.33,
-  "latent": 75.63,
-  "disponible": 255.89,
+  "solde": 982.86,
+  "latent": 72.19,
+  "disponible": 358.33,
   "devise": "EUR"
  },
  "depart": {
@@ -2090,19 +2090,6 @@
  },
  "positions": [
   {
-   "marche": "DE40",
-   "nom": "Germany 40",
-   "sens": "SELL",
-   "taille": 0.041,
-   "prix_entree": 25138.4,
-   "stop": 25060.92,
-   "objectif": null,
-   "latent": 3.4563,
-   "ouverte_le": "2026-12-15T14:00:23.974",
-   "deal_id": "00000000-7b0c-0a22-04a3-8b320015549e",
-   "soldat": "cassure"
-  },
-  {
    "marche": "EURUSD",
    "nom": "EUR/USD",
    "sens": "SELL",
@@ -2110,7 +2097,7 @@
    "prix_entree": 1.07769,
    "stop": 1.07127,
    "objectif": null,
-   "latent": 35.29,
+   "latent": 35.34,
    "ouverte_le": "2026-12-15T18:00:23.775",
    "deal_id": "00000000-7b0e-7d5f-04a3-8b320015549e",
    "soldat": "rebond"
@@ -2123,7 +2110,7 @@
    "prix_entree": 50309.1,
    "stop": 48159.44,
    "objectif": null,
-   "latent": 35.02,
+   "latent": 34.94,
    "ouverte_le": "2026-12-10T02:00:24.556",
    "deal_id": "00000000-79fa-7431-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -2143,6 +2130,12 @@
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-16T12:51:34.508",
+   "marche": "DE40",
+   "type": "TRADE",
+   "euros": 3.18
+  },
   {
    "date": "2026-12-16T09:14:59.301",
    "marche": "US100",
@@ -2514,16 +2507,10 @@
    "marche": "SILVER",
    "type": "TRADE",
    "euros": -5.02
-  },
-  {
-   "date": "2026-12-08T12:48:50.271",
-   "marche": "GOLD",
-   "type": "TRADE",
-   "euros": -4.97
   }
  ],
  "recrues": 11,
- "maj": "2026-12-16T12:51:24Z",
+ "maj": "2026-12-16T12:52:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -2534,7 +2521,6 @@
  "suivi": {
   "00000000-79fa-7431-04a3-8b320015549e": 342.2681604671631,
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
-  "00000000-7b0c-0a22-04a3-8b320015549e": 120.95977670777725,
   "00000000-7b0e-7d5f-04a3-8b320015549e": 0.0009678529362943962
  }
 }
