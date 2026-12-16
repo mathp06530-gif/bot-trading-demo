@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-16T12:30Z",
+   "message": "Rebond (RSI + Bollinger) sur EURUSD : stop suiveur remonté à 1.07127 (ACCEPTED)."
+  },
+  {
    "date": "2026-12-16T12:00Z",
    "message": "Rebond (RSI + Bollinger) sur EURUSD : stop suiveur remonté à 1.07203 (ACCEPTED)."
   },
@@ -795,10 +799,6 @@
   {
    "date": "2026-12-09T18:00Z",
    "message": "Élan (MACD + EMA 200) sur OIL_CRUDE (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-09T16:45Z",
-   "message": "Tendance (retour sur EMA 20) sur GOLD (MINUTE_15) : achat ignoré, position déjà ouverte sur ce marché."
   }
  ],
  "ordres": [
@@ -2064,9 +2064,9 @@
   "US500|MINUTE_15": "2026-12-11T21:45Z",
   "GOLD|MINUTE_15": "2026-12-11T21:45Z",
   "OIL_CRUDE|HOUR": "2026-12-11T21:00Z",
-  "US100|MINUTE_15": "2026-12-16T12:00Z",
+  "US100|MINUTE_15": "2026-12-16T12:15Z",
   "SILVER|HOUR": "2026-12-11T21:00Z",
-  "EURUSD|MINUTE_15": "2026-12-16T12:00Z"
+  "EURUSD|MINUTE_15": "2026-12-16T12:15Z"
  },
  "levier": {
   "INTEREST_RATES": 5,
@@ -2079,9 +2079,9 @@
  },
  "levier_regle_le": "2026-12-16",
  "compte": {
-  "solde": 990.79,
-  "latent": 83.09,
-  "disponible": 263.57,
+  "solde": 991.43,
+  "latent": 83.73,
+  "disponible": 264.19,
   "devise": "EUR"
  },
  "depart": {
@@ -2110,7 +2110,7 @@
    "prix_entree": 1.07769,
    "stop": 1.07203,
    "objectif": null,
-   "latent": 39.79,
+   "latent": 40.21,
    "ouverte_le": "2026-12-15T18:00:23.775",
    "deal_id": "00000000-7b0e-7d5f-04a3-8b320015549e",
    "soldat": "rebond"
@@ -2123,7 +2123,7 @@
    "prix_entree": 50309.1,
    "stop": 48159.44,
    "objectif": null,
-   "latent": 35.29,
+   "latent": 35.46,
    "ouverte_le": "2026-12-10T02:00:24.556",
    "deal_id": "00000000-79fa-7431-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -2136,7 +2136,7 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 2,
+   "latent": 2.01,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
@@ -2523,7 +2523,7 @@
   }
  ],
  "recrues": 11,
- "maj": "2026-12-16T12:29:23Z",
+ "maj": "2026-12-16T12:30:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
