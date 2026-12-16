@@ -1,0 +1,99 @@
+{
+ "titre": "Heikin-Ashi Trading Strategy",
+ "resume": "Présentation des bougies Heikin-Ashi : calcul de la moyenne, identification de la tendance et de sa force, filtrage du bruit, et utilisation combinée avec des niveaux de support/résistance et l'indicateur MACD.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": null,
+ "notes": {
+  "regles_exactes": [
+   "Acheter quand le Heikin-Ashi donne un signal de forte tendance haussière après une série de bougies rouges (02:30)",
+   "Vendre quand le Heikin-Ashi donne un signal de forte tendance baissière après une série de bougies vertes (02:36)",
+   "Utiliser Heikin-Ashi sur les niveaux de support et résistance (03:04)",
+   "Entrer en vente courte sur un support/résistance lorsque la bougie Heikin-Ashi indique une forte tendance baissière pour la première fois (03:16)",
+   "Entrer en achat long sur une zone de support lorsque la bougie Heikin-Ashi indique une forte tendance haussière pour la première fois (03:24)",
+   "Combiner MACD et Heikin-Ashi : si MACD donne un signal de vente, attendre que la bougie Heikin-Ashi indique une forte tendance baissière (04:09)",
+   "Combiner MACD et Heikin-Ashi : si MACD donne un signal d'achat, attendre que la bougie Heikin-Ashi indique une forte tendance haussière (04:16)"
+  ],
+  "reglages": [
+   "ATR : longueur 14 (03:36)"
+  ],
+  "marches_et_unites": [
+   "EURUSD, EURJPY, graphiques sur TradingView, unités de temps supérieures (non scalping)"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss défini en utilisant l'indicateur ATR (03:33)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas acheter et vendre à chaque signal Heikin-Ashi individuel pour éviter d'épuiser son compte (02:50)",
+   "Ne pas utiliser Heikin-Ashi seul sans confirmation de support/résistance ou indicateur (02:43)",
+   "Ne pas utiliser en scalping ou sur des unités de temps trop courtes car c'est un indicateur retardé (06:02)",
+   "Heikin-Ashi ne montre pas les gaps (06:40)"
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Trader chaque changement de couleur des bougies Heikin-Ashi (02:56)",
+   "Compter sur les bougies Heikin-Ashi comme unique générateur de signaux d'entrée (07:53)"
+  ],
+  "conseils_generaux": [
+   "Heikin-Ashi est excellent pour identifier la direction et la force de la tendance (04:34)",
+   "Utiliser de préférence sur des unités de temps plus élevées (06:36)"
+  ],
+  "idees_a_tester": [
+   "Entrée sur rebond de support/résistance confirmé par une bougie Heikin-Ashi directionnelle (03:16)",
+   "Entrée croisée MACD + confirmation Heikin-Ashi (04:09)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Heikin-Ashi Support/Resistance ATR Strategy",
+   "marches_montres": [
+    "EURUSD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "open",
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "open",
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 1.0
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Niveaux de support et résistance graphiques non formalisables automatiquement en code."
+  }
+ ],
+ "video_id": "iv4YXmPhVYM",
+ "titre_youtube": "Best Chart Ever Made To Analyze Like A Pro Trader - Heikin Ashi",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:47Z"
+}
