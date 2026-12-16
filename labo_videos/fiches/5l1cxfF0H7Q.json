@@ -1,0 +1,48 @@
+{
+ "titre": "Trading Rush - Faut-il trader dans le sens de la tendance de l'unité de temps supérieure ?",
+ "resume": "L'auteur teste par un backtest automatisé de 5 jours si l'ajout d'un filtre de tendance sur une unité de temps supérieure (via son 'Trend Finder Tool') améliore les performances et le taux de réussite d'une stratégie basée sur le MACD, en période de marché en range. Les résultats montrent un meilleur taux de réussite et des pertes moindres.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Taux de réussite constaté entre 58% et 75% selon les jours, gain global supérieur en filtrant avec la tendance supérieure sur un test de 5 jours en range.",
+ "notes": {
+  "regles_exactes": [
+   "Entrer en position uniquement si la tendance de l'unité de temps d'entrée (5 minutes) correspond à la tendance des unités de temps supérieures (00:30)",
+   "Utiliser le Trend Finder Tool pour vérifier l'alignement des tendances multi-timeframes (00:23)"
+  ],
+  "reglages": [
+   "Indicateur d'entrée : MACD (01:24)"
+  ],
+  "marches_et_unites": [
+   "Marchés montrés : paires de devises forex (AUDCAD, EURUSD, GBPUSD, USDJPY, etc.)",
+   "Unité de temps d'entrée : 5 minutes (00:31)",
+   "Unités de temps supérieures suivies dans le Trend Finder : 30m, 1h, 4h, 1d, 1w (00:40)"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/récompense de 1 pour 1 (01:33)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de prendre des trades dont le signal d'entrée contredit la tendance des unités de temps supérieures (00:39)"
+  ],
+  "exemples_montres": [
+   "Jour 1 : Bot sans filtre = 64% win rate, Bot avec filtre = 75% win rate (00:51)",
+   "Jour 2 : Bot sans filtre = 58% win rate / -$6717, Bot avec filtre = 64% win rate / -$2718 (01:04)",
+   "Jour 3 : Bot sans filtre = -$10000, Bot avec filtre = -$3622 (02:30)",
+   "Jour 4 : Bot sans filtre = -$16009, Bot avec filtre = +$1679 (02:48)",
+   "Jour 5 : Bot sans filtre = -$14978, Bot avec filtre = +$2500 (03:15)"
+  ],
+  "erreurs_a_eviter": [
+   "Trader contre la tendance des unités de temps supérieures en période de marché en range ou agité (02:26)"
+  ],
+  "conseils_generaux": [
+   "Trader dans le sens de la tendance de la timeframe supérieure pour augmenter son taux de réussite et limiter les pertes en range (01:42)"
+  ],
+  "idees_a_tester": [
+   "Ajouter un filtre de tendance multi-timeframes basé sur plusieurs unités de temps pour filtrer les faux signaux MACD"
+  ]
+ },
+ "strategies": [],
+ "video_id": "5l1cxfF0H7Q",
+ "titre_youtube": "I MADE A FREE TREND FINDER TOOL",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:37Z"
+}

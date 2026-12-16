@@ -1,0 +1,108 @@
+{
+ "titre": "Trading Strategy - Best Stop Loss (Pullback vs Small SL vs MACD as EXIT)",
+ "resume": "L'auteur teste 3 variantes de stop loss et de sortie pour une stratégie de pullback basée sur l'EMA et le MACD sur Bitcoin (100 trades chacune). Il compare le stop loss de pullback, un stop loss plus petit, et la sortie par signal MACD, concluant que le stop loss au pullback (ou l'utilisation de supports proches) offre le meilleur compromis de rentabilité et de taux de réussite.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 trades testés par stratégie, ratio risque/rendement 1.5:1, taux de réussite de 62% pour le stop loss au pullback (sur Bitcoin, 1 an).",
+ "notes": {
+  "regles_exactes": [
+   "Entrer en position d'achat lors d'un pullback validé par le MACD dans une tendance haussière (00:11)",
+   "Placer le stop loss initial sous le point de pullback ou sous le support proche (00:12, 09:30)",
+   "Sortir de position lorsque le MACD croise dans le sens opposé (06:05)"
+  ],
+  "reglages": [
+   "EMA (Moving Average) utilisée pour la tendance",
+   "MACD (Moving Average Convergence Divergence) pour les entrées et sorties"
+  ],
+  "marches_et_unites": [
+   "Bitcoin (BTC)",
+   "Unité de temps non spécifiée explicitement dans le texte, mais graphiques intrajournaliers/journaliers"
+  ],
+  "gestion_du_risque": [
+   "Ratio risque/rendement de 1.5:1 utilisé dans les backtests",
+   "Taille de compte initiale : 10 000$"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter de placer le stop loss trop serré en présence de bruit de marché ou sans support proche",
+   "Ne pas trader aveuglément sans analyser la structure globale du marché"
+  ],
+  "exemples_montres": [
+   "Trades de pullback sur Bitcoin avec déclenchement de stop loss sur gaps d'ouverture (00:54)",
+   "Trades comparatifs entre stop loss pullback, stop loss serré et sortie MACD (03:56)"
+  ],
+  "erreurs_a_eviter": [
+   "Rapprocher excessivement le stop loss pour réduire le risque, ce qui augmente les faux déclenchements dus au bruit (03:38)",
+   "Ignorer les supports majeurs (comme la moyenne mobile 200 EMA) lors du placement du stop loss (09:16)"
+  ],
+  "conseils_generaux": [
+   "Avoir une vue globale du marché et adapter son style de trading",
+   "Ne pas casser les règles de la stratégie sans backtest préalable"
+  ],
+  "idees_a_tester": [
+   "Tester le placement du stop loss à 50% de la distance du pullback",
+   "Utiliser le MACD comme signal de sortie pour prolonger la tendance"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Pullback MACD Strategy with Pullback SL",
+   "marches_montres": [
+    "BTC"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close"
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Paramètres exacts du MACD et définition exacte du pullback visuel non formalisés en code."
+  }
+ ],
+ "video_id": "Wb96Gv2Epko",
+ "titre_youtube": "I analyzed 300 TRADES and found this !?",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:37Z"
+}
