@@ -1,0 +1,57 @@
+{
+ "titre": "Money Management and Trading Strategy Test",
+ "resume": "Cette vidéo analyse l'importance cruciale du money management en trading à travers une expérience de 10 trades aléatoires (pile ou face) combinés à un ratio risque/rendement de 2 pour 1, démontrant qu'une bonne gestion du risque permet d'être rentable même avec un taux de réussite médiocre de 40% et sans stratégie précise.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "10 trades testés par pile ou face avec 40% de réussite globale dans l'exemple, et un ratio gain/risque de 2 pour 1",
+ "notes": {
+  "regles_exactes": [
+   "Prendre une position longue si le pile ou face donne 'heads' (01:12)",
+   "Prendre une position courte si le pile ou face donne 'tails' (01:15)",
+   "Fixer le stop loss à une distance suffisante de l'entrée (01:36)",
+   "Fixer le take profit à 2 fois la distance du stop loss, soit un ratio reward/risk de 2:1 (01:40)"
+  ],
+  "reglages": [
+   "Ratio Reward/Risk : 2 pour 1 (stop loss = X pips, take profit = 2X pips) (01:40)"
+  ],
+  "marches_et_unites": [
+   "EURUSD, GBPUSD, GBPJPY, USDCAD, USDCHF, AUDUSD, AUDCAD, CADJPY"
+  ],
+  "gestion_du_risque": [
+   "Risque par trade fixé avec un ratio de 2/1 (le gain potentiel est le double du risque)",
+   "Possibilité de risquer la moitié du montant pour ajuster le ratio (05:08)"
+  ],
+  "filtres_et_exceptions": [
+   "Privilégier les trades dans la direction de la tendance pour améliorer les performances (06:51)"
+  ],
+  "exemples_montres": [
+   "Trade 1: EURUSD, long sur pile, stop touché, perdu (04:18)",
+   "Trade 2: GBPUSD, short sur pile, stop touché, perdu (04:26)",
+   "Trade 3: GBPJPY, short sur pile, stop touché, perdu (04:32)",
+   "Trade 4: USDCAD, long sur pile, take profit touché, gagné (04:42)",
+   "Trade 5: USDCHF, long sur pile, take profit touché, gagné (04:58)",
+   "Trade 6: AUDUSD, short sur pile, stop touché (risque réduit de moitié), break-even (05:07)",
+   "Trade 7: USDCAD, short sur pile, stop touché, perdu (05:15)",
+   "Trade 8: AUDCAD, long sur pile, take profit touché, gagné (05:21)",
+   "Trade 9: GBPCAD, short sur pile, stop touché, perdu (05:29)",
+   "Trade 10: CADJPY, long sur pile, take profit touché, gagné (05:35)"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas trader sans money management, ce qui transforme le trader en 'canard en bois' (00:26)",
+   "Avoir un taux de réussite élevé ne garantit pas la rentabilité si le risque est supérieur au gain (06:45)"
+  ],
+  "conseils_generaux": [
+   "Le money management est la clé d'un trading réussi (00:21)",
+   "Penser en termes de probabilités et d'espérance mathématique plutôt que de se fier uniquement au taux de réussite (04:09)",
+   "Toujours préférer prendre des trades dans la direction de la tendance globale (06:51)"
+  ],
+  "idees_a_tester": [
+   "Tester des stratégies de trading combinées à un ratio reward/risk de 1.5/1 dans le sens de la tendance (07:08)"
+  ]
+ },
+ "strategies": [],
+ "video_id": "ywJbMaONTFg",
+ "titre_youtube": "Most Important Trading Video You Will Ever Watch - 10 Coins Toss",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:41Z"
+}

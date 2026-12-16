@@ -1,0 +1,185 @@
+{
+ "titre": "I taught my computer to trade with emotions (Beep Boop Indicator)",
+ "resume": "L'auteur teste un robot trader baptisé 'Bill the computer' programmé pour imiter les émotions d'un trader débutant (colère après les pertes entraînant une multiplication par 10 de la taille des positions). Après un premier test perdant sans filtre de tendance, un second test avec l'EMA 50 pendant la session Londres/New York s'avère profitable.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Deux tests menés : le test 1 (sans filtre de tendance) se solde par une perte de 753 USD ; le test 2 (filtré par EMA 50 et sessions Londres/New York) se solde par un gain de 532 USD (solde passé de 498,701.86 à 499,233.86 USD).",
+ "notes": {
+  "regles_exactes": [
+   "Entrée achat : deux barres vertes consécutives sur l'indicateur Beep Boop (histogramme MACD) [03:18]",
+   "Entrée vente : deux barres rouges consécutives sur l'indicateur Beep Boop [03:27]",
+   "Fermeture des positions achat : apparition de deux barres rouges sur Beep Boop [03:27]",
+   "Fermeture des positions vente : apparition de deux barres vertes sur Beep Boop [03:20]",
+   "Règle d'émotion : si la position est en perte depuis longtemps, le robot se met en colère et multiplie la taille de la position par 10 [02:50]",
+   "Filtre de tendance (test 2) : les achats ne sont pris que si le prix est au-dessus de la moyenne mobile exponentielle 50 périodes (EMA 50) [05:32]"
+  ],
+  "reglages": [
+   "Unité de temps : 1 minute [02:24]",
+   "Indicateur Beep Boop : histogramme MACD standard (version 1) [02:18]",
+   "Moyenne mobile : EMA 50 périodes [05:33]",
+   "Taille de position normale : 1 lot [03:52]",
+   "Taille de position en colère : 10 lots [03:48]"
+  ],
+  "marches_et_unites": [
+   "Marché : Forex (Euro / US Dollar et Australian Dollar / US Dollar montrés dans la vidéo)",
+   "Unité de temps : 1 minute"
+  ],
+  "gestion_du_risque": [
+   "Taille de base : 1 lot [03:52]",
+   "Risque accru en colère : 10 lots (multiplication par 10 de la taille) [02:50]",
+   "Pas de stop loss fixe ni de take profit fixe définis par algorithme, la sortie dépend entièrement des signaux inverses de l'indicateur Beep Boop"
+  ],
+  "filtres_et_exceptions": [
+   "Filtre de tendance (test 2) : ne prendre les achats que si le prix est au-dessus de l'EMA 50 [05:32]",
+   "Session de trading (test 2) : démarrage pendant le chevauchement des sessions de Londres et New York pour profiter d'une plus forte volatilité [05:41]"
+  ],
+  "exemples_montres": [
+   "Test 1 sur AUD/USD en 1 minute : solde de départ 498,526.86 USD, solde final 497,773.86 USD (perte de 753 USD) [04:03, 05:16]",
+   "Test 2 sur AUD/USD en 1 minute avec EMA 50 : solde de départ 498,701.86 USD, solde final 499,233.86 USD (gain de 532 USD) [06:44]"
+  ],
+  "erreurs_a_eviter": [
+   "Ne pas trader sans filtre de tendance (le test 1 sans EMA 50 a conduit à des pertes à cause du marché en range) [05:13]",
+   "Ne pas augmenter la taille des lots par colère après des pertes consécutives (comportement de débutant simulé par le robot) [02:49]"
+  ],
+  "conseils_generaux": [
+   "Gérer ses émotions en trading et éviter le 'revenge trading' (augmenter la taille de position pour se refaire après une perte)",
+   "Trader pendant les sessions à forte volatilité (chevauchement Londres/New York)"
+  ],
+  "idees_a_tester": [
+   "Coder un robot de trading qui réagit aux pertes en augmentant la taille des positions et tester l'impact de l'ajout d'un filtre de tendance EMA 50"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Beep Boop Strategy Test 2",
+   "marches_montres": [
+    "AUDUSD",
+    "EURUSD"
+   ],
+   "unite_de_temps": "1m",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 50,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 0.0
+   },
+   "objectif": {
+    "type": "aucun"
+   },
+   "sortie_achat": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "sortie_vente": [
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    },
+    {
+     "a": {
+      "ind": "macd_histo",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 1
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 5,
+   "manque": "La règle exacte de déclenchement de la colère (durée exacte en nombre de barres en perte avant multiplication par 10) n'est pas chiffrée précisément dans la vidéo, elle est basée sur un état de perte prolongée."
+  }
+ ],
+ "video_id": "87h2i57FFSY",
+ "titre_youtube": "I taught my computer to Trade with EMOTIONS!",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:41Z"
+}
