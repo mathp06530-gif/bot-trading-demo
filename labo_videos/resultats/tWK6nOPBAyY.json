@@ -1,0 +1,148 @@
+[
+ {
+  "video_id": "tWK6nOPBAyY",
+  "titre": "I took 300 TRADES to find the BEST Reward/Risk Ratio ",
+  "n": 0,
+  "nom": "Schaff Trend Cycle R:R Test",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Schaff Trend Cycle R:R Test",
+   "marches_montres": [
+    "AUD/JPY",
+    "EUR/JPY"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 10
+     },
+     "op": ">",
+     "b": 20
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "stoch_k",
+      "n": 10
+     },
+     "op": "<",
+     "b": 80
+    }
+   ],
+   "stop": {
+    "type": "atr",
+    "n": 14,
+    "mult": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Les paramètres exacts du Шафф Trend Cycle (MACD, cycles) ne sont pas explicitement chiffrés dans la vidéo, utilisation des valeurs par défaut."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 29829,
+    "moy_pct": -0.152,
+    "gagnants_pct": 38.6,
+    "total_R": -3618.5
+   },
+   "examen_2023_2026": {
+    "trades": 27337,
+    "moy_pct": -0.12,
+    "gagnants_pct": 39.3,
+    "total_R": -4081.1
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 167836,
+    "moy_pct": -0.169,
+    "gagnants_pct": 38.1,
+    "total_R": -19939.4
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 6428,
+      "moy_pct": -0.161,
+      "gagnants_pct": 38.3,
+      "total_R": -1000.5
+     },
+     "examen": {
+      "trades": 5305,
+      "moy_pct": -0.085,
+      "gagnants_pct": 40.7,
+      "total_R": -836.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 6849,
+      "moy_pct": -0.13,
+      "gagnants_pct": 39.4,
+      "total_R": -680.0
+     },
+     "examen": {
+      "trades": 5322,
+      "moy_pct": -0.102,
+      "gagnants_pct": 39.9,
+      "total_R": -701.9
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 3577,
+      "moy_pct": -0.141,
+      "gagnants_pct": 38.9,
+      "total_R": -285.9
+     },
+     "examen": {
+      "trades": 5683,
+      "moy_pct": -0.124,
+      "gagnants_pct": 39.4,
+      "total_R": -597.2
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 7005,
+      "moy_pct": -0.127,
+      "gagnants_pct": 38.9,
+      "total_R": -769.0
+     },
+     "examen": {
+      "trades": 5566,
+      "moy_pct": -0.121,
+      "gagnants_pct": 39.4,
+      "total_R": -965.7
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 5970,
+      "moy_pct": -0.204,
+      "gagnants_pct": 37.5,
+      "total_R": -883.1
+     },
+     "examen": {
+      "trades": 5461,
+      "moy_pct": -0.166,
+      "gagnants_pct": 37.3,
+      "total_R": -980.3
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

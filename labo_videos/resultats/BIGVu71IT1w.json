@@ -1,0 +1,143 @@
+[
+ {
+  "video_id": "BIGVu71IT1w",
+  "titre": "I Made A Trading Bot And Ran It For 1 HOUR Straight",
+  "n": 0,
+  "nom": "Trend Following sans indicateur (Bot Bill)",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Trend Following sans indicateur (Bot Bill)",
+   "marches_montres": [
+    "GBP/JPY",
+    "EUR/USD"
+   ],
+   "unite_de_temps": "1m",
+   "achat": [
+    {
+     "a": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 1
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 20
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "pct",
+    "valeur": 0.5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La condition exacte de détection de tendance n'est pas codée en détail mathématique dans la vidéo, l'auteur indique simplement qu'il choisit une paire en tendance haussière et ordonne au bot de prendre des trades longs."
+  },
+  "resultat": {
+   "unite": "1m",
+   "developpement_2018_2022": {
+    "trades": 324803,
+    "moy_pct": -0.11,
+    "gagnants_pct": 49.0,
+    "total_R": -71152.0
+   },
+   "examen_2023_2026": {
+    "trades": 260465,
+    "moy_pct": -0.106,
+    "gagnants_pct": 49.4,
+    "total_R": -55077.9
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 1869532,
+    "moy_pct": -0.11,
+    "gagnants_pct": 49.1,
+    "total_R": -410294.8
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 37613,
+      "moy_pct": -0.11,
+      "gagnants_pct": 49.0,
+      "total_R": -8256.3
+     },
+     "examen": {
+      "trades": 27975,
+      "moy_pct": -0.099,
+      "gagnants_pct": 50.0,
+      "total_R": -5566.9
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 55587,
+      "moy_pct": -0.105,
+      "gagnants_pct": 49.5,
+      "total_R": -11671.4
+     },
+     "examen": {
+      "trades": 45123,
+      "moy_pct": -0.105,
+      "gagnants_pct": 49.5,
+      "total_R": -9455.1
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 101237,
+      "moy_pct": -0.111,
+      "gagnants_pct": 48.9,
+      "total_R": -22535.2
+     },
+     "examen": {
+      "trades": 86508,
+      "moy_pct": -0.107,
+      "gagnants_pct": 49.3,
+      "total_R": -18467.3
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 57528,
+      "moy_pct": -0.11,
+      "gagnants_pct": 49.0,
+      "total_R": -12700.2
+     },
+     "examen": {
+      "trades": 34958,
+      "moy_pct": -0.103,
+      "gagnants_pct": 49.7,
+      "total_R": -7183.3
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 72838,
+      "moy_pct": -0.11,
+      "gagnants_pct": 49.0,
+      "total_R": -15988.9
+     },
+     "examen": {
+      "trades": 65901,
+      "moy_pct": -0.109,
+      "gagnants_pct": 49.1,
+      "total_R": -14405.3
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

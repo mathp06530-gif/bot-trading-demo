@@ -1,0 +1,190 @@
+[
+ {
+  "video_id": "oa-IMY89OE4",
+  "titre": "Exposing Binary Options Trading (with DATA)",
+  "n": 0,
+  "nom": "MACD Crossover with 200 EMA",
+  "fidelite": 4,
+  "strategie": {
+   "nom": "MACD Crossover with 200 EMA",
+   "marches_montres": [
+    "EUR/USD"
+   ],
+   "unite_de_temps": "1m",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "n": 0,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "ema",
+      "n": 200,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    }
+   ],
+   "stop": {
+    "type": "pct",
+    "valeur": 1.0
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Paramètres exacts du stop loss non chiffrés dans la vidéo, utilisation d'un ratio 1.5:1 mentionné."
+  },
+  "resultat": {
+   "unite": "1m",
+   "developpement_2018_2022": {
+    "trades": 41165,
+    "moy_pct": -0.09,
+    "gagnants_pct": 40.4,
+    "total_R": -3688.2
+   },
+   "examen_2023_2026": {
+    "trades": 36830,
+    "moy_pct": -0.081,
+    "gagnants_pct": 40.8,
+    "total_R": -2978.2
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 284424,
+    "moy_pct": -0.107,
+    "gagnants_pct": 39.7,
+    "total_R": -30520.4
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 5158,
+      "moy_pct": -0.11,
+      "gagnants_pct": 39.6,
+      "total_R": -568.8
+     },
+     "examen": {
+      "trades": 4107,
+      "moy_pct": -0.066,
+      "gagnants_pct": 41.3,
+      "total_R": -272.0
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 7420,
+      "moy_pct": -0.098,
+      "gagnants_pct": 40.1,
+      "total_R": -727.0
+     },
+     "examen": {
+      "trades": 6600,
+      "moy_pct": -0.069,
+      "gagnants_pct": 41.2,
+      "total_R": -458.3
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 12211,
+      "moy_pct": -0.08,
+      "gagnants_pct": 40.8,
+      "total_R": -977.4
+     },
+     "examen": {
+      "trades": 11904,
+      "moy_pct": -0.082,
+      "gagnants_pct": 40.7,
+      "total_R": -975.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 7318,
+      "moy_pct": -0.062,
+      "gagnants_pct": 41.5,
+      "total_R": -453.6
+     },
+     "examen": {
+      "trades": 5206,
+      "moy_pct": -0.078,
+      "gagnants_pct": 40.9,
+      "total_R": -405.2
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 9058,
+      "moy_pct": -0.106,
+      "gagnants_pct": 39.8,
+      "total_R": -961.4
+     },
+     "examen": {
+      "trades": 9013,
+      "moy_pct": -0.096,
+      "gagnants_pct": 40.2,
+      "total_R": -867.8
+     }
+    }
+   },
+   "verdict": "rejetée"
+  }
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "video_id": "zlVX_2WWhBE",
+  "titre": "Easiest Way To Trade Breakouts Like A PRO",
+  "n": 0,
+  "nom": "Pullback Breakout Strategy",
+  "fidelite": 3,
+  "strategie": {
+   "nom": "Pullback Breakout Strategy",
+   "marches_montres": [
+    "EURUSD"
+   ],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 2.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La stratégie est conceptuelle et basée sur l'action des prix et des pullbacks après cassure, nécessitant une discrétion visuelle et une analyse multi-timeframe."
+  },
+  "resultat": {
+   "unite": "1h",
+   "developpement_2018_2022": {
+    "trades": 2080,
+    "moy_pct": 0.43,
+    "gagnants_pct": 37.2,
+    "total_R": 180.9
+   },
+   "examen_2023_2026": {
+    "trades": 2102,
+    "moy_pct": -0.158,
+    "gagnants_pct": 34.1,
+    "total_R": -62.8
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 12706,
+    "moy_pct": -0.195,
+    "gagnants_pct": 32.7,
+    "total_R": -592.8
+   },
+   "marches_positifs_dev": 5,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 438,
+      "moy_pct": 0.415,
+      "gagnants_pct": 37.4,
+      "total_R": 39.4
+     },
+     "examen": {
+      "trades": 426,
+      "moy_pct": -0.171,
+      "gagnants_pct": 34.5,
+      "total_R": -10.5
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 541,
+      "moy_pct": 0.353,
+      "gagnants_pct": 37.5,
+      "total_R": 52.6
+     },
+     "examen": {
+      "trades": 413,
+      "moy_pct": -0.1,
+      "gagnants_pct": 33.7,
+      "total_R": -16.5
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 327,
+      "moy_pct": 0.531,
+      "gagnants_pct": 34.6,
+      "total_R": 5.7
+     },
+     "examen": {
+      "trades": 478,
+      "moy_pct": -0.257,
+      "gagnants_pct": 33.1,
+      "total_R": -23.1
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 514,
+      "moy_pct": 0.302,
+      "gagnants_pct": 36.0,
+      "total_R": 25.7
+     },
+     "examen": {
+      "trades": 529,
+      "moy_pct": -0.119,
+      "gagnants_pct": 34.6,
+      "total_R": -14.5
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 260,
+      "moy_pct": 0.743,
+      "gagnants_pct": 41.5,
+      "total_R": 57.5
+     },
+     "examen": {
+      "trades": 256,
+      "moy_pct": -0.122,
+      "gagnants_pct": 34.8,
+      "total_R": 1.7
+     }
+    }
+   },
+   "verdict": "tient en dev, rate l'examen"
+  }
+ }
+]

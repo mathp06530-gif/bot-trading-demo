@@ -1,6 +1,6 @@
 # Toutes les notes prises par Gemini, par thème
 
-## Regles exactes (728)
+## Regles exactes (990)
 
 - 01:23 Acheter quand le SMA 9 croise au-dessus du SMA 21  _(vidéo --AkI5rmtg4)_
 - 01:30 Vendre quand le SMA 9 croise au-dessous du SMA 21  _(vidéo --AkI5rmtg4)_
@@ -21,6 +21,31 @@
 - 02:40 : En tendance haussière (prix > 200 EMA), acheter quand %B croise au-dessus de 100%.  _(vidéo -0FL0l6nk-w)_
 - 02:48 : En tendance baissière (prix < 200 EMA), vendre quand %B croise en dessous de 0%.  _(vidéo -0FL0l6nk-w)_
 - 03:00 : En tendance haussière, utiliser le pullback et placer le stop loss en dessous. En tendance baissière, placer le stop loss au-dessus du pullback.  _(vidéo -0FL0l6nk-w)_
+- 01:58 : Prompt donné à l'IA : 'I'm going to give you screenshots of trading charts. You tell me which direction the price is more likely to go next, up or down. Think of it like a trade entry direction. Just answer in the following format: Direction: Long/Short, Stoploss: Narrow or Wide or above/below some price structure you see, Reward/Risk Ratio: I want to use a fixed 1.5 to 1 Reward Risk Ratio, Reason: Also give a short Reason for taking that direction trade.'  _(vidéo -TyXUqMDdik)_
+- 02:21 : L'IA préconise de positionner le stop loss au-delà du swing high ou swing low récent, ou à l'extérieur des zones de consolidation identifiées.  _(vidéo -TyXUqMDdik)_
+- 02:00 : Ratio risque/rendement fixe de 1:1,5 pour chaque trade.  _(vidéo -TyXUqMDdik)_
+- Achat (position longue) : Quand le prix casse au-dessus du plus haut des 2 derniers (ou 30 derniers) jours (03:35, 06:12)  _(vidéo -Yt1hOfKrYY)_
+- Vente (position courte) : Quand le prix casse en dessous du plus bas des 2 derniers (ou 30 derniers) jours (03:41, 06:27)  _(vidéo -Yt1hOfKrYY)_
+- Sortie d'un achat : Quand le prix casse le plus bas des 15 derniers jours (06:23)  _(vidéo -Yt1hOfKrYY)_
+- Sortie d'une vente : Quand le prix casse le plus haut des 15 derniers jours (06:40)  _(vidéo -Yt1hOfKrYY)_
+- 1. Ne pas trader tous les jours (00:43)  _(vidéo -glVKXwK0Vs)_
+- 2. Ecrire des regles d'entree exactes et detaillees (02:11)  _(vidéo -glVKXwK0Vs)_
+- 3. Connaitre ses raisons avant l'entree (03:55)  _(vidéo -glVKXwK0Vs)_
+- 4. Connaitre son win rate par le backtest (04:24)  _(vidéo -glVKXwK0Vs)_
+- 5. Ne pas perdre gros apres 100 trades (gestion du risque et emotions) (05:23)  _(vidéo -glVKXwK0Vs)_
+- 6. Prendre des screenshots et analyser les patterns gagnants/perdants (06:04)  _(vidéo -glVKXwK0Vs)_
+- 7. Suivre ses trades dans un tableur (Excel) (06:36)  _(vidéo -glVKXwK0Vs)_
+- 8. Utiliser un graphe de profits dans Excel (07:27)  _(vidéo -glVKXwK0Vs)_
+- 9. Accepter les pertes annuelles (08:29)  _(vidéo -glVKXwK0Vs)_
+- 10. Ne pas essayer de controller le marche (09:14)  _(vidéo -glVKXwK0Vs)_
+- 11. Gerer le risque d'un Black Swan Event (11:03)  _(vidéo -glVKXwK0Vs)_
+- 12. Ne pas trader par vengeance ou hindsight (11:39)  _(vidéo -glVKXwK0Vs)_
+- 13. Ne pas viser systematiquement de 'big fat profit' (12:28)  _(vidéo -glVKXwK0Vs)_
+- 14. Etre ennuye en trading (absence d'emotion excessive) (13:12)  _(vidéo -glVKXwK0Vs)_
+- 15. Deplacer le stop-loss uniquement dans le sens de l'entree (13:44)  _(vidéo -glVKXwK0Vs)_
+- 16. Avoir des objectifs realistes (14:04)  _(vidéo -glVKXwK0Vs)_
+- 17. Ne pas changer d'indicateurs trop souvent (14:51)  _(vidéo -glVKXwK0Vs)_
+- 18. S'adapter aux nouveaux marches (15:27)  _(vidéo -glVKXwK0Vs)_
 - 00:26 - Règle MACD (Point 1) : Identifier une tendance haussière, attendre que les lignes du MACD passent sous le niveau zéro (pullback), puis attendre un croisement haussier du MACD sous zéro pour acheter.  _(vidéo -rTKojF388M)_
 - 00:51 - Règle ATR (Point 2) : Ajouter la valeur de l'ATR (période 14 montrée) à la distance du stop-loss pour éviter de se faire sortir prématurément par le bruit de marché.  _(vidéo -rTKojF388M)_
 - 03:20 - Règle Breakout (Point 9 et 10) : Les cassures de range échouent dans la majorité des cas ; ne trader les cassures de résistance que dans le sens d'une tendance haussière établie.  _(vidéo -rTKojF388M)_
@@ -41,6 +66,9 @@
 - Fixer le stop-loss sous le swing bas ou sous la résistance/support (07:05)  _(vidéo 1Dt-5dEO7qA)_
 - Ne pas forcer un ratio 1.5:1 rigide si la résistance est proche ; placer le take-profit avant le prochain point de retournement (swing high/resistance) (07:03)  _(vidéo 1Dt-5dEO7qA)_
 - Déplacer le stop-loss au break-even en cas de consolidation après l'entrée pour ne pas perdre d'argent (08:06)  _(vidéo 1Dt-5dEO7qA)_
+- Entrer en Achat (Bullish Engulfing) lorsque le pattern d'avalement haussier se produit (00:52)  _(vidéo 1FvG-B0lh0g)_
+- Entrer en Vente (Bearish Engulfing) lorsque le pattern d'avalement baissier se produit (00:52)  _(vidéo 1FvG-B0lh0g)_
+- Filtrer les trades avec la tendance ou une zone de support/résistance pour améliorer la réussite (00:30, 03:13)  _(vidéo 1FvG-B0lh0g)_
 - 02:29 - Entrée Achat : Le RSI croise au-dessus du niveau 70 ET le Supertrend indique une tendance haussière (prix au-dessus du Supertrend).  _(vidéo 1eRYKQYRUro)_
 - 02:38 - Entrée Vente : Le RSI croise en dessous du niveau 30 ET le Supertrend indique une tendance baissière (prix en dessous du Supertrend).  _(vidéo 1eRYKQYRUro)_
 - 03:12 - Stop Loss Achat : Placé en dessous de la ligne du Supertrend.  _(vidéo 1eRYKQYRUro)_
@@ -98,6 +126,9 @@
 - Bullish Harami (07:08): Grande bougie rouge suivie d'une petite bougie verte contenue dedans.  _(vidéo 2hssshGIlp4)_
 - Harami Cross (07:16): Variante du Harami où la bougie « bébé » est un doji.  _(vidéo 2hssshGIlp4)_
 - Inverted Hammer (07:27): Marteau inversé (petit corps en bas, longue ombre en haut).  _(vidéo 2hssshGIlp4)_
+- 00:13 - Ne pas garder de position swing courte sur une action individuelle juste avant une annonce d'résultats/earnings.  _(vidéo 3lo5H8WWskU)_
+- 00:38 - Préférer le swing trading sur les grands indices boursiers plutôt que sur les actions individuelles pour réduire le risque d'ouverture en gap.  _(vidéo 3lo5H8WWskU)_
+- 02:37 - Toujours appliquer une gestion du risque rigoureuse en gardant à l'esprit la possibilité d'un gap défavorable.  _(vidéo 3lo5H8WWskU)_
 - Identifier un swing bas et un swing haut dans une tendance haussière (00:48)  _(vidéo 3tukchKXQLc)_
 - Tracer l'outil de Fibonacci du swing low au swing high (01:06)  _(vidéo 3tukchKXQLc)_
 - Attendre que le prix se replie sur un niveau de Fibonacci (23.6%, 38.2%, 50%, 61.8%, 78.6%) (01:14)  _(vidéo 3tukchKXQLc)_
@@ -120,13 +151,49 @@
 - 02:21: When the RSI line crosses below the oversold level of 30, it's a short entry signal, only if the entry candle is below the cloud.  _(vidéo 4SslOXhsn6Q)_
 - 02:30: Stop loss goes above the pullback of the trend.  _(vidéo 4SslOXhsn6Q)_
 - 02:33: Taking short trades only below the red cloud, and long trades only above the green cloud.  _(vidéo 4SslOXhsn6Q)_
+- Trade with the trend, look for a pullback of a trend (00:20)  _(vidéo 5Hrgdv81kiw)_
+- Avoid chart where price looks like a mess, smooth price action is easier to read (01:50)  _(vidéo 5Hrgdv81kiw)_
+- Trade during Asian range, London and US sessions (03:30)  _(vidéo 5Hrgdv81kiw)_
+- Take trades where people are interested in buying and selling, near support and demand zones (03:56)  _(vidéo 5Hrgdv81kiw)_
+- Use other indicators like candlestick patterns and multi-timeframe analysis (07:17)  _(vidéo 5Hrgdv81kiw)_
 - Entrée en achat (Buy) lorsque le prix ou l'indicateur %B dépasse la bande supérieure ou déclenche une cassure à l'achat (01:32)  _(vidéo 5Iz8YQuQ_E4)_
 - La stratégie teste les signaux pris sur le breakout de 100 et 0 (02:08)  _(vidéo 5Iz8YQuQ_E4)_
+- Reinvestir les profits (compounding) quand le compte augmente (02:44)  _(vidéo 5Uu1p3tB4p8)_
+- Risquer 2% de la taille du compte actuel (02:44)  _(vidéo 5Uu1p3tB4p8)_
+- Reduire la taille de position lorsque le compte diminue (03:00)  _(vidéo 5Uu1p3tB4p8)_
+- Methode testée 1 : Aucun ajustement après une perte, risque fixe sur le capital initial (04:16)  _(vidéo 5Uu1p3tB4p8)_
+- Methode testée 2 : Réduction de la position après une perte (risque de 1% du capital actuel) (04:36)  _(vidéo 5Uu1p3tB4p8)_
+- Methode testée 3 : Compounding et ajustement après chaque trade (07:22)  _(vidéo 5Uu1p3tB4p8)_
+- Entrer en position uniquement si la tendance de l'unité de temps d'entrée (5 minutes) correspond à la tendance des unités de temps supérieures (00:30)  _(vidéo 5l1cxfF0H7Q)_
+- Utiliser le Trend Finder Tool pour vérifier l'alignement des tendances multi-timeframes (00:23)  _(vidéo 5l1cxfF0H7Q)_
+- Autour de 70% des traders quittent le trading dans les 12 mois (00:01)  _(vidéo 5ztE1s1QrZE)_
+- 90% ne durent pas plus de 3 ans sur le marché (00:08)  _(vidéo 5ztE1s1QrZE)_
+- 89% des traders perdent de l'argent en options et futures (00:46)  _(vidéo 5ztE1s1QrZE)_
+- La plupart des traders qui font du day trading perdent environ 50% de leurs profits en frais de courtage et autres charges (00:54)  _(vidéo 5ztE1s1QrZE)_
+- Un trader a besoin d'au moins 1000 heures de trading en live pour obtenir des résultats constants (08:45)  _(vidéo 5ztE1s1QrZE)_
+- 01:07 Fix stop-loss and profit target for beginner traders, switch to advanced trade management methods for higher probability of making more money  _(vidéo 65EjO2MGz-U)_
+- 01:44 Move stoploss below the candle that is making the new high (aggressive stoploss trailing technique)  _(vidéo 65EjO2MGz-U)_
+- 03:35 Use the ATR indicator to set the stop loss when price movement is noisy  _(vidéo 65EjO2MGz-U)_
+- 04:31 Take partial profit (e.g. 25%) as the trade moves higher and move your stoploss to breakeven when price reaches 1:1 reward-to-risk ratio  _(vidéo 65EjO2MGz-U)_
 - Ne pas prendre de trades avec des entrées confuses (01:17)  _(vidéo 6DE_eEMfOP8)_
 - Ne pas prendre de trades si le prix a déjà fait un grand mouvement (01:52)  _(vidéo 6DE_eEMfOP8)_
 - Placer le stop loss au-dessus ou en dessous du pullback de la tendance (03:13)  _(vidéo 6DE_eEMfOP8)_
 - Ne pas trader si la moyenne mobile est plate (04:57)  _(vidéo 6DE_eEMfOP8)_
 - Utiliser l'analyse multi-timeframe pour identifier les points d'entrée (05:22)  _(vidéo 6DE_eEMfOP8)_
+- 00:36 - Rang 10 (D Tier) : Le volume (utilisé uniquement comme confirmation secondaire, n'aide que très peu).  _(vidéo 6d-MoXFsphg)_
+- 01:00 - Rang 9 (A Tier) : Price Action (lecture des swing highs, swing lows et structures de marché directement sur les bougies).  _(vidéo 6d-MoXFsphg)_
+- 01:24 - Rang 8 (C Tier) : Indicateurs techniques (utiles mais insuffisants à eux seuls sans la lecture du prix).  _(vidéo 6d-MoXFsphg)_
+- 01:50 - Rang 7 (A Tier) : Analyse fondamentale (calendrier économique, CPI, taux d'inflation pour comprendre les vrais moteurs du marché).  _(vidéo 6d-MoXFsphg)_
+- 02:15 - Rang 6 (D Tier) : Taux de réussite élevé / Win Rate (rechercher un haut taux de réussite est une perte de temps sans une bonne gestion du risque).  _(vidéo 6d-MoXFsphg)_
+- 02:43 - Rang 5 (A Tier) : Suivi de tendance / Trading avec la tendance (prendre des trades uniquement dans le sens de la tendance principale).  _(vidéo 6d-MoXFsphg)_
+- 03:08 - Rang 4 (A Tier) : Adaptation aux conditions de marché (savoir identifier les marchés hachés et s'abstenir de trader).  _(vidéo 6d-MoXFsphg)_
+- 03:30 - Rang 3 (B Tier) : Checklist d'entrée et Journal de trading (définir des règles strictes avant chaque trade et tout enregistrer sur Excel).  _(vidéo 6d-MoXFsphg)_
+- 04:03 - Rang 2 (S Tier) : Données de probabilités / Backtesting (baser toutes ses décisions sur des données statistiques vérifiées sur au moins 100 trades).  _(vidéo 6d-MoXFsphg)_
+- 04:28 - Rang 1 (S Tier) : Money Management et Gestion du risque (gérer scrupuleusement le risque sur chaque trade et ajuster la taille de position).  _(vidéo 6d-MoXFsphg)_
+- Passer de petites unités de temps (1min à 15min) à 4 heures et plus (4H à 1 Jour) [00:20]  _(vidéo 6kk3Gvs0OIU)_
+- Ne plus prendre un trade uniquement basé sur l'entrée technique, mais analyser d'abord le marché (pourquoi il bouge, news, support/résistance) [02:40]  _(vidéo 6kk3Gvs0OIU)_
+- Réduire le nombre de trades par jour pour n'entrer que sur des setups de haute qualité validés par des analyses approfondies [03:28]  _(vidéo 6kk3Gvs0OIU)_
+- Combiner l'analyse technique et l'analyse fondamentale (news, grands événements macroéconomiques) [04:02]  _(vidéo 6kk3Gvs0OIU)_
 - 01:51 : La stratégie d'achat comporte trois étapes principales.  _(vidéo 6o6mwZ0rPaY)_
 - 01:55 : Première étape : Le prix de clôture doit être au-dessus de la moyenne mobile à 200 périodes.  _(vidéo 6o6mwZ0rPaY)_
 - 02:00 : Deuxième étape : L'indicateur MACD doit réaliser un croisement haussier (ligne MACD croisant au-dessus du signal) en dessous du niveau zéro.  _(vidéo 6o6mwZ0rPaY)_
@@ -145,12 +212,20 @@
 - 02:23 - Quand la news arrive, le prix déclenche l'un des ordres d'entrée  _(vidéo 7mXUy5NOJEo)_
 - 02:26 - Fermer l'ordre non déclenché et le transformer en stop-loss  _(vidéo 7mXUy5NOJEo)_
 - 02:37 - Maintenir le trade pendant 4 heures après la publication de la news  _(vidéo 7mXUy5NOJEo)_
+- Regarder si une bougie haussière avale la bougie précédente (Bullish Engulfing) pour acheter à l'ouverture de la bougie suivante, ou baissière (Bearish Engulfing) pour vendre (00:12)  _(vidéo 7u7lgWolC6M)_
+- Filtrer les patterns avec des niveaux de support et de résistance ou d'autres indicateurs pour espérer de meilleurs résultats (01:04)  _(vidéo 7u7lgWolC6M)_
 - 00:12 : Les gourous du trading affirment que les UT supérieures offrent un taux de réussite 'magique' et que les petites UT ont des résultats médiocres.  _(vidéo 84vNytBORN8)_
 - 01:23 : Test comparatif de plusieurs indicateurs techniques : MACD, RSI, Supertrend, Parabolic SAR et une stratégie aléatoire (1 trade sur 100).  _(vidéo 84vNytBORN8)_
 - 02:23 : Calcul de la médiane des taux de réussite par timeframe pour neutraliser les anomalies d'un indicateur isolé.  _(vidéo 84vNytBORN8)_
 - 04:52 : Découverte majeure : sur le Forex, lorsque l'on teste à la fois les achats et les ventes (long et short), l'augmentation du taux de réussite avec l'UT disparaît complètement.  _(vidéo 84vNytBORN8)_
 - 06:14 : Sur les marchés actions/indices (S&P 500, QQQ, Dow Jones, Nifty 50, Apple), le taux de réussite augmente nettement et régulièrement avec la hausse de l'UT, principalement sur les trades acheteurs (longs).  _(vidéo 84vNytBORN8)_
 - 07:24 : Règle pratique pour débutant : sur les actions et indices, se concentrer uniquement sur les signaux d'achat (longs) sur des unités de temps moyennes à élevées (1h, 4h, 1D) pour profiter du drift haussier naturel du marché.  _(vidéo 84vNytBORN8)_
+- Entrée achat : deux barres vertes consécutives sur l'indicateur Beep Boop (histogramme MACD) [03:18]  _(vidéo 87h2i57FFSY)_
+- Entrée vente : deux barres rouges consécutives sur l'indicateur Beep Boop [03:27]  _(vidéo 87h2i57FFSY)_
+- Fermeture des positions achat : apparition de deux barres rouges sur Beep Boop [03:27]  _(vidéo 87h2i57FFSY)_
+- Fermeture des positions vente : apparition de deux barres vertes sur Beep Boop [03:20]  _(vidéo 87h2i57FFSY)_
+- Règle d'émotion : si la position est en perte depuis longtemps, le robot se met en colère et multiplie la taille de la position par 10 [02:50]  _(vidéo 87h2i57FFSY)_
+- Filtre de tendance (test 2) : les achats ne sont pris que si le prix est au-dessus de la moyenne mobile exponentielle 50 périodes (EMA 50) [05:32]  _(vidéo 87h2i57FFSY)_
 - Achat (04:19) : la ligne des lèvres croise au-dessus de la mâchoire et des dents, et le prix est au-dessus de toutes les 3 lignes de l'Alligator.  _(vidéo 8A0yF3OPeWE)_
 - Vente (04:28) : la ligne des lèvres croise en dessous de toutes les autres lignes, et le prix est en dessous des lignes de l'Alligator.  _(vidéo 8A0yF3OPeWE)_
 - Identifier les points de retournement majeurs sur l'unité de temps 1 jour (02:36)  _(vidéo 8BCsRau0d1o)_
@@ -171,6 +246,13 @@
 - 02:57 - Signal d'achat : prendre position à la clôture de la première bougie qui clôture au-dessus de la bande de Bollinger supérieure (ou lorsque %B > 1.0).  _(vidéo 8_QWC2KzRUA)_
 - 03:11 - Stop Loss : placé sous le dernier creux de swing / pullback de la tendance.  _(vidéo 8_QWC2KzRUA)_
 - 03:18 - Objectif de profit : 1,5 fois la distance du Stop Loss (Ratio R/R = 1,5).  _(vidéo 8_QWC2KzRUA)_
+- Ne pas utiliser aveuglément des risk/reward élevés (ex: 1:2 ou 1:5) sans vérifier que le taux de réussite reste viable (00:19)  _(vidéo 9IzooO8323M)_
+- Éviter les time-frames extrêmement faibles (comme 1 minute) sur le forex en raison du bruit de marché (01:54)  _(vidéo 9IzooO8323M)_
+- Ne pas trader les simples cassures de support/résistance horizontaux sans confirmation (ex: retest) (02:43)  _(vidéo 9IzooO8323M)_
+- Ne pas utiliser les cassures de trendlines comme signal d'entrée en tendance (03:50)  _(vidéo 9IzooO8323M)_
+- 01:21: Tracer un support horizontal sur le graphique pour identifier un niveau d'achat.  _(vidéo 9KY7lmMsVMs)_
+- 01:43: Vendre/acheter une grande quantité (ex. 2 millions) sur un niveau technique évident pour provoquer une réaction du marché.  _(vidéo 9KY7lmMsVMs)_
+- 07:16: Surveiller la baisse soudaine du taux de réussite dans le graphique de profits pour détecter un changement de marché.  _(vidéo 9KY7lmMsVMs)_
 - Fibonacci : ne pas trader uniquement sur les niveaux fibo (01:00)  _(vidéo A0J9ThN0YGo)_
 - Ichimoku : filtrer les faux/mauvais marchés, montrer où le prix trend, donner un point d'entrée (01:28)  _(vidéo A0J9ThN0YGo)_
 - Stochastique : entrées sur retournements, mais faux signaux fréquents (taux de réussite ~41% sur 100 trades) (01:48)  _(vidéo A0J9ThN0YGo)_
@@ -220,6 +302,8 @@
 - Vente (Stratégie de base zéro line cross) : L'Awesome Oscillator croise en dessous de la ligne zéro (02:51)  _(vidéo A3xnEIAXvvE)_
 - Achat (Modifié EMA 200) : L'Awesome Oscillator croise au-dessus de la ligne zéro ET la bougie d'entrée est au-dessus de l'EMA 200 ET stop loss en dessous du pullback (03:23)  _(vidéo A3xnEIAXvvE)_
 - Vente (Modifié EMA 200) : L'Awesome Oscillator croise en dessous de la ligne zéro ET la bougie d'entrée est en dessous de l'EMA 200 ET stop loss au-dessus du pullback (03:32)  _(vidéo A3xnEIAXvvE)_
+- Sortie d'un trade long lorsque le prix clôture en dessous de la DEMA (02:30)  _(vidéo AcsEPgD64cA)_
+- Sortie d'un trade short lorsque le prix croise et clôture au dessus de la DEMA (02:36)  _(vidéo AcsEPgD64cA)_
 - 00:06 : La règle classique des 1% de risque peut conduire à détruire son compte si l'on ne possède pas d'avantage statistique.  _(vidéo AwLyX1ZbOhE)_
 - 01:34 : Erreur du trader débutant qui double sa mise (risquer 50$ sur un compte de 100$) pour tenter de refaire ses pertes en un seul trade (revenge trading).  _(vidéo AwLyX1ZbOhE)_
 - 04:28 : Les 3 facteurs clés de l'espérance mathématique : 1) Le ratio Risque/Rendement (Reward to Risk). 2) Le taux de gain (Win Rate). 3) Le pourcentage de risque par trade.  _(vidéo AwLyX1ZbOhE)_
@@ -232,6 +316,12 @@
 - 01:26 - Filtre macro (bon marché) : Sur le graphique journalier (1D), le prix doit rester au-dessus de la 9 EMA et former des plus hauts/plus bas plus hauts  _(vidéo B7jrlVeis6k)_
 - 02:54 - Le Stop Loss est placé sous le dernier plus bas du pullback (creux de la tendance)  _(vidéo B7jrlVeis6k)_
 - 02:57 - Le Take Profit est fixé à 1.5 fois la distance du Stop Loss (Ratio Risk/Reward 1.5:1)  _(vidéo B7jrlVeis6k)_
+- Prendre des trades uniquement pendant la session de New York et Londres (01:44)  _(vidéo BIGVu71IT1w)_
+- Ne pas utiliser de stratégie d'indicateur mais uniquement le sens de la tendance et la gestion du risque (00:47)  _(vidéo BIGVu71IT1w)_
+- Premier test : 100 trades aléatoires sur 10 paires différentes, un trade toutes les 5 minutes (01:28)  _(vidéo BIGVu71IT1w)_
+- Deuxième test : 100 trades inversés sur des paires corrélées (USD sur le même côté) (03:44)  _(vidéo BIGVu71IT1w)_
+- Troisième test : 100 trades dans le sens de la tendance (tendance haussière sur GBP/JPY) sur 1 minute (04:40)  _(vidéo BIGVu71IT1w)_
+- Quatrième test : 200 trades simultanés dans le sens de la tendance sur deux paires (GBP/JPY et EUR/USD) avec un risque inférieur à 1% par trade (06:30)  _(vidéo BIGVu71IT1w)_
 - 01:18 - Pour éviter de prendre des positions vendeuses dans une tendance haussière long terme, utiliser l'EMA 200.  _(vidéo BnOo3BbtPRo)_
 - 01:24 - Règle d'achat : si le prix est au-dessus de l'EMA 200, on achète uniquement lorsque le SuperTrend passe en tendance haussière (ligne verte sous le prix).  _(vidéo BnOo3BbtPRo)_
 - 01:28 - Le Stop Loss est placé au niveau de la ligne du SuperTrend.  _(vidéo BnOo3BbtPRo)_
@@ -246,6 +336,9 @@
 - Filtre de tendance : le prix doit être au-dessus de la moyenne mobile exponentielle 200 périodes (EMA 200) (03:15)  _(vidéo CHZjILOv_Mo)_
 - Règle 1 : La prix est-il au-dessus de la 200 EMA ? Si oui, appuyer sur le bouton, sinon ne rien faire (04:12)  _(vidéo CRY6p13okSw)_
 - Règle 2 : L'indicateur donne-t-il un signal ? Si oui, appuyer sur le bouton pour voir la règle suivante (04:30)  _(vidéo CRY6p13okSw)_
+- Entrer en position d'achat (Cross Buy) lorsque l'EMA 9 croise au-dessus de l'EMA 21 (01:08)  _(vidéo E62-o3OXBEQ)_
+- Fixer le profit target à un mouvement de prix de 1% (01:10)  _(vidéo E62-o3OXBEQ)_
+- Ne pas utiliser de stop-loss (01:18)  _(vidéo E62-o3OXBEQ)_
 - Quand la 50 SMA croise au-dessus de la 200 SMA, c'est un signal d'achat (01:23)  _(vidéo EAMe9As-0z4)_
 - Quand la 50 SMA croise en dessous de la 200 SMA, c'est un signal de vente (01:31)  _(vidéo EAMe9As-0z4)_
 - Filtre de la stratégie modifiée : acheter uniquement quand la bougie est complètement au-dessus de la 200 SMA lors du croisement (02:30)  _(vidéo EAMe9As-0z4)_
@@ -264,6 +357,10 @@
 - Achat : Chaikin Oscillator croise au-dessus de 0 ET prix au-dessus de l'EMA 200 (02:12, 03:08)  _(vidéo FGZVQwR9SuQ)_
 - Vente : Chaikin Oscillator croise au-dessous de 0 ET prix au-dessous de l'EMA 200 (02:17, 03:19)  _(vidéo FGZVQwR9SuQ)_
 - Condition supplémentaire : La bougie entière doit être au-dessus ou au-dessous de l'EMA 200 (03:30)  _(vidéo FGZVQwR9SuQ)_
+- 00:20 : Prise de position opposée au signal normal généré par l'indicateur Aroon (ex. Vente à découvert lorsqu'un signal d'Achat Aroon apparaît, et vice versa).  _(vidéo Fwr0p31Hezs)_
+- 00:43 : Ratio risque/rendement fixé à 1.5 pour 1 (objectif 150$, stop 100$).  _(vidéo Fwr0p31Hezs)_
+- 02:13 : Test de 100 trades opposés dans un marché fortement haussier/tendance extrême.  _(vidéo Fwr0p31Hezs)_
+- 02:58 : Test de 100 trades opposés dans un marché très mauvais / consolidant / choppy.  _(vidéo Fwr0p31Hezs)_
 - Achat : Le Supertrend passe sous le prix et change de couleur (vert) (02:11)  _(vidéo GKNVmb82IfE)_
 - Vente : Le Supertrend passe au-dessus du prix et change de couleur (rouge) (02:23)  _(vidéo GKNVmb82IfE)_
 - Filtre : N'acheter que si le prix est au-dessus de l'EMA 200 (04:12)  _(vidéo GKNVmb82IfE)_
@@ -307,6 +404,8 @@
 - Règle 3 : Ne pas ignorer les setups de support/résistance, mais sortir rapidement quand la pression acheteuse/vendeuse diminue (04:30)  _(vidéo IpSlHWMGgY4)_
 - Règle 2 : Utiliser des ratios risque/récompense plus faibles (inférieurs à 1:1) dans les marchés incertains ou de mauvaise qualité (05:43)  _(vidéo IpSlHWMGgY4)_
 - Règle 1 : Arrêter de trader quand les conditions de marché sont mauvaises (06:21)  _(vidéo IpSlHWMGgY4)_
+- 01:37 Utiliser des données de 100 ou plus de trades pour voir des patterns et prendre des décisions.  _(vidéo JRwq7ITnXsU)_
+- 14:37 Fixer clair profit targets et stop losses et s'y tenir no matter what.  _(vidéo JRwq7ITnXsU)_
 - Utiliser l'indicateur Fisher Transform comme confirmation de retournement au niveau des zones de support et de résistance (00:05)  _(vidéo KrvABN4uifY)_
 - 04:47 : Méthode 1 - Utiliser une EMA 200 sur le graphique. Dans une tendance saine et forte, le prix reste éloigné de l'EMA 200. Si le prix commence à traverser fréquemment l'EMA 200 ou colle à celle-ci, le marché est lent/en range : ne pas trader en suivi de tendance.  _(vidéo L4VDtcIWG-E)_
 - 05:09 : Utiliser l'indicateur TR EMA : l'EMA devient verte lors des tendances fortes et devient noire ou disparaît lors des marchés plats/lents.  _(vidéo L4VDtcIWG-E)_
@@ -317,7 +416,20 @@
 - 16:04 : Méthode 5 - Suivi de la courbe de gains (Profit Graph). Si le taux de réussite chute de façon anormale par rapport au taux historique (ex: chute de 60 % attendu à 30 %), arrêter de trader le système tel quel et s'adapter au nouveau régime de marché.  _(vidéo L4VDtcIWG-E)_
 - 20:28 : Méthode 6 - Utilisation d'une checklist pré-trade stricte (méthode du pilote d'avion) pour valider chaque condition (tendance, support/résistance, absence de marché choppy, risque/rendement, stop loss) avant toute entrée.  _(vidéo L4VDtcIWG-E)_
 - 22:33 : Méthode 7 - Détection visuelle des anomalies de volatilité. Si les bougies deviennent subitement gigantesques avec des gaps et des mouvements chaotiques anormaux par rapport aux références historiques, suspendre les stratégies habituelles.  _(vidéo L4VDtcIWG-E)_
+- Entrée Achat (Long) : Signal MACD croise au-dessus de la ligne de signal (MACD line crosses above Signal line) [08:14]  _(vidéo LTkG2L1LEqY)_
+- Entrée Vente (Short) : Signal MACD croise en-dessous de la ligne de signal [08:14]  _(vidéo LTkG2L1LEqY)_
+- Filtre de Tendance : Utiliser la moyenne mobile 240 périodes (200 period MA, corrigée à 240 dans la vidéo) pour identifier la tendance globale (achat si au-dessus, vente si en-dessous) [08:08]  _(vidéo LTkG2L1LEqY)_
 - 02:16 - Write your trading and entry rules on the TR's checklist and only take the trade if you can check all the checkboxes.  _(vidéo LXsBXNXaum4)_
+- Prendre un trade à l'opposé de la stratégie Aroon de base (01:21)  _(vidéo L_g9-BK1d5M)_
+- Baseline Test 1 (02:11) : 45% Win Rate, 1.5:1 Reward/Risk, 1.0% Risk per trade, 1 trade per day, Starting Account balance method.  _(vidéo M66nSSD_wa8)_
+- Test 2 (04:25) : 2 trades per day, everything else same as baseline.  _(vidéo M66nSSD_wa8)_
+- Test 3 (04:55) : 3 trades per day, everything else same as baseline.  _(vidéo M66nSSD_wa8)_
+- Test 4 (05:51) : 1 trade per day, 2% risk per trade.  _(vidéo M66nSSD_wa8)_
+- Test 5 (07:23) : 50% win rate, 1% risk, 1 trade per day.  _(vidéo M66nSSD_wa8)_
+- Test 6 (08:45) : 55% win rate, 1% risk, 1 trade per day.  _(vidéo M66nSSD_wa8)_
+- Test 7 (09:36) : Stage-based risk method (risk 1% of the newly increased/decreased account balance every time account grows by 30%).  _(vidéo M66nSSD_wa8)_
+- Test 8 / Turtle Method (11:15) : Risk 2% of the current account balance (compounding risk on current balance).  _(vidéo M66nSSD_wa8)_
+- Ultimate Tests (12:20) : Combining multiple growth methods (e.g., 55% win rate, 2% risk, 2 trades per day, Turtle method).  _(vidéo M66nSSD_wa8)_
 - Trader uniquement les inversions de tendance (01:08)  _(vidéo MLM9gC4-5AA)_
 - Utiliser des unités de temps courtes, ex: 5min (01:15)  _(vidéo MLM9gC4-5AA)_
 - Pas de stop-loss normal (02:08)  _(vidéo MLM9gC4-5AA)_
@@ -331,12 +443,27 @@
 - Risquer 23% du solde du compte par trade et viser 30% de profit, ce qui donne un ratio reward/risk de 1.3:1 (02:37)  _(vidéo MUqW9zzeHro)_
 - Si le solde du compte descend en dessous du niveau précédent, on redescend d'un niveau (02:08)  _(vidéo MUqW9zzeHro)_
 - Suppression de la règle '20 pips par jour' et de la règle '1 trade par jour' pour trader uniquement quand le marché offre un bon setup (03:55)  _(vidéo MUqW9zzeHro)_
+- Ne pas prendre le trade immédiatement dès la cassure du range (00:47)  _(vidéo MXLKjnnUo8M)_
+- Attendre que le prix revienne tester la zone de cassure (01:46)  _(vidéo MXLKjnnUo8M)_
+- Entrer en position uniquement si un motif de chandelier japonais de retournement apparaît près de la zone de cassure (01:49)  _(vidéo MXLKjnnUo8M)_
+- Placer le stop loss de l'autre côté de la zone de cassure (02:06)  _(vidéo MXLKjnnUo8M)_
+- 03:49 - Attendre le croisement long du MACD pour prendre une position longue  _(vidéo Miqh7kaTHFk)_
+- 03:55 - Placer le stop-loss sous le pullback de la tendance  _(vidéo Miqh7kaTHFk)_
+- 03:59 - Utiliser un ratio gain/risque de 1.5 à 1 pour le premier test (stratégie principale)  _(vidéo Miqh7kaTHFk)_
+- 04:06 - Varianta 50% late entry : attendre que le prix se déplace de 50% de la distance du stop-loss dans la direction opposée avant d'entrer  _(vidéo Miqh7kaTHFk)_
 - 00:55 : Tendance définie par la 200 EMA. Si le prix est au-dessus -> Tendance haussière (achats uniquement). Si le prix est en-dessous -> Tendance baissière (ventes uniquement).  _(vidéo MrCWRS9npFE)_
 - 01:03 : Signal d'achat : la ligne MACD croise au-dessus de la ligne Signal en-dessous de la ligne zéro.  _(vidéo MrCWRS9npFE)_
 - 01:13 : Signal de vente : la ligne MACD croise en-dessous de la ligne Signal au-dessus de la ligne zéro.  _(vidéo MrCWRS9npFE)_
 - 01:11 : Stop-loss initial placé au niveau du dernier pullback (swing low / swing high).  _(vidéo MrCWRS9npFE)_
 - 01:27 : Déplacement du stop-loss en mode Trailing Stop au niveau des points du Parabolic SAR à chaque nouvelle bougie.  _(vidéo MrCWRS9npFE)_
 - 02:02 : Pas d'objectif de profit fixe lorsque le trailing stop est actif : la sortie se fait quand le prix touche le trailing stop.  _(vidéo MrCWRS9npFE)_
+- La divergence est le désaccord entre un indicateur et le mouvement du prix (00:28)  _(vidéo NFdGBExZJ2g)_
+- Divergence négative (bearish) : le prix fait des plus hauts croissants tandis que l'oscillateur fait un plus haut décroissant en tendance haussière (01:29)  _(vidéo NFdGBExZJ2g)_
+- Divergence positive (bullish) : le prix fait des plus bas décroissants tandis que l'oscillateur fait un plus haut croissant en tendance baissière (01:38)  _(vidéo NFdGBExZJ2g)_
+- En tendance haussière, une divergence négative indique que l'uptrend peut se retourner ou devenir erratique, il faut envisager de clôturer ou de remonter son stop loss (02:03)  _(vidéo NFdGBExZJ2g)_
+- En tendance baissière, une divergence positive indique que le downtrend peut se terminer bientôt et amorcer un nouveau trend haussier, attention aux shorts et ajuster les stop loss (02:30)  _(vidéo NFdGBExZJ2g)_
+- Ne pas trader en sens inverse de la tendance uniquement sur divergence car le prix peut continuer dans la même direction avant de changer (03:03)  _(vidéo NFdGBExZJ2g)_
+- Utiliser la divergence pour éviter de prendre de nouveaux trades dans le sens de la tendance et ajuster le stop loss des positions ouvertes (03:51)  _(vidéo NFdGBExZJ2g)_
 - Étape 1 : Identifier une zone de support/résistance, acheter de bons stocks, ou trader sur les indices boursiers sur des unités de temps élevées (14:00)  _(vidéo NdHGgmG1asM)_
 - Étape 2 : Entrer en position en utilisant un ratio risque/récompense de 0.1/1 (14:15)  _(vidéo NdHGgmG1asM)_
 - Étape 3 : Essayer de clôturer le trade au point d'équilibre (breakeven) si le prix montre des signes de mouvement vers le stop loss (14:20)  _(vidéo NdHGgmG1asM)_
@@ -367,6 +494,14 @@
 - 02:14 - Étape 3 : Sortir de position avant la clôture du marché, environ 30 minutes à 1 heure avant la fermeture de session.  _(vidéo PsY0EqAq1IQ)_
 - 02:21 - Aucun objectif de profit (pas de Take Profit fixe) car il s'agit d'un day trade visant à capturer tout le mouvement de la journée.  _(vidéo PsY0EqAq1IQ)_
 - Prendre un seul trade par jour (00:04)  _(vidéo PxsiNNmqY5Q)_
+- Swing high/low support/resistance : ne fonctionne pas car trop aléatoire et invisible sur les unités de temps supérieures (00:30 à 01:42)  _(vidéo QHTepj2orBo)_
+- Extreme edge support/resistance : marquer le point extrême d'un retournement majeur et prendre un trade de retournement lorsque le prix revient tester ce niveau (01:43 à 02:09)  _(vidéo QHTepj2orBo)_
+- Trendlines : inefficaces comme support/résistance, utiles uniquement pour analyser la tendance et le momentum (02:10 à 02:54)  _(vidéo QHTepj2orBo)_
+- Moving averages : la plupart agissent comme des trendlines, mais la EMA 200 à long terme sert de support/résistance automatique efficace en tendance (02:55 à 03:59)  _(vidéo QHTepj2orBo)_
+- Support/resistance lines en général : faux car le support/résistance est une zone et non une ligne (04:00 à 04:39)  _(vidéo QHTepj2orBo)_
+- Clearly visible horizontal support/resistance area : zone de support/résistance horizontale clairement visible sur plusieurs unités de temps supérieures, testée à 60% de réussite (04:40 à 05:31)  _(vidéo QHTepj2orBo)_
+- Le secret d'un taux de réussite élevé n'est pas seulement d'utiliser une stratégie à haut taux de réussite, c'est de savoir quand NE PAS utiliser cette même stratégie (00:35)  _(vidéo QHd8kiyikBs)_
+- La plupart du temps, les marchés sont mauvais et ne valent pas la peine d'être tradés (00:44)  _(vidéo QHd8kiyikBs)_
 - Regle 1 (02:46): Regarder la tendance à long terme sur l'unité de temps 30 minutes en utilisant une EMA 200.  _(vidéo QKx8XZONwMI)_
 - Regle 2 (02:56): Marquer les zones de support et résistance clairement visibles sur le 30 minutes.  _(vidéo QKx8XZONwMI)_
 - Regle 3 (04:27): Une fois la tendance trouvée sur le 30 minutes, basculer sur le 15 minutes (ou 10 min, ou 5 min) pour chercher des signaux d'entrée dans la direction de la tendance 30 min.  _(vidéo QKx8XZONwMI)_
@@ -381,6 +516,7 @@
 - 01:46 - Filtre de tendance Achat : le prix doit être au-dessus de la moyenne mobile exponentielle 200 EMA.  _(vidéo S_TF6tzU9js)_
 - 01:58 - Signal de vente : lorsque la ligne VI- (rouge) croise au-dessus de la ligne VI+ (bleue) ET que le prix est sous la 200 EMA.  _(vidéo S_TF6tzU9js)_
 - 02:11 - Stop Loss Vente : placé juste au-dessus du point du Parabolic SAR.  _(vidéo S_TF6tzU9js)_
+- Tester chaque stratégie 100 fois pour trouver son taux de réussite (01:03)  _(vidéo SjwW-CZaCRA)_
 - 01:28 - Ajouter une moyenne mobile de 200 périodes pour identifier la tendance long terme (prix au-dessus = tendance haussière, prix en-dessous = tendance baissière).  _(vidéo T3ToiAm5ibQ)_
 - 01:38 - Dans une tendance haussière, prendre une position d'achat (Long) lorsque la ligne verte (Lips) croise au-dessus de la ligne bleue (Jaw).  _(vidéo T3ToiAm5ibQ)_
 - 01:42 - L'entrée se fait à la clôture de la bougie qui a validé le croisement.  _(vidéo T3ToiAm5ibQ)_
@@ -398,6 +534,11 @@
 - Effet de levier : Utiliser un effet de levier élevé (jusqu'à 500x) pour prendre des positions plus grandes que son compte avec un risque de stop-loss faible (autour de 1%). (06:30)  _(vidéo Tam36YpbXpE)_
 - Moyennage à la baisse (Averaging down) : Entrer à plusieurs reprises à des prix inférieurs lorsque le marché baisse pour baisser le prix d'entrée moyen. (07:17)  _(vidéo Tam36YpbXpE)_
 - Méthode Turtle (Richard Dennis) : Utiliser le solde actuel du compte pour calculer le risque et la position size à chaque modification du solde (hausse ou baisse). (09:10)  _(vidéo Tam36YpbXpE)_
+- 00:22 Analysé les mouvements de prix en unité 5 minutes sur plusieurs indices majeurs.  _(vidéo Tf7yLUdPZuU)_
+- 01:00 Éviter de prendre des trades de momentum l'après-midi, en particulier après les 2 à 3 premières heures suivant l'ouverture du marché.  _(vidéo Tf7yLUdPZuU)_
+- 01:35 Prendre la plupart de ses trades de momentum dans la première heure ou les deux premières heures suivant l'ouverture du marché.  _(vidéo Tf7yLUdPZuU)_
+- 01:47 Le momentum est significativement plus fort dans les premières 60 à 90 minutes par rapport au reste de la journée.  _(vidéo Tf7yLUdPZuU)_
+- 01:54 Le momentum ne remonte généralement qu'à proximité immédiate de la clôture du marché.  _(vidéo Tf7yLUdPZuU)_
 - Filtre de tendance : EMA 200. Si le prix est au-dessus de l'EMA 200, rechercher uniquement des achats (01:06). Si le prix est en dessous, rechercher uniquement des ventes (01:12).  _(vidéo TkqqeCB-CZE)_
 - Attendre un pullback dans la tendance (01:16).  _(vidéo TkqqeCB-CZE)_
 - Test 1 (02:36) : Acheter immédiatement dès que le prix dépasse la résistance du dernier sommet (ou vendre si cassure du support). Stop Loss placé juste sous la résistance cassée (ou au-dessus du support).  _(vidéo TkqqeCB-CZE)_
@@ -413,10 +554,19 @@
 - 02:48 - Stop Loss Achat : Placé juste en dessous de la bande inférieure des Canaux de Donchian.  _(vidéo UKUTDpjFq1k)_
 - 04:28 - Stop Loss Vente : Placé juste au-dessus de la bande supérieure des Canaux de Donchian.  _(vidéo UKUTDpjFq1k)_
 - 02:55 - Objectif de Profit (Take Profit) : Placé à 1,5 fois la distance du Stop Loss (Ratio R:R de 1.5).  _(vidéo UKUTDpjFq1k)_
+- Étape 1: Ouvrir un graphique propre et dézoomer pour voir la grande image (02:00)  _(vidéo UrSc9L0Y58c)_
+- Étape 2: Identifier où le prix a clairement réversé et dessiner la zone de réversion en l'étendant (02:05)  _(vidéo UrSc9L0Y58c)_
+- Étape 3: Chercher d'autres zones de réversion clairement visibles et les dessiner (02:14)  _(vidéo UrSc9L0Y58c)_
+- Étape 4: Si deux zones de résistance sont trop proches, les combiner en une seule zone plus large (02:22)  _(vidéo UrSc9L0Y58c)_
+- Étape 5: Aller sur une unité de temps supérieure pour vérifier si la même zone est clairement visible (02:55)  _(vidéo UrSc9L0Y58c)_
 - Utiliser l'outil Rectangle (Rang S) pour tracer des zones de support et résistance plutôt que de simples lignes (04:01)  _(vidéo V269fpnDmO8)_
 - Utiliser l'outil Position Longue/Courte (Rang A) pour calculer automatiquement le ratio risque/récompense et ajuster le stop loss et le take profit (02:10)  _(vidéo V269fpnDmO8)_
 - Utiliser le canal de régression (Rang A) tracé de gauche à droite pour identifier la direction de la tendance et les limites de support/résistance (00:27)  _(vidéo V269fpnDmO8)_
 - Utiliser le retracement de Fibonacci comme outil de mesure de pourcentage de retracement (rechercher un pullback de 50% ou plus) (01:10)  _(vidéo V269fpnDmO8)_
+- 00:08 L'abonné testait un ratio risque/rendement 1:1 en attendant au moins 60% de win rate.  _(vidéo V8vk0mS7u3A)_
+- 00:51 Utilisation d'une 9 EMA pour déterminer la tendance (attendre que les bougies 1D clôturent au-dessus de la 9 EMA).  _(vidéo V8vk0mS7u3A)_
+- 01:05 Avertissement : le prix peut rester temporairement d'un côté de la moyenne mobile même en plein range ou dans un marché haché, créant de faux signaux de tendance.  _(vidéo V8vk0mS7u3A)_
+- 01:31 Données de Trading Rush : les moyennes mobiles indiquent de mauvaises tendances et le win rate s'effondre lorsque l'unité de temps supérieure est en range.  _(vidéo V8vk0mS7u3A)_
 - Le PPO calcule le pourcentage de différence entre deux moyennes mobiles exponentielles (01:13)  _(vidéo VfwsAhlIyJA)_
 - Le PPO montre les valeurs en pourcentage contrairement au MACD (00:22)  _(vidéo VfwsAhlIyJA)_
 - Masquer la ligne de signal du MACD et plotter le PPO sur le MACD montre qu'ils affichent exactement la même chose (00:58)  _(vidéo VfwsAhlIyJA)_
@@ -432,11 +582,20 @@
 - Entrée Vente (Trend): Prix en-dessous de la 200 EMA ET le Fisher Transform donne un croisement baissier (ligne Fisher croise en-dessous de la ligne Trigger) au-dessus de la ligne zéro (03:00, 03:48)  _(vidéo WYlzvMhrVsA)_
 - Sortie / Stop Loss Achat: Placer le stop loss sous le dernier pullback (03:45)  _(vidéo WYlzvMhrVsA)_
 - Sortie / Stop Loss Vente: Placer le stop loss au-dessus du dernier pullback (03:56)  _(vidéo WYlzvMhrVsA)_
+- Entrer en position d'achat lors d'un pullback validé par le MACD dans une tendance haussière (00:11)  _(vidéo Wb96Gv2Epko)_
+- Placer le stop loss initial sous le point de pullback ou sous le support proche (00:12, 09:30)  _(vidéo Wb96Gv2Epko)_
+- Sortir de position lorsque le MACD croise dans le sens opposé (06:05)  _(vidéo Wb96Gv2Epko)_
 - 01:12 - Configuration du test 1 : Win rate de 55%, ratio risque/récompense de 1:1, risque de 1% du solde actuel du compte par trade.  _(vidéo WbCgW9l-9mQ)_
 - 01:34 - Fréquence d'exécution : 5 trades par jour pour les day traders contre 3 trades par semaine pour les swing traders.  _(vidéo WbCgW9l-9mQ)_
 - 05:19 - Impact des frais de courtage : environ 10% des profits/pertes dépensés en frais en day trading (sur 5 min) contre 1% ou moins en swing trading (sur 4h).  _(vidéo WbCgW9l-9mQ)_
 - 08:18 - Stratégie de day trading spécifique mentionnée : rebond sur la ligne VWAP (VWAP bounce) combiné au momentum durant les 1 à 2 premières heures d'ouverture du marché.  _(vidéo WbCgW9l-9mQ)_
 - 18:14 - Règle d'augmentation du capital : démarrer avec le montant minimal autorisé par le courtier (ex: 10$) et n'ajouter du capital qu'après avoir réalisé au moins 30% de profit sur le montant précédent.  _(vidéo WbCgW9l-9mQ)_
+- Étape 1 (03:43) : Identifier si le prix est en tendance haussière ou baissière avec la 200 EMA (au-dessus = tendance haussière, en-dessous = tendance baissière).  _(vidéo Wv-sURlOdkY)_
+- Étape 2 (03:59) : Identifier si la tendance est forte ou lente avec une EMA plus courte (50 ou 21 EMA). Au-dessus de la 50 EMA = forte tendance haussière.  _(vidéo Wv-sURlOdkY)_
+- Étape 3 (04:14) : Placer l'outil de Fibonacci du swing low au swing high de la tendance haussière.  _(vidéo Wv-sURlOdkY)_
+- Étape 4 (04:21) : Si tendance forte, entrée sur le retracement au niveau 23.6%. Si tendance lente/faible, entrée au niveau 50%.  _(vidéo Wv-sURlOdkY)_
+- Étape 5 (05:02) : Entrée validée par le croisement du MACD au-dessus de sa ligne de signal et sous la ligne zéro (ou pattern de chandelier en support/résistance).  _(vidéo Wv-sURlOdkY)_
+- Étape 6 (05:11) : Stop-loss sous le bas du pullback. Objectif de profit au niveau 0% de Fibonacci (haut du swing).  _(vidéo Wv-sURlOdkY)_
 - 00:45 - Un signal d'achat se produit lorsque les points du Parabolic SAR passent sous le prix.  _(vidéo WxpYH4CmQ1U)_
 - 01:03 - Un signal de vente se produit lorsque les points du Parabolic SAR passent au-dessus du prix.  _(vidéo WxpYH4CmQ1U)_
 - 01:48 - Filtre Alligator à l'achat : la ligne des Lèvres (Verte) doit être au-dessus des Dents (Rouge), et les Dents au-dessus de la Mâchoire (Bleue).  _(vidéo WxpYH4CmQ1U)_
@@ -472,8 +631,26 @@
 - 03:00 - Signal d'Achat : L'Alligator est en configuration haussière ET un fractal d'achat (flèche rouge/creux sous la bougie) apparaît.  _(vidéo XndJWHeFr_U)_
 - 03:08 - Le Stop Loss est placé sous le creux du fractal (swing low).  _(vidéo XndJWHeFr_U)_
 - 03:19 - Le Take Profit est réglé à 1.5 fois la distance du Stop Loss (Ratio R:R de 1.5).  _(vidéo XndJWHeFr_U)_
+- 00:32 - Règle 1 : Oublier tout ce qui a été appris des gurus du trading et toutes les stratégies d'entrée.  _(vidéo Y48YjIJL-C0)_
+- 00:38 - Règle 2 : Ouvrir n'importe quel graphique et prendre des trades au hasard (pile ou face ou roue à tourner).  _(vidéo Y48YjIJL-C0)_
+- 00:48 - Règle 3 : Risquer au maximum 1% de son compte par trade (jamais plus).  _(vidéo Y48YjIJL-C0)_
+- 00:56 - Utiliser un ratio risque/récompense d'environ 1:1 à 1.5:1.  _(vidéo Y48YjIJL-C0)_
+- 01:15 - Si la roue tombe sur une couleur foncée : prendre un achat (long). Si elle tombe sur une couleur claire : prendre une vente (short).  _(vidéo Y48YjIJL-C0)_
 - Entrer dans l'application Trading Rush pour tester les stratégies (00:36)  _(vidéo YfyEnFfAyfA)_
 - Utiliser la fonction Back-Tester pour ajouter des profits et des pertes (00:44)  _(vidéo YfyEnFfAyfA)_
+- Utiliser le zoom du navigateur sur les petits écrans (00:04)  _(vidéo YhtsOUBSyCM)_
+- Utiliser Investing.com ou TradingView pour les alertes (00:21)  _(vidéo YhtsOUBSyCM)_
+- Tracer le Fibonacci de swing high à low en tendance haussière (00:38)  _(vidéo YhtsOUBSyCM)_
+- Utiliser la régression trend pour identifier la direction (00:52)  _(vidéo YhtsOUBSyCM)_
+- Filtrer les entrées avec la tendance multi-timeframe (01:16)  _(vidéo YhtsOUBSyCM)_
+- Privilégier les chandeliers près des supports résistances (01:29)  _(vidéo YhtsOUBSyCM)_
+- Utiliser la divergence pour sortir des trades plutôt que pour entrer (02:13)  _(vidéo YhtsOUBSyCM)_
+- Éviter les indicateurs comme MACD sur les mouvements de prix non propres (02:22)  _(vidéo YhtsOUBSyCM)_
+- Utiliser des graphiques en Reenco pour lisser les faux signaux (03:03)  _(vidéo YhtsOUBSyCM)_
+- Trader pendant les sessions de Londres et New York (03:12)  _(vidéo YhtsOUBSyCM)_
+- Vérifier le volume moyen avant de trader sur un pic de volume (03:34)  _(vidéo YhtsOUBSyCM)_
+- Privilégier les unités de temps supérieures à 30 minutes (03:44)  _(vidéo YhtsOUBSyCM)_
+- Utiliser des ratios R:R modérés (1:1 ou 1.5:1) (06:13)  _(vidéo YhtsOUBSyCM)_
 - Prendre des trades dans la direction de la tendance à long terme en utilisant la moyenne mobile exponentielle 200 (200 EMA) sur le time-frame de 3 minutes (01:00)  _(vidéo Z0FPCus02pU)_
 - Prendre 4 types de trades en même temps sur un seul pair et sur le time-frame 3 minutes (01:08)  _(vidéo Z0FPCus02pU)_
 - Fixer le stop loss à une distance suffisante de l'entrée en utilisant l'outil de position de TradingView (01:14)  _(vidéo Z0FPCus02pU)_
@@ -553,6 +730,10 @@
 - 04:41 : Seuls les achats (longs) ont été pris durant le backtest car l'or était en tendance haussière de fond en unité 1D.  _(vidéo dJWMTrg9Vok)_
 - Achat : MACD croise au-dessus de la ligne de signal dans une tendance baissière (00:16)  _(vidéo dNVl59shRNc)_
 - Vente : MACD croise au-dessous de la ligne de signal dans une tendance haussière (00:18)  _(vidéo dNVl59shRNc)_
+- 01:54 1. Prix en hausse et volume en hausse = haussier (bullish).  _(vidéo duPbac_fs4k)_
+- 02:02 2. Prix en hausse et volume en baisse = haussier mais petits acheteurs uniquement, gros acteurs inactifs.  _(vidéo duPbac_fs4k)_
+- 02:16 3. Prix en baisse et volume en hausse = baissier (bearish).  _(vidéo duPbac_fs4k)_
+- 02:23 4. Prix en baisse et volume en baisse = tendance baissière mais seuls les petits vendeurs vendent, gros acteurs inactifs.  _(vidéo duPbac_fs4k)_
 - Stratégie 1 (Overbought/Oversold) : Achat quand le CMO croise au-dessus de -50 (01:07), Vente quand le CMO croise en-dessous de 50 (01:14).  _(vidéo dunFrzwhLik)_
 - Stratégie 2 (Zero Line) : Achat quand le CMO croise au-dessus de 0 (01:56), Vente quand le CMO croise en-dessous de 0 (01:56).  _(vidéo dunFrzwhLik)_
 - Stratégie 1 (tendance court terme) : (06:08) Si la tendance court terme est haussière sur les X derniers jours (par exemple 10 ou 20 jours), acheter si le prix descend sous la moyenne mobile ou sous la moyenne des derniers jours.  _(vidéo e3-dmG6EW5Y)_
@@ -573,6 +754,7 @@
 - Entrée achat : un up arrow apparait sur une bougie et le prix casse à la clôture au-dessus du haut de cette bougie avec l'arrow, tout en étant au-dessus de la 200 EMA (03:56)  _(vidéo f5ZW47Wlaek)_
 - Entrée vente : un down arrow apparait sur une bougie et le prix casse à la clôture en-dessous du bas de cette bougie avec l'arrow, tout en étant en-dessous de la 200 EMA (04:13)  _(vidéo f5ZW47Wlaek)_
 - Stop loss : sous la bougie avec le down fractal pour un achat, et au-dessus de la bougie avec l'up fractal pour une vente (04:09, 04:27)  _(vidéo f5ZW47Wlaek)_
+- 08:33 - Trading is not as scary as 90% lose money, but it's not easy either.  _(vidéo fjvnQeMOMzo)_
 - 00:04 Comparaison 50 EMA et 50 McGinley Dynamic sur graphique 30 minutes.  _(vidéo g3lgW2itn1E)_
 - 01:40 Comparaison 50 McGinley Dynamic et 100 EMA sur graphique 30 minutes montrant des courbes quasi identiques.  _(vidéo g3lgW2itn1E)_
 - 03:52 Sur le graphique journalier (1D), le McGinley Dynamic s'ajuste mieux aux mouvements de prix (ranging, trending, mouvements soudains) par rapport à une EMA de longueur double.  _(vidéo g3lgW2itn1E)_
@@ -586,6 +768,14 @@
 - 03:36 - Vente Modifié : prix en dessous de la 200 EMA et STC croise en dessous de 75  _(vidéo hZGU7TbcmkQ)_
 - Utiliser une TEMA période 30 dans une forte tendance (02:24)  _(vidéo i22zVKbEPLs)_
 - Dans un uptrend, acheter quand la bougie clôture au-dessus de la TEMA période 30 (02:29)  _(vidéo i22zVKbEPLs)_
+- Identifier un range par les swing highs et swing lows récents (01:13)  _(vidéo i44dzTIuSkg)_
+- Utiliser l'indicateur Percent B pour Bollinger Bands pour éviter le biais des bandes (02:10)  _(vidéo i44dzTIuSkg)_
+- Entrée Long Bollinger B% : Percent B croise au-dessus de sa bande inférieure (02:35)  _(vidéo i44dzTIuSkg)_
+- Entrée Short Bollinger B% : Percent B croise en dessous de sa bande supérieure (02:40)  _(vidéo i44dzTIuSkg)_
+- Entrée Long RSI : RSI croise au-dessus de sa SMA (simple moving average), avec crossover au-dessus de la ligne 50 (03:10)  _(vidéo i44dzTIuSkg)_
+- Entrée Short RSI : RSI croise en dessous de sa SMA, avec crossover en dessous de la ligne 50 (03:15)  _(vidéo i44dzTIuSkg)_
+- Entrée Long MACD : MACD croise au-dessus du signal, et le croisement se produit en dessous de la ligne zéro (03:32)  _(vidéo i44dzTIuSkg)_
+- Entrée Short MACD : MACD croise en dessous du signal, et le croisement se produit au-dessus de la ligne zéro (03:40)  _(vidéo i44dzTIuSkg)_
 - Tester des stratégies sur un échantillon de 100 trades minimum (00:01)  _(vidéo iHhH-U4En6s)_
 - Utiliser un ratio risque/récompense de 1.5:1 comme sweet spot (01:57)  _(vidéo iHhH-U4En6s)_
 - Analyser les unités de temps supérieures avant de trader sur des unités plus faibles (07:15)  _(vidéo iHhH-U4En6s)_
@@ -596,8 +786,23 @@
 - Achat : K de la Stochastique croise au-dessus de 20 (02:15), suivi d'un croisement haussier du MACD (MACD > Signal) (02:22).  _(vidéo ifekTKhtCKU)_
 - Vente : K de la Stochastique croise au-dessous de 80 (03:00), suivi d'un croisement baissier du MACD (MACD < Signal) (03:05).  _(vidéo ifekTKhtCKU)_
 - Filtre de tendance : Le prix doit être au-dessus de la 200 EMA pour un achat (03:51) et en dessous pour une vente (04:01).  _(vidéo ifekTKhtCKU)_
+- Acheter quand le Heikin-Ashi donne un signal de forte tendance haussière après une série de bougies rouges (02:30)  _(vidéo iv4YXmPhVYM)_
+- Vendre quand le Heikin-Ashi donne un signal de forte tendance baissière après une série de bougies vertes (02:36)  _(vidéo iv4YXmPhVYM)_
+- Utiliser Heikin-Ashi sur les niveaux de support et résistance (03:04)  _(vidéo iv4YXmPhVYM)_
+- Entrer en vente courte sur un support/résistance lorsque la bougie Heikin-Ashi indique une forte tendance baissière pour la première fois (03:16)  _(vidéo iv4YXmPhVYM)_
+- Entrer en achat long sur une zone de support lorsque la bougie Heikin-Ashi indique une forte tendance haussière pour la première fois (03:24)  _(vidéo iv4YXmPhVYM)_
+- Combiner MACD et Heikin-Ashi : si MACD donne un signal de vente, attendre que la bougie Heikin-Ashi indique une forte tendance baissière (04:09)  _(vidéo iv4YXmPhVYM)_
+- Combiner MACD et Heikin-Ashi : si MACD donne un signal d'achat, attendre que la bougie Heikin-Ashi indique une forte tendance haussière (04:16)  _(vidéo iv4YXmPhVYM)_
 - Achat : Supertrend haussier (vert) ET prix au-dessus de la 200 EMA ET MACD croise au-dessus de la ligne de signal (ou indicateur Beep Boop devient vert) (01:32)  _(vidéo j3aTPKWKB-g)_
 - Vente : Supertrend baissier (rouge) ET prix en dessous de la 200 EMA ET MACD croise en dessous de la ligne de signal (ou indicateur Beep Boop devient rouge) (01:56)  _(vidéo j3aTPKWKB-g)_
+- Créer sa propre règle de pertes par jour pour arrêter de trader (01:17)  _(vidéo jK4PdmsWo8s)_
+- Règle de l'auteur : Si perte de 2 trades consécutifs ou de 2% en un jour, arrêt du trading pour le reste de la journée (01:21)  _(vidéo jK4PdmsWo8s)_
+- Quand le prix range en cours de trade, déplacer le stop-loss à break-even (00:27)  _(vidéo jW1HQKr-yvw)_
+- Si le prix continue dans le sens de l'entrée après le range, on fait du profit (00:31)  _(vidéo jW1HQKr-yvw)_
+- Si le prix inverse, on sort sans perte en ayant inclus les frais de courtage dans le point de break-even (00:36)  _(vidéo jW1HQKr-yvw)_
+- Méthode alternative : placer le stop-loss au-dessus (ou en-dessous) de la zone de range (00:58)  _(vidéo jW1HQKr-yvw)_
+- Préférer prendre des profits partiels (25%, 50% ou 75%) et bouger le stop-loss à break-even en cas de range sans zone claire (01:16)  _(vidéo jW1HQKr-yvw)_
+- Prendre des profits partiels est recommandé si le signal de retournement se situe près d'une zone de résistance (01:52)  _(vidéo jW1HQKr-yvw)_
 - 00:26 - Epaule-Tête-Epaule (Head & Shoulders) : Indique un changement de structure, le marché passe d'un plus haut plus haut (Higher High) à un plus bas plus bas (Lower Low). Classé en rang B.  _(vidéo jY5D8gcaBW8)_
 - 01:28 - Triangles : Compression du prix montrant l'accumulation d'ordres Stop-Loss de part et d'autre des lignes de tendance. Le breakout déclenche les stops. Utile comme signal de continuation sur petites unités de temps ou signal d'abstention pendant la compression. Classé en rang A.  _(vidéo jY5D8gcaBW8)_
 - 02:55 - Tasse avec Anse (Cup and Handle) : Figure courbe jugée peu fiable et arbitraire, présente dans du bruit de marché. Classé en rang D.  _(vidéo jY5D8gcaBW8)_
@@ -641,14 +846,27 @@
 - 01:36 - Filtre de tendance journalier (1D) : ajout d'une EMA 9 sur le graphique 1D. Si le prix reste nettement au-dessus de cette EMA 9, le marché est considéré en tendance forte haussière. Sinon, il est considéré comme marché haché/mauvais.  _(vidéo m_vjGoT5cJs)_
 - Achat : Le prix doit être au-dessus de l'EMA 200 (01:44). Le MACD doit croiser au-dessus de la ligne de signal (01:16). Le croisement doit se produire en dessous de la ligne zéro de l'histogramme (01:24).  _(vidéo nmffSjdZbWQ)_
 - Vente : Le prix doit être en dessous de l'EMA 200 (04:48). Le MACD doit croiser en dessous de la ligne de signal (04:52). Le croisement doit se produire au-dessus de la ligne zéro de l'histogramme (04:56).  _(vidéo nmffSjdZbWQ)_
+- Sydney : 17h00 - 02h00 EST (00:36)  _(vidéo oA87v0km_NQ)_
+- Tokyo : 19h00 - 04h00 EST (00:54)  _(vidéo oA87v0km_NQ)_
+- Londres : 03h00 - 12h00 EST (01:08)  _(vidéo oA87v0km_NQ)_
+- New York : 08h00 - 17h00 EST (01:28)  _(vidéo oA87v0km_NQ)_
+- Chevauchement Londres-New York (Meilleure période) : 08h00 - 12h00 EST (02:24)  _(vidéo oA87v0km_NQ)_
+- Chevauchement Sydney-Tokyo : 02h00 - 04h00 EST (03:40)  _(vidéo oA87v0km_NQ)_
+- Chevauchement Londres-Tokyo : 03h00 - 04h00 EST (03:52)  _(vidéo oA87v0km_NQ)_
 - Attendre que le prix fasse un mouvement baissier important (00:41)  _(vidéo oKIw9e74bLI)_
 - Attendre que le prix revienne près du point haut historique (all-time high) (00:45)  _(vidéo oKIw9e74bLI)_
 - Compter comme résistance fonctionnelle si le prix réagit, descend, ralentit ou range (00:49)  _(vidéo oKIw9e74bLI)_
 - Ignorer la résistance si le prix l'ignore et monte sans réagir (00:57)  _(vidéo oKIw9e74bLI)_
+- Entrée MACD crossover avec 200 EMA dans un marché en tendance (05:52)  _(vidéo oa-IMY89OE4)_
+- Entrée Parabolic SAR lorsque l'indicateur bascule sous ou au-dessus du prix (10:19)  _(vidéo oa-IMY89OE4)_
+- Entrée MACD Zero Lag avec SMA ou EMA de confirmation (11:44)  _(vidéo oa-IMY89OE4)_
 - Achat : L'Awesome Oscillator est sous la ligne zéro et sa valeur augmente 3 fois de suite (3 barres consécutives montantes). 03:16  _(vidéo pQCv_Jna0Bk)_
 - Vente : L'Awesome Oscillator est au-dessus de la ligne zéro et sa valeur diminue 3 fois de suite (3 barres consécutives descendantes). 03:45  _(vidéo pQCv_Jna0Bk)_
 - Filtre de tendance long terme : N'acheter que si l'entrée est au-dessus de la EMA 200, ne vendre que si l'entrée est en dessous de la EMA 200. 04:40  _(vidéo pQCv_Jna0Bk)_
 - Stop loss : Placé sous le pullback (plus bas local) pour les achats, et au-dessus du pullback (plus haut local) pour les ventes. 04:55  _(vidéo pQCv_Jna0Bk)_
+- 03:07 Ne pas fermer le graphique après quelques trades et continuer à trader en dehors des règles en cas de série de pertes  _(vidéo puqXNdW9QqA)_
+- 03:51 N'ajouter de l'argent dans le trading qu'après avoir fait environ 30% de profit sur le montant précédent  _(vidéo puqXNdW9QqA)_
+- 04:27 Ne pas placer de stop loss sous prétexte que le marché est sur le point de fermer  _(vidéo puqXNdW9QqA)_
 - 00:02 - Présentation du Benner Cycle Chart conçu en 1875 par Samuel Benner.  _(vidéo qv-lJwZFDPc)_
 - 00:50 - Ligne A : Années de panique / sommets de marché où il faut vendre.  _(vidéo qv-lJwZFDPc)_
 - 00:56 - Ligne C : Années de bas de marché / opportunités d'achat à bas prix.  _(vidéo qv-lJwZFDPc)_
@@ -671,6 +889,17 @@
 - 00:00: Utiliser la stratégie MACD Zero-Lag combinée à une moyenne mobile exponentielle pour filtrer les faux signaux.  _(vidéo rtkBd9PXg9I)_
 - 01:34: Ne pas acheter ou vendre lors des faux signaux pendant un retracement dans une tendance.  _(vidéo rtkBd9PXg9I)_
 - 01:52: Utiliser la moyenne mobile comme support et résistance dynamique.  _(vidéo rtkBd9PXg9I)_
+- 00:21 - Méthode 9 : Stop loss placé derrière une ligne de tendance (trendline) ou une moyenne mobile. Classé en B tier car ces niveaux ne sont pas visibles sur toutes les unités de temps et représentent des supports/résistances faibles.  _(vidéo ry6w8A4fUVQ)_
+- 00:56 - L'EMA 200 périodes offre généralement un meilleur niveau de support/résistance dynamique que les autres moyennes mobiles.  _(vidéo ry6w8A4fUVQ)_
+- 01:16 - Méthode 8 : Stop loss calculé directement en ajoutant/soustrayant la valeur de l'ATR au prix d'entrée (ex: Entrée - 1x ATR ou 2x ATR). Classé en D tier car il ignore la structure du marché.  _(vidéo ry6w8A4fUVQ)_
+- 01:42 - Méthode ATR améliorée : Utiliser la valeur de l'ATR non pas depuis l'entrée, mais comme marge de sécurité (buffer) ajoutée sous un niveau de support structurel existant pour éviter d'être déclenché par le bruit de marché.  _(vidéo ry6w8A4fUVQ)_
+- 02:22 - Méthode 7 : Stop loss placé directement sous la mèche de la bougie d'entrée et suivi de bougie en bougie (trailing candle-by-candle). Utile uniquement en momentum court terme pour sortir dès l'affaiblissement du mouvement. Classé en C tier.  _(vidéo ry6w8A4fUVQ)_
+- 03:00 - Méthode 6 : Stop loss placé derrière l'indicateur VWAP. Fonctionne bien sur les actions lors de tendances unilatérales fortes. Classé en B tier.  _(vidéo ry6w8A4fUVQ)_
+- 03:27 - Méthode 5 : Stop loss placé de manière arbitraire/aléatoire sans regarder la structure de marché. Classé en D tier.  _(vidéo ry6w8A4fUVQ)_
+- 03:37 - Méthode 4 : Stop loss basé sur des données statistiques précises (ex: multiple de distance ou distance fixe validée par backtest algorithmique), sans structure de marché. Classé en A tier.  _(vidéo ry6w8A4fUVQ)_
+- 04:05 - Méthode 3 : Stop loss placé derrière une zone horizontale de support/résistance majeure où le prix a déjà fortement rebondi par le passé. Classé en A tier.  _(vidéo ry6w8A4fUVQ)_
+- 04:36 - Méthode 2 : Stop loss placé sous le creux d'un pullback dans une tendance haussière. Classé en A tier (62% de réussite testé).  _(vidéo ry6w8A4fUVQ)_
+- 04:57 - Méthode 1 (Tier S) : Stop loss combinant la structure de creux de pullback + un support horizontal + une EMA 200 + une marge ATR (buffer) sous le niveau clé pour filtrer la volatilité.  _(vidéo ry6w8A4fUVQ)_
 - Pour créer un canal de moyenne mobile, tracer une SMA avec length 20 calculée sur le high, et une SMA avec length 20 calculée sur le low (00:34)  _(vidéo sftRqlaYVMA)_
 - Dans une tendance haussière, un signal d'achat est déclenché quand le prix s'ouvre et se ferme au-dessus du canal de moyenne mobile (01:52)  _(vidéo sftRqlaYVMA)_
 - Dans une tendance baissière, un signal de vente est déclenché quand le prix s'ouvre et se ferme en dessous du canal de moyenne mobile (02:14)  _(vidéo sftRqlaYVMA)_
@@ -686,6 +915,15 @@
 - 01:16 - L'indicateur affiche une ligne de moyenne mobile de force ; si le prix est bon, la ligne monte vers 0-100  _(vidéo t0deK4Omx6A)_
 - 01:28 - Si le prix est choppy, les barres vertes disparaissent et la ligne chute vers la ligne zéro  _(vidéo t0deK4Omx6A)_
 - 02:15 - Par défaut, seuil à 20 ou ajustable à 30, 40 ou 50 pour filtrer les marchés agités  _(vidéo t0deK4Omx6A)_
+- Tester 100 trades avec ratio 1:1 (00:30)  _(vidéo tWK6nOPBAyY)_
+- Tester 100 trades avec ratio 1.5:1 (02:45)  _(vidéo tWK6nOPBAyY)_
+- Tester 100 trades avec ratio 2:1 (04:12)  _(vidéo tWK6nOPBAyY)_
+- Entrer en position selon les signaux du Шафф Trend Cycle dans le sens de la tendance (07:05)  _(vidéo tWK6nOPBAyY)_
+- Suivre les conseils des trading gurus avec un objectif de profit 5 fois supérieur au stop-loss (RR 5:1) à 01:12  _(vidéo u7QaGRe27e0)_
+- Fixer le risque à 1% de la taille du compte à 01:06  _(vidéo u7QaGRe27e0)_
+- Tester la stratégie de support et résistance horizontale avec un ratio risque/récompense de 1:1 à 05:22  _(vidéo u7QaGRe27e0)_
+- 02:00 - Investir régulièrement de petits montants dans les grands indices boursiers.  _(vidéo u99mo-5EraI)_
+- 04:22 - Déplacer les seuils d'achat lourd vers des baisses plus rares (ex: >30%).  _(vidéo u99mo-5EraI)_
 - Entrée achat : le RSI (14) croise au-dessus de 70, le prix est au-dessus de l'EMA 200, l'ADX est au-dessus de 25 (04:09)  _(vidéo uSkGE0ujyn4)_
 - Entrée vente : le RSI (14) croise au-dessous de 30, le prix est au-dessous de l'EMA 200, l'ADX est au-dessus de 25 (04:43)  _(vidéo uSkGE0ujyn4)_
 - Stop loss achat : sous l'EMA 21 (04:36)  _(vidéo uSkGE0ujyn4)_
@@ -720,18 +958,42 @@
 - Utiliser la période 21 pour identifier la tendance court à moyen terme (01:49)  _(vidéo we9et0xmmVY)_
 - Utiliser la période 50 pour voir le terme moyen (01:32)  _(vidéo we9et0xmmVY)_
 - Utiliser la période 200 pour le long terme, support et résistance, et placer le stop loss en dessous (02:55)  _(vidéo we9et0xmmVY)_
+- Risque par trade fixé à 1% du capital de départ (puis 2% dans les tests 3 et 4) (01:19)  _(vidéo wteS1hxZRBg)_
+- Objectif de profit par trade fixé à 1.5% (soit un ratio Reward/Risk de 1.5 à 1) (01:23)  _(vidéo wteS1hxZRBg)_
+- Méthode de compoundage 'Tortue' : utiliser un pourcentage (ex: 1% ou 2%) du compte actuel pour calculer le montant risqué du prochain trade (03:02)  _(vidéo wteS1hxZRBg)_
+- Augmenter le nombre de trades par 2x (soit en prenant plus de trades dans le même temps, soit en augmentant l'horizon temporel) (09:34)  _(vidéo wteS1hxZRBg)_
 - 00:47: Test de l'engulfing candlestick pattern 100 fois pour voir ses performances.  _(vidéo wvkn-wCQxis)_
 - 01:28: Définition de l'engulfing baissier et haussier : le prix fait plusieurs bougies d'une couleur, puis une bougie inverse englobe complètement le corps des bougies précédentes.  _(vidéo wvkn-wCQxis)_
+- 01:30 - Utiliser un petit compte de trading (minimum account size possible on the broker).  _(vidéo xC6Gr-OH444)_
+- 04:08 - Écrire ses erreurs et simplement arrêter de les faire.  _(vidéo xC6Gr-OH444)_
+- 08:48 - Ne pas seulement compouder, mais aussi augmenter l'account size dans un compounding style.  _(vidéo xC6Gr-OH444)_
+- 05:16 - [Exemple de trading sur range] Acheter chaque fois que le prix va en bas, vendre chaque fois que le prix va en haut, et fermer quand le prix revient au milieu.  _(vidéo xC6Gr-OH444)_
+- Achat ou investissement initial dans l'indice S&P 500 sur la base de la moyenne mobile exponentielle 200 périodes (00:32)  _(vidéo xhH4D54DjtU)_
 - Achat : RSI croise au-dessus de 30 (01:42), bougie clôture au-dessus de la bande de Bollinger médiane (01:44).  _(vidéo yBjk9r9igcQ)_
 - Vente : RSI croise au-dessous de 70 (02:06), bougie clôture au-dessous de la bande de Bollinger médiane (02:04).  _(vidéo yBjk9r9igcQ)_
 - Entrée achat : une bougie ouvre et ferme complètement au-dessus de la bande supérieure de Keltner (00:28)  _(vidéo yV4u24rCMwQ)_
 - Entrée vente : une bougie ouvre et ferme complètement en dessous de la bande inférieure de Keltner (00:40)  _(vidéo yV4u24rCMwQ)_
+- Prendre une position longue si le pile ou face donne 'heads' (01:12)  _(vidéo ywJbMaONTFg)_
+- Prendre une position courte si le pile ou face donne 'tails' (01:15)  _(vidéo ywJbMaONTFg)_
+- Fixer le stop loss à une distance suffisante de l'entrée (01:36)  _(vidéo ywJbMaONTFg)_
+- Fixer le take profit à 2 fois la distance du stop loss, soit un ratio reward/risk de 2:1 (01:40)  _(vidéo ywJbMaONTFg)_
+- Entrée toutes les 60 secondes dans la direction de la tendance de l'EMA 50 (01:06)  _(vidéo z3On-N6vQN8)_
+- Stop loss à 10 fois la distance du take profit initial, soit ratio RR 1/10 au départ (01:19)  _(vidéo z3On-N6vQN8)_
+- Utilisation de l'EMA 200 sur l'unité de temps d'entrée (08:46)  _(vidéo z3On-N6vQN8)_
+- Vérification que le graphique supérieur (30 minutes) ne montre pas un mouvement en range ou en zig-zag horizontal (08:52)  _(vidéo z3On-N6vQN8)_
+- Entrée à l'achat sur signal MACD court cross (croisement de la ligne MACD au-dessus du signal) en zone de support sur l'unité d'entrée (12:25)  _(vidéo z3On-N6vQN8)_
+- Entrée à la vente sur signal MACD cross négatif en zone de résistance sur l'unité d'entrée (13:12)  _(vidéo z3On-N6vQN8)_
 - Regarder les publications de l'indice des prix à la consommation américain (CPI) YoY sur investing.com (00:44)  _(vidéo zHDqZIouiZA)_
 - Comparer l'inflation 'Actual' avec le taux 'Previous' ou 'Forecast' (02:27)  _(vidéo zHDqZIouiZA)_
 - Achat : Le Connors RSI repasse au-dessus du niveau 10 (zone de survente extrême) ET le prix est situé au-dessus de l'EMA 200 (01:04).  _(vidéo zd15MyNmVsA)_
 - Vente : Le Connors RSI repasse au-dessous du niveau 90 (zone de surachat extrême) ET le prix est situé au-dessous de l'EMA 200 (01:24).  _(vidéo zd15MyNmVsA)_
+- Attendre que le prix casse un niveau de support ou résistance (04:22)  _(vidéo zlVX_2WWhBE)_
+- Attendre que le prix revienne tester le niveau cassé qui agit maintenant comme résistance/support (04:30)  _(vidéo zlVX_2WWhBE)_
+- Chercher un signal d'entrée sur le pullback, comme une figure de chandelier engulfing (04:40)  _(vidéo zlVX_2WWhBE)_
+- Ne pas placer les stop loss trop près de l'évident support/résistance, et éviter de trader les cassures directes sans confirmation (04:48)  _(vidéo zlVX_2WWhBE)_
+- Privilégier les breakouts issus de pullbacks dans le sens de la tendance à long terme (au-dessus de la MM200 par exemple) (06:27)  _(vidéo zlVX_2WWhBE)_
 
-## Reglages (368)
+## Reglages (495)
 
 - SMA 9 (rapide)  _(vidéo --AkI5rmtg4)_
 - SMA 21 (lent)  _(vidéo --AkI5rmtg4)_
@@ -740,6 +1002,12 @@
 - Bandes de Bollinger (BB) : période par défaut non précisée, écart-type standard 2  _(vidéo -0FL0l6nk-w)_
 - Pourcentage %B (%B) : dérivé des Bandes de Bollinger  _(vidéo -0FL0l6nk-w)_
 - Moyenne mobile exponentielle / simple (EMA) : 200 périodes  _(vidéo -0FL0l6nk-w)_
+- Ratio risque/rendement : 1:1,5 (Risk 1, Reward 1.5)  _(vidéo -TyXUqMDdik)_
+- Modèle d'IA utilisé : Google Gemini 2.5 Pro  _(vidéo -TyXUqMDdik)_
+- Période de cassure d'entrée : 2 jours (au début) puis 30 jours  _(vidéo -Yt1hOfKrYY)_
+- Période de cassure de sortie : 15 jours  _(vidéo -Yt1hOfKrYY)_
+- Risque maximal par trade : 2% du capital total  _(vidéo -Yt1hOfKrYY)_
+- Perte maximale avant recalcul du risque : 10% du capital  _(vidéo -Yt1hOfKrYY)_
 - MACD : 12, 26, 9 (visible à 00:26)  _(vidéo -rTKojF388M)_
 - ATR : période 14 (visible à 00:57)  _(vidéo -rTKojF388M)_
 - Ratio risque/récompense recommandé : 1.5:1  _(vidéo -rTKojF388M)_
@@ -754,6 +1022,8 @@
 - RSI longueur 14 réduit à 7 (02:29)  _(vidéo -uTHp4zwYxQ)_
 - RSI seuils : en dessous de 30 pour achat, au-dessus de 70 pour vente (02:37)  _(vidéo -uTHp4zwYxQ)_
 - Moyenne mobile : 200 périodes (200 SMA/EMA sur les prix de clôture)  _(vidéo 1Dt-5dEO7qA)_
+- Moyenne mobile 200 (SMA/EMA) pour déterminer la tendance (00:32)  _(vidéo 1FvG-B0lh0g)_
+- Unité de temps : 1 jour (1 day) (01:04)  _(vidéo 1FvG-B0lh0g)_
 - 01:57 - Niveaux RSI : 30 (survente) et 70 (surachat)  _(vidéo 1eRYKQYRUro)_
 - 03:12 - Stop loss basé sur le niveau du Supertrend  _(vidéo 1eRYKQYRUro)_
 - Seuil de retournement pour tracer une résistance majeure : 10 %  _(vidéo 1n6wAQFnU-4)_
@@ -764,6 +1034,8 @@
 - EMA : 200 périodes  _(vidéo 2NI44nAh3co)_
 - MACD : réglages par défaut (12 rapide, 26 lente, 9 signal)  _(vidéo 2NI44nAh3co)_
 - Ligne zéro du MACD servant de filtre  _(vidéo 2NI44nAh3co)_
+- Unité de temps analysée : 1 jour (Daily / 1D)  _(vidéo 3lo5H8WWskU)_
+- Seuil d'analyse minimal de gap : 0,1%  _(vidéo 3lo5H8WWskU)_
 - Niveaux de Fibonacci par défaut : 0.00%, 23.60%, 38.20%, 50.00%, 61.80%, 78.60%, 100.00%  _(vidéo 3tukchKXQLc)_
 - Connor's RSI : RSI Length 3, UpDown Length 2, ROC Length 100 [01:13]  _(vidéo 4QRMfBcWGe0)_
 - Niveaux de surachat / survente Connor's RSI : 90 et 10 [02:04]  _(vidéo 4QRMfBcWGe0)_
@@ -773,8 +1045,16 @@
 - RSI : suracheté à 70, oversold à 30  _(vidéo 4SslOXhsn6Q)_
 - EMA : 200 périodes  _(vidéo 4SslOXhsn6Q)_
 - Nuage d'Ichimoku (Cloud) : couleur verte (haussier) / rouge (baissier)  _(vidéo 4SslOXhsn6Q)_
+- 200 EMA (01:19)  _(vidéo 5Hrgdv81kiw)_
 - Récompense/Risque de 1.5 à 1 (02:13)  _(vidéo 5Iz8YQuQ_E4)_
 - Compte initial de 10000 (02:22)  _(vidéo 5Iz8YQuQ_E4)_
+- Compte de depart : 10 000  _(vidéo 5Uu1p3tB4p8)_
+- Risque par trade : 1% à 2%  _(vidéo 5Uu1p3tB4p8)_
+- Ratio Reward/Risk : 1.5 à 1  _(vidéo 5Uu1p3tB4p8)_
+- Seuil de compounding / ajustement : 10% de variation ou après chaque trade  _(vidéo 5Uu1p3tB4p8)_
+- Indicateur d'entrée : MACD (01:24)  _(vidéo 5l1cxfF0H7Q)_
+- 25% partial profit taking at 1:1 RR  _(vidéo 65EjO2MGz-U)_
+- 50% or 75% partial profit taking options depending on conviction  _(vidéo 65EjO2MGz-U)_
 - Moyenne mobile exponentielle (EMA) 200 (04:32)  _(vidéo 6DE_eEMfOP8)_
 - Moyenne mobile : 200 périodes (SMA 200 montrée sur le graphique)  _(vidéo 6o6mwZ0rPaY)_
 - MACD : paramètres standards par défaut (12, 26, 9)  _(vidéo 6o6mwZ0rPaY)_
@@ -789,8 +1069,14 @@
 - 02:01 - Indicateur ATR avec période par défaut (ex: 14)  _(vidéo 7mXUy5NOJEo)_
 - 01:08 - Unité de temps 30 minutes  _(vidéo 7mXUy5NOJEo)_
 - 02:45 - Période testée : 2017 à 2025 sur EURUSD  _(vidéo 7mXUy5NOJEo)_
+- Unité de temps : 1 jour (Daily) (02:20)  _(vidéo 7u7lgWolC6M)_
 - Unités de temps comparées : 1m, 2m, 5m, 15m, 30m, 1h, 2h, 4h, 1D (et test initial avec 1W éliminé car pas assez de trades).  _(vidéo 84vNytBORN8)_
 - Nombre de trades par test : environ 200 trades par case pour assurer une comparabilité statistique.  _(vidéo 84vNytBORN8)_
+- Unité de temps : 1 minute [02:24]  _(vidéo 87h2i57FFSY)_
+- Indicateur Beep Boop : histogramme MACD standard (version 1) [02:18]  _(vidéo 87h2i57FFSY)_
+- Moyenne mobile : EMA 50 périodes [05:33]  _(vidéo 87h2i57FFSY)_
+- Taille de position normale : 1 lot [03:52]  _(vidéo 87h2i57FFSY)_
+- Taille de position en colère : 10 lots [03:48]  _(vidéo 87h2i57FFSY)_
 - Indicateur Alligator : 3 lignes (Jaw, Teeth, Lips)  _(vidéo 8A0yF3OPeWE)_
 - Indicateur ATR pour le stop loss : multiplicateur par 2  _(vidéo 8A0yF3OPeWE)_
 - Unité de temps principale : 1 jour  _(vidéo 8BCsRau0d1o)_
@@ -813,6 +1099,9 @@
 - Awesome Oscillator : calculé sur la différence de 34 et 5 périodes de Moyennes Mobiles Simples utilisant le point médian (01:19)  _(vidéo A3xnEIAXvvE)_
 - EMA 200 : période 200 (03:09)  _(vidéo A3xnEIAXvvE)_
 - Reward Risk Ratio : 1.5 à 1 (04:28)  _(vidéo A3xnEIAXvvE)_
+- DEMA 200 (utilisée pour identifier la tendance ou sortir des positions)  _(vidéo AcsEPgD64cA)_
+- DEMA 50 (utilisée pour des mouvements plus serrés, génère de faux signaux si trop proche du prix)  _(vidéo AcsEPgD64cA)_
+- EMA 60 (comparée à la DEMA 200)  _(vidéo AcsEPgD64cA)_
 - Risque par trade débutant : 0,1% du capital  _(vidéo AwLyX1ZbOhE)_
 - Risque par trade professionnel avec edge : 1% à 2% du capital  _(vidéo AwLyX1ZbOhE)_
 - Seuil de drawdown critique analysé : 50% du capital total  _(vidéo AwLyX1ZbOhE)_
@@ -820,6 +1109,10 @@
 - MACD : Rapide 12, Lente 26, Signal 9  _(vidéo B7jrlVeis6k)_
 - EMA 200 (sur 30m)  _(vidéo B7jrlVeis6k)_
 - EMA 9 (sur 1D)  _(vidéo B7jrlVeis6k)_
+- Timeframe : 1 minute (01:40)  _(vidéo BIGVu71IT1w)_
+- Sessions : Londres (3h - 12h), New York (8h - 17h) (01:47)  _(vidéo BIGVu71IT1w)_
+- Risque par trade : inférieur à 1% du capital au 4ème test (05:52)  _(vidéo BIGVu71IT1w)_
+- Nombre de trades : 100 à 200 trades par test (01:28, 06:33)  _(vidéo BIGVu71IT1w)_
 - EMA : période 200  _(vidéo BnOo3BbtPRo)_
 - SuperTrend : paramètres standards de TradingView (typiquement période ATR 10, multiplicateur 3)  _(vidéo BnOo3BbtPRo)_
 - EMA journalière de filtrage de contexte (Daily) : période 9  _(vidéo BnOo3BbtPRo)_
@@ -830,13 +1123,21 @@
 - EMA 200 (200 périodes)  _(vidéo CHZjILOv_Mo)_
 - Unité de temps : Journalier (1d)  _(vidéo CHZjILOv_Mo)_
 - 200 EMA  _(vidéo CRY6p13okSw)_
+- EMA 9 (01:06)  _(vidéo E62-o3OXBEQ)_
+- EMA 21 (01:06)  _(vidéo E62-o3OXBEQ)_
+- Profit target de 1% (01:10)  _(vidéo E62-o3OXBEQ)_
 - SMA rapide : 50 périodes (01:03)  _(vidéo EAMe9As-0z4)_
 - SMA lente : 200 périodes (01:01)  _(vidéo EAMe9As-0z4)_
 - ATR Longueur = 14  _(vidéo EaY0-i8jiT4)_
 - Ratio Risque/Récompense = 1.5 ou 1 (ajusté à 1 pour le challenge à 50 dollars)  _(vidéo EaY0-i8jiT4)_
+- Unité de temps simulée : 1 minute (00:28)  _(vidéo EgXtEiW9x1Y)_
+- Unités de temps comparées : de 45 secondes à 1 semaine (00:28)  _(vidéo EgXtEiW9x1Y)_
+- Paramètres du simulateur : Tick Speed, Price Move 0.05, Chart Update, Candles to Show 100 (00:00)  _(vidéo EgXtEiW9x1Y)_
 - Risque par trade : 0.1% (étape 2), 1% (étape 3)  _(vidéo FFM8DARRB0g)_
 - EMA 200  _(vidéo FGZVQwR9SuQ)_
 - Chaikin Oscillator (réglages par défaut non spécifiés, généralement 3 et 10)  _(vidéo FGZVQwR9SuQ)_
+- Indicateur Aroon : période 14 (Aroon Up / Aroon Down)  _(vidéo Fwr0p31Hezs)_
+- Ratio Risque/Rendement : 1:1.5 (seuil de rentabilité mathématique à 40%)  _(vidéo Fwr0p31Hezs)_
 - EMA 200 périodes  _(vidéo GKNVmb82IfE)_
 - Supertrend (paramètres par défaut non précisés, mais basés sur l'ATR)  _(vidéo GKNVmb82IfE)_
 - MACD (08:48): Utilisation d'une règle de ligne zéro et de moyenne mobile 200.  _(vidéo GVw0Rl8VHws)_
@@ -862,10 +1163,24 @@
 - Ratio Reward-Risk 1.5:1  _(vidéo IJRtkbH5dQo)_
 - Ratio risque/récompense optimal en tendance : 1,5:1 (02:29)  _(vidéo IpSlHWMGgY4)_
 - Ratio risque/récompense en marché incertain : < 1:1 (05:49)  _(vidéo IpSlHWMGgY4)_
+- 100 ou plus de trades pour analyser les patterns  _(vidéo JRwq7ITnXsU)_
 - 100 trades effectués sur la stratégie Fisher Transform (00:13)  _(vidéo KrvABN4uifY)_
 - EMA 200 périodes pour déterminer la force de la tendance et les phases de range  _(vidéo L4VDtcIWG-E)_
 - Unités de temps comparées pour le multi-timeframe : 5m, 15m, 30m, 1h, 2h, 4h, 1D  _(vidéo L4VDtcIWG-E)_
 - Risque par trade montré sur les graphiques de suivi : 2 % par trade  _(vidéo L4VDtcIWG-E)_
+- Unité de temps : 5 minutes [01:18]  _(vidéo LTkG2L1LEqY)_
+- Indicateur MACD : paramètres par défaut (généralement 12, 26, 9) [01:16]  _(vidéo LTkG2L1LEqY)_
+- Moyenne mobile : 200 ou 240 périodes (SMA / EMA) [08:08]  _(vidéo LTkG2L1LEqY)_
+- Risque par trade : environ 1% du capital disponible [01:12]  _(vidéo LTkG2L1LEqY)_
+- Indicateur Aroon de base  _(vidéo L_g9-BK1d5M)_
+- Indicateur Parabolic SAR utilisé pour le stop loss  _(vidéo L_g9-BK1d5M)_
+- Taux de réussite baseline : 45%  _(vidéo M66nSSD_wa8)_
+- Ratio Reward/Risk baseline : 1.5 à 1  _(vidéo M66nSSD_wa8)_
+- Risque par trade baseline : 1.0%  _(vidéo M66nSSD_wa8)_
+- Nombre de trades par jour baseline : 1  _(vidéo M66nSSD_wa8)_
+- Méthode de risque de base : Starting Account (compte de départ)  _(vidéo M66nSSD_wa8)_
+- Méthode Stage-based : Augmentation du risque de 1% sur le nouveau solde à chaque palier de +30%  _(vidéo M66nSSD_wa8)_
+- Méthode Turtle : Risque de 2% (puis testé à 1%) du solde courant  _(vidéo M66nSSD_wa8)_
 - Nombre de trades simultanés : ~10  _(vidéo MLM9gC4-5AA)_
 - Seuil de fermeture de sécurité : ~10% de perte totale du compte  _(vidéo MLM9gC4-5AA)_
 - Compte de départ : 20$  _(vidéo MUqW9zzeHro)_
@@ -873,9 +1188,15 @@
 - Risque par trade : 23%  _(vidéo MUqW9zzeHro)_
 - Profit visé par trade : 30%  _(vidéo MUqW9zzeHro)_
 - Ratio Reward/Risk : 1.3 à 1  _(vidéo MUqW9zzeHro)_
+- EMA 200 (200 period moving average)  _(vidéo Miqh7kaTHFk)_
+- MACD (12, 26, 9)  _(vidéo Miqh7kaTHFk)_
+- Ratio gain/risque 1.5:1 ou 3:1 selon les variantes  _(vidéo Miqh7kaTHFk)_
+- Unité de temps : 30m ou graphique journalier  _(vidéo Miqh7kaTHFk)_
 - EMA : 200 périodes  _(vidéo MrCWRS9npFE)_
 - MACD : 12 (rapide), 26 (lente), 9 (signal)  _(vidéo MrCWRS9npFE)_
 - Parabolic SAR : 0.02 (step), 0.2 (max)  _(vidéo MrCWRS9npFE)_
+- Indicateurs mentionnés pour repérer les divergences : RSI, MACD, CCI, Money Flow Index (MFI), Awesome Oscillator (04:27)  _(vidéo NFdGBExZJ2g)_
+- Indicateurs recommandés pour simplifier : RSI ou MACD (04:36)  _(vidéo NFdGBExZJ2g)_
 - Ratio risque/récompense : 0.1/1  _(vidéo NdHGgmG1asM)_
 - Maximum de trades par jour : 1  _(vidéo NdHGgmG1asM)_
 - Moyenne mobile exponentielle (EMA) 200 périodes pour déterminer la tendance (01:58)  _(vidéo OegZ_mwF55g)_
@@ -897,6 +1218,9 @@
 - Ouverture de session boursière (première bougie)  _(vidéo PsY0EqAq1IQ)_
 - Sortie : 30 à 60 minutes avant la clôture journalière  _(vidéo PsY0EqAq1IQ)_
 - Risque par trade : 1% du compte  _(vidéo PsY0EqAq1IQ)_
+- EMA 21, EMA 50, EMA 100 (02:56)  _(vidéo QHTepj2orBo)_
+- EMA 200 (03:19)  _(vidéo QHTepj2orBo)_
+- MACD 12, 26, 9 (03:53)  _(vidéo QHTepj2orBo)_
 - EMA 200 (02:52)  _(vidéo QKx8XZONwMI)_
 - Unités de temps testées / conseillées : 5 minutes, 10 minutes, 15 minutes, 30 minutes (03:22)  _(vidéo QKx8XZONwMI)_
 - MACD Fast Length: 12  _(vidéo RzGIdibpo8Q)_
@@ -906,6 +1230,9 @@
 - 200 EMA : Moyenne mobile exponentielle sur 200 périodes.  _(vidéo S_TF6tzU9js)_
 - Parabolic SAR : paramétrage par défaut.  _(vidéo S_TF6tzU9js)_
 - Filtre de marché (pour le backtest) : 9 EMA sur l'unité de temps journalière (1D) pour définir si le marché est fortement tendanciel (au-dessus) ou indécis/range (en dessous/autour).  _(vidéo S_TF6tzU9js)_
+- Ratio risque/rendement de 1.5 à 1 (01:26)  _(vidéo SjwW-CZaCRA)_
+- Taille de compte initiale de départ : 10000 (01:57)  _(vidéo SjwW-CZaCRA)_
+- Risque par trade : 1% du solde total du compte (03:49)  _(vidéo SjwW-CZaCRA)_
 - Alligator : Mâchoire (Jaw) = 13 (bleue), Dents (Teeth) = 8 (rouge), Lèvres (Lips) = 5 (verte).  _(vidéo T3ToiAm5ibQ)_
 - Moyenne Mobile Tendance : SMA 200 périodes.  _(vidéo T3ToiAm5ibQ)_
 - Filtre de marché (pour le test) : EMA 9 sur l'unité journalière (1D).  _(vidéo T3ToiAm5ibQ)_
@@ -920,12 +1247,17 @@
 - Martingale : x2 du risque après chaque perte  _(vidéo Tam36YpbXpE)_
 - Levier : jusqu'à 500x  _(vidéo Tam36YpbXpE)_
 - Méthode Turtle : 2% de risque par trade basé sur le solde actuel  _(vidéo Tam36YpbXpE)_
+- Unité de temps analysée : 5 minutes  _(vidéo Tf7yLUdPZuU)_
+- Filtre horaire optimal : 0 à 90 minutes après l'ouverture du marché (généralement 9h30 à 11h00 EST pour les marchés US)  _(vidéo Tf7yLUdPZuU)_
+- Période creuse à éviter : après 120 à 180 minutes de marché ouvert  _(vidéo Tf7yLUdPZuU)_
 - EMA : période 200  _(vidéo TkqqeCB-CZE)_
 - Ratio Risque/Rendement (R:R) : 1.5 pour 1  _(vidéo TkqqeCB-CZE)_
 - Canaux de Donchian : Période par défaut (20 périodes)  _(vidéo UKUTDpjFq1k)_
 - EMA : 200 périodes  _(vidéo UKUTDpjFq1k)_
 - EMA complémentaire pour sélection de marché : 9 périodes (sur graphique journalier)  _(vidéo UKUTDpjFq1k)_
 - Ratio risque / récompense : 1.5  _(vidéo UKUTDpjFq1k)_
+- Moyenne mobile exponentielle (EMA) : période 9 (utilisée par l'abonné sur 1D)  _(vidéo V8vk0mS7u3A)_
+- Ratio risque/récompense : 1:1  _(vidéo V8vk0mS7u3A)_
 - MACD défaut : 12, 26, 9 (00:44)  _(vidéo VfwsAhlIyJA)_
 - PPO TradingView défaut : 10, 21 (00:44)  _(vidéo VfwsAhlIyJA)_
 - EMA 200  _(vidéo Vh29d2mnVeo)_
@@ -934,9 +1266,15 @@
 - Moyenne mobile : EMA 200 périodes (03:07)  _(vidéo WGwNe_Z3grA)_
 - Fisher Transform longueur par défaut: 9  _(vidéo WYlzvMhrVsA)_
 - EMA (Exponential Moving Average) longueur: 200  _(vidéo WYlzvMhrVsA)_
+- EMA (Moving Average) utilisée pour la tendance  _(vidéo Wb96Gv2Epko)_
+- MACD (Moving Average Convergence Divergence) pour les entrées et sorties  _(vidéo Wb96Gv2Epko)_
 - Day trading : 5 trades par jour, unités de temps 1 minute à 5 minutes.  _(vidéo WbCgW9l-9mQ)_
 - Swing trading : 3 trades par semaine, unités de temps 4 heures à 1 jour.  _(vidéo WbCgW9l-9mQ)_
 - Gestion de la taille de position : intérêt composé automatique calculé après chaque trade (1% du solde courant).  _(vidéo WbCgW9l-9mQ)_
+- Niveaux de Fibonacci conservés : 1, 0.5, 0.236, 0, et ajout des niveaux négatifs : -0.236, -0.5, -1  _(vidéo Wv-sURlOdkY)_
+- EMA 200 (tendance principale)  _(vidéo Wv-sURlOdkY)_
+- EMA 50 ou EMA 21 (force de la tendance)  _(vidéo Wv-sURlOdkY)_
+- MACD (paramètres standards non précisés)  _(vidéo Wv-sURlOdkY)_
 - Parabolic SAR : Réglages par défaut  _(vidéo WxpYH4CmQ1U)_
 - Alligator : Réglages par défaut (Lèvres, Dents, Mâchoire)  _(vidéo WxpYH4CmQ1U)_
 - EMA : 200 périodes sur 30m  _(vidéo WxpYH4CmQ1U)_
@@ -952,6 +1290,12 @@
 - Timeframe du filtre de tendance majeure : 1 jour (1D) avec EMA 9  _(vidéo XndJWHeFr_U)_
 - Indicateur Alligator : Williams Alligator par défaut (Jaw 13 lissée décalée de 8, Teeth 8 lissée décalée de 5, Lips 5 lissée décalée de 3)  _(vidéo XndJWHeFr_U)_
 - Indicateur Fractal : Williams Fractal (période de 2 bougies de chaque côté)  _(vidéo XndJWHeFr_U)_
+- Risque par trade : 1% maximum du capital de compte.  _(vidéo Y48YjIJL-C0)_
+- Ratio Risque / Récompense (Risk/Reward ratio) : 1.5 pour 1.  _(vidéo Y48YjIJL-C0)_
+- Unité de temps : 30 minutes (30m).  _(vidéo Y48YjIJL-C0)_
+- Fibonacci niveaux 33 et 50 (00:42)  _(vidéo YhtsOUBSyCM)_
+- Sessions Londres : 3 AM à 12 PM EST (03:12)  _(vidéo YhtsOUBSyCM)_
+- Sessions New York : 8 AM à 5 PM EST (03:16)  _(vidéo YhtsOUBSyCM)_
 - Moyenne mobile exponentielle : période 200 (200 EMA)  _(vidéo Z0FPCus02pU)_
 - Time-frame : 3 minutes  _(vidéo Z0FPCus02pU)_
 - Compte de trading : 10000$  _(vidéo Z0FPCus02pU)_
@@ -1021,6 +1365,10 @@
 - TEMA période 30 (02:24)  _(vidéo i22zVKbEPLs)_
 - EMA période 9 (02:35)  _(vidéo i22zVKbEPLs)_
 - EMA période 30 (01:40)  _(vidéo i22zVKbEPLs)_
+- Ratio Risque/Rendement : 0.5:1 (03:03)  _(vidéo i44dzTIuSkg)_
+- RSI : 14 RSI - 14 SMA (03:12)  _(vidéo i44dzTIuSkg)_
+- Ligne 50 pour le filtre RSI (03:24)  _(vidéo i44dzTIuSkg)_
+- Ligne zéro pour le filtre MACD (03:38)  _(vidéo i44dzTIuSkg)_
 - Ratio 1.5:1 pour le risque/récompense  _(vidéo iHhH-U4En6s)_
 - Canal de Donchian : paramètres par défaut (bas, haut, basis)  _(vidéo icYe2SS3-4M)_
 - Moyenne mobile exponentielle (EMA) : 200 périodes  _(vidéo icYe2SS3-4M)_
@@ -1029,6 +1377,7 @@
 - Stochastique : 14, 3, 3 (par défaut)  _(vidéo ifekTKhtCKU)_
 - MACD : 12, 26, 9 (par défaut)  _(vidéo ifekTKhtCKU)_
 - EMA : 200  _(vidéo ifekTKhtCKU)_
+- ATR : longueur 14 (03:36)  _(vidéo iv4YXmPhVYM)_
 - 200 EMA  _(vidéo j3aTPKWKB-g)_
 - 50 EMA (utilisée dans l'indicateur Beep Boop pour filtrer les signaux) (02:14)  _(vidéo j3aTPKWKB-g)_
 - Indicateur MACD (paramètres standards montrés visuellement sur le graphique)  _(vidéo khwojKP49_U)_
@@ -1048,10 +1397,27 @@
 - Ratio Risque / Rendement : 1:1.5  _(vidéo m_vjGoT5cJs)_
 - EMA 200 périodes  _(vidéo nmffSjdZbWQ)_
 - MACD par défaut (12, 26, 9)  _(vidéo nmffSjdZbWQ)_
+- Sydney open: 5:00 PM EST  _(vidéo oA87v0km_NQ)_
+- Sydney close: 2:00 AM EST  _(vidéo oA87v0km_NQ)_
+- Tokyo open: 7:00 PM EST  _(vidéo oA87v0km_NQ)_
+- Tokyo close: 4:00 AM EST  _(vidéo oA87v0km_NQ)_
+- London open: 3:00 AM EST  _(vidéo oA87v0km_NQ)_
+- London close: 12:00 PM EST  _(vidéo oA87v0km_NQ)_
+- New York open: 8:00 AM EST  _(vidéo oA87v0km_NQ)_
+- New York close: 5:00 PM EST  _(vidéo oA87v0km_NQ)_
+- US/London overlap: 8:00 AM to 12:00 PM EST  _(vidéo oA87v0km_NQ)_
+- Sydney/Tokyo overlap: 2:00 AM to 4:00 AM EST  _(vidéo oA87v0km_NQ)_
+- London/Tokyo overlap: 3:00 AM to 4:00 AM EST  _(vidéo oA87v0km_NQ)_
 - 100 tests (00:21)  _(vidéo oKIw9e74bLI)_
 - Unité de temps : 1 jour (1D) (00:39)  _(vidéo oKIw9e74bLI)_
+- MACD : (12, 26, close, 9, EMA) (06:28)  _(vidéo oa-IMY89OE4)_
+- 200 EMA (05:52)  _(vidéo oa-IMY89OE4)_
+- Parabolic SAR (0.02, 0.2) (10:42)  _(vidéo oa-IMY89OE4)_
+- MACD Zero Lag (1, 2020, 1, 7, 26...) (11:56)  _(vidéo oa-IMY89OE4)_
+- Time limits binaires testés : 1 min, 5 min, 10 min, 15 min, 30 min (06:13)  _(vidéo oa-IMY89OE4)_
 - Awesome Oscillator (paramètres par défaut)  _(vidéo pQCv_Jna0Bk)_
 - EMA 200 (Exponential Moving Average 200 périodes)  _(vidéo pQCv_Jna0Bk)_
+- Objectif de profit de 30% avant réinvestissement (03:51)  _(vidéo puqXNdW9QqA)_
 - Période: 30 minutes (00:00)  _(vidéo qzHUx8L0X1k)_
 - SMA 200 (moving average de référence pour la tendance)  _(vidéo r02ke40pCh0)_
 - Williams Alligator  _(vidéo r02ke40pCh0)_
@@ -1064,6 +1430,10 @@
 - MACD Zero-Lag  _(vidéo rtkBd9PXg9I)_
 - EMA 200  _(vidéo rtkBd9PXg9I)_
 - EMA 50  _(vidéo rtkBd9PXg9I)_
+- EMA : 200 périodes (00:56)  _(vidéo ry6w8A4fUVQ)_
+- ATR : 14 périodes RMA (01:16)  _(vidéo ry6w8A4fUVQ)_
+- VWAP : Session VWAP (03:00)  _(vidéo ry6w8A4fUVQ)_
+- Multiplicateur ATR typique : 1x, 2x ou 3x (01:30)  _(vidéo ry6w8A4fUVQ)_
 - Première SMA (haut) : longueur 20, source high (00:34)  _(vidéo sftRqlaYVMA)_
 - Seconde SMA (bas) : longueur 20, source low (00:34)  _(vidéo sftRqlaYVMA)_
 - Moyenne mobile de tendance à long terme : 200 EMA (01:57)  _(vidéo sftRqlaYVMA)_
@@ -1071,6 +1441,13 @@
 - EMA lente : 21  _(vidéo sm4CHgiNiog)_
 - EMA de tendance : 200  _(vidéo sm4CHgiNiog)_
 - TR Choppy Market Indicator par Trading Rush : longueur par défaut 20, niveaux ajustables 20, 30, 40, 50  _(vidéo t0deK4Omx6A)_
+- Шафф Trend Cycle par défaut  _(vidéo tWK6nOPBAyY)_
+- Rapports risque/rendement testés : 1:1, 1.5:1, 2:1  _(vidéo tWK6nOPBAyY)_
+- Compte de départ de 10 000 à 01:04  _(vidéo u7QaGRe27e0)_
+- Risque de 1% du compte (100) à 01:07  _(vidéo u7QaGRe27e0)_
+- Objectif de profit à 500 pour le test gourou (RR 5:1) à 01:21  _(vidéo u7QaGRe27e0)_
+- Stratégie de support et résistance avec un ratio RR de 1:1 (100 de risque pour 100 de profit) à 05:21  _(vidéo u7QaGRe27e0)_
+- Unité de temps : 1 jour (1D)  _(vidéo u99mo-5EraI)_
 - RSI : période 14, niveaux 70 et 30  _(vidéo uSkGE0ujyn4)_
 - ADX : période 14, niveau 25  _(vidéo uSkGE0ujyn4)_
 - EMA tendance : période 200  _(vidéo uSkGE0ujyn4)_
@@ -1094,19 +1471,37 @@
 - EMA 100  _(vidéo we9et0xmmVY)_
 - EMA 200  _(vidéo we9et0xmmVY)_
 - EMA 500  _(vidéo we9et0xmmVY)_
+- Risque par trade : 1% ou 2%  _(vidéo wteS1hxZRBg)_
+- Reward/Risk ratio : 1.5 à 1  _(vidéo wteS1hxZRBg)_
+- Winrate de breakeven pour ce RR : 40%  _(vidéo wteS1hxZRBg)_
+- Compte minimum : entre 50$ et 100$ conseillé pour les débutants.  _(vidéo xC6Gr-OH444)_
+- Risque par trade conseillé : 1% à 2% maximum pour un compte de 50$-100% (et non 10%).  _(vidéo xC6Gr-OH444)_
+- Compounding : augmenter le capital du compte après avoir réalisé un profit (exemple : +30% de profit, puis dépôt d'un montant supplémentaire).  _(vidéo xC6Gr-OH444)_
+- Moyenne mobile exponentielle (EMA) 200 périodes (00:32)  _(vidéo xhH4D54DjtU)_
 - Bandes de Bollinger : non précisé (standard par défaut)  _(vidéo yBjk9r9igcQ)_
 - RSI : non précisé (standard par défaut)  _(vidéo yBjk9r9igcQ)_
 - Niveaux RSI : 30 et 70  _(vidéo yBjk9r9igcQ)_
 - Indicateur : Canaux de Keltner (paramètres standards non précisés, basés sur l'ATR)  _(vidéo yV4u24rCMwQ)_
+- Ratio Reward/Risk : 2 pour 1 (stop loss = X pips, take profit = 2X pips) (01:40)  _(vidéo ywJbMaONTFg)_
+- EMA période 50 pour la tendance (01:06)  _(vidéo z3On-N6vQN8)_
+- EMA période 200 pour la tendance sur l'unité d'entrée (08:46)  _(vidéo z3On-N6vQN8)_
+- Unités de temps testées : 1 minute (bot), 5 minutes (entrée) et 30 minutes (timeframe supérieur) (08:36)  _(vidéo z3On-N6vQN8)_
 - Unités de temps testées : 5 minutes, 30 minutes, 4 heures  _(vidéo zHDqZIouiZA)_
 - Connors RSI : Niveau de surachat à 90, Niveau de survente à 10  _(vidéo zd15MyNmVsA)_
 - Filtre de tendance : EMA 200 (Moyenne mobile exponentielle sur 200 périodes)  _(vidéo zd15MyNmVsA)_
+- Moyenne mobile 200 (200 MA) mentionnée comme filtre de tendance long terme (06:28)  _(vidéo zlVX_2WWhBE)_
 
-## Marches et unites (292)
+## Marches et unites (428)
 
 - EUR/JPY, unité de temps 30 minutes montrée  _(vidéo --AkI5rmtg4)_
 - US Dollar / Canadian Dollar (USD/CAD) ou tout autre marché  _(vidéo -0FL0l6nk-w)_
 - Unités de temps non précisées explicitement (affiché sur des graphiques standards de trading)  _(vidéo -0FL0l6nk-w)_
+- EUR/JPY en unité de temps 30 minutes (30m)  _(vidéo -TyXUqMDdik)_
+- Futures, matières premières, actions  _(vidéo -Yt1hOfKrYY)_
+- Unité de temps journalière (1d)  _(vidéo -Yt1hOfKrYY)_
+- Marches actions  _(vidéo -glVKXwK0Vs)_
+- Marches crypto  _(vidéo -glVKXwK0Vs)_
+- Marches generaux  _(vidéo -glVKXwK0Vs)_
 - Forex (sessions et heures d'ouverture importantes)  _(vidéo -rTKojF388M)_
 - Actions (première heure de marché)  _(vidéo -rTKojF388M)_
 - Unités de temps supérieures recommandées pour les actions et pour limiter le bruit  _(vidéo -rTKojF388M)_
@@ -1120,6 +1515,17 @@
 - NZDUSD  _(vidéo 1Dt-5dEO7qA)_
 - GBPCAD  _(vidéo 1Dt-5dEO7qA)_
 - Unité de temps principale : 1 jour (1D)  _(vidéo 1Dt-5dEO7qA)_
+- S&P 500 (SPY)  _(vidéo 1FvG-B0lh0g)_
+- Nasdaq-100 (QQQ)  _(vidéo 1FvG-B0lh0g)_
+- Russell 2000 (IWM)  _(vidéo 1FvG-B0lh0g)_
+- UKX  _(vidéo 1FvG-B0lh0g)_
+- Nifty50  _(vidéo 1FvG-B0lh0g)_
+- Japan Nikkei 225  _(vidéo 1FvG-B0lh0g)_
+- Bitcoin USD  _(vidéo 1FvG-B0lh0g)_
+- EURUSD  _(vidéo 1FvG-B0lh0g)_
+- EURJPY  _(vidéo 1FvG-B0lh0g)_
+- USDJPY  _(vidéo 1FvG-B0lh0g)_
+- EURGBP  _(vidéo 1FvG-B0lh0g)_
 - 00:12 - Graphiques crypto / actions / forex présentés sans distinction précise dans l'exemple  _(vidéo 1eRYKQYRUro)_
 - Indices boursiers : S&P 500, DAX, Nifty 50, Nikkei 225, CAC 40  _(vidéo 1n6wAQFnU-4)_
 - Unité de temps principale : Daily (1D)  _(vidéo 1n6wAQFnU-4)_
@@ -1127,6 +1533,9 @@
 - Euro/Yen (EUR/JPY) en unité de temps 30 minutes (00:16)  _(vidéo 26s8e-92AzY)_
 - Bitcoin (BTC/USD sur Bitstamp)  _(vidéo 2NI44nAh3co)_
 - Unité de temps : 30 minutes (30m visible sur TradingView)  _(vidéo 2NI44nAh3co)_
+- Indices boursiers : S&P 500, Russell 2000, Nasdaq-100, Nasdaq Composite, Dow Jones, FTSE 100, NIFTY 50, Nifty Bank, Hang Seng, Nikkei 225  _(vidéo 3lo5H8WWskU)_
+- Actions individuelles (ex: Oracle Corporation - ORCL)  _(vidéo 3lo5H8WWskU)_
+- Unité de temps : 1 jour (1D)  _(vidéo 3lo5H8WWskU)_
 - S&P 500 Stock Market Index  _(vidéo 3tukchKXQLc)_
 - Unité de temps : 1 jour (1D)  _(vidéo 3tukchKXQLc)_
 - Tous les marchés  _(vidéo 443kYoDDd1k)_
@@ -1136,9 +1545,25 @@
 - Non spécifié, simulation générique  _(vidéo 4RLS7xKWGEY)_
 - Forex et stock market charts  _(vidéo 4SslOXhsn6Q)_
 - Unité de temps non précisée textuellement  _(vidéo 4SslOXhsn6Q)_
+- Major Forex pairs (02:58)  _(vidéo 5Hrgdv81kiw)_
+- 15 minutes (01:00)  _(vidéo 5Hrgdv81kiw)_
 - Forex et Stock Market (00:03)  _(vidéo 5Iz8YQuQ_E4)_
+- Indicateurs de trading testés sur simulateur (Trading Rush App)  _(vidéo 5Uu1p3tB4p8)_
+- Marchés montrés : paires de devises forex (AUDCAD, EURUSD, GBPUSD, USDJPY, etc.)  _(vidéo 5l1cxfF0H7Q)_
+- Unité de temps d'entrée : 5 minutes (00:31)  _(vidéo 5l1cxfF0H7Q)_
+- Unités de temps supérieures suivies dans le Trend Finder : 30m, 1h, 4h, 1d, 1w (00:40)  _(vidéo 5l1cxfF0H7Q)_
+- Petites unités de temps (day trading / small time frames)  _(vidéo 5ztE1s1QrZE)_
+- Options et futures  _(vidéo 5ztE1s1QrZE)_
+- Penny stocks  _(vidéo 5ztE1s1QrZE)_
+- Forex pairs  _(vidéo 65EjO2MGz-U)_
+- Stock market  _(vidéo 65EjO2MGz-U)_
+- Intraday charts  _(vidéo 65EjO2MGz-U)_
 - Forex (Euro/Dollar, Euro/Australien Dollar, Euro/Yen)  _(vidéo 6DE_eEMfOP8)_
 - Unités de temps : 5 minutes, 30 minutes, 1 heure  _(vidéo 6DE_eEMfOP8)_
+- Marchés généraux (Forex, Actions, Indices).  _(vidéo 6d-MoXFsphg)_
+- Unités de temps avant : 1 minute à 15 minutes [00:20]  _(vidéo 6kk3Gvs0OIU)_
+- Unités de temps après : 4 heures et plus (4H, 1 Jour) [00:22]  _(vidéo 6kk3Gvs0OIU)_
+- Marchés mentionnés : Stocks (actions), Gold (or), USD, Bitcoin [03:06]  _(vidéo 6kk3Gvs0OIU)_
 - S&P 500 (1D, 2h, 30m, 5m)  _(vidéo 6o6mwZ0rPaY)_
 - EUR/USD (1h)  _(vidéo 6o6mwZ0rPaY)_
 - EUR/JPY (30m)  _(vidéo 6o6mwZ0rPaY)_
@@ -1148,9 +1573,13 @@
 - Unité de temps : 30 minutes (montré dans les exemples)  _(vidéo 7dDdpL-byeI)_
 - Forex (British Pound / Japanese Yen)  _(vidéo 7lWMAe8P4N0)_
 - EURUSD en unité de temps 30 minutes  _(vidéo 7mXUy5NOJEo)_
+- Marché : S&P 500 (actions) (00:30)  _(vidéo 7u7lgWolC6M)_
+- Unité de temps : Daily (1D) (02:20)  _(vidéo 7u7lgWolC6M)_
 - Forex : EUR/USD, EUR/JPY, USD/JPY, AUD/JPY, EUR/GBP.  _(vidéo 84vNytBORN8)_
 - Actions et indices : SPDR S&P 500 ETF (SPY), Invesco QQQ (Nasdaq 100), Dow Jones Industrial Average, Nifty 50, Apple Inc. (AAPL).  _(vidéo 84vNytBORN8)_
 - Unités de temps : 1m, 2m, 5m, 15m, 30m, 1h, 2h, 4h, 1D.  _(vidéo 84vNytBORN8)_
+- Marché : Forex (Euro / US Dollar et Australian Dollar / US Dollar montrés dans la vidéo)  _(vidéo 87h2i57FFSY)_
+- Unité de temps : 1 minute  _(vidéo 87h2i57FFSY)_
 - Graphiques Forex / Crypto / Actions  _(vidéo 8A0yF3OPeWE)_
 - Unités de temps multiples conseillées pour filtrer la tendance (ex: 15m, 1h, 4h)  _(vidéo 8A0yF3OPeWE)_
 - S&P 500  _(vidéo 8BCsRau0d1o)_
@@ -1161,6 +1590,9 @@
 - Unité de temps de trading : 30 minutes (30m).  _(vidéo 8DY59qAj2ZA)_
 - Unité de temps de filtrage de tendance globale : 1 jour (1D).  _(vidéo 8DY59qAj2ZA)_
 - Gold Spot / US Dollar (XAUUSD) en 30m (avec filtre de tendance sur le graphique journalier 1D)  _(vidéo 8_QWC2KzRUA)_
+- Forex (EURUSD 1 minute, etc.)  _(vidéo 9IzooO8323M)_
+- Actions  _(vidéo 9IzooO8323M)_
+- Graphiques de chandeliers (vert/rouge) sur différentes unités de temps (petites et grandes, sans unité précise chiffrée).  _(vidéo 9KY7lmMsVMs)_
 - Forex (EURUSD, GBPUSD, USDJPY, etc.) (12:12)  _(vidéo A0J9ThN0YGo)_
 - Actions (Tesla, Apple, NVDA, Microsoft, etc.) (12:35)  _(vidéo A0J9ThN0YGo)_
 - Crypto (12:44)  _(vidéo A0J9ThN0YGo)_
@@ -1168,9 +1600,21 @@
 - Non spécifié, applicable aux actions et au Forex  _(vidéo A0uPiLtLTIA)_
 - Paire : EUR/JPY (04:24)  _(vidéo A3xnEIAXvvE)_
 - Unité de temps : 30 minutes (04:24)  _(vidéo A3xnEIAXvvE)_
+- EUR/USD  _(vidéo AcsEPgD64cA)_
+- Unité de temps: 30 minutes (00:00)  _(vidéo AcsEPgD64cA)_
 - Applicable à tous les marchés (Forex, Actions, Crypto, Futures)  _(vidéo AwLyX1ZbOhE)_
 - Unités de temps courtes mentionnées lors de l'anecdote personnelle, mais les calculs s'appliquent à toute unité de temps  _(vidéo AwLyX1ZbOhE)_
 - Gold Spot / U.S. Dollar (XAUUSD) en 30m (entrée) et 1D (filtre de tendance)  _(vidéo B7jrlVeis6k)_
+- EUR/USD  _(vidéo BIGVu71IT1w)_
+- GBP/JPY  _(vidéo BIGVu71IT1w)_
+- USD/JPY  _(vidéo BIGVu71IT1w)_
+- EUR/JPY  _(vidéo BIGVu71IT1w)_
+- AUD/USD  _(vidéo BIGVu71IT1w)_
+- AUD/JPY  _(vidéo BIGVu71IT1w)_
+- USD/CHF  _(vidéo BIGVu71IT1w)_
+- USD/CAD  _(vidéo BIGVu71IT1w)_
+- NZD/USD  _(vidéo BIGVu71IT1w)_
+- Timeframe : 1 minute  _(vidéo BIGVu71IT1w)_
 - Marché testé : Gold Spot / U.S. Dollar (XAU/USD)  _(vidéo BnOo3BbtPRo)_
 - Unité de temps de trading : 30 minutes (30m)  _(vidéo BnOo3BbtPRo)_
 - Unité de temps d'analyse de contexte de marché : Daily (1D)  _(vidéo BnOo3BbtPRo)_
@@ -1180,14 +1624,20 @@
 - Forex  _(vidéo CRY6p13okSw)_
 - Actions / Stock Market  _(vidéo CRY6p13okSw)_
 - British Pound / Japanese Yen (GBP/JPY) vu dans l'exemple  _(vidéo CRY6p13okSw)_
+- Paires Forex aléatoires (01:26, 02:17)  _(vidéo E62-o3OXBEQ)_
+- Marché Crypto (02:38)  _(vidéo E62-o3OXBEQ)_
+- Unité de temps : 1 jour (1D) (01:13)  _(vidéo E62-o3OXBEQ)_
 - EUR/USD, GBP/USD, EUR/JPY (06:39)  _(vidéo EAMe9As-0z4)_
 - Unité de temps : 30 minutes (01:04)  _(vidéo EAMe9As-0z4)_
 - Forex (ex: AUD/USD, USD/JPY, EUR/JPY)  _(vidéo EaY0-i8jiT4)_
 - Stocks  _(vidéo EaY0-i8jiT4)_
 - Tous les horizons temporels (timeframes)  _(vidéo EaY0-i8jiT4)_
+- Marché : EUR/USD (Forex) (00:01)  _(vidéo EgXtEiW9x1Y)_
+- Unité de temps : 1 minute (et petites unités de temps en général)  _(vidéo EgXtEiW9x1Y)_
 - S&P 500 (00:32)  _(vidéo FFM8DARRB0g)_
 - Toutes unités de temps (adaptable)  _(vidéo FFM8DARRB0g)_
 - EUR/JPY, 30 minutes  _(vidéo FGZVQwR9SuQ)_
+- Gold Spot / U.S. Dollar (XAU/USD) sur unité de temps 30 minutes (30m) visible sur TradingView  _(vidéo Fwr0p31Hezs)_
 - Euro/JPY (EURJPY)  _(vidéo GKNVmb82IfE)_
 - Euro/USD (EURUSD)  _(vidéo GKNVmb82IfE)_
 - Non spécifiés, mais les graphiques montrent principalement des paires de devises (Forex).  _(vidéo GVw0Rl8VHws)_
@@ -1210,15 +1660,25 @@
 - Euro / Japanese Yen  _(vidéo IJRtkbH5dQo)_
 - Unité de temps non spécifiée explicitement  _(vidéo IJRtkbH5dQo)_
 - Forex (mentionné dans les graphiques)  _(vidéo IpSlHWMGgY4)_
+- Actions, Cryptomonnaies, Marchés financiers généraux  _(vidéo JRwq7ITnXsU)_
 - Graphique de trading visible dans la vidéo (00:01)  _(vidéo KrvABN4uifY)_
 - Forex (exemples affichés : EURUSD, EURJPY, USDJPY, GBPUSD, GBPJPY)  _(vidéo L4VDtcIWG-E)_
 - Marchés boursiers (actions)  _(vidéo L4VDtcIWG-E)_
 - Unités de temps montrées : 5m, 15m, 30m, 1h, 2h, 4h, 1D  _(vidéo L4VDtcIWG-E)_
+- Paires de devises testées : USD/CAD, AUD/USD, AUD/JPY, GBP/JPY, USD/CHF [00:36, 01:18, 05:40]  _(vidéo LTkG2L1LEqY)_
+- Unité de temps : 5 minutes [01:18]  _(vidéo LTkG2L1LEqY)_
+- EUR/JPY sur 30 minutes  _(vidéo L_g9-BK1d5M)_
+- Stock and Forex market simulation data  _(vidéo M66nSSD_wa8)_
 - EUR/USD  _(vidéo MLM9gC4-5AA)_
 - Unité de temps : 5min  _(vidéo MLM9gC4-5AA)_
 - Fonctionne sur tous les marchés : actions, crypto, forex (00:48)  _(vidéo MUqW9zzeHro)_
 - Unité de temps : non spécifiée (dépend du setup du trader)  _(vidéo MUqW9zzeHro)_
+- Bitcoin (BTCUSD)  _(vidéo Miqh7kaTHFk)_
+- S&P 500  _(vidéo Miqh7kaTHFk)_
+- Dow Jones  _(vidéo Miqh7kaTHFk)_
+- Unités de temps : 30 minutes et journalier (1d)  _(vidéo Miqh7kaTHFk)_
 - BTC/USD en unité de temps 30 minutes (30m)  _(vidéo MrCWRS9npFE)_
+- Graphiques de trading forex montrés (ex: Euro / US Dollar en UT 4h)  _(vidéo NFdGBExZJ2g)_
 - Forex (EUR/USD, EUR/GBP)  _(vidéo NdHGgmG1asM)_
 - Actions de bonne qualité  _(vidéo NdHGgmG1asM)_
 - Indices boursiers (S&P 500)  _(vidéo NdHGgmG1asM)_
@@ -1234,6 +1694,8 @@
 - Marchés adaptés : Indices boursiers / Actions (SPY, QQQ, Nikkei 225, Nifty 50)  _(vidéo PsY0EqAq1IQ)_
 - Marchés inadaptés : Forex (EUR/USD, USD/JPY, EUR/JPY), Crypto (BTC/USD)  _(vidéo PsY0EqAq1IQ)_
 - Unités de temps : 5m, 15m, 30m  _(vidéo PsY0EqAq1IQ)_
+- Graphiques en chandeliers (00:00)  _(vidéo QHTepj2orBo)_
+- Unité de temps 1h pour les tests de support/résistance horizontaux (04:40)  _(vidéo QHTepj2orBo)_
 - Forex et Actions  _(vidéo QKx8XZONwMI)_
 - 1 minute, 2 minutes, 5 minutes, 10 minutes, 15 minutes, 30 minutes, 1 heure, 4 heures, 1 jour  _(vidéo QKx8XZONwMI)_
 - Stocks  _(vidéo RzGIdibpo8Q)_
@@ -1241,24 +1703,42 @@
 - XAU/USD (Gold Spot / US Dollar)  _(vidéo S_TF6tzU9js)_
 - Unité de temps d'entrée : 30 minutes (30m)  _(vidéo S_TF6tzU9js)_
 - Unité de temps de filtrage de marché global : 1 jour (1D)  _(vidéo S_TF6tzU9js)_
+- Forex (05:22)  _(vidéo SjwW-CZaCRA)_
+- Graphiques en 4H (06:55)  _(vidéo SjwW-CZaCRA)_
 - XAU/USD (Gold Spot / US Dollar)  _(vidéo T3ToiAm5ibQ)_
 - Unité de temps d'entrée : 30 minutes (30m)  _(vidéo T3ToiAm5ibQ)_
 - Unité de temps de filtrage du marché : 1 jour (1D)  _(vidéo T3ToiAm5ibQ)_
 - Forex (ex: EUR/USD)  _(vidéo Tam36YpbXpE)_
 - Petites unités de temps et échelles de temps variées (scalping et day trading)  _(vidéo Tam36YpbXpE)_
+- SPY, IWM, QQQ (actions / ETF indices US)  _(vidéo Tf7yLUdPZuU)_
+- Unité 5 minutes (5m)  _(vidéo Tf7yLUdPZuU)_
 - EUR/JPY en graphique 30 minutes (30m)  _(vidéo TkqqeCB-CZE)_
 - XAU/USD (Gold / US Dollar)  _(vidéo UKUTDpjFq1k)_
 - Unité de temps de trading : 30 minutes (30m)  _(vidéo UKUTDpjFq1k)_
 - Unité de temps d'analyse contextuelle : 1 jour (1D)  _(vidéo UKUTDpjFq1k)_
+- Unité de temps 1h (01:16)  _(vidéo UrSc9L0Y58c)_
+- Unité de temps 4h (01:19)  _(vidéo UrSc9L0Y58c)_
 - Marchés montrés : EUR/JPY (30m)  _(vidéo V269fpnDmO8)_
+- EUR/USD (1D / Journalier)  _(vidéo V8vk0mS7u3A)_
+- EUR/GBP (1D)  _(vidéo V8vk0mS7u3A)_
+- AUD/USD (4H)  _(vidéo V8vk0mS7u3A)_
+- AUD/CAD (4H)  _(vidéo V8vk0mS7u3A)_
+- GBP/USD (1D)  _(vidéo V8vk0mS7u3A)_
+- NZD/USD (1D)  _(vidéo V8vk0mS7u3A)_
+- USD/CAD (1D)  _(vidéo V8vk0mS7u3A)_
+- Actions : NVIDIA (NVDA en mensuel/annuel)  _(vidéo V8vk0mS7u3A)_
 - Actions et Forex (01:23)  _(vidéo VfwsAhlIyJA)_
 - Non spécifiés, graphiques en chandeliers  _(vidéo Vh29d2mnVeo)_
 - Graphique illustré sur TradingView (00:43)  _(vidéo WGwNe_Z3grA)_
 - EUR/USD (00:44)  _(vidéo WGwNe_Z3grA)_
 - Marché: EUR/JPY  _(vidéo WYlzvMhrVsA)_
 - Unités de temps non précisées explicitement (affiché sur TradingView, graphique intraday)  _(vidéo WYlzvMhrVsA)_
+- Bitcoin (BTC)  _(vidéo Wb96Gv2Epko)_
+- Unité de temps non spécifiée explicitement dans le texte, mais graphiques intrajournaliers/journaliers  _(vidéo Wb96Gv2Epko)_
 - Marchés : Actions, Forex, Crypto (Bitcoin).  _(vidéo WbCgW9l-9mQ)_
 - Unités de temps : 1m, 5m pour le day trading ; 4h, 1d pour le swing trading.  _(vidéo WbCgW9l-9mQ)_
+- Tous marchés (Forex, Crypto, Actions)  _(vidéo Wv-sURlOdkY)_
+- Unités de temps adaptées au trend trading (graphique en chandeliers)  _(vidéo Wv-sURlOdkY)_
 - Gold / US Dollar (XAU/USD) en unité de temps 30 minutes (30m)  _(vidéo WxpYH4CmQ1U)_
 - Analyse du marché global en Daily (1D)  _(vidéo WxpYH4CmQ1U)_
 - GBP/USD (montré dans la vidéo)  _(vidéo X2Al4ymrNb0)_
@@ -1267,6 +1747,11 @@
 - Unité de temps d'entrée : 30 minutes (30m)  _(vidéo XaMLtp-QqbQ)_
 - Unité de temps de filtre de marché : 1 jour (1D)  _(vidéo XaMLtp-QqbQ)_
 - Gold Spot / U.S. Dollar (XAU/USD) en unité 30m (avec filtre 1D)  _(vidéo XndJWHeFr_U)_
+- EUR/JPY, unité de temps 30 minutes (30m).  _(vidéo Y48YjIJL-C0)_
+- Forex  _(vidéo YhtsOUBSyCM)_
+- Actions  _(vidéo YhtsOUBSyCM)_
+- Crypto  _(vidéo YhtsOUBSyCM)_
+- Unités de temps : 30 minutes et supérieures conseillées  _(vidéo YhtsOUBSyCM)_
 - Différentes paires forex (EUR/USD, GBP/USD, USD/JPY, AUD/USD, NZD/USD, USD/CAD, EUR/JPY, GBP/JPY, AUD/JPY, NZD/JPY, EUR/GBP, EUR/AUD, EUR/NZD, GBP/AUD, GBP/NZD, AUD/CAD, AUD/CHF, CAD/CHF, NZD/CAD, NZD/CHF)  _(vidéo Z0FPCus02pU)_
 - Unité de temps : 3 minutes  _(vidéo Z0FPCus02pU)_
 - Marché boursier général  _(vidéo ZKJeoHdCzbA)_
@@ -1306,6 +1791,7 @@
 - Unité de temps de trading : 30 minutes (30m)  _(vidéo dJWMTrg9Vok)_
 - Unité de temps de filtre de régime : Daily (1D)  _(vidéo dJWMTrg9Vok)_
 - EUR/JPY, unité de temps non précisée  _(vidéo dNVl59shRNc)_
+- Stocks (actions), Forex  _(vidéo duPbac_fs4k)_
 - EUR/JPY (01:08, 03:00).  _(vidéo dunFrzwhLik)_
 - Unité de temps non précisée.  _(vidéo dunFrzwhLik)_
 - Commodités, devises (Forex)  _(vidéo e3-dmG6EW5Y)_
@@ -1315,6 +1801,8 @@
 - Stock Market (Tesla : 05:12)  _(vidéo eGb2wBfPVRA)_
 - EUR/JPY, 30 minutes  _(vidéo e_sIKV_xA4s)_
 - Forex et marchés boursiers, unité de temps 30 minutes (00:08, 00:30)  _(vidéo f5ZW47Wlaek)_
+- Forex  _(vidéo fjvnQeMOMzo)_
+- CFDs  _(vidéo fjvnQeMOMzo)_
 - Forex (EUR/JPY)  _(vidéo g3lgW2itn1E)_
 - Stock  _(vidéo g3lgW2itn1E)_
 - Unités de temps : 1m, 30m, 4h, 1D  _(vidéo g3lgW2itn1E)_
@@ -1325,12 +1813,16 @@
 - Australian Dollar / U.S. Dollar (AUDUSD)  _(vidéo i22zVKbEPLs)_
 - Euro / U.S. Dollar (EURUSD)  _(vidéo i22zVKbEPLs)_
 - Unité de temps non précisée explicitement (graphiques Forex)  _(vidéo i22zVKbEPLs)_
+- Forex - British Pound / US Dollar (GBP/USD)  _(vidéo i44dzTIuSkg)_
+- Timeframe : 1D (Journalier) (03:53)  _(vidéo i44dzTIuSkg)_
 - Forex  _(vidéo iHhH-U4En6s)_
 - Stock market  _(vidéo iHhH-U4En6s)_
 - Unités de temps conseillées : supérieures (30min ou plus) plutôt que 5min ou 15min  _(vidéo iHhH-U4En6s)_
 - Paire de devises EUR/USD sur le graphique en 30 minutes  _(vidéo icYe2SS3-4M)_
 - EUR/JPY, 30 minutes  _(vidéo ifekTKhtCKU)_
+- EURUSD, EURJPY, graphiques sur TradingView, unités de temps supérieures (non scalping)  _(vidéo iv4YXmPhVYM)_
 - Euro/Japonais/Canada (Forex)  _(vidéo j3aTPKWKB-g)_
+- Petites unités de temps mentionnées comme source de surtrading au début (00:15)  _(vidéo jK4PdmsWo8s)_
 - Actions (petites unités de temps pour les triangles et drapeaux de momentum)  _(vidéo jY5D8gcaBW8)_
 - Forex  _(vidéo jY5D8gcaBW8)_
 - Marchés en range / tendance  _(vidéo jY5D8gcaBW8)_
@@ -1351,10 +1843,17 @@
 - Unité de temps de filtre de tendance : 1 jour (1D)  _(vidéo m_vjGoT5cJs)_
 - Euro/USD, Euro/JPY  _(vidéo nmffSjdZbWQ)_
 - Unité de temps : 30 minutes  _(vidéo nmffSjdZbWQ)_
+- Forex  _(vidéo oA87v0km_NQ)_
+- Paires USD  _(vidéo oA87v0km_NQ)_
+- Paires JPY  _(vidéo oA87v0km_NQ)_
+- Graphique en chandeliers  _(vidéo oA87v0km_NQ)_
 - S&P 500  _(vidéo oKIw9e74bLI)_
 - 1 jour (1D)  _(vidéo oKIw9e74bLI)_
+- Forex (EUR/USD, etc.)  _(vidéo oa-IMY89OE4)_
+- Unités de temps : 1 min, 5 min, 10 min, 15 min, 30 min  _(vidéo oa-IMY89OE4)_
 - Forex  _(vidéo pQCv_Jna0Bk)_
 - Stock market / Indices (ex: EURUSD, indices représentés dans la vidéo)  _(vidéo pQCv_Jna0Bk)_
+- Petites unités de temps (1 minute mentionnée à 00:31)  _(vidéo puqXNdW9QqA)_
 - S&P 500 Index (Données historiques annuelles / long terme)  _(vidéo qv-lJwZFDPc)_
 - EURJPY, unité de temps 30 minutes (00:00)  _(vidéo qzHUx8L0X1k)_
 - EUR/USD ou autre marché forex, unités de temps non explicitement chiffrées dans les paramètres par défaut mais graphiques affichés  _(vidéo r02ke40pCh0)_
@@ -1363,10 +1862,27 @@
 - Unité de temps non précisée explicitement  _(vidéo r8STcH_XnfE)_
 - Forex (ex: AUDUSD, GBPJPY)  _(vidéo rtkBd9PXg9I)_
 - Unité de temps 5 minutes (ex: 01:56)  _(vidéo rtkBd9PXg9I)_
+- Actions (Stock market cité à 02:26 et 03:03)  _(vidéo ry6w8A4fUVQ)_
+- Forex et Day Trading montrés sur les captures  _(vidéo ry6w8A4fUVQ)_
+- Unités de temps non restreintes, mais le VWAP est particulièrement adapté à l'intraday  _(vidéo ry6w8A4fUVQ)_
 - Graphiques de trading montrés sur diverses unités de temps, souvent la période 20 pour les mouvements à court terme (01:42)  _(vidéo sftRqlaYVMA)_
 - EUR/JPY (montré sur le graphique)  _(vidéo sm4CHgiNiog)_
 - Unité de temps non précisée  _(vidéo sm4CHgiNiog)_
 - Aud Jpy sur unité de temps 5 minutes  _(vidéo t0deK4Omx6A)_
+- Australian Dollar / Japanese Yen (AUD/JPY)  _(vidéo tWK6nOPBAyY)_
+- EUR/JPY  _(vidéo tWK6nOPBAyY)_
+- Graphiques de chandeliers (Forex, actions ou crypto génériques montrés dans l'introduction)  _(vidéo u7QaGRe27e0)_
+- S&P 500  _(vidéo u99mo-5EraI)_
+- Russell 2000  _(vidéo u99mo-5EraI)_
+- Nasdaq 100  _(vidéo u99mo-5EraI)_
+- Nasdaq Composite  _(vidéo u99mo-5EraI)_
+- Dow Jones  _(vidéo u99mo-5EraI)_
+- FTSE 100  _(vidéo u99mo-5EraI)_
+- NIFTY 50  _(vidéo u99mo-5EraI)_
+- Nifty Bank  _(vidéo u99mo-5EraI)_
+- Hang Seng  _(vidéo u99mo-5EraI)_
+- Nikkei 225  _(vidéo u99mo-5EraI)_
+- Unité : 1D  _(vidéo u99mo-5EraI)_
 - US Dollar / Canadian Dollar (USD/CAD)  _(vidéo uSkGE0ujyn4)_
 - Unité de temps montrée : 30 minutes  _(vidéo uSkGE0ujyn4)_
 - EUR/AUD, unité de temps 30 minutes (00:20, 01:04)  _(vidéo uXWAEoYUD5k)_
@@ -1381,13 +1897,20 @@
 - Forex, EUR/JPY, unité de temps 30 minutes  _(vidéo wFawEQ60Dx4)_
 - Petites unités de temps (scalping/day trading)  _(vidéo we9et0xmmVY)_
 - 1 heure (forex time frame)  _(vidéo we9et0xmmVY)_
+- Paire EUR/JPY en unité de temps 30 minutes (utilisée pour la majorité des tests backtestés)  _(vidéo wteS1hxZRBg)_
+- Paire EUR/USD (utilisée en cas de manque de données sur EUR/JPY)  _(vidéo wteS1hxZRBg)_
 - Forex  _(vidéo wvkn-wCQxis)_
 - 15 minutes  _(vidéo wvkn-wCQxis)_
 - 5 minutes  _(vidéo wvkn-wCQxis)_
 - 30 minutes  _(vidéo wvkn-wCQxis)_
 - 45 minutes  _(vidéo wvkn-wCQxis)_
+- Paire de devises sur petite unité de temps (small timeframe) avec range (support et résistance).  _(vidéo xC6Gr-OH444)_
+- Indice S&P 500 (SPX), unité de temps journalière (1d)  _(vidéo xhH4D54DjtU)_
 - EUR/USD, unité de temps 30 minutes  _(vidéo yBjk9r9igcQ)_
 - EUR/JPY, unité de temps non précisée  _(vidéo yV4u24rCMwQ)_
+- EURUSD, GBPUSD, GBPJPY, USDCAD, USDCHF, AUDUSD, AUDCAD, CADJPY  _(vidéo ywJbMaONTFg)_
+- Paires de devises forex (ex: AUD/USD, GBP/JPY)  _(vidéo z3On-N6vQN8)_
+- Unités de temps : 1m, 5m, 30m  _(vidéo z3On-N6vQN8)_
 - EURUSD  _(vidéo zHDqZIouiZA)_
 - USDJPY  _(vidéo zHDqZIouiZA)_
 - 5min  _(vidéo zHDqZIouiZA)_
@@ -1396,13 +1919,25 @@
 - Gold Spot / US Dollar (XAUUSD)  _(vidéo zd15MyNmVsA)_
 - Unité de temps de trading : 30 minutes (30m)  _(vidéo zd15MyNmVsA)_
 - Filtre de tendance de marché global : Graphique Journalier (1D) avec EMA 9  _(vidéo zd15MyNmVsA)_
+- Forex (EUR/USD montré sur les graphiques)  _(vidéo zlVX_2WWhBE)_
+- Toutes unités de temps (mention des petits timeframes pour le bruit, et importance d'identifier les supports sur plusieurs timeframes)  _(vidéo zlVX_2WWhBE)_
 
-## Gestion du risque (304)
+## Gestion du risque (427)
 
 - Ratio R:R 1.5:1  _(vidéo --AkI5rmtg4)_
 - Stop loss basé sur le swing low / swing high récent  _(vidéo --AkI5rmtg4)_
 - 1 trade gagné/perdu consécutif max montré : 6 victoires et 6 pertes d'affilée dans les pires séries  _(vidéo --AkI5rmtg4)_
 - Stop loss placé en dessous du pullback en tendance haussière, et au-dessus du pullback en tendance baissière.  _(vidéo -0FL0l6nk-w)_
+- Ratio risque/rendement fixe de 1:1,5 (gain potentiel 150 pour perte 100)  _(vidéo -TyXUqMDdik)_
+- Stop loss placé derrière les récents swing highs/lows ou en dehors des zones d'indécision/consolidation  _(vidéo -TyXUqMDdik)_
+- Seuil de rentabilité mathématique : 40 % de win rate  _(vidéo -TyXUqMDdik)_
+- Ne pas risquer plus de 2% du capital sur un seul trade (05:32)  _(vidéo -Yt1hOfKrYY)_
+- Calculer le risque en pourcentage du compte et non en montant fixe  _(vidéo -Yt1hOfKrYY)_
+- Si le compte baisse de 10%, recalculer le risque de 2% sur le nouveau capital réduit  _(vidéo -Yt1hOfKrYY)_
+- Dissocier l'aspect émotionnel de l'argent et penser en probabilités  _(vidéo -Yt1hOfKrYY)_
+- Risque de 2% par trade mentionne dans l'exemple Excel (06:36)  _(vidéo -glVKXwK0Vs)_
+- Stop-loss place sous la zone de support pour un achat (02:50)  _(vidéo -glVKXwK0Vs)_
+- Objectif de profit place a la meme distance que le stop-loss (RR 1:1) (02:53)  _(vidéo -glVKXwK0Vs)_
 - Stop-loss placé au-delà du swing low avec marge ajoutée via l'ATR 14  _(vidéo -rTKojF388M)_
 - Take-profit fixé à 1.5 fois la distance du stop-loss  _(vidéo -rTKojF388M)_
 - Calcul de taille de position basé sur 1% du capital actuel (méthode Turtle Traders)  _(vidéo -rTKojF388M)_
@@ -1414,6 +1949,8 @@
 - Stop-loss placé sous le swing low (achat) ou au-dessus du swing high (vente)  _(vidéo 1Dt-5dEO7qA)_
 - Objectif de profit placé avant le prochain niveau de retournement (résistance/support) pour éviter les faux rebonds en consolidation  _(vidéo 1Dt-5dEO7qA)_
 - Déplacement du stop-loss au break-even si le marché entre en consolidation  _(vidéo 1Dt-5dEO7qA)_
+- Utiliser un support/résistance comme niveau d'entrée combiné (03:13)  _(vidéo 1FvG-B0lh0g)_
+- Placer le stop loss sous le support ou sous le pattern (03:12)  _(vidéo 1FvG-B0lh0g)_
 - 03:12 - Stop loss dynamique positionné sur la ligne Supertrend  _(vidéo 1eRYKQYRUro)_
 - 06:13 - Ratio Risque/Récompense fixé à 1.5 à 1  _(vidéo 1eRYKQYRUro)_
 - 07:02 : Ne pas couper les gains ou placer un TP conservateur juste sous une résistance sur les actions quotidiennes, car le marché a une probabilité beaucoup plus forte de casser la résistance à la hausse.  _(vidéo 1n6wAQFnU-4)_
@@ -1421,6 +1958,9 @@
 - Ratio Risque/Rendement fixé strictement à 1:1,5  _(vidéo 2NI44nAh3co)_
 - Stop loss placé sur le swing high/swing low précédent  _(vidéo 2NI44nAh3co)_
 - Pas de déplacement de stop ni de prise partielle mentionnés  _(vidéo 2NI44nAh3co)_
+- Les stop loss ne protègent pas contre les gaps d'ouverture (le prix saute le niveau de stop et exécute au prix du gap).  _(vidéo 3lo5H8WWskU)_
+- Un gap défavorable trop grand peut non seulement vider le compte mais créer une dette envers le broker.  _(vidéo 3lo5H8WWskU)_
+- Diversifier le risque de gap en tradant des indices (composés de dizaines/centaines d'actions) plutôt que des actions isolées.  _(vidéo 3lo5H8WWskU)_
 - Pas de stop loss ou take profit rigoureux mentionné dans les règles de test, l'analyse se base sur le niveau exact où le pullback s'arrête  _(vidéo 3tukchKXQLc)_
 - Placer le stop loss en dessous du niveau de support (02:18)  _(vidéo 443kYoDDd1k)_
 - Stop-loss placé légèrement en dessous du pullback pour l'achat, et légèrement au-dessus du pullback pour la vente [04:00]  _(vidéo 4QRMfBcWGe0)_
@@ -1428,9 +1968,26 @@
 - La taille de la position augmente exponentiellement après chaque perte  _(vidéo 4RLS7xKWGEY)_
 - Risque de ruine totale si une série de pertes dépasse la capacité du capital (04:03)  _(vidéo 4RLS7xKWGEY)_
 - Stop loss placé sous le pullback pour les achats, et au-dessus du pullback pour les ventes.  _(vidéo 4SslOXhsn6Q)_
+- Good reward risk ratio (02:27)  _(vidéo 5Hrgdv81kiw)_
+- Stop loss placed away (02:22)  _(vidéo 5Hrgdv81kiw)_
+- Profit target placed away to get good reward risk ratio (02:25)  _(vidéo 5Hrgdv81kiw)_
 - Ratio récompense/risque de 1.5 à 1 (02:13)  _(vidéo 5Iz8YQuQ_E4)_
+- Risque par trade initial à 1% ou 2%  _(vidéo 5Uu1p3tB4p8)_
+- Ajustement dynamique de la taille de position en fonction du solde actuel (réduction en cas de perte, augmentation en cas de gain)  _(vidéo 5Uu1p3tB4p8)_
+- Ratio risque/récompense de 1 pour 1 (01:33)  _(vidéo 5l1cxfF0H7Q)_
+- Le risque est élevé, la probabilité de faire des bénéfices est faible sur les petites unités de temps et les options.  _(vidéo 5ztE1s1QrZE)_
+- Éviter les leviers excessifs et l'attrait des rendements irréalistes (+500% ou +1000%).  _(vidéo 5ztE1s1QrZE)_
+- Ne pas risquer tout son capital sur un seul trade.  _(vidéo 5ztE1s1QrZE)_
+- Fixed stop-loss and profit targets for beginners  _(vidéo 65EjO2MGz-U)_
+- Trailing stop-loss candle by candle (aggressive)  _(vidéo 65EjO2MGz-U)_
+- ATR stop-loss for volatile/noisy price action  _(vidéo 65EjO2MGz-U)_
+- Partial profit booking (25%, 50%, or 75%) at 1:1 reward-to-risk ratio and move stop-loss to breakeven  _(vidéo 65EjO2MGz-U)_
 - Ratio récompense/risque de 1.5:1 (00:18)  _(vidéo 6DE_eEMfOP8)_
 - Stop loss placé au-dessus ou en dessous du pullback (03:13)  _(vidéo 6DE_eEMfOP8)_
+- 04:28 - Gestion du risque et Money Management classés en S Tier.  _(vidéo 6d-MoXFsphg)_
+- 04:40 - Appliquer une gestion stricte du risque sur chaque trade.  _(vidéo 6d-MoXFsphg)_
+- 04:48 - Adapter la taille des positions (position sizing) afin d'éviter la ruine du compte même durant une série noire (drawdown).  _(vidéo 6d-MoXFsphg)_
+- 04:58 - L'expérience montrée indique qu'ajuster/réduire la taille de position après une perte réduit considérablement la perte maximale du compte.  _(vidéo 6d-MoXFsphg)_
 - Risque fixe de 1% du capital par trade  _(vidéo 6o6mwZ0rPaY)_
 - Stop Loss placé à 2x ATR sous le point d'entrée  _(vidéo 6o6mwZ0rPaY)_
 - Objectif de profit à 1.5x le stop loss (1.5:1) pour équilibrer drawdown et taux de gain  _(vidéo 6o6mwZ0rPaY)_
@@ -1442,7 +1999,11 @@
 - Risque de 1% par trade  _(vidéo 7mXUy5NOJEo)_
 - Stop-loss initial basé sur la distance d'un ATR ou sur l'ordre opposé non déclenché  _(vidéo 7mXUy5NOJEo)_
 - Sortie fixe après 4 heures  _(vidéo 7mXUy5NOJEo)_
+- Ajustement des stops loss et passage à une stratégie avec 80% de taux de réussite après adaptation au marché actuel (04:54)  _(vidéo 7u7lgWolC6M)_
 - Les tests individuels utilisent un ratio risque/rendement fixe prédéfini dans le script de backtesting TradingView (non détaillé spécifiquement dans la vidéo, mais les taux de réussite oscillent autour de 45-60 %).  _(vidéo 84vNytBORN8)_
+- Taille de base : 1 lot [03:52]  _(vidéo 87h2i57FFSY)_
+- Risque accru en colère : 10 lots (multiplication par 10 de la taille) [02:50]  _(vidéo 87h2i57FFSY)_
+- Pas de stop loss fixe ni de take profit fixe définis par algorithme, la sortie dépend entièrement des signaux inverses de l'indicateur Beep Boop  _(vidéo 87h2i57FFSY)_
 - Stop loss basé sur l'indicateur ATR multiplié par 2  _(vidéo 8A0yF3OPeWE)_
 - Pas de stop loss satisfaisant basé uniquement sur l'Alligator  _(vidéo 8A0yF3OPeWE)_
 - Stop-loss placé au-delà de la bougie de rejet et du niveau extrême  _(vidéo 8BCsRau0d1o)_
@@ -1458,12 +2019,16 @@
 - Stop loss : Utiliser l'indicateur ATR ou placer le stop sous le swing low (achat) / au-dessus du swing high (vente) (02:03)  _(vidéo A0uPiLtLTIA)_
 - Reward Risk Ratio : 1.5:1 (04:28)  _(vidéo A3xnEIAXvvE)_
 - Stop loss en dessous du pullback pour un achat, au-dessus du pullback pour une vente (03:52)  _(vidéo A3xnEIAXvvE)_
+- Utiliser une DEMA de période supérieure (ex: 200) pour sortir de la position sur cassure du prix afin de capturer les grands mouvements  _(vidéo AcsEPgD64cA)_
 - Pour un trader sans edge (win rate au seuil de rentabilité), risquer 1% par trade donne entre 60% et 80% de chances de diviser son compte par deux.  _(vidéo AwLyX1ZbOhE)_
 - Risquer 2% ou plus sans edge amène plus de 85% à 90% de probabilité de perdre l'essentiel de son capital.  _(vidéo AwLyX1ZbOhE)_
 - À 0,1% de risque par trade, le risque de ruine ou de drawdown majeur (50%) est ramené à quasiment 0,0%, permettant d'apprendre sans pression émotionnelle.  _(vidéo AwLyX1ZbOhE)_
 - Ne jamais augmenter la taille de ses positions après une série de pertes pour essayer de se refaire rapidement.  _(vidéo AwLyX1ZbOhE)_
 - Stop Loss au niveau du pullback précédent  _(vidéo B7jrlVeis6k)_
 - Take Profit à 1.5x la valeur du Stop Loss (RR 1.5:1)  _(vidéo B7jrlVeis6k)_
+- Stop loss et take profit définis à une distance fixe par rapport au prix d'entrée (02:11)  _(vidéo BIGVu71IT1w)_
+- Taille de position ajustée pour éviter les appels de marge (02:40)  _(vidéo BIGVu71IT1w)_
+- Risque réduit à moins de 1% du compte par trade lors des tests de suivi de tendance (05:52)  _(vidéo BIGVu71IT1w)_
 - Stop Loss placé précisément sur la valeur de la ligne SuperTrend au moment de l'entrée.  _(vidéo BnOo3BbtPRo)_
 - Take Profit fixé à 1,5 fois la distance de stop.  _(vidéo BnOo3BbtPRo)_
 - Risque fixe par trade (ex. 100 $ de risque pour 150 $ de gain).  _(vidéo BnOo3BbtPRo)_
@@ -1473,6 +2038,9 @@
 - Suivre un bon money management  _(vidéo CRY6p13okSw)_
 - Ne pas sur-risquer après une perte  _(vidéo CRY6p13okSw)_
 - Ne pas tenter de récupérer immédiatement un trade perdant par revenge trading  _(vidéo CRY6p13okSw)_
+- Aucun stop-loss utilisé (01:18)  _(vidéo E62-o3OXBEQ)_
+- Objectif de profit fixé à un gain de 1% du prix (01:10)  _(vidéo E62-o3OXBEQ)_
+- Risque de drawdown important (>50%) ou de perte totale du capital en l'absence de stop-loss (02:27, 02:51)  _(vidéo E62-o3OXBEQ)_
 - Stop loss en dessous/au-dessus de la 200 SMA (02:00, 02:59)  _(vidéo EAMe9As-0z4)_
 - Trailing stop avec la 200 SMA (02:05, 03:17)  _(vidéo EAMe9As-0z4)_
 - Sortie sur croisement inverse (03:22)  _(vidéo EAMe9As-0z4)_
@@ -1484,6 +2052,7 @@
 - Ajout de capital seulement après 30% de profit  _(vidéo FFM8DARRB0g)_
 - Stop loss : en dessous du pullback pour un achat, au-dessus du pullback pour une vente (03:15, 03:25)  _(vidéo FGZVQwR9SuQ)_
 - Ratio risque/récompense : 1.5:1 (05:42)  _(vidéo FGZVQwR9SuQ)_
+- Stop loss fixe de 100 $ et take profit de 150 $ (R:R 1.5:1).  _(vidéo Fwr0p31Hezs)_
 - Stop loss placé au niveau de la ligne du Supertrend (02:19)  _(vidéo GKNVmb82IfE)_
 - Ratio risque/récompense de 1,5:1 utilisé pour les tests (06:42)  _(vidéo GKNVmb82IfE)_
 - Ratio risque/récompense de 1.5:1 utilisé pour la plupart des tests.  _(vidéo GVw0Rl8VHws)_
@@ -1504,21 +2073,41 @@
 - Ratio 1.5 to 1 reward risk  _(vidéo IJRtkbH5dQo)_
 - Stop loss basé sur le prix  _(vidéo IJRtkbH5dQo)_
 - Risque de 2% par trade (mentionné dans les graphiques)  _(vidéo IpSlHWMGgY4)_
+- Couper les pertes tôt plutôt que d'espérer un rebond.  _(vidéo JRwq7ITnXsU)_
+- Fixer des objectifs de profit clairs et des stop-losses.  _(vidéo JRwq7ITnXsU)_
+- Diversifier son portefeuille et ne pas tout mettre sur un seul actif.  _(vidéo JRwq7ITnXsU)_
+- Ne pas sur-risquer après une série de gains ou de pertes.  _(vidéo JRwq7ITnXsU)_
 - Ratio gain/risque de 1.5 à 1 (02:31)  _(vidéo KrvABN4uifY)_
 - Capital de départ 10000, solde final 10500 (01:52)  _(vidéo KrvABN4uifY)_
 - Risque fixe par position montré à 2 % du capital  _(vidéo L4VDtcIWG-E)_
 - Validation obligatoire du ratio risque/rendement avant d'entrer  _(vidéo L4VDtcIWG-E)_
 - Stop loss systématiquement défini avant d'entrer sur le marché  _(vidéo L4VDtcIWG-E)_
+- Risque d'environ 1% par trade [01:12]  _(vidéo LTkG2L1LEqY)_
+- Stop Loss placé à une bonne distance de l'entrée, par exemple au-dessus/en-dessous de la moyenne mobile de référence ou de la résistance/support [02:22, 08:21]  _(vidéo LTkG2L1LEqY)_
+- Take Profit fixé à une distance égale ou proportionnelle au Stop Loss (RR 1:1 ou similaire) [06:08]  _(vidéo LTkG2L1LEqY)_
+- Reward Risk Ratio supérieur à 1  _(vidéo L_g9-BK1d5M)_
+- Stop loss placé à la même distance du côté opposé que le setup Aroon original  _(vidéo L_g9-BK1d5M)_
+- Risque par trade fixé à 1% ou 2% du capital de départ ou du capital courant  _(vidéo M66nSSD_wa8)_
+- Ratio Reward/Risk fixe de 1.5:1  _(vidéo M66nSSD_wa8)_
+- Méthode d'accumulation (compounding) : Turtle method (risque sur le solde courant), Stage-based risk (risque basé sur des paliers de croissance), et augmentation du nombre de trades ou du risque unitaire.  _(vidéo M66nSSD_wa8)_
 - Très petite taille de position par trade  _(vidéo MLM9gC4-5AA)_
 - Utilisation d'un levier élevé pour multiplier les trades  _(vidéo MLM9gC4-5AA)_
 - Risque par trade non défini, mais perte totale limitée à 10% du compte  _(vidéo MLM9gC4-5AA)_
 - Risque de 23% du solde actuel du compte par trade (02:37)  _(vidéo MUqW9zzeHro)_
 - Objectif de profit de 30% par trade (02:37)  _(vidéo MUqW9zzeHro)_
 - Comptes en dessous de 1$ considérés comme 'explosés' (06:17)  _(vidéo MUqW9zzeHro)_
+- Ratio risque/récompense de 1:1 facilement possible (01:25)  _(vidéo MXLKjnnUo8M)_
+- Stop loss placé de l'autre côté de la zone de cassure (02:06)  _(vidéo MXLKjnnUo8M)_
+- Stop-loss initial placé sous le pullback de la tendance  _(vidéo Miqh7kaTHFk)_
+- Objectif de profit basé sur le ratio gain/risque (1.5:1, 3:1 ou 4:1)  _(vidéo Miqh7kaTHFk)_
+- Variante avec stop-loss 50% plus petit  _(vidéo Miqh7kaTHFk)_
+- Variante avec entrée retardée (50% late entry)  _(vidéo Miqh7kaTHFk)_
 - Risque fixe de 1% du capital par trade.  _(vidéo MrCWRS9npFE)_
 - Stop-loss initial sous le pullback.  _(vidéo MrCWRS9npFE)_
 - Pas d'objectif fixe en version trailing stop, sortie sur toucher du Parabolic SAR.  _(vidéo MrCWRS9npFE)_
 - En version classique : objectif avec un ratio risque/récompense de 1.5:1.  _(vidéo MrCWRS9npFE)_
+- En cas de divergence négative en tendance haussière : fermer la position longue ou remonter le stop loss à break-even (04:12)  _(vidéo NFdGBExZJ2g)_
+- En cas de divergence positive en tendance baissière : surveiller les shorts, ajuster le stop loss prudemment ou attendre la fin du mouvement (02:40)  _(vidéo NFdGBExZJ2g)_
 - Risque par trade : très faible (ex: 1% du capital)  _(vidéo NdHGgmG1asM)_
 - Récompense visée : 0.1% du capital  _(vidéo NdHGgmG1asM)_
 - Ratio risque/récompense : 0.1/1  _(vidéo NdHGgmG1asM)_
@@ -1533,6 +2122,7 @@
 - Stop loss au niveau de l'opposé de la première bougie de la session  _(vidéo PsY0EqAq1IQ)_
 - Aucun Take Profit (R:R libre) pour laisser courir les gains  _(vidéo PsY0EqAq1IQ)_
 - Drawdown constaté très élevé (environ 30% à 50% selon les tests)  _(vidéo PsY0EqAq1IQ)_
+- Utilisation des supports/résistances pour sortir des trades (01:34)  _(vidéo QHTepj2orBo)_
 - Calculer le take profit avant d'entrer (05:26)  _(vidéo QKx8XZONwMI)_
 - Ne pas placer les objectifs de profit trop loin sous peine de ne pas être atteints avant la clôture (05:32)  _(vidéo QKx8XZONwMI)_
 - Réduire le ratio risque/récompense sur le Forex si le trade se fait pendant une session spécifique ou un overlap court (05:41)  _(vidéo QKx8XZONwMI)_
@@ -1540,6 +2130,9 @@
 - Risque par trade : 1% du capital sans intérêts composés.  _(vidéo S_TF6tzU9js)_
 - Ratio Risque / Récompense : 1 : 1,5.  _(vidéo S_TF6tzU9js)_
 - Stop Loss dynamique basé sur l'indicateur Parabolic SAR.  _(vidéo S_TF6tzU9js)_
+- Utiliser un ratio risque/rendement de 1.5 à 1  _(vidéo SjwW-CZaCRA)_
+- Risquer 1% de son compte par trade  _(vidéo SjwW-CZaCRA)_
+- Éviter de prendre plusieurs trades en même temps sur des paires corrélées  _(vidéo SjwW-CZaCRA)_
 - Ratio Risque / Récompense : 1:1,5  _(vidéo T3ToiAm5ibQ)_
 - Stop loss : placé sous les lignes de l'Alligator  _(vidéo T3ToiAm5ibQ)_
 - Martingale : Doubler la taille de position à chaque perte.  _(vidéo T_lsTTMsaQM)_
@@ -1550,21 +2143,31 @@
 - Méthode par étapes : 1% de risque par trade, ajusté par paliers de 30%  _(vidéo Tam36YpbXpE)_
 - Martingale : Double le risque après chaque perte  _(vidéo Tam36YpbXpE)_
 - Méthode Turtle : 2% de risque basé sur le solde courant (hausse ou baisse)  _(vidéo Tam36YpbXpE)_
+- Non spécifiée (l'auteur mentionne que sans momentum, le risque de toucher le stop loss augmente en raison de retournements fréquents)  _(vidéo Tf7yLUdPZuU)_
 - Ratio Gain/Risque fixe de 1.5:1 (Profit Target = 1.5x la distance du Stop Loss).  _(vidéo TkqqeCB-CZE)_
 - Le Stop Loss dépend du test : sous le niveau de cassure (Test 1 et 3) ou sous le plus bas de la bougie de cassure (Test 2).  _(vidéo TkqqeCB-CZE)_
 - Risque fixe de 1% du capital par trade  _(vidéo UKUTDpjFq1k)_
 - Ratio Risque/Récompense (RR) de 1:1.5  _(vidéo UKUTDpjFq1k)_
 - Stop Loss dynamique positionné selon les bandes du Donchian Channel  _(vidéo UKUTDpjFq1k)_
+- Éviter d'acheter près d'une résistance et de vendre près d'un support (03:37)  _(vidéo UrSc9L0Y58c)_
 - Définition précise du ratio risque/récompense grâce aux outils Position Longue et Position Courte  _(vidéo V269fpnDmO8)_
+- Ratio risque/rendement fixé à 1:1 dans le test de l'abonné.  _(vidéo V8vk0mS7u3A)_
+- Avoir un taux de réussite légèrement supérieur à 50% avec un ratio 1:1 suffit pour être profitable sur le long terme.  _(vidéo V8vk0mS7u3A)_
 - Stop-loss placé au niveau du point de pivot (01:15)  _(vidéo Vh29d2mnVeo)_
 - Ratio risque/récompense de 1.5:1 (01:53)  _(vidéo Vh29d2mnVeo)_
 - Placer le stop loss juste en dessous/au-dessus du point Parabolic SAR (02:27)  _(vidéo WGwNe_Z3grA)_
 - Le Parabolic SAR peut servir de trailing stop en plaçant le stop loss sous/au-dessus des points successifs (02:37)  _(vidéo WGwNe_Z3grA)_
 - Utilisation possible de l'indicateur ATR pour fixer le stop loss et éviter la volatilité (05:30)  _(vidéo WGwNe_Z3grA)_
 - Stop Loss basé sur le pullback récent  _(vidéo WYlzvMhrVsA)_
+- Ratio risque/rendement de 1.5:1 utilisé dans les backtests  _(vidéo Wb96Gv2Epko)_
+- Taille de compte initiale : 10 000$  _(vidéo Wb96Gv2Epko)_
 - Risquer systématiquement 1% du capital disponible par trade (méthode de capitalisation composée).  _(vidéo WbCgW9l-9mQ)_
 - Ajuster la distance de Stop Loss et Take Profit pour inclure les frais du courtier (ex. viser 110$ de profit et 90$ de perte pour absorber 10$ de frais).  _(vidéo WbCgW9l-9mQ)_
 - Débuter en compte démo ou avec une mise minimale (ex: 10$) pour adapter la croissance du capital à l'expérience acquise.  _(vidéo WbCgW9l-9mQ)_
+- Risque par trade réduit (ex: 1% au lieu de 2%) pour les petits pullbacks risqués (23.6%).  _(vidéo Wv-sURlOdkY)_
+- Risque normal (ex: 2%) pour les grands pullbacks (50%).  _(vidéo Wv-sURlOdkY)_
+- Stop-loss placé sous le pullback.  _(vidéo Wv-sURlOdkY)_
+- Prise de profit au niveau 0% de Fibonacci, ou aux niveaux négatifs -23.6% / -50% en cas de forte tendance.  _(vidéo Wv-sURlOdkY)_
 - Stop Loss sous/sur le point Parabolic SAR du signal.  _(vidéo WxpYH4CmQ1U)_
 - Ratio Risque/Rendement fixe de 1.5:1.  _(vidéo WxpYH4CmQ1U)_
 - Stop loss placé sous le pullback pour un achat, au-dessus pour une vente (02:52)  _(vidéo X2Al4ymrNb0)_
@@ -1574,6 +2177,11 @@
 - Risque fixe de 1% du capital par trade  _(vidéo XndJWHeFr_U)_
 - Stop Loss sous le swing low (pour un achat) ou au-dessus du swing high (pour une vente)  _(vidéo XndJWHeFr_U)_
 - Take Profit fixe à 1.5 x la taille du Stop Loss (Ratio Risque/Rendement 1:1.5)  _(vidéo XndJWHeFr_U)_
+- Risque maximal fixé à 1% du compte par trade (peut être inférieur, jamais supérieur).  _(vidéo Y48YjIJL-C0)_
+- Ratio risque/récompense constant fixé à 1.5:1.  _(vidéo Y48YjIJL-C0)_
+- Laisser chaque trade toucher soit son Take Profit, soit son Stop Loss avant de passer au suivant.  _(vidéo Y48YjIJL-C0)_
+- Risque reward ratio conseillé : 1.5:1 (06:14)  _(vidéo YhtsOUBSyCM)_
+- Ne pas regarder le prix s'approcher du stop-loss pour éviter le stress (00:15)  _(vidéo YhtsOUBSyCM)_
 - Risque de 1% du capital par trade  _(vidéo Z0FPCus02pU)_
 - Comparaison de 4 modes : avec stop loss et take profit (fixé à 1.5/1 reward-risk), sans stop loss avec take profit, avec stop loss sans take profit, et sans stop loss ni take profit  _(vidéo Z0FPCus02pU)_
 - Commencer avec le plus petit compte possible (ex: 10$)  _(vidéo ZKJeoHdCzbA)_
@@ -1615,6 +2223,7 @@
 - Take profit fixe à 1.5x le risque (R:R de 1.5:1)  _(vidéo dJWMTrg9Vok)_
 - Risque constant par trade (100 $ risqués par position pour 150 $ de gain dans le simulateur)  _(vidéo dJWMTrg9Vok)_
 - Ratio risque/récompense de 1.5:1 (01:30)  _(vidéo dNVl59shRNc)_
+- Utiliser un stop loss pour se protéger des mouvements soudains sur les petits timeframes.  _(vidéo duPbac_fs4k)_
 - Ratio risque/récompense de 1.5:1 (01:29, 01:45).  _(vidéo dunFrzwhLik)_
 - Stop loss placé sous le dernier pullback (01:09, 01:16).  _(vidéo dunFrzwhLik)_
 - Utiliser un grand nombre de transactions pour lisser le taux de réussite proche de 51% (avantage statistique cumulé).  _(vidéo e3-dmG6EW5Y)_
@@ -1629,6 +2238,8 @@
 - Stop loss testé sous/au-dessus de la moyenne mobile (00:30) et sur les replis (00:50)  _(vidéo guVSb-gYyzs)_
 - Stop loss : placé sous le pullback de la tendance pour l'achat, au dessus pour la vente  _(vidéo hZGU7TbcmkQ)_
 - Reward-risk ratio : 1.5 : 1  _(vidéo hZGU7TbcmkQ)_
+- Stop-loss placé juste en dehors du range (03:48)  _(vidéo i44dzTIuSkg)_
+- Objectif de profit basé sur un ratio Risque/Rendement de 0.5:1 (03:03)  _(vidéo i44dzTIuSkg)_
 - Ratio risque/récompense de 1.5:1  _(vidéo iHhH-U4En6s)_
 - Éviter les risk/reward trop élevés comme 2:1 sur des petites unités de temps  _(vidéo iHhH-U4En6s)_
 - Risque/rendement fixe de 1.5:1 utilisé lors du backtest  _(vidéo icYe2SS3-4M)_
@@ -1636,8 +2247,13 @@
 - Possibilité d'utiliser un stop suiveur en suivant la bande inférieure (en achat) ou la bande supérieure (en vente)  _(vidéo icYe2SS3-4M)_
 - Stop loss : Juste en dessous du swing low pour un achat (02:55), juste au-dessus du swing high pour une vente (03:33).  _(vidéo ifekTKhtCKU)_
 - Ratio risque/récompense : 1.5:1 (07:09)  _(vidéo ifekTKhtCKU)_
+- Stop-loss défini en utilisant l'indicateur ATR (03:33)  _(vidéo iv4YXmPhVYM)_
 - Stop loss placé en dessous du pullback pour un achat, au-dessus du pullback pour une vente (01:52)  _(vidéo j3aTPKWKB-g)_
 - Ratio risque/récompense de 1.5:1 (04:08)  _(vidéo j3aTPKWKB-g)_
+- Arrêter de trader après 2 trades perdants consécutifs ou 2% de perte dans la journée (01:23)  _(vidéo jK4PdmsWo8s)_
+- Déplacement du stop-loss à break-even (avec frais) lors d'un range  _(vidéo jW1HQKr-yvw)_
+- Placement du stop-loss au-delà de la zone de range  _(vidéo jW1HQKr-yvw)_
+- Prises de profits partielles (25%, 50% ou 75%) avec stop-loss ramené à break-even  _(vidéo jW1HQKr-yvw)_
 - Placement des Stop-Loss juste à l'extérieur des figures de compression (triangles) ou sous/sur les niveaux de support/résistance.  _(vidéo jY5D8gcaBW8)_
 - Utilisation de stop-loss classiques touchés prématurément lors des faux signaux en marché haché ou en tendance lente.  _(vidéo khwojKP49_U)_
 - Ratio reward-risk 1.5 : 1  _(vidéo lAKarWoMGXs)_
@@ -1654,10 +2270,18 @@
 - Stop loss : en dessous du pullback de la tendance (02:12)  _(vidéo nmffSjdZbWQ)_
 - Prise de profit partielle : 25% de la position fermée à 1 fois le risque (RR 1:1), puis passage du stop loss au point d'entrée (break even) (02:27)  _(vidéo nmffSjdZbWQ)_
 - Objectif final : 2 fois le risque initial (RR 1:2) (02:34)  _(vidéo nmffSjdZbWQ)_
+- Placer son stop loss à l'avance avant les mouvements soudains (04:22)  _(vidéo oA87v0km_NQ)_
+- Ne pas utiliser la volatilité de la session précédente pour fixer le stop loss d'une nouvelle session (04:32)  _(vidéo oA87v0km_NQ)_
+- Utiliser l'indicateur ATR pour adapter le stop loss à la volatilité (05:03)  _(vidéo oA87v0km_NQ)_
 - Capital de départ : 10000 (01:20)  _(vidéo oKIw9e74bLI)_
 - Taille de position fixe de 100 (01:20)  _(vidéo oKIw9e74bLI)_
+- Risque/rendement 1.5:1 en trading normal  _(vidéo oa-IMY89OE4)_
+- Montant fixe par mise en options binaires ($1000)  _(vidéo oa-IMY89OE4)_
 - Stop loss fixé au-delà du pullback récent  _(vidéo pQCv_Jna0Bk)_
 - Aucun objectif en RR fixe annoncé explicitement (gestion par suivi de tendance/indicateur ou sortie inverse)  _(vidéo pQCv_Jna0Bk)_
+- Risquer 50$ sur un compte de 150$ pour tenter de rattraper les pertes (01:10)  _(vidéo puqXNdW9QqA)_
+- Augmenter le risque par trade après des séries de pertes ou par excès de confiance  _(vidéo puqXNdW9QqA)_
+- Oublier de mettre un stop loss en fin de séance boursière (04:27)  _(vidéo puqXNdW9QqA)_
 - Non mentionnée  _(vidéo qv-lJwZFDPc)_
 - Risk reward ratio de 1.5 à 1 (02:35)  _(vidéo qzHUx8L0X1k)_
 - Stop loss en dessous du pullback (ou au-dessus pour les ventes)  _(vidéo r02ke40pCh0)_
@@ -1670,12 +2294,23 @@
 - Capital de départ : 10 000 (ex: 02:48)  _(vidéo rtkBd9PXg9I)_
 - Objectif de profit testé  _(vidéo rtkBd9PXg9I)_
 - Pas de stop loss détaillé en valeur fixe  _(vidéo rtkBd9PXg9I)_
+- Ne jamais placer un stop loss trop près du niveau de support sans prévoir de marge pour le bruit de marché (market noise).  _(vidéo ry6w8A4fUVQ)_
+- Utiliser l'ATR pour dimensionner la distance tampon sous le support.  _(vidéo ry6w8A4fUVQ)_
+- Trailing stop sous le plus bas de chaque nouvelle bougie fermée en trading de momentum.  _(vidéo ry6w8A4fUVQ)_
+- Ratio risque/rendement montré à 1:1.5 lors du test à 62% de winrate (04:36).  _(vidéo ry6w8A4fUVQ)_
 - Stop-loss placé en dessous du pullback pour un achat (02:05)  _(vidéo sftRqlaYVMA)_
 - Stop-loss placé au-dessus du pullback pour une vente (02:20)  _(vidéo sftRqlaYVMA)_
 - Stop loss : sous le swing low (pour achat) ou au-dessus du swing high (pour vente), ou juste en dessous/au-dessus du croisement (02:46)  _(vidéo sm4CHgiNiog)_
 - Objectif : 2 fois le risque (RR 2) ou sortie lors du croisement inverse (03:48, 04:06)  _(vidéo sm4CHgiNiog)_
 - Ratio risk-reward de 1.5 pour 1  _(vidéo t0deK4Omx6A)_
 - Capital de départ 10000  _(vidéo t0deK4Omx6A)_
+- Risque fixe par trade  _(vidéo tWK6nOPBAyY)_
+- Ratio 1:1, 1.5:1 ou 2:1 testés  _(vidéo tWK6nOPBAyY)_
+- Risque initial de 1% du capital par trade  _(vidéo u7QaGRe27e0)_
+- Stop-loss serré comparé à un objectif de profit très large (RR 5:1)  _(vidéo u7QaGRe27e0)_
+- Comparaison avec un ratio RR de 1:1  _(vidéo u7QaGRe27e0)_
+- Investir de petits montants fréquemment (petits drawdowns fréquents < 10%).  _(vidéo u99mo-5EraI)_
+- Investir des montants plus importants lors de drawdowns rares (> 30%).  _(vidéo u99mo-5EraI)_
 - Stop loss basé sur l'EMA 21  _(vidéo uSkGE0ujyn4)_
 - Ratio risque/récompense non fixe mentionné à 1.5 pour 1 de façon générale (07:49)  _(vidéo uSkGE0ujyn4)_
 - Ratio risque/récompense de 1.5 à 1 (05:56)  _(vidéo uXWAEoYUD5k)_
@@ -1692,25 +2327,43 @@
 - Stop loss placé au-dessus du pullback pour une vente  _(vidéo wFawEQ60Dx4)_
 - Ratio risque/rendement 1.5:1  _(vidéo wFawEQ60Dx4)_
 - Placer le stop loss en dessous de l'EMA 200 lors d'un trade long avec d'autres raisons d'entrée (03:10)  _(vidéo we9et0xmmVY)_
+- Risque basé sur le pourcentage du capital (1% ou 2%)  _(vidéo wteS1hxZRBg)_
+- Ratio 1.5:1 (gain visé = 1.5x le risque)  _(vidéo wteS1hxZRBg)_
+- Compoundage basé sur le solde actuel du compte ('Turtle Compounding')  _(vidéo wteS1hxZRBg)_
 - Utilisation d'un stop loss sur les trades présentés (06:53).  _(vidéo wvkn-wCQxis)_
 - Le risk-reward des trades présentés permet de récupérer les pertes avec un profit net supérieur (07:56).  _(vidéo wvkn-wCQxis)_
+- Risque par trade : 1% à 2% du capital (éviter 10% sur un petit compte de 10$).  _(vidéo xC6Gr-OH444)_
+- Stop-loss implicite par la gestion du risque et des comptes adaptés.  _(vidéo xC6Gr-OH444)_
+- Investissement de 100 000 dollars sans stop loss explicite testé à travers les différentes crises (2000, 2008, etc.)  _(vidéo xhH4D54DjtU)_
 - Stop loss achat : en dessous de la bande de Bollinger inférieure (02:31)  _(vidéo yBjk9r9igcQ)_
 - Stop loss vente : au-dessus de la bande de Bollinger supérieure (02:44)  _(vidéo yBjk9r9igcQ)_
 - Objectif : ratio risque/récompense de 1.5:1 (00:17)  _(vidéo yBjk9r9igcQ)_
 - Risque de 1% par trade  _(vidéo yV4u24rCMwQ)_
 - Ratio risque/récompense de 1.5:1  _(vidéo yV4u24rCMwQ)_
+- Risque par trade fixé avec un ratio de 2/1 (le gain potentiel est le double du risque)  _(vidéo ywJbMaONTFg)_
+- Possibilité de risquer la moitié du montant pour ajuster le ratio (05:08)  _(vidéo ywJbMaONTFg)_
+- Ratio risque/récompense initial de 1/10 modifié ensuite pour de meilleurs ratios 1/1 (01:19, 09:43)  _(vidéo z3On-N6vQN8)_
+- Stop loss basé sur le support/résistance ou la structure des prix  _(vidéo z3On-N6vQN8)_
 - Aucun stop-loss ou profit target chiffré dans cette vidéo de test de données de news  _(vidéo zHDqZIouiZA)_
 - Ratio Risque / Récompense : 1:1,5  _(vidéo zd15MyNmVsA)_
 - Stop Loss Achat : Placé sous le swing low (dernier plus bas récent)  _(vidéo zd15MyNmVsA)_
 - Stop Loss Vente : Placé au-dessus du swing high (dernier plus haut récent)  _(vidéo zd15MyNmVsA)_
+- Ne pas mettre le stop loss juste au-dessus du niveau évident de résistance/support (04:49)  _(vidéo zlVX_2WWhBE)_
+- Ne pas mettre les ordres trop loin pour garder un bon ratio risque/récompense (04:54)  _(vidéo zlVX_2WWhBE)_
+- Utiliser un stop loss adapté pour ne pas se faire stopper par les manipulations des institutions  _(vidéo zlVX_2WWhBE)_
 
-## Filtres et exceptions (272)
+## Filtres et exceptions (376)
 
 - Ne pas trader si le SMA 200 est plat (pas de tendance)  _(vidéo --AkI5rmtg4)_
 - Éviter les marchés en range où les moyennes mobiles se croisent constamment  _(vidéo --AkI5rmtg4)_
 - Le signal doit intervenir à la fin d'un pullback dans une tendance saine  _(vidéo --AkI5rmtg4)_
 - En tendance haussière, un croisement au-dessus de 100% ne signifie pas forcément suracheté ; il indique une forte pression acheteuse et ne doit pas servir à prendre un short.  _(vidéo -0FL0l6nk-w)_
 - Utiliser un indicateur de tendance comme la EMA 200 pour filtrer les faux signaux de surachat/survente.  _(vidéo -0FL0l6nk-w)_
+- L'IA a privilégié des prises de position dans le sens de la tendance ou du momentum et a évité de poursuivre les mouvements paraboliques en surchauffe.  _(vidéo -TyXUqMDdik)_
+- Ne pas trader en se fiant aux actualités ou aux conseils de stock tips  _(vidéo -Yt1hOfKrYY)_
+- Si deux traders ont le même compte, ils doivent prendre exactement le même trade optimal  _(vidéo -Yt1hOfKrYY)_
+- Ne pas trader quand le marche n'est pas propice (01:20)  _(vidéo -glVKXwK0Vs)_
+- Ne pas trader sans regles exactes verifiees (03:49)  _(vidéo -glVKXwK0Vs)_
 - Éviter les cassures de range horizontal (la majorité sont de fausses cassures)  _(vidéo -rTKojF388M)_
 - Éviter les retracements de Fibonacci (les tests démontrent leur inefficacité statistique)  _(vidéo -rTKojF388M)_
 - Ne pas accumuler trop d'indicateurs (la simplicité surpasse la complexité)  _(vidéo -rTKojF388M)_
@@ -1721,6 +2374,7 @@
 - Les breakouts directs ont un taux d'échec élevé (64% de chance de perdre si on trade naïvement) (01:43)  _(vidéo -uTHp4zwYxQ)_
 - Éviter de fixer un objectif 1.5:1 ou 2:1 rigide si cela dépasse une zone de résistance majeure en tendance haussière  _(vidéo 1Dt-5dEO7qA)_
 - Quitter immédiatement la position perdante si elle met mal à l'aise ('Get out, because you can always get back in')  _(vidéo 1Dt-5dEO7qA)_
+- Ne pas utiliser les chandeliers isolément sans contexte de tendance ou de support/résistance (04:16)  _(vidéo 1FvG-B0lh0g)_
 - 01:36 - Le Supertrend montre la tendance à court terme et le RSI montre les zones de surachat/survente.  _(vidéo 1eRYKQYRUro)_
 - 01:48 - Le RSI fonctionne bien en range, mais en tendance unilatérale il génère de faux signaux si utilisé seul.  _(vidéo 1eRYKQYRUro)_
 - 08:09 : Ne pas shorter les résistances sur les actions en tendance de fond haussière, sauf si le marché est en range prolongé sans direction claire.  _(vidéo 1n6wAQFnU-4)_
@@ -1729,6 +2383,7 @@
 - Ignorer les swings qui ne suivent pas la tendance de l'EMA 200 (06:30)  _(vidéo 26s8e-92AzY)_
 - Ne pas prendre de positions à contre-tendance par rapport à l'EMA 200.  _(vidéo 2NI44nAh3co)_
 - Éviter les marchés en range horizontal prolongé et sans volatilité directionnelle (la stratégie a besoin de tendance et de momentum pour fonctionner).  _(vidéo 2NI44nAh3co)_
+- Éviter les ouvertures de positions swing sur actions individuelles avec des stops serres avant des événements d'actualité ou d'résultats.  _(vidéo 3lo5H8WWskU)_
 - Testé uniquement dans un marché orienté à la hausse (uptrend)  _(vidéo 3tukchKXQLc)_
 - Éviter d'entrer dans des trades à faible volume lors de mouvements haussiers ou de pullbacks faibles.  _(vidéo 443kYoDDd1k)_
 - Ne pas trader sans stop-loss (particulièrement pour les débutants) [03:36]  _(vidéo 4QRMfBcWGe0)_
@@ -1737,10 +2392,26 @@
 - Ne pas acheter en zone de survente si le prix est dans une tendance baissière globale.  _(vidéo 4SslOXhsn6Q)_
 - Ne pas vendre en zone de surachat si le prix est dans une tendance haussière globale.  _(vidéo 4SslOXhsn6Q)_
 - Utiliser la couleur du nuage Ichimoku et la position par rapport à l'EMA 200 pour filtrer les faux signaux en marché range.  _(vidéo 4SslOXhsn6Q)_
+- Avoid choppy price action (01:52)  _(vidéo 5Hrgdv81kiw)_
+- Avoid low liquidity stocks and forex pairs (02:41)  _(vidéo 5Hrgdv81kiw)_
+- Do not trade against the 200 EMA trend (01:42)  _(vidéo 5Hrgdv81kiw)_
 - Éviter de trader les faux signaux générés en fin de tendance haussière où le prix stagne ou ralentit (01:46)  _(vidéo 5Iz8YQuQ_E4)_
+- Eviter de garder une taille de position fixe en pourcentage du capital initial en cas de forte baisse (risque de faillite)  _(vidéo 5Uu1p3tB4p8)_
+- Éviter de prendre des trades dont le signal d'entrée contredit la tendance des unités de temps supérieures (00:39)  _(vidéo 5l1cxfF0H7Q)_
+- Éviter de trader sans suivre ses trades et sans journal de bord.  _(vidéo 5ztE1s1QrZE)_
+- Ne pas trader sous l'emprise d'émotions fortes (colère, tristesse).  _(vidéo 5ztE1s1QrZE)_
+- Éviter les options binaires.  _(vidéo 5ztE1s1QrZE)_
+- Ne pas trader en se basant uniquement sur des indicateurs en retard ou des actualités.  _(vidéo 5ztE1s1QrZE)_
+- Aggressive stop-loss trailing is most effective when price is less noisy  _(vidéo 65EjO2MGz-U)_
+- ATR stop-loss is better when price movement is noisy  _(vidéo 65EjO2MGz-U)_
+- Partial profit taking is recommended when there is a strong resistance level ahead and uncertainty about reversal  _(vidéo 65EjO2MGz-U)_
 - Éviter les trades si le marché est en range (moyenne mobile plate) (04:57)  _(vidéo 6DE_eEMfOP8)_
 - Éviter les trades si le prix a déjà fait un grand mouvement (01:52)  _(vidéo 6DE_eEMfOP8)_
 - Éviter les trades avec des entrées confuses (01:17)  _(vidéo 6DE_eEMfOP8)_
+- 03:08 - Ne pas trader lorsque les bougies sont hachées, désordonnées et sans direction claire (choppy market).  _(vidéo 6d-MoXFsphg)_
+- 01:36 - Ne pas prendre un trade sur simple croisement d'indicateur sans confirmation du price action.  _(vidéo 6d-MoXFsphg)_
+- Ne pas trader sur de trop petites unités de temps si cela conduit à rester collé à l'écran toute la journée à chercher des trades par ennui [00:35]  _(vidéo 6kk3Gvs0OIU)_
+- Ne pas utiliser uniquement des indicateurs techniques sans comprendre le contexte fondamental (news) [04:44]  _(vidéo 6kk3Gvs0OIU)_
 - Ne pas acheter si le cours est en dessous de la MA 200  _(vidéo 6o6mwZ0rPaY)_
 - Ne pas prendre de croisement MACD si celui-ci a lieu au-dessus de la ligne zéro  _(vidéo 6o6mwZ0rPaY)_
 - Éviter de viser de trop gros R:R (3x à 5x) sur de petites unités de temps ou des tendances de faible qualité  _(vidéo 6o6mwZ0rPaY)_
@@ -1749,8 +2420,12 @@
 - Ne pas trader si le prix est en range (filtré par l'EMA 200 qui change de couleur ou disparaît)  _(vidéo 7dDdpL-byeI)_
 - Éviter les marchés en range ou appliquer des ratios adaptés aux phases de marché  _(vidéo 7lWMAe8P4N0)_
 - Ne pas trader si la donnée CPI réelle correspond exactement aux prévisions (pas de mouvement fort garanti)  _(vidéo 7mXUy5NOJEo)_
+- Ne pas utiliser les chandeliers seuls sans support/résistance ou contexte de marché actuel (01:06)  _(vidéo 7u7lgWolC6M)_
+- Éviter de trader les anciennes stratégies sans adaptation aux conditions de marché actuelles (03:55)  _(vidéo 7u7lgWolC6M)_
 - Ne pas chercher à vendre à découvert (short) sur les indices et actions populaires sur les grandes unités de temps, car le marché a une tendance haussière structurelle à long terme.  _(vidéo 84vNytBORN8)_
 - Ne pas supposer que monter d'unité de temps sur une paire Forex sans tendance améliore le taux de réussite.  _(vidéo 84vNytBORN8)_
+- Filtre de tendance (test 2) : ne prendre les achats que si le prix est au-dessus de l'EMA 50 [05:32]  _(vidéo 87h2i57FFSY)_
+- Session de trading (test 2) : démarrage pendant le chevauchement des sessions de Londres et New York pour profiter d'une plus forte volatilité [05:41]  _(vidéo 87h2i57FFSY)_
 - Éviter de trader quand les lignes de l'Alligator sont serrées (marché en range, alligator endormi)  _(vidéo 8A0yF3OPeWE)_
 - Utiliser des unités de temps supérieures ou une moyenne mobile à 200 périodes pour valider la direction de la tendance long terme  _(vidéo 8A0yF3OPeWE)_
 - Ne pas trader si aucune figure de chandelier de rejet n'est formée (03:13)  _(vidéo 8BCsRau0d1o)_
@@ -1761,6 +2436,10 @@
 - Arrêter le trading automatique / bot pendant les périodes de range ou marchés chahutés pour éviter la dégradation du taux de réussite.  _(vidéo 8DY59qAj2ZA)_
 - Ne pas trader si le prix n'est pas clairement au-dessus de la 200 EMA.  _(vidéo 8_QWC2KzRUA)_
 - Ne pas trader dans un marché latéral, lent ou indécis (range/choppy).  _(vidéo 8_QWC2KzRUA)_
+- Éviter le time-frame 1 minute en forex car il génère trop de bruit de marché  _(vidéo 9IzooO8323M)_
+- Éviter les prises de position directes sur cassure de support/résistance horizontal (risque de faux breakout)  _(vidéo 9IzooO8323M)_
+- Éviter de considérer la cassure d'une trendline comme un signal de retournement  _(vidéo 9IzooO8323M)_
+- Ne pas trader aveuglément sans tenir compte des événements fondamentaux majeurs ou des actualités qui modifient la psychologie des traders.  _(vidéo 9KY7lmMsVMs)_
 - Ne pas trader avec des indicateurs en range / marché sans tendance  _(vidéo A0J9ThN0YGo)_
 - Filtrer les faux signaux des stochastiques et RSI  _(vidéo A0J9ThN0YGo)_
 - Éviter de trader les cryptos lors de mouvements erratiques sans structure  _(vidéo A0J9ThN0YGo)_
@@ -1768,9 +2447,12 @@
 - Ignorer les signaux d'achat si le prix est en dessous de la SMA 200 (03:21)  _(vidéo A0uPiLtLTIA)_
 - Ne pas trader contre la tendance long terme (utilisation de l'EMA 200) (03:08)  _(vidéo A3xnEIAXvvE)_
 - L'Awesome Oscillator donne des signaux trop tardifs par rapport au MACD (05:29)  _(vidéo A3xnEIAXvvE)_
+- Les petites périodes de DEMA (ex: 50) restent trop proches du prix et génèrent de faux signaux  _(vidéo AcsEPgD64cA)_
 - Ne pas utiliser les règles de risque des traders professionnels (1-2%) tant qu'on n'a pas validé statistiquement un edge sur un grand échantillon de trades.  _(vidéo AwLyX1ZbOhE)_
 - Ne pas prendre de trade d'achat si le croisement MACD se produit au-dessus de la ligne zéro  _(vidéo B7jrlVeis6k)_
 - Éviter de trader lorsque le marché est en range, plat ou sous la 9 EMA Daily (marché choppy)  _(vidéo B7jrlVeis6k)_
+- Éviter les sessions en dehors de Londres et New York en raison de spreads trop larges (01:44)  _(vidéo BIGVu71IT1w)_
+- Attention aux annonces de news économiques provoquant de fortes variations et touchant les stop loss (06:56)  _(vidéo BIGVu71IT1w)_
 - Filtre EMA 200 sur le graphique 30m : pas d'achat sous l'EMA 200, pas de vente au-dessus de l'EMA 200.  _(vidéo BnOo3BbtPRo)_
 - Filtrage du régime de marché testé avec l'EMA 9 Daily : si le cours oscille autour de la moyenne sans direction claire, les performances s'effondrent.  _(vidéo BnOo3BbtPRo)_
 - Ignorer les signaux d'achat si le prix est en dessous de l'EMA 200 (02:25)  _(vidéo CCcGYVAk7yI)_
@@ -1779,14 +2461,17 @@
 - Ne pas trader sans confirmation d'un retournement de tendance à long terme (utiliser EMA 200 ou supports/résistances)  _(vidéo CHZjILOv_Mo)_
 - Filtrer les mauvais marchés (marchés en range / sideways)  _(vidéo CRY6p13okSw)_
 - Ne pas trader en continu (jouer le waiting game)  _(vidéo CRY6p13okSw)_
+- Attention aux marchés en tendance forte inverse où le prix ne revient jamais au profit target et entraîne des drawdowns massifs (02:00)  _(vidéo E62-o3OXBEQ)_
 - Ne pas prendre tous les signaux dans un marché en range pour éviter les faux signaux (02:13)  _(vidéo EAMe9As-0z4)_
 - Attendre que la bougie soit complètement au-dessus/en dessous de la 200 SMA pour filtrer (02:30)  _(vidéo EAMe9As-0z4)_
 - L'ATR mesure uniquement la volatilité, pas la direction de la tendance ou les retournements (06:48)  _(vidéo EaY0-i8jiT4)_
 - Ne pas utiliser l'ATR pour trouver des signaux d'entrée (06:54)  _(vidéo EaY0-i8jiT4)_
+- Ne pas trader sur les petites unités de temps (inférieures à 5 minutes) (04:02)  _(vidéo EgXtEiW9x1Y)_
 - Ne pas trader si le marché est trop volatil sans ajuster le stop loss  _(vidéo FFM8DARRB0g)_
 - Ne pas utiliser de levier excessif  _(vidéo FFM8DARRB0g)_
 - Ne pas trader si le prix n'est pas clairement au-dessus ou au-dessous de l'EMA 200  _(vidéo FGZVQwR9SuQ)_
 - Éviter les marchés en range (utiliser l'indicateur Alligator pour filtrer)  _(vidéo FGZVQwR9SuQ)_
+- Ne jamais prendre de positions inverses contre une tendance forte établie : cela provoque une série catastrophique de pertes (11 pertes d'affilée observées).  _(vidéo Fwr0p31Hezs)_
 - Ne pas prendre de positions contraires à la tendance de fond définie par l'EMA 200 (03:38)  _(vidéo GKNVmb82IfE)_
 - Éviter les signaux dans les marchés en range (02:55).  _(vidéo GVw0Rl8VHws)_
 - Utiliser des filtres de tendance comme la moyenne mobile 200 pour éviter les faux signaux (08:50).  _(vidéo GVw0Rl8VHws)_
@@ -1807,19 +2492,34 @@
 - Les faux signaux restent nombreux dans les marchés lents ou en fin de tendance  _(vidéo IJRtkbH5dQo)_
 - Éviter les ratios risque/récompense trop élevés (ex: > 2:1) dans les marchés en tendance car le prix a le temps de se retourner (01:38)  _(vidéo IpSlHWMGgY4)_
 - Ne pas trader si le marché est mauvais (07:02)  _(vidéo IpSlHWMGgY4)_
+- Ne pas changer sa règle de stratégie après chaque trade.  _(vidéo JRwq7ITnXsU)_
+- Ne pas utiliser les données actuelles pour juger ou contredire des décisions passées (biais de recul).  _(vidéo JRwq7ITnXsU)_
+- Ne pas ignorer les signaux contradictoires (confirmation bias).  _(vidéo JRwq7ITnXsU)_
+- Ne pas se laisser influencer par les opinions des experts ou des médias de masse (authority bias).  _(vidéo JRwq7ITnXsU)_
 - Éviter d'utiliser le Fisher Transform dans les marchés en range/chappy, car cela génère de nombreux faux signaux (02:13)  _(vidéo KrvABN4uifY)_
 - Ne pas trader en suivi de tendance lorsque le prix oscille autour de la moyenne mobile 200  _(vidéo L4VDtcIWG-E)_
 - Ne pas entrer en tendance haussière si le prix n'arrive plus à former de plus hauts (perte de momentum sur résistance)  _(vidéo L4VDtcIWG-E)_
 - Ne pas trader à l'achat sur petite UT si les grandes UT (1h, 4h) sont en tendance baissière  _(vidéo L4VDtcIWG-E)_
 - Cesser le trading ou modifier la stratégie lors de pics de volatilité anormaux (krachs, annonces de guerre/news macroéconomiques brutales)  _(vidéo L4VDtcIWG-E)_
 - Éviter les marchés hachés identifiés par l'alternance rapide des couleurs de bougies  _(vidéo L4VDtcIWG-E)_
+- Éviter les heures de marché creuses ou les périodes de forte volatilité de fin/début de session où les spreads sont trop larges et entraînent de mauvaises exécutions [03:42]  _(vidéo LTkG2L1LEqY)_
+- Ne pas trader en range ou lorsque le marché est trop choppy (sans direction claire) [08:50]  _(vidéo LTkG2L1LEqY)_
 - 02:20 - Only take the trade if you can check all the checkboxes on the checklist.  _(vidéo LXsBXNXaum4)_
+- Éviter les faux signaux en fin de tendance où le prix évolue en range horizontal  _(vidéo L_g9-BK1d5M)_
+- Éviter l'overtrading en conditions de marché poubelle (garbage market conditions)  _(vidéo M66nSSD_wa8)_
+- Ne pas prendre de trades de mauvaise qualité juste pour augmenter le volume  _(vidéo M66nSSD_wa8)_
 - Éviter de prendre des trades si le prix est inférieur au précédent prix d'entrée (pour les ventes)  _(vidéo MLM9gC4-5AA)_
 - Le marché doit présenter des mouvements en 'vague' (up/down) pour que la grille soit efficace  _(vidéo MLM9gC4-5AA)_
 - Ne pas trader sur un marché en range ou sans tendance claire (05:16)  _(vidéo MUqW9zzeHro)_
 - Éviter de trader tous les jours si aucun bon setup n'est présent (04:11)  _(vidéo MUqW9zzeHro)_
+- Éviter d'entrer immédiatement lors de la cassure brute (64% de chance de perdre selon la vidéo)  _(vidéo MXLKjnnUo8M)_
+- Éviter les entrées immédiates si le marché évolue en sens inverse (bruit de marché)  _(vidéo Miqh7kaTHFk)_
+- Ne pas utiliser un stop-loss trop grand si la série de pertes consécutives ne peut pas être supportée psychologiquement  _(vidéo Miqh7kaTHFk)_
 - Ne pas appliquer systématiquement un trailing stop sur les stratégies de suivi de tendance long terme : le bruit de court terme fait sortir prématurément.  _(vidéo MrCWRS9npFE)_
 - Réserver le trailing stop pour le trading de momentum court terme ou sur des UT plus petites.  _(vidéo MrCWRS9npFE)_
+- Ne pas utiliser la divergence seule pour prendre des trades (05:04)  _(vidéo NFdGBExZJ2g)_
+- Ne pas acter sur des divergences repérées dans un marché en range (05:46)  _(vidéo NFdGBExZJ2g)_
+- La divergence n'est pas un générateur de signal d'entrée (05:51)  _(vidéo NFdGBExZJ2g)_
 - Éviter d'averager les pertes en day trading sur des supports brisés  _(vidéo NdHGgmG1asM)_
 - Ne pas utiliser la martingale agressive sans capital suffisant  _(vidéo NdHGgmG1asM)_
 - Ne pas trader lorsque l'action des prix est 'hachée' (choppy) (03:07)  _(vidéo OegZ_mwF55g)_
@@ -1832,26 +2532,40 @@
 - Éviter les marchés en range/hachés où la stratégie sous-performe largement (35 % de taux de réussite contre 40 % requis).  _(vidéo PipOa9xWLP0)_
 - Ne fonctionne pas sur les marchés ouverts 24h/24 comme le Forex ou le Bitcoin, car ils n'ont pas de gap ni de pic de volume directionnel à l'ouverture  _(vidéo PsY0EqAq1IQ)_
 - Ne pas utiliser d'indicateurs de tendance, l'entrée est systématique chaque jour  _(vidéo PsY0EqAq1IQ)_
+- Ne pas trader sur les swing highs/lows de bruit de marché (00:46)  _(vidéo QHTepj2orBo)_
+- Ne pas tracer des lignes de support/résistance au milieu de nulle part (04:32)  _(vidéo QHTepj2orBo)_
+- Ne pas trader en période de marché en range (marche mauvais)  _(vidéo QHd8kiyikBs)_
 - Éviter les unités de temps 1 minute et 2 minutes sur le Forex en raison du bruit excessif et des spreads importants lors des changements de session (01:00, 01:23, 01:38)  _(vidéo QKx8XZONwMI)_
 - Ne pas acheter à la résistance du 30 minutes si l'on trade sur une unité inférieure (03:02)  _(vidéo QKx8XZONwMI)_
 - Do not trade using the MACD histogram alone (03:30)  _(vidéo RzGIdibpo8Q)_
 - Ne pas prendre d'achats si le prix est en dessous de la 200 EMA.  _(vidéo S_TF6tzU9js)_
 - Ne pas prendre de ventes si le prix est au-dessus de la 200 EMA.  _(vidéo S_TF6tzU9js)_
 - Éviter les marchés en range / chahutés où l'indicateur Vortex génère de faux signaux répétitifs.  _(vidéo S_TF6tzU9js)_
+- Ne pas prendre plusieurs trades sur des paires forex corrélées en même temps pour éviter le cumul des pertes  _(vidéo SjwW-CZaCRA)_
 - Ne pas prendre d'achat si le prix est sous la SMA 200.  _(vidéo T3ToiAm5ibQ)_
 - Ne pas entrer si la bougie de signal ne clôture pas au-dessus de toutes les lignes de l'Alligator.  _(vidéo T3ToiAm5ibQ)_
 - Ne pas utiliser la Martingale sur le long terme car risque de ruine de 100%  _(vidéo Tam36YpbXpE)_
 - Le levier élevé et le défi $20 à $52,400 nécessitent de bonnes conditions de marché et un taux de réussite élevé pour ne pas exploser le compte.  _(vidéo Tam36YpbXpE)_
+- Éviter les configurations de momentum l'après-midi (marché plat, faux départs, retournements fréquents vers le stop loss).  _(vidéo Tf7yLUdPZuU)_
+- Exception : pic de momentum possible l'après-midi en cas d'annonce économique ou d'événement majeur imprévu.  _(vidéo Tf7yLUdPZuU)_
 - Ne pas prendre de cassures simples dans un marché en range sans retest (00:18).  _(vidéo TkqqeCB-CZE)_
 - Ne trader les cassures directes que si le marché est en tendance définie par l'EMA 200 (01:04).  _(vidéo TkqqeCB-CZE)_
 - Ne pas prendre d'achat si la bande inférieure n'a pas montré de repli récent (évite d'acheter tout en haut d'une impulsion sans pullback).  _(vidéo UKUTDpjFq1k)_
 - Éviter de trader avec cette stratégie lorsque le marché est en range / sans tendance claire autour de l'EMA (le taux de réussite chute à 30%).  _(vidéo UKUTDpjFq1k)_
+- Ne pas trader sur une zone de support/résistance invisible sur les unités de temps supérieures (03:01)  _(vidéo UrSc9L0Y58c)_
+- Éviter de trader les stratégies de suivi de tendance quand l'unité supérieure est en range ou en mouvement latéral lent.  _(vidéo V8vk0mS7u3A)_
+- Ne pas se fier uniquement au fait que le prix est au-dessus/en-dessous d'une moyenne mobile courte (comme la 9 EMA) pour définir une tendance saine si les balancements font partie d'une consolidation plus large.  _(vidéo V8vk0mS7u3A)_
+- Faire attention aux mouvements dictés par des annonces macroéconomiques / news majeures sur les devises (USD), qui créent des fluctuations erratiques non adaptées à l'analyse technique classique.  _(vidéo V8vk0mS7u3A)_
 - Ne pas prendre de trade si le prix n'est pas du bon côté de l'EMA 200 (01:07)  _(vidéo Vh29d2mnVeo)_
 - Ne pas trader sur les signaux contraires à l'EMA 200 (03:47)  _(vidéo WGwNe_Z3grA)_
 - Éviter de trader les faux signaux dans un marché en tendance avec des croisements contraires  _(vidéo WYlzvMhrVsA)_
 - En marché en range, utiliser les croisements du Fisher Transform par rapport à la ligne zéro et aux lignes Trigger (02:48)  _(vidéo WYlzvMhrVsA)_
+- Éviter de placer le stop loss trop serré en présence de bruit de marché ou sans support proche  _(vidéo Wb96Gv2Epko)_
+- Ne pas trader aveuglément sans analyser la structure globale du marché  _(vidéo Wb96Gv2Epko)_
 - Éviter les figures chartistes classiques (Support/Résistance) sur très petites unités de temps en raison du bruit de marché élevé.  _(vidéo WbCgW9l-9mQ)_
 - Ne pas trader toute la journée en day trading : se restreindre aux 1 à 2 premières heures d'ouverture où le volume et le momentum sont maximaux.  _(vidéo WbCgW9l-9mQ)_
+- Ne pas trader avec les retracements de Fibonacci traditionnels sans filtre de tendance.  _(vidéo Wv-sURlOdkY)_
+- Éviter les trades de Fibonacci lorsque le prix casse en dessous du niveau 100% (signe de fin de tendance).  _(vidéo Wv-sURlOdkY)_
 - Ne pas prendre de trade si la bougie de signal touche la Mâchoire de l'Alligator ou la EMA 200.  _(vidéo WxpYH4CmQ1U)_
 - Ne pas prendre de ventes si le prix est au-dessus de la EMA 200 (et inversement à l'achat).  _(vidéo WxpYH4CmQ1U)_
 - Ne pas trader si le marché est en range (04:04)  _(vidéo X2Al4ymrNb0)_
@@ -1863,6 +2577,9 @@
 - Ne pas prendre d'achat si les 3 lignes de l'Alligator ne sont pas parfaitement alignées à la hausse (Lips > Teeth > Jaw).  _(vidéo XndJWHeFr_U)_
 - Ne pas prendre de vente si les 3 lignes de l'Alligator ne sont pas alignées à la baisse (Jaw > Teeth > Lips).  _(vidéo XndJWHeFr_U)_
 - Filtre de marché global 1D : éviter les phases où le prix croise régulièrement l'EMA 9 ou évolue de manière très choppie/latérale.  _(vidéo XndJWHeFr_U)_
+- Aucun filtre technique ou fondamental (entrées 100% aléatoires).  _(vidéo Y48YjIJL-C0)_
+- Éviter de trader les cassures de range sur des signaux de faible visibilité (04:48)  _(vidéo YhtsOUBSyCM)_
+- Éviter de trader 1 heure avant l'ouverture des marchés américains (05:08)  _(vidéo YhtsOUBSyCM)_
 - Ne pas trader contre la tendance définie par la 200 EMA  _(vidéo Z0FPCus02pU)_
 - Éviter de trader des stratégies à faible probabilité sans données de validation  _(vidéo ZKJeoHdCzbA)_
 - Éviter de sur-risquer après des pertes importantes  _(vidéo ZKJeoHdCzbA)_
@@ -1899,6 +2616,8 @@
 - Ne pas entrer si Aroon Up n'est pas à 100 % ou si Aroon Down n'est pas à 0 % pour la première fois (éviter les signaux tardifs)  _(vidéo dJWMTrg9Vok)_
 - Attention aux marchés sans tendance nette où l'indicateur génère des signaux consécutifs rapprochés  _(vidéo dJWMTrg9Vok)_
 - Ne pas trader contre la tendance est une règle d'or, ici volontairement enfreinte pour le test (00:38)  _(vidéo dNVl59shRNc)_
+- Éviter de trader sur les jours à faible volume.  _(vidéo duPbac_fs4k)_
+- Éviter de trader pendant l'heure du déjeuner (lunch hours) où le volume est faible.  _(vidéo duPbac_fs4k)_
 - L'auteur note que les signaux de surachat/survente sont moins efficaces dans les tendances fortes (02:50).  _(vidéo dunFrzwhLik)_
 - Ne pas chercher de win rates irréalistes (100%), viser des probabilités constantes sur le long terme.  _(vidéo e3-dmG6EW5Y)_
 - Éviter de trader sans modèle mathématique.  _(vidéo e3-dmG6EW5Y)_
@@ -1910,19 +2629,29 @@
 - Ne pas trader contre la tendance de fond définie par la SMA 200 (04:25)  _(vidéo e_sIKV_xA4s)_
 - Ne trader que dans la direction de la tendance de long terme donnée par la 200 EMA (03:38)  _(vidéo f5ZW47Wlaek)_
 - Éviter le marché en range où la 200 EMA est plate et les fractales alternent de part et d'autre (05:08)  _(vidéo f5ZW47Wlaek)_
+- CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage.  _(vidéo fjvnQeMOMzo)_
 - Le McGinley Dynamic se comporte quasiment comme une EMA double longueur sur les petites unités de temps (30m et inférieures sur Forex/Stock).  _(vidéo g3lgW2itn1E)_
 - Utilisation d'une TEMA 200 périodes comme filtre pour éliminer les faux signaux (01:30)  _(vidéo guVSb-gYyzs)_
 - Ne pas trader en range sans filtre de tendance (la 200 EMA filtre la direction)  _(vidéo hZGU7TbcmkQ)_
 - Éviter les signaux inverses à la tendance majeure (pas d'achat si prix < 200 EMA, pas de vente si prix > 200 EMA)  _(vidéo hZGU7TbcmkQ)_
 - La TEMA réagit trop vite au prix et génère de faux signaux / sorties prématurées lorsqu'utilisée comme indicateur de sortie (00:52)  _(vidéo i22zVKbEPLs)_
+- Le prix doit être dans le range (pas de cassure claire) (01:28)  _(vidéo i44dzTIuSkg)_
+- Filtrer les entrées RSI avec la ligne 50 pour éviter les faux signaux (03:21)  _(vidéo i44dzTIuSkg)_
+- Filtrer les entrées MACD avec la ligne zéro pour éviter les signaux tardifs (03:35)  _(vidéo i44dzTIuSkg)_
 - Éviter de trader sur des timeframes trop faibles (5min, 15min) sans regarder la structure globale du marché  _(vidéo iHhH-U4En6s)_
 - Ne pas se fier uniquement au taux de réussite (win rate)  _(vidéo iHhH-U4En6s)_
 - Filtre de tendance : 200 EMA (uniquement des achats si le prix est au-dessus, uniquement des ventes si en dessous)  _(vidéo icYe2SS3-4M)_
 - Ignorer les trades si l'entrée et le stop loss sont trop éloignés l'un de l'autre  _(vidéo icYe2SS3-4M)_
 - Le signal MACD doit survenir après le signal de surachat/survente de la Stochastique (02:47, 03:27).  _(vidéo ifekTKhtCKU)_
 - Ne pas trader contre la tendance définie par la 200 EMA (03:46).  _(vidéo ifekTKhtCKU)_
+- Ne pas acheter et vendre à chaque signal Heikin-Ashi individuel pour éviter d'épuiser son compte (02:50)  _(vidéo iv4YXmPhVYM)_
+- Ne pas utiliser Heikin-Ashi seul sans confirmation de support/résistance ou indicateur (02:43)  _(vidéo iv4YXmPhVYM)_
+- Ne pas utiliser en scalping ou sur des unités de temps trop courtes car c'est un indicateur retardé (06:02)  _(vidéo iv4YXmPhVYM)_
+- Heikin-Ashi ne montre pas les gaps (06:40)  _(vidéo iv4YXmPhVYM)_
 - Le Supertrend ne doit pas montrer une tendance opposée au trade (00:45)  _(vidéo j3aTPKWKB-g)_
 - L'indicateur Beep Boop filtre les faux signaux MACD (00:51)  _(vidéo j3aTPKWKB-g)_
+- Ne pas trader après un certain nombre de pertes ou de pourcentage perdu dans la journée pour éviter le revenge trading (01:31)  _(vidéo jK4PdmsWo8s)_
+- Adapter la gestion selon la présence ou non d'une zone de support/résistance proche (probabilité de retournement)  _(vidéo jW1HQKr-yvw)_
 - Éviter de trader à l'intérieur d'un triangle en cours de formation car le prix ne bouge pas assez.  _(vidéo jY5D8gcaBW8)_
 - Éviter de prendre des cassures directes de range sans attendre un retest (64% de chances d'échec selon les tests de la chaîne).  _(vidéo jY5D8gcaBW8)_
 - Rang D : Marchés hachés avec alternance de bougies rouges/vertes.  _(vidéo khwojKP49_U)_
@@ -1941,10 +2670,17 @@
 - L'auteur recommande d'éviter de trader cette stratégie en marché de range ou sans tendance claire.  _(vidéo m_vjGoT5cJs)_
 - Ne pas trader si le signal est confus ou peu clair (06:48)  _(vidéo nmffSjdZbWQ)_
 - Toujours trader dans le sens de la tendance définie par l'EMA 200 (01:40)  _(vidéo nmffSjdZbWQ)_
+- Éviter de trader pendant les heures de faible volume (Sydney/Tokyo seuls) (02:43)  _(vidéo oA87v0km_NQ)_
+- Éviter de trader juste au début ou à la fin d'une session Forex à cause du bruit de sortie/entrée des traders (06:30)  _(vidéo oA87v0km_NQ)_
+- Éviter de prédire la direction du prix avant une publication de news, attendre les premiers mouvements brusques et trader le suivi de tendance à fort volume (05:17)  _(vidéo oA87v0km_NQ)_
 - Si le mouvement de baisse précédent est trop petit, le point haut historique ne compte pas comme bonne résistance (01:08)  _(vidéo oKIw9e74bLI)_
 - Éviter de prendre un short sur l'all-time high car le marché a tendance à monter la plupart du temps (01:52)  _(vidéo oKIw9e74bLI)_
+- Éviter les marchés sans tendance claire ou en range défavorable  _(vidéo oa-IMY89OE4)_
+- Ne pas utiliser les options binaires car le break-even winrate est supérieur à 50% (entre 52.63% et 58.82%)  _(vidéo oa-IMY89OE4)_
+- Ne pas prendre de trade quand on voit que le marché n'est pas bon ou que l'indicateur donne des signaux en retard (02:21)  _(vidéo p3G6Xv2MQ5M)_
 - Éviter de trader en contre-tendance à long terme (filtré par la EMA 200)  _(vidéo pQCv_Jna0Bk)_
 - Éviter les faux signaux dans les marchés en range  _(vidéo pQCv_Jna0Bk)_
+- Ne pas trader en étant sous l'emprise des émotions après des pertes consécutives  _(vidéo puqXNdW9QqA)_
 - Ne pas trader quand l'Alligator et la SMA 200 ne sont pas en accord sur la tendance  _(vidéo r02ke40pCh0)_
 - Éviter les faux signaux dans les marchés lents ou en fin de tendance lorsque l'Alligator réagit trop lentement  _(vidéo r02ke40pCh0)_
 - Ne pas appliquer le Breakeven de manière automatique dans un marché fortement tendance, car le bruit du marché coupe les trades gagnants.  _(vidéo r55TZ-0BkoM)_
@@ -1952,12 +2688,17 @@
 - Éviter de trader les faux signaux dans les phases de consolidation ou lors des retournements de tendance rapides.  _(vidéo r8STcH_XnfE)_
 - Ne pas prendre les signaux contre la tendance globale définie par l'EMA  _(vidéo rtkBd9PXg9I)_
 - Filtrer les faux signaux lors des grands retracements  _(vidéo rtkBd9PXg9I)_
+- Éviter de faire confiance au VWAP lorsque le marché est en range ou sans impulsion directionnelle forte (le prix traverse alors le VWAP fréquemment) (03:10).  _(vidéo ry6w8A4fUVQ)_
+- Ne pas utiliser le trailing stop sous bougie en dehors des configurations de momentum rapide (02:45).  _(vidéo ry6w8A4fUVQ)_
 - Ignorer les entrées lorsque le prix se trouve entre les deux moyennes mobiles du canal (01:47)  _(vidéo sftRqlaYVMA)_
 - Filtrer les faux signaux en utilisant une EMA 200 pour s'aligner avec la tendance de fond (02:37)  _(vidéo sftRqlaYVMA)_
 - Ne pas trader si le signal est trop éloigné du croisement (07:41)  _(vidéo sm4CHgiNiog)_
 - Éviter les marchés en range (08:13)  _(vidéo sm4CHgiNiog)_
 - Privilégier les trades proches des zones de support et résistance (07:15)  _(vidéo sm4CHgiNiog)_
 - Ne pas trader quand la ligne de l'indicateur TR Choppy Market est en dessous du niveau choisi (20, 30, 40 ou 50)  _(vidéo t0deK4Omx6A)_
+- Ne pas utiliser un ratio 2:1 si le marché n'a pas de mouvements amples  _(vidéo tWK6nOPBAyY)_
+- Éviter les ratios risque/récompense trop élevés (ex: 5:1) qui nécessitent des win rates irréalistes pour un débutant  _(vidéo u7QaGRe27e0)_
+- Ne pas attendre indéfiniment un krach majeur (>50%) car cela n'arrive que très rarement (0.6% du temps).  _(vidéo u99mo-5EraI)_
 - L'ADX doit être supérieur à 25 pour filtrer les marchés en range  _(vidéo uSkGE0ujyn4)_
 - L'EMA 200 sert de filtre de tendance long terme  _(vidéo uSkGE0ujyn4)_
 - Règle de la ligne zéro : filtre les faux signaux lorsque le marché va de sideways (02:35)  _(vidéo uXWAEoYUD5k)_
@@ -1971,19 +2712,41 @@
 - Ne pas prendre de trade si la bougie d'entrée est sur ou entre la SMA 200 et la HMA 100 (04:15).  _(vidéo vrk54G4txHk)_
 - Pas de signal line, uniquement le croisement de la ligne zéro du PPO  _(vidéo wFawEQ60Dx4)_
 - Éviter les moyennes mobiles supérieures à 200 (comme 500) sur des unités de temps d'une heure car elles correspondent à de trop grandes périodes et manquent d'utilité (01:00)  _(vidéo we9et0xmmVY)_
+- Le compoundage 'tortue' dégrade les performances des stratégies proches du seuil de rentabilité (breakeven winrate autour de 40% ± 5%)  _(vidéo wteS1hxZRBg)_
+- Le compoundage 'tortue' n'améliore que les stratégies qui ont un taux de réussite nettement supérieur ou nettement inférieur au breakeven  _(vidéo wteS1hxZRBg)_
 - L'engulfing pattern est limité au time frame du graphique regardé (03:07).  _(vidéo wvkn-wCQxis)_
 - Attention aux faux signaux d'engulfing si l'on ne regarde qu'une seule unité de temps alors que le mouvement s'est fait lentement sur une autre (02:22).  _(vidéo wvkn-wCQxis)_
+- Ne pas faire de revenge trading.  _(vidéo xC6Gr-OH444)_
+- Ne pas trader avec un capital trop élevé par rapport à son expérience (risque de stress psychologique).  _(vidéo xC6Gr-OH444)_
+- Éviter les courtiers non réglementés (foreign unregulated broker) aux débuts.  _(vidéo xC6Gr-OH444)_
 - Une simple mèche touchant la bande médiane est considérée comme invalide, une bonne portion de la bougie doit clôturer au-delà (01:58, 02:15).  _(vidéo yBjk9r9igcQ)_
 - Éviter de sur-trader après 5 pertes consécutives dans la même tendance (03:10)  _(vidéo yV4u24rCMwQ)_
+- Privilégier les trades dans la direction de la tendance pour améliorer les performances (06:51)  _(vidéo ywJbMaONTFg)_
+- Éviter les graphiques dont le timeframe supérieur (30m) est en range ou en zig-zag horizontal (05:05)  _(vidéo z3On-N6vQN8)_
+- Ne pas trader quand le prix a déjà fait un grand mouvement dans la direction de l'entrée (12:45)  _(vidéo z3On-N6vQN8)_
 - Attention aux données déjà pricées par le marché si elles correspondent aux prévisions (forecast)  _(vidéo zHDqZIouiZA)_
 - Ne prendre que des achats si le prix est au-dessus de l'EMA 200.  _(vidéo zd15MyNmVsA)_
 - Ne prendre que des ventes si le prix est sous l'EMA 200.  _(vidéo zd15MyNmVsA)_
+- Éviter de trader les cassures directes (breakout pur sans pullback) car elles ont un taux d'échec élevé lié aux stop loss des particuliers (04:09)  _(vidéo zlVX_2WWhBE)_
+- Attention aux faux breakouts sur une seule unité de temps, vérifier sur une unité supérieure (07:22)  _(vidéo zlVX_2WWhBE)_
+- Éviter de trader sur les news pures où la panique fausse les cassures (05:43)  _(vidéo zlVX_2WWhBE)_
 
-## Erreurs a eviter (303)
+## Erreurs a eviter (471)
 
 - Prendre des signaux lorsque le marché est en range ou que le SMA 200 est plat  _(vidéo --AkI5rmtg4)_
 - Entrer sur des bougies qui touchent les moyennes mobiles lors d'un signal faible  _(vidéo --AkI5rmtg4)_
 - Croire qu'un prix au-dessus de la bande supérieure en tendance haussière est un signal de vente (short) automatique.  _(vidéo -0FL0l6nk-w)_
+- Entrer en poursuite sur des mouvements paraboliques insoutenables (risque fort d'épuisement ou de pullback).  _(vidéo -TyXUqMDdik)_
+- Placer son stop loss au milieu d'une zone de congestion ou trop serré sans respecter la structure du marché.  _(vidéo -TyXUqMDdik)_
+- Agir en fonction des news (02:40)  _(vidéo -Yt1hOfKrYY)_
+- Prendre des risques excessifs sur un seul trade provoquant une spirale de pertes  _(vidéo -Yt1hOfKrYY)_
+- Ne pas respecter les règles de sortie, entraînant l'effacement d'une grande partie des profits non réalisés  _(vidéo -Yt1hOfKrYY)_
+- Trader tous les jours sans filtre de marche  _(vidéo -glVKXwK0Vs)_
+- Avoir des regles d'entree trop simples ou vagues  _(vidéo -glVKXwK0Vs)_
+- Ne pas connaitre le taux de reussite (win rate)  _(vidéo -glVKXwK0Vs)_
+- Changer d'indicateurs sans cesse  _(vidéo -glVKXwK0Vs)_
+- Vouloir controler le marche ou refuser les pertes annuelles  _(vidéo -glVKXwK0Vs)_
+- Viser des ratios risque/rendement aberrants sur chaque trade  _(vidéo -glVKXwK0Vs)_
 - Trader des paires ou des graphiques où l'EMA 200 est plate  _(vidéo -sh8E8K0ghM)_
 - Prendre des trades sans vérifier les niveaux de support et résistance sur les unités de temps supérieures  _(vidéo -sh8E8K0ghM)_
 - Placer un stop-loss trop serré sans laisser de marge au prix pour osciller  _(vidéo -sh8E8K0ghM)_
@@ -1992,6 +2755,7 @@
 - Fixer le take-profit trop loin dans la direction de l'entrée sans tenir compte des résistances proches  _(vidéo 1Dt-5dEO7qA)_
 - Rester dans une position en consolidation prolongée sans réévaluer le trade  _(vidéo 1Dt-5dEO7qA)_
 - Croire que la consolidation est de sa faute alors qu'elle survient 74.5% du temps  _(vidéo 1Dt-5dEO7qA)_
+- Croire qu'un pattern de chandelier fonctionne tout seul sans contexte de marché (02:49)  _(vidéo 1FvG-B0lh0g)_
 - 04:45 - Le RSI donne parfois de multiples signaux dans une courte période lors de fortes tendances, ce qui peut piéger le trader si la tendance s'essouffle.  _(vidéo 1eRYKQYRUro)_
 - Erreur classique : Placer son take-profit juste sous la résistance précédente par peur d'un retournement, privant le trader des gros gains permis par la tendance de fond du marché actions.  _(vidéo 1n6wAQFnU-4)_
 - Penser qu'un taux de 50 % sur une résistance est un bon signal, alors qu'en tendance haussière acheter au hasard offre déjà 55 % de succès.  _(vidéo 1n6wAQFnU-4)_
@@ -2001,6 +2765,9 @@
 - Prendre un signal d'achat si le croisement MACD a lieu au-dessus de la ligne zéro.  _(vidéo 2NI44nAh3co)_
 - Prendre un signal de vente si le croisement MACD a lieu en dessous de la ligne zéro.  _(vidéo 2NI44nAh3co)_
 - Trader la stratégie dans un marché sans tendance où le cours oscille autour de l'EMA 200.  _(vidéo 2NI44nAh3co)_
+- Croire qu'un stop loss protège contre un gap d'ouverture de marché.  _(vidéo 3lo5H8WWskU)_
+- Considérer le risque d'une action individuelle comme équivalent au risque d'un indice boursier.  _(vidéo 3lo5H8WWskU)_
+- Ignorer le risque d'écart de cours (gap open) lors du dimensionnement de position avant un week-end ou une annonce.  _(vidéo 3lo5H8WWskU)_
 - Ne pas utiliser la stratégie de Fibonacci simplement parce qu'un gourou du trading l'utilise (03:07)  _(vidéo 3tukchKXQLc)_
 - Ne pas prendre de trades basés sur les niveaux de Fibonacci car ils n'ont aucune valeur prédictive (03:05)  _(vidéo 3tukchKXQLc)_
 - Ne pas entrer dans des trades avec un volume faible lors d'un mouvement haussier (00:44).  _(vidéo 443kYoDDd1k)_
@@ -2011,11 +2778,32 @@
 - Ignorer le risque de 'margin call' ou de blocage par le broker en cas de série de pertes  _(vidéo 4RLS7xKWGEY)_
 - Acheter simplement parce que le RSI est survendu en tendance baissière.  _(vidéo 4SslOXhsn6Q)_
 - Vendre simplement parce que le RSI est suracheté en tendance haussière.  _(vidéo 4SslOXhsn6Q)_
+- Trading against the trend  _(vidéo 5Hrgdv81kiw)_
+- Trading choppy price action with big candles hitting stop loss  _(vidéo 5Hrgdv81kiw)_
+- Trading low liquidity pairs with big gaps  _(vidéo 5Hrgdv81kiw)_
+- Trading during wrong market sessions  _(vidéo 5Hrgdv81kiw)_
 - Ne pas utiliser les signaux générés au sommet d'une tendance forte ou lorsque le marché s'essouffle (01:46)  _(vidéo 5Iz8YQuQ_E4)_
+- Ne pas réduire la taille de la position après une série de pertes  _(vidéo 5Uu1p3tB4p8)_
+- Ne pas sur-risquer en utilisant toujours le capital initial  _(vidéo 5Uu1p3tB4p8)_
+- Trader contre la tendance des unités de temps supérieures en période de marché en range ou agité (02:26)  _(vidéo 5l1cxfF0H7Q)_
+- Croire les gourous qui montrent de faux profits et vendent des cours hors de prix.  _(vidéo 5ztE1s1QrZE)_
+- Avoir un état d'esprit 'enrichissement rapide' (get-rich-quick mindset).  _(vidéo 5ztE1s1QrZE)_
+- Trader sans journal de trading ou historique de ses positions.  _(vidéo 5ztE1s1QrZE)_
+- Sur-analyser les graphiques ou regarder un graphique pendant des heures au point de voir des configurations inexistantes.  _(vidéo 5ztE1s1QrZE)_
+- Suivre aveuglément les conseils d'achat/vente des actualités ou des médias généralistes.  _(vidéo 5ztE1s1QrZE)_
+- Using a fixed stop-loss and profit target when experience is gained and trends can be ridden further  _(vidéo 65EjO2MGz-U)_
+- Not moving stop loss to breakeven after partial profit booking when a resistance level is near  _(vidéo 65EjO2MGz-U)_
 - Ne pas suivre les règles de la stratégie (01:02)  _(vidéo 6DE_eEMfOP8)_
 - Utiliser des bots ou scripts pour backtester sans identifier correctement les pullbacks (03:05)  _(vidéo 6DE_eEMfOP8)_
 - Ne pas analyser la structure du marché (05:08)  _(vidéo 6DE_eEMfOP8)_
 - Prendre seulement 10 trades pour évaluer une stratégie (06:12)  _(vidéo 6DE_eEMfOP8)_
+- Perdre du temps à analyser le volume au début de sa carrière de trader.  _(vidéo 6d-MoXFsphg)_
+- Se concentrer uniquement sur les indicateurs sans apprendre à lire le prix.  _(vidéo 6d-MoXFsphg)_
+- Chercher une stratégie miracle ayant 90%+ de win rate au lieu de maîtriser le ratio risque/récompense et le money management.  _(vidéo 6d-MoXFsphg)_
+- Prendre des trades sans checklist précise et sans tenir un journal de trading.  _(vidéo 6d-MoXFsphg)_
+- Rester assis devant l'ordinateur pendant des heures à chercher le prochain trade après une perte sur le premier trade de la journée [00:41]  _(vidéo 6kk3Gvs0OIU)_
+- Prendre trop de trades par jour (sur-trading) sans vérifier la qualité des configurations [03:30]  _(vidéo 6kk3Gvs0OIU)_
+- Se fier uniquement aux indicateurs techniques sans comprendre l'impact des fondamentaux et des actualités économiques [04:13]  _(vidéo 6kk3Gvs0OIU)_
 - Chasser un taux de victoire de 80-90% en réduisant drastiquement son objectif de gain : cela détruit l'espérance mathématique  _(vidéo 6o6mwZ0rPaY)_
 - Élargir son Stop Loss (ex: 10x ou 20x ATR) uniquement pour gonfler artificiellement son taux de réussite : cela expose à des drawdowns catastrophiques  _(vidéo 6o6mwZ0rPaY)_
 - Viser un R:R démesuré (5:1) en tant que débutant : le taux de gain tombe sous 30%, ce qui est émotionnellement ingérable (séries de 7 à 10 pertes d'affilée)  _(vidéo 6o6mwZ0rPaY)_
@@ -2026,9 +2814,13 @@
 - Trader sans filtre de tendance  _(vidéo 7lWMAe8P4N0)_
 - Entrer trop tard après la publication de la news (les algorithmes institutionnels prennent l'or avant les particuliers)  _(vidéo 7mXUy5NOJEo)_
 - Le bruit de marché initial (up-and-down) qui peut déclencher l'entrée et le stop-loss dans la même bougie  _(vidéo 7mXUy5NOJEo)_
+- Croire aveuglément aux vieux livres de trading et aux gourous sans tester soi-même (01:13)  _(vidéo 7u7lgWolC6M)_
+- Ne pas adapter sa stratégie lorsque le marché change (04:10)  _(vidéo 7u7lgWolC6M)_
 - Croire aveuglément que monter d'unité de temps augmente par magie le taux de réussite de n'importe quelle stratégie.  _(vidéo 84vNytBORN8)_
 - Prendre des positions à contre-tendance séculaire (shorter les indices boursiers sur des UT journalières/hebdomadaires).  _(vidéo 84vNytBORN8)_
 - Tester une stratégie sur trop peu d'échantillons (ex. sur l'UT 1W où il n'y avait que 5 à 15 trades sur l'historique disponible).  _(vidéo 84vNytBORN8)_
+- Ne pas trader sans filtre de tendance (le test 1 sans EMA 50 a conduit à des pertes à cause du marché en range) [05:13]  _(vidéo 87h2i57FFSY)_
+- Ne pas augmenter la taille des lots par colère après des pertes consécutives (comportement de débutant simulé par le robot) [02:49]  _(vidéo 87h2i57FFSY)_
 - Ne pas utiliser l'Alligator seul comme générateur de signaux d'entrée en raison de l'absence de stop loss logique et du caractère très retardé de l'indicateur.  _(vidéo 8A0yF3OPeWE)_
 - Sur-trader en prenant tous les rejets après le premier (05:15)  _(vidéo 8BCsRau0d1o)_
 - Utiliser des niveaux de prix mineurs qui ne sont pas visibles sur l'unité de temps journalière (02:42)  _(vidéo 8BCsRau0d1o)_
@@ -2036,6 +2828,13 @@
 - Ne pas utiliser la stratégie en continu sans filtrer la tendance du marché global.  _(vidéo 8DY59qAj2ZA)_
 - Prendre trop de signaux rapprochés au sommet d'une tendance qui commence à s'épuiser (spam de signaux).  _(vidéo 8_QWC2KzRUA)_
 - Utiliser cette stratégie de cassure dans des marchés sans tendance nette.  _(vidéo 8_QWC2KzRUA)_
+- Croire qu'un risk/reward élevé garantit des profits automatiques avec un taux de réussite de 50%  _(vidéo 9IzooO8323M)_
+- Fixer des objectifs de profits trop grands irréalistes basés sur un seul trade chanceux  _(vidéo 9IzooO8323M)_
+- Trader sur le time-frame 1 minute en pensant qu'il donne de bons résultats à long terme  _(vidéo 9IzooO8323M)_
+- Prendre des positions d'achat/vente directement sur cassure de support/résistance horizontale  _(vidéo 9IzooO8323M)_
+- Considérer la cassure d'une trendline comme un signal de retournement de tendance  _(vidéo 9IzooO8323M)_
+- Trader comme un robot en appliquant une technique sans s'adapter aux changements de marché ou aux fondamentaux.  _(vidéo 9KY7lmMsVMs)_
+- Ignorer la psychologie des autres traders qui regardent les mêmes graphiques.  _(vidéo 9KY7lmMsVMs)_
 - Croire au Saint Graal (15:28)  _(vidéo A0J9ThN0YGo)_
 - Trader sans expérience en utilisant des indicateurs aveuglément comme un bot  _(vidéo A0J9ThN0YGo)_
 - Trader des indicateurs de tendance en marché en range  _(vidéo A0J9ThN0YGo)_
@@ -2043,12 +2842,15 @@
 - Ne pas ignorer les divergences entre le prix et le MFI (04:03)  _(vidéo A0uPiLtLTIA)_
 - Trader les signaux de l'Awesome Oscillator sans filtre de tendance à long terme (03:00)  _(vidéo A3xnEIAXvvE)_
 - Fier aux signaux tardifs de l'Awesome Oscillator qui réduisent la probabilité d'atteindre le ratio 1.5:1 (06:49)  _(vidéo A3xnEIAXvvE)_
+- Utiliser une DEMA avec une période trop faible (ex: 50) ce qui provoque de faux signaux de retournement par rapport au prix  _(vidéo AcsEPgD64cA)_
 - Revenge trading : vouloir récupérer une perte rapidement en augmentant sa mise ou en forçant des trades hors stratégie.  _(vidéo AwLyX1ZbOhE)_
 - Suivre aveuglément la règle des 1% de risque des 'gurus' quand on est débutant sans historique ni avantage avéré.  _(vidéo AwLyX1ZbOhE)_
 - Risquer 2% à 5% par position, ce qui garantit mathématiquement de lourdes pertes en cas de série noire normale.  _(vidéo AwLyX1ZbOhE)_
 - Paniquer après une perte normale et abandonner son plan de trading.  _(vidéo AwLyX1ZbOhE)_
 - Appliquer une stratégie de suivi de tendance (MACD) dans un marché sans tendance ou en consolidation  _(vidéo B7jrlVeis6k)_
 - Ne pas tenir compte de la tendance sur l'unité de temps supérieure  _(vidéo B7jrlVeis6k)_
+- Prendre des trades avec une taille de position trop grande provoquant une rupture de marge (02:35)  _(vidéo BIGVu71IT1w)_
+- Risquer trop par trade en cas de mouvement soudain contraire dans un range ou sur annonce de news (05:37)  _(vidéo BIGVu71IT1w)_
 - Prendre chaque signal de retournement du SuperTrend sans filtre de tendance de fond (cela génère trop de faux signaux à contre-tendance).  _(vidéo BnOo3BbtPRo)_
 - Utiliser cette stratégie en marché en range ou haché (choppy), car le SuperTrend donne alors des signaux tardifs et perdants en boucle.  _(vidéo BnOo3BbtPRo)_
 - Ne pas trader contre la tendance définie par l'EMA 200  _(vidéo CCcGYVAk7yI)_
@@ -2059,10 +2861,14 @@
 - Vouloir devenir riche rapidement (get rich quick mindset)  _(vidéo CRY6p13okSw)_
 - Prendre des trades impulsifs pour compenser une perte précédente  _(vidéo CRY6p13okSw)_
 - Ne pas utiliser de règles claires et trader par pure émotion  _(vidéo CRY6p13okSw)_
+- Ne jamais trader sans stop-loss, particulièrement sur de petites unités de temps ou sur des marchés très volatils comme la crypto (02:57, 03:48)  _(vidéo E62-o3OXBEQ)_
 - Entrées tardives dues au retard des moyennes mobiles entraînant un mauvais ratio risk-to-reward (04:02)  _(vidéo EAMe9As-0z4)_
 - Placer le stop loss trop près de la résistance (risque d'être touché par le bruit de prix) (02:12)  _(vidéo EaY0-i8jiT4)_
 - Placer le stop loss trop loin de l'entrée (mauvais ratio risque/récompense) (02:22)  _(vidéo EaY0-i8jiT4)_
 - Utiliser l'ATR pour prédire la direction de la tendance (06:48)  _(vidéo EaY0-i8jiT4)_
+- Croire que les mouvements et figures sur les petites unités de temps (ex: 1 minute) sont des mouvements de prix réels (01:42)  _(vidéo EgXtEiW9x1Y)_
+- Utiliser l'analyse technique sur les petites unités de temps (01:26)  _(vidéo EgXtEiW9x1Y)_
+- Trader des figures chartistes ou des croisements d'indicateurs (MACD, supports/résistances) sur des unités inférieures à 5 minutes  _(vidéo EgXtEiW9x1Y)_
 - Commencer avec un capital trop important (04:28)  _(vidéo FFM8DARRB0g)_
 - Utiliser un compte démo avec trop de capital (04:40)  _(vidéo FFM8DARRB0g)_
 - Vouloir devenir riche trop vite (09:25)  _(vidéo FFM8DARRB0g)_
@@ -2070,6 +2876,8 @@
 - Compounding (réinvestissement) trop agressif (11:55)  _(vidéo FFM8DARRB0g)_
 - Prendre tous les signaux sans filtrer la tendance (02:54)  _(vidéo FGZVQwR9SuQ)_
 - Trader dans des marchés en range sans filtre de volatilité  _(vidéo FGZVQwR9SuQ)_
+- Croire que si une stratégie a un winrate de 40%, prendre l'opposé donnera 60% : avec un ratio R:R supérieur à 1, l'inversion des positions sans ajuster les stops et cibles détruit la logique statistique.  _(vidéo Fwr0p31Hezs)_
+- Prendre des positions vendeuses (short) en pleine tendance haussière puissante en espérant battre le marché.  _(vidéo Fwr0p31Hezs)_
 - Penser qu'un back-test de 100 fois ne donne pas une estimation fiable du taux de réussite (00:06)  _(vidéo G7C2mKg8W60)_
 - Perdre du temps à coder et tester 10 000 fois alors que 100 tests suffisent pour savoir si une stratégie est rentable (06:25)  _(vidéo G7C2mKg8W60)_
 - Prendre tous les signaux sans filtre de tendance (03:27)  _(vidéo GKNVmb82IfE)_
@@ -2095,19 +2903,51 @@
 - Trader contre la tendance sans confirmation (04:31)  _(vidéo IpSlHWMGgY4)_
 - Ne pas savoir quand arrêter de trader (06:28)  _(vidéo IpSlHWMGgY4)_
 - Trader trop fréquemment (06:38)  _(vidéo IpSlHWMGgY4)_
+- Hindsight bias : juger les décisions passées avec les données du présent.  _(vidéo JRwq7ITnXsU)_
+- Gambler's fallacy : croire qu'après une série de pertes, le prochain trade a plus de chances de gagner.  _(vidéo JRwq7ITnXsU)_
+- Anchoring bias : se fixer sur un prix d'achat initial et refuser de couper ses pertes.  _(vidéo JRwq7ITnXsU)_
+- Herd mentality : acheter une action juste parce que tout le monde en parle sur les réseaux sociaux.  _(vidéo JRwq7ITnXsU)_
+- Confirmation bias : chercher uniquement des preuves qui confirment sa thèse et ignorer les signaux d'alerte.  _(vidéo JRwq7ITnXsU)_
+- Recency bias : se focaliser sur les événements très récents au détriment de la vision à long terme.  _(vidéo JRwq7ITnXsU)_
+- Authority bias : croire aveuglément les recommandations des experts ou des analystes télévisés.  _(vidéo JRwq7ITnXsU)_
+- Framing effect : réagir différemment selon la manière dont l'information est présentée (ex: promotion vs prix brut).  _(vidéo JRwq7ITnXsU)_
+- Endowment effect : placer une valeur trop élevée sur les actifs que l'on possède déjà.  _(vidéo JRwq7ITnXsU)_
+- Familiarity bias : investir uniquement dans ce que l'on connaît et ne pas diversifier.  _(vidéo JRwq7ITnXsU)_
+- Availability heuristic : paniquer et prendre des décisions extrêmes suite à un événement marquant (ex: data breach).  _(vidéo JRwq7ITnXsU)_
+- Status quo bias : refuser de changer de stratégie ou d'outil de trading par simple habitude.  _(vidéo JRwq7ITnXsU)_
+- Overconfidence bias : s'enfler d'orgueil après une série de gains et prendre des risques excessifs.  _(vidéo JRwq7ITnXsU)_
+- Risk aversion : avoir peur de prendre le moindre risque après quelques pertes, au point de rater de bonnes opportunités.  _(vidéo JRwq7ITnXsU)_
+- Self-serving bias : s'attribuer le mérite de ses gains et rejeter la faute des pertes sur le marché ou les autres.  _(vidéo JRwq7ITnXsU)_
+- Sunk-cost fallacy : continuer à investir dans un mauvais trade ou un fonds sous-performant parce qu'on y a déjà mis beaucoup d'argent ou de temps.  _(vidéo JRwq7ITnXsU)_
+- Clustering illusion bias : voir des figures et des tendances dans les graphiques là où il n'y en a pas.  _(vidéo JRwq7ITnXsU)_
+- Illusion of control : surestimer sa capacité à contrôler ou prédire les mouvements du marché.  _(vidéo JRwq7ITnXsU)_
+- Disposition effect : vendre ses gagnants trop tôt et garder ses perdants trop longtemps.  _(vidéo JRwq7ITnXsU)_
+- Restraint bias : surestimer sa capacité à contrôler ses impulsions face aux tentations du marché.  _(vidéo JRwq7ITnXsU)_
 - Ne pas utiliser seul sur des marchés sans tendance claire car l'indicateur est très bruyant (02:02)  _(vidéo KrvABN4uifY)_
 - Penser qu'un taux de réussite dépend uniquement d'une stratégie ou d'un indicateur miracle alors qu'il dépend avant tout de la condition du marché  _(vidéo L4VDtcIWG-E)_
 - Trader chaque mouvement haussier sur petite unité de temps sans regarder la tendance de fond sur les unités supérieures  _(vidéo L4VDtcIWG-E)_
 - Continuer d'acheter aveuglément alors que les acheteurs montrent un épuisement visible sous une zone de résistance  _(vidéo L4VDtcIWG-E)_
 - Paniquer lorsque le marché va contre soi au lieu de suivre une procédure / checklist préétablie  _(vidéo L4VDtcIWG-E)_
 - Continuer à trader de la même manière lorsque la courbe de gains subit une baisse anormale indiquant un changement de régime de marché  _(vidéo L4VDtcIWG-E)_
+- Prendre des trades 24h/24 sans filtrer les heures de faible liquidité (élargissement des spreads et déclenchement intempestif des stops) [03:36]  _(vidéo LTkG2L1LEqY)_
+- Oublier de configurer le bot pour utiliser le prix Ask ou Bid approprié selon le sens du trade (long/short), provoquant des pertes de slippage [06:27]  _(vidéo LTkG2L1LEqY)_
 - 02:25 - Avoid emotional trading by thinking logically with a checklist.  _(vidéo LXsBXNXaum4)_
 - 04:22 - Not tracking winning and losing trades to see patterns.  _(vidéo LXsBXNXaum4)_
+- Ne pas supposer qu'inverser une mauvaise stratégie garantit un bon taux de réussite (00:26)  _(vidéo L_g9-BK1d5M)_
+- Ne pas ignorer les phases de range où le marché stagne avant de changer de direction  _(vidéo L_g9-BK1d5M)_
+- Croire qu'un taux de réussite extrêmement élevé est indispensable pour réussir  _(vidéo M66nSSD_wa8)_
+- Faire de l'overtrading sans qualité de trade  _(vidéo M66nSSD_wa8)_
+- Risquer trop par trade en espérant devenir riche rapidement (risque de blowing up)  _(vidéo M66nSSD_wa8)_
 - Ne pas trader sans limite de risque (le trader ferme tout à -10%)  _(vidéo MLM9gC4-5AA)_
 - Ne pas ignorer la volatilité (ajuster la grille en conséquence)  _(vidéo MLM9gC4-5AA)_
 - Risquer trop gros sur des séries de pertes au début du challenge avec un capital trop faible (07:31)  _(vidéo MUqW9zzeHro)_
 - Trader des marchés en range avec des stratégies de suivi de tendance (05:16)  _(vidéo MUqW9zzeHro)_
+- Entrer en position dès la cassure du range sans attendre de confirmation (64% de chance de perte)  _(vidéo MXLKjnnUo8M)_
+- Utiliser un effet de levier élevé sans expérience (risque de liquidation totale lors des krachs)  _(vidéo Miqh7kaTHFk)_
+- Suivre des conseils aléatoires sur les réseaux sociaux sans gestion du risque  _(vidéo Miqh7kaTHFk)_
+- Prendre des entrées trop tardives qui augmentent la série de pertes consécutives (max loss in a row)  _(vidéo Miqh7kaTHFk)_
 - Placer un trailing stop trop serré dans un marché tendance mais volatil qui réalise des respirations normales.  _(vidéo MrCWRS9npFE)_
+- Prendre des trades directement dans la direction opposée à la tendance dès l'apparition d'une divergence, car le prix peut continuer longtemps dans le même sens (03:03)  _(vidéo NFdGBExZJ2g)_
 - Averager les pertes (ajouter à une position perdante sans limite)  _(vidéo NdHGgmG1asM)_
 - Martingale (doubler la taille de position après chaque perte)  _(vidéo NdHGgmG1asM)_
 - Trader le pattern dans un marché sans tendance claire ou 'haché' (03:07)  _(vidéo OegZ_mwF55g)_
@@ -2120,6 +2960,10 @@
 - Prendre des trades dès l'ouverture du graphique  _(vidéo PxsiNNmqY5Q)_
 - Le surtrading  _(vidéo PxsiNNmqY5Q)_
 - Prendre trop de mauvais trades avec un risque élevé  _(vidéo PxsiNNmqY5Q)_
+- Tracer des supports/résistances à chaque swing high et swing low (00:30)  _(vidéo QHTepj2orBo)_
+- Considérer les lignes de tendance comme des supports/résistances parfaits (02:10)  _(vidéo QHTepj2orBo)_
+- Tracer des supports/résistances sous forme de lignes simples au milieu du graphique (04:02)  _(vidéo QHTepj2orBo)_
+- Penser qu'une stratégie à haut win rate fonctionnera magiquement tout le temps sans filtrer les conditions de marché  _(vidéo QHd8kiyikBs)_
 - Trader sur des time frames trop faibles (1-2 min) avec du bruit et des spreads élevés (01:00)  _(vidéo QKx8XZONwMI)_
 - Rester bloqué dans un trade trop longtemps sur des unités trop élevées (01:52)  _(vidéo QKx8XZONwMI)_
 - Placer des objectifs de profit trop éloignés (05:31)  _(vidéo QKx8XZONwMI)_
@@ -2127,27 +2971,44 @@
 - Assuming a strong trend based only on price action without confirming with indicators (00:38)  _(vidéo RzGIdibpo8Q)_
 - Prendre des croisements du Vortex sans filtre de tendance (risque de sur-trader contre la tendance majeure).  _(vidéo S_TF6tzU9js)_
 - Utiliser l'indicateur Vortex dans un marché latéral où il génère beaucoup de signaux spammés/parasites.  _(vidéo S_TF6tzU9js)_
+- Prendre trop de trades d'affilée après une perte (revenge trading) (05:52)  _(vidéo SjwW-CZaCRA)_
+- Changer de stratégie après quelques pertes alors que la stratégie est statistiquement gagnante (06:06)  _(vidéo SjwW-CZaCRA)_
+- Ne pas utiliser de gestion du risque appropriée (03:41)  _(vidéo SjwW-CZaCRA)_
 - Trader l'Alligator dans un marché en range ou choppy (le taux de réussite s'effondre à 32%).  _(vidéo T3ToiAm5ibQ)_
 - Éviter la Martingale : Bien qu'elle permette de faire croître le compte à court terme, elle entraîne une faillite à 100% à long terme.  _(vidéo T_lsTTMsaQM)_
 - Éviter l'Anti-Martingale : La médiane des résultats décline régulièrement car une seule perte détruit toute la série de gains accumulés.  _(vidéo T_lsTTMsaQM)_
 - Croire que tout le monde peut trouver des trades de qualité chaque jour pour la règle du 1%  _(vidéo Tam36YpbXpE)_
 - Utiliser la Martingale en trading à long terme  _(vidéo Tam36YpbXpE)_
 - Faire trop d'achats en moyennant à la baisse sans limite dans un marché en tendance baissière forte  _(vidéo Tam36YpbXpE)_
+- Trader des cassures ou du momentum durant la session de l'après-midi (volume et amplitude faibles, risque accru de whipsaw).  _(vidéo Tf7yLUdPZuU)_
+- S'attendre à de grandes amplitudes de prix après les 2-3 premières heures de cotation.  _(vidéo Tf7yLUdPZuU)_
 - Trader les cassures de range immédiatement sans attendre un retest (64% de chance de perdre selon les tests précédents) (00:18).  _(vidéo TkqqeCB-CZE)_
 - Placer un stop loss trop large sur une bougie de cassure étendue, ce qui dégrade le win rate (04:46).  _(vidéo TkqqeCB-CZE)_
 - Entrer en position d'achat quand la bande supérieure monte sans qu'il n'y ait eu au préalable de baisse de la bande inférieure (absence de pullback).  _(vidéo UKUTDpjFq1k)_
 - Trader la stratégie dans un marché en range sans tendance affirmée.  _(vidéo UKUTDpjFq1k)_
+- Tracer des supports et résistances sans vérifier leur winrate (00:06)  _(vidéo UrSc9L0Y58c)_
+- Trader des supports/résistances invisibles sur les unités de temps supérieures (01:25)  _(vidéo UrSc9L0Y58c)_
+- Laisser plusieurs zones de support/résistance trop proches l'une de l'autre créant de la confusion (02:32)  _(vidéo UrSc9L0Y58c)_
 - Considérer le support et la résistance comme une simple ligne fine au lieu d'une zone (utiliser des rectangles plutôt que des lignes uniques)  _(vidéo V269fpnDmO8)_
+- Biais rétrospectif (hindsight bias) : croire qu'il était évident qu'un marché était en tendance ou en range après coup.  _(vidéo V8vk0mS7u3A)_
+- Penser que l'analyse technique prédit le futur avec certitude ; elle sert seulement à trouver une structure de prix favorable offrant une probabilité supérieure à 50% de continuation.  _(vidéo V8vk0mS7u3A)_
+- Appliquer un système de tendance sur un actif dont les swings sont larges mais bornés dans un range global.  _(vidéo V8vk0mS7u3A)_
+- Regretter après coup de ne pas être entré (exemple de l'action Nvidia en 1999).  _(vidéo V8vk0mS7u3A)_
 - Comparer les valeurs absolues du MACD entre deux actifs différents car les échelles changent (01:21)  _(vidéo VfwsAhlIyJA)_
 - Ne pas trader sans regarder la tendance globale (00:47)  _(vidéo Vh29d2mnVeo)_
 - Ne pas entrer avant la clôture de la bougie car le Parabolic SAR est un indicateur en retard (01:45)  _(vidéo WGwNe_Z3grA)_
 - Ne pas utiliser le Parabolic SAR seul sur un marché en range pour éviter les faux signaux (02:58)  _(vidéo WGwNe_Z3grA)_
 - Trader contre la tendance principale en utilisant le Fisher Transform sans filtre  _(vidéo WYlzvMhrVsA)_
 - Faux signaux de court terme en tendance (03:16)  _(vidéo WYlzvMhrVsA)_
+- Rapprocher excessivement le stop loss pour réduire le risque, ce qui augmente les faux déclenchements dus au bruit (03:38)  _(vidéo Wb96Gv2Epko)_
+- Ignorer les supports majeurs (comme la moyenne mobile 200 EMA) lors du placement du stop loss (09:16)  _(vidéo Wb96Gv2Epko)_
 - Faire du revenge trading après une série de pertes consécutives.  _(vidéo WbCgW9l-9mQ)_
 - Ignorer l'impact cumulatif des commissions et des spreads sur les petites unités de temps.  _(vidéo WbCgW9l-9mQ)_
 - Fixer des graphiques pendant des heures jusqu'à exécuter des trades inexistants par fatigue mentale.  _(vidéo WbCgW9l-9mQ)_
 - Commencer le trading réels avec un capital important sans historique éprouvé.  _(vidéo WbCgW9l-9mQ)_
+- Croire que les nombres de Fibonacci sont une formule magique universelle de retournement de prix.  _(vidéo Wv-sURlOdkY)_
+- Placer le stop-loss arbitrairement sur un niveau de Fibonacci sans tenir compte de la structure du marché (pullback).  _(vidéo Wv-sURlOdkY)_
+- Ignorer la force de la tendance et trader tous les retracements de la même manière.  _(vidéo Wv-sURlOdkY)_
 - Utiliser le Parabolic SAR en marché de range sans filtres (génère trop de faux signaux).  _(vidéo WxpYH4CmQ1U)_
 - Entrer lorsque la bougie de signal touche l'Alligator (perte de dynamisme du mouvement).  _(vidéo WxpYH4CmQ1U)_
 - Trader en période de range (04:04)  _(vidéo X2Al4ymrNb0)_
@@ -2157,7 +3018,13 @@
 - Se fier aveuglément au lissage des prix (Renko/Heikin Ashi) qui supprime des détails importants sur la dynamique et la force des mouvements de prix.  _(vidéo Xe2f4BbyoDU)_
 - Ne pas entrer immédiatement sur la bougie du fractal car la flèche peut disparaître si la bougie suivante casse le sommet/creux (repainting temporaire). Attendre la clôture de la 2ème bougie de confirmation.  _(vidéo XndJWHeFr_U)_
 - Ne pas utiliser le Fractal seul sans filtre de tendance car il génère trop de signaux fréquents (spam de signaux).  _(vidéo XndJWHeFr_U)_
+- Passer tout son temps à chercher une stratégie d'entrée parfaite au lieu de maîtriser le money management.  _(vidéo Y48YjIJL-C0)_
+- Risquer une part trop importante de son compte par trade, ce qui cause la perte totale du capital.  _(vidéo Y48YjIJL-C0)_
 - Risquer de l'argent sur des indicateurs et stratégies dont on ne connaît pas le véritable taux de réussite (00:00)  _(vidéo YfyEnFfAyfA)_
+- Ne pas utiliser les chandeliers japonais au hasard (01:23)  _(vidéo YhtsOUBSyCM)_
+- La divergence ne fonctionne pas bien pour les entrées (01:53)  _(vidéo YhtsOUBSyCM)_
+- Ne pas se fier aux zones de surachat/survente RSI en tendance (02:41)  _(vidéo YhtsOUBSyCM)_
+- Penser qu'un support testé 3 fois est forcément faible (03:53)  _(vidéo YhtsOUBSyCM)_
 - Ne pas utiliser de stop loss peut mener à des pertes catastrophiques (jusqu'à la perte totale du compte, comme le trade avec perte de 22800$)  _(vidéo Z0FPCus02pU)_
 - Laisser courir des trades perdants sans stop en espérant que le marché se retourne  _(vidéo Z0FPCus02pU)_
 - Ne pas construire une entreprise ou une compétence à croissance lente au début  _(vidéo ZKJeoHdCzbA)_
@@ -2199,6 +3066,10 @@
 - Spammer les trades : l'Aroon génère souvent des signaux à répétition à quelques bougies d'intervalle, ce qui augmente le risque si le momentum s'essouffle.  _(vidéo dJWMTrg9Vok)_
 - Prendre des trades à contre-tendance par rapport à la tendance globale 1D.  _(vidéo dJWMTrg9Vok)_
 - Trader contre la tendance principale (00:38)  _(vidéo dNVl59shRNc)_
+- Penser que le volume à l'achat et à la vente s'additionne faussement (01:07).  _(vidéo duPbac_fs4k)_
+- Ne regarder que le volume de la bougie d'entrée sans observer les volumes des bougies voisines (02:46).  _(vidéo duPbac_fs4k)_
+- Penser qu'un volume croissant sur une seule bougie d'entrée est une règle infaillible (03:13).  _(vidéo duPbac_fs4k)_
+- Trader sur des jours de faible volume (07:47).  _(vidéo duPbac_fs4k)_
 - Ne pas utiliser les zones de surachat/survente comme seul signal dans des marchés en forte tendance.  _(vidéo dunFrzwhLik)_
 - Chercher à avoir raison à chaque trade (100% de win rate).  _(vidéo e3-dmG6EW5Y)_
 - Abandonner un modèle statistiquement prouvé dès qu'il y a quelques pertes.  _(vidéo e3-dmG6EW5Y)_
@@ -2212,12 +3083,16 @@
 - Trader en phase de range (lignes parallèles) (02:58)  _(vidéo e_sIKV_xA4s)_
 - Ne pas prendre les trades contre la tendance de la 200 EMA (03:38)  _(vidéo f5ZW47Wlaek)_
 - Ne pas trader dans un marché en range avec une EMA plate (05:08)  _(vidéo f5ZW47Wlaek)_
+- Utiliser un effet de levier trop élevé  _(vidéo fjvnQeMOMzo)_
+- Mauvaise gestion du risque et du capital  _(vidéo fjvnQeMOMzo)_
 - Penser que le McGinley Dynamic offre un avantage majeur sur les unités de temps courtes (30m et en dessous) face à une EMA de longueur doublée.  _(vidéo g3lgW2itn1E)_
 - Placer le stop loss trop près de l'entrée à cause de la réactivité de la TEMA (00:41)  _(vidéo guVSb-gYyzs)_
 - Générer trop de faux signaux à cause d'une moyenne mobile trop rapide sans filtre (01:25)  _(vidéo guVSb-gYyzs)_
 - Prendre tous les signaux STC dans un marché en range provoque des pertes  _(vidéo hZGU7TbcmkQ)_
 - Prendre des signaux short dans une tendance haussière  _(vidéo hZGU7TbcmkQ)_
 - Croire que plus un indicateur est rapide (moins de lag), meilleur il est (00:37)  _(vidéo i22zVKbEPLs)_
+- Prendre des signaux Bollinger Bands trop tard ou basés sur un retour à l'intérieur de la bande qui génère des faux signaux (04:08)  _(vidéo i44dzTIuSkg)_
+- Avoir un objectif de profit trop grand qui sort du range (02:49)  _(vidéo i44dzTIuSkg)_
 - Changer de stratégie trop souvent après quelques pertes (07:50)  _(vidéo iHhH-U4En6s)_
 - Se focaliser uniquement sur le taux de réussite sans prendre en compte le money management et la psychologie  _(vidéo iHhH-U4En6s)_
 - Backtester sur des unités de temps trop courtes (5min ou 15min)  _(vidéo iHhH-U4En6s)_
@@ -2225,7 +3100,14 @@
 - Ne pas placer son stop loss trop près pour éviter le bruit des petites fluctuations  _(vidéo icYe2SS3-4M)_
 - Trader sans filtre de tendance (03:37).  _(vidéo ifekTKhtCKU)_
 - Ignorer l'ordre des signaux (le croisement MACD doit confirmer le signal Stochastique) (02:47).  _(vidéo ifekTKhtCKU)_
+- Trader chaque changement de couleur des bougies Heikin-Ashi (02:56)  _(vidéo iv4YXmPhVYM)_
+- Compter sur les bougies Heikin-Ashi comme unique générateur de signaux d'entrée (07:53)  _(vidéo iv4YXmPhVYM)_
 - Trader quand le marché est en phase latérale, car le Supertrend reste bloqué sur la tendance précédente (03:14)  _(vidéo j3aTPKWKB-g)_
+- Trader sur de trop petites unités de temps sans expérience (00:15)  _(vidéo jK4PdmsWo8s)_
+- Ne pas savoir quand ne pas trader / manque d'expérience sur les moments d'inactivité (00:51)  _(vidéo jK4PdmsWo8s)_
+- Le revenge trading : tout perdre en un seul jour ou en quelques minutes après plusieurs gains (01:31)  _(vidéo jK4PdmsWo8s)_
+- Ne rien modifier lorsque le marché entre en range  _(vidéo jW1HQKr-yvw)_
+- Ne pas inclure les frais de courtage dans le calcul du break-even  _(vidéo jW1HQKr-yvw)_
 - Chercher des figures courbes complexes (ex: Cup and Handle) dans du bruit de marché.  _(vidéo jY5D8gcaBW8)_
 - Trader les cassures de range immédiatement sans attendre de confirmation ou retest.  _(vidéo jY5D8gcaBW8)_
 - Croire que les SMC sont fondamentalement différents du price action classique  _(vidéo k0we79y0CjI)_
@@ -2247,9 +3129,20 @@
 - Se fier à des setups choisis manuellement par des youtubeurs sans backtest complet (03:16)  _(vidéo nmffSjdZbWQ)_
 - Ne pas gérer son risque (03:24)  _(vidéo nmffSjdZbWQ)_
 - Paniquer quand le prix approche du stop loss (07:36)  _(vidéo nmffSjdZbWQ)_
+- Trader pendant les heures creuses (Sydney/Tokyo) où le marché est en range et le volume faible (02:43)  _(vidéo oA87v0km_NQ)_
+- Fixer son stop loss en se basant sur la volatilité de la session précédente (04:37)  _(vidéo oA87v0km_NQ)_
+- Prendre des positions à l'ouverture ou à la clôture exacte d'une session à cause de la volatilité erratique des sorties d'ordres (06:30)  _(vidéo oA87v0km_NQ)_
 - Shorté un all-time high en ignorant la tendance haussière générale du marché (01:37)  _(vidéo oKIw9e74bLI)_
+- Croire que les options binaires offrent un winrate de 100%  _(vidéo oa-IMY89OE4)_
+- Ignorer le seuil de rentabilité (breakeven winrate) plus élevé en options binaires  _(vidéo oa-IMY89OE4)_
+- Trader des options binaires avec des profits inférieurs à 100%  _(vidéo oa-IMY89OE4)_
+- Se fier uniquement aux indicateurs sans comprendre le price action (comparaison avec le conducteur ivre ou endormi, 01:48)  _(vidéo p3G6Xv2MQ5M)_
+- Trader sur un marché incertain ou non rentable (02:29)  _(vidéo p3G6Xv2MQ5M)_
 - Entrer uniquement au croisement de la ligne zéro car cela donne des signaux trop tardifs  _(vidéo pQCv_Jna0Bk)_
 - Trader contre la tendance globale  _(vidéo pQCv_Jna0Bk)_
+- Risquer une part trop importante de son capital pour se refaire après des pertes (01:10)  _(vidéo puqXNdW9QqA)_
+- Ignorer ses propres règles de gestion et de clôture de graphique après une série de pertes (03:12)  _(vidéo puqXNdW9QqA)_
+- Ne pas placer de stop loss en fin de journée sous prétexte que le marché va fermer (04:27)  _(vidéo puqXNdW9QqA)_
 - Ne pas suivre aveuglément des modèles de prédiction cycliques rigides datant du XIXe siècle sans vérification empirique.  _(vidéo qv-lJwZFDPc)_
 - Donner trop de faux signaux en période de range ou marché lent  _(vidéo qzHUx8L0X1k)_
 - Prendre les signaux MACD alors que l'Alligator est lent ou montre des signaux contradictoires  _(vidéo r02ke40pCh0)_
@@ -2259,12 +3152,21 @@
 - Prendre des signaux lorsque l'indicateur donne des croisements trop hâtifs avant le réel repli.  _(vidéo r8STcH_XnfE)_
 - 01:44: Ne pas acheter ou vendre aux extrêmes (haut et bas de range) sans tenir compte de la moyenne mobile.  _(vidéo rtkBd9PXg9I)_
 - 05:06: Croire qu'un meilleur filtre de moyenne mobile va sauver une stratégie aux signaux d'entrée médiocres.  _(vidéo rtkBd9PXg9I)_
+- Placer son stop loss à un niveau arbitraire ou à une distance fixe en pips/cents sans lien avec la structure du marché (03:27).  _(vidéo ry6w8A4fUVQ)_
+- Coller son stop loss exactement sur la ligne de support : le bruit de marché viendra déclencher le stop avant le rebond (01:48).  _(vidéo ry6w8A4fUVQ)_
+- Placer un stop uniquement basé sur l'ATR depuis le prix d'entrée, ce qui dégrade les résultats de backtest de 10% (02:08).  _(vidéo ry6w8A4fUVQ)_
+- Se reposer uniquement sur une trendline ou une moyenne mobile sur petite unité de temps sans confirmation de support horizontal majeur (00:43).  _(vidéo ry6w8A4fUVQ)_
 - Ne pas trader lorsque le prix est coincé entre les deux moyennes mobiles du canal (01:49)  _(vidéo sftRqlaYVMA)_
 - Ne pas prendre de positions contraires à la tendance de fond définie par la 200 EMA (02:09)  _(vidéo sftRqlaYVMA)_
 - Trader dans un marché en range  _(vidéo sm4CHgiNiog)_
 - Prendre un signal trop éloigné du croisement  _(vidéo sm4CHgiNiog)_
 - Ne pas utiliser de filtre de tendance  _(vidéo sm4CHgiNiog)_
 - Prendre des signaux dans les marchés agités ou en range  _(vidéo t0deK4Omx6A)_
+- Éviter le ratio 2:1 dans des marchés sans forte impulsion car le taux de réussite chute trop  _(vidéo tWK6nOPBAyY)_
+- Viser des profits 5 fois supérieurs au stop loss sans un win rate suffisant  _(vidéo u7QaGRe27e0)_
+- Subir des séries de pertes consécutives (jusqu'à 35 à 61 pertes d'affilée en RR 5:1)  _(vidéo u7QaGRe27e0)_
+- Venger le trade (revenge trade) après une série de pertes importantes  _(vidéo u7QaGRe27e0)_
+- Attendre un gros krach boursier pour investir, car le temps sur le marché est plus important que le timing.  _(vidéo u99mo-5EraI)_
 - Ne pas utiliser le RSI en surachat/survente de manière classique dans un marché en range avec prise de contre-tendance  _(vidéo uSkGE0ujyn4)_
 - Ne pas trader sans le filtre de la ligne zéro pour éviter les faux signaux en range (02:35)  _(vidéo uXWAEoYUD5k)_
 - Attention aux faux signaux lors de petits pullbacks dans une tendance faible (07:18)  _(vidéo uXWAEoYUD5k)_
@@ -2278,18 +3180,44 @@
 - Ne pas utiliser la HMA pour générer des signaux de croisement, car elle est conçue pour réduire le lag et non pour les croisements (02:30).  _(vidéo vrk54G4txHk)_
 - Le PPO donne des signaux tardifs car la ligne zéro est croisée après un mouvement déjà amorcé, ce qui éloigne le stop loss  _(vidéo wFawEQ60Dx4)_
 - Utiliser des moyennes mobiles trop élevées sur des unités de temps courtes (ex: EMA 500 sur le 1h) (01:00)  _(vidéo we9et0xmmVY)_
+- Utiliser le compoundage avec des stratégies au taux de réussite proche du breakeven (ralentit la croissance ou aggrave les pertes)  _(vidéo wteS1hxZRBg)_
+- Risquer des montants fixes en dollars au lieu d'un pourcentage du capital actuel  _(vidéo wteS1hxZRBg)_
+- Sur-itérer des tests manuels complexes sans automatisation  _(vidéo wteS1hxZRBg)_
 - Ne pas prêter attention au temps et rater des opportunités ou mal interpréter les timeframes (03:05).  _(vidéo wvkn-wCQxis)_
+- Commencer avec un capital trop important sans expérience.  _(vidéo xC6Gr-OH444)_
+- Risquer 10% ou plus de son capital sur un seul trade.  _(vidéo xC6Gr-OH444)_
+- Faire du revenge trading après une perte.  _(vidéo xC6Gr-OH444)_
+- Trader sur des courtiers non réglementés avec des revues louches.  _(vidéo xC6Gr-OH444)_
+- Avoir un point de vue de day trader basé sur le court terme et abandonner une stratégie après quelques mois de pertes  _(vidéo xhH4D54DjtU)_
+- Chercher un taux de réussite irréaliste (ex: 90%) au détriment de la rentabilité à long terme  _(vidéo xhH4D54DjtU)_
 - Ne pas utiliser cette stratégie dans un marché en tendance forte, car elle est conçue pour le retournement et génère trop de faux signaux en tendance (06:13).  _(vidéo yBjk9r9igcQ)_
 - Prendre des trades basés sur la première bougie qui croise la bande (00:25)  _(vidéo yV4u24rCMwQ)_
 - Sur-trader dans un marché en perte de momentum (02:55)  _(vidéo yV4u24rCMwQ)_
+- Ne pas trader sans money management, ce qui transforme le trader en 'canard en bois' (00:26)  _(vidéo ywJbMaONTFg)_
+- Avoir un taux de réussite élevé ne garantit pas la rentabilité si le risque est supérieur au gain (06:45)  _(vidéo ywJbMaONTFg)_
+- Trader des graphiques où le timeframe supérieur est en range (07:58)  _(vidéo z3On-N6vQN8)_
+- Entrer en position trop tard après un fort mouvement (12:45)  _(vidéo z3On-N6vQN8)_
+- Confondre un graphique qui tend actuellement avec un graphique qui va continuer à driver en tendance (05:35)  _(vidéo z3On-N6vQN8)_
 - Trader des données de news sans vérifier si elles sont déjà anticipées par les prévisions (forecast)  _(vidéo zHDqZIouiZA)_
 - Ne pas utiliser les niveaux classiques de surachat/survente (70/30) pour le Connors RSI, mais utiliser 90 et 10 pour limiter les faux signaux.  _(vidéo zd15MyNmVsA)_
+- Placer son stop loss juste au-dessus/en dessous du niveau évident du range (01:53)  _(vidéo zlVX_2WWhBE)_
+- Trader directement sur la cassure sans attendre de confirmation (04:13)  _(vidéo zlVX_2WWhBE)_
+- Se fier à un seul timeframe sans vérifier les unités de temps supérieures (07:05)  _(vidéo zlVX_2WWhBE)_
+- Trader aveuglément sur les annonces de news (05:44)  _(vidéo zlVX_2WWhBE)_
 
-## Conseils generaux (285)
+## Conseils generaux (420)
 
 - Suivre la tendance à long terme pour améliorer le taux de réussite  _(vidéo --AkI5rmtg4)_
 - Les moyennes mobiles sont des indicateurs en retard (lagging), elles ne prédisent pas le futur  _(vidéo --AkI5rmtg4)_
 - Suivre la tendance principale lors de l'utilisation d'indicateurs de momentum/oscillateurs comme %B.  _(vidéo -0FL0l6nk-w)_
+- L'analyse visuelle de l'IA moderne sur l'action des prix est déjà comparable ou supérieure à celle d'un trader débutant.  _(vidéo -TyXUqMDdik)_
+- Fournir des contextes multi-timeframes ou davantage de bougies d'historique pourrait potentiellement améliorer la performance de l'IA.  _(vidéo -TyXUqMDdik)_
+- Le trading est un jeu à somme nulle ; il faut gérer le risque plus que tout autre élément  _(vidéo -Yt1hOfKrYY)_
+- Connaître son edge (avantage) sur le marché  _(vidéo -Yt1hOfKrYY)_
+- Suivre la tendance (trend following) plutôt que de deviner les retournements  _(vidéo -Yt1hOfKrYY)_
+- Le trading doit etre ennuyeux si la discipline est respectee  _(vidéo -glVKXwK0Vs)_
+- Tenir un journal de bord avec captures d'ecran  _(vidéo -glVKXwK0Vs)_
+- Accepter que meme les meilleures strategies aient des periodes de pertes  _(vidéo -glVKXwK0Vs)_
 - Un winrate fixe n'existe pas : un système tourne autour d'une moyenne (ex. 60%) et varie entre 50% et 70%.  _(vidéo -rTKojF388M)_
 - Le swing trading est généralement plus accessible et rentable que le day trading car moins impacté par les commissions.  _(vidéo -rTKojF388M)_
 - Le money management est le facteur n°1 expliquant pourquoi 90% des traders perdent de l'argent.  _(vidéo -rTKojF388M)_
@@ -2300,6 +3228,8 @@
 - Le 'holy grail' du trading n'existe pas  _(vidéo -uTHp4zwYxQ)_
 - Laisser courir la tendance et couper les pertes rapidement  _(vidéo 1Dt-5dEO7qA)_
 - Ne pas s'obstiner dans un trade bloqué en range  _(vidéo 1Dt-5dEO7qA)_
+- Toujours tester les stratégies sur un grand nombre de données avant de les utiliser  _(vidéo 1FvG-B0lh0g)_
+- Privilégier l'analyse de la tendance et des supports/résistances plutôt que les figures de chandeliers seules  _(vidéo 1FvG-B0lh0g)_
 - 06:34 - Regarder la valeur du RSI et placer le stop loss sous ou au-dessus de la ligne Supertrend.  _(vidéo 1eRYKQYRUro)_
 - La tendance haussière structurelle du marché actions devient de plus en plus nette à mesure que l'unité de temps augmente.  _(vidéo 1n6wAQFnU-4)_
 - Toujours comparer le taux de réussite d'une stratégie technique avec le taux de réussite d'entrées aléatoires sur le même biais directionnel pour juger de sa vraie valeur ajoutée.  _(vidéo 1n6wAQFnU-4)_
@@ -2308,6 +3238,9 @@
 - Le score de fiabilité d'une stratégie et la régularité de la courbe de gains sont plus importants que le simple taux de réussite brut.  _(vidéo 2NI44nAh3co)_
 - Les stratégies de suivi de tendance performent mal lors des phases de consolidation latérale prolongées.  _(vidéo 2NI44nAh3co)_
 - Comprendre la psychologie des acheteurs et des vendeurs derrière chaque bougie.  _(vidéo 2hssshGIlp4)_
+- Sur les indices majeurs, environ 85% des gaps font moins de 1%, et 97% font moins de 2%.  _(vidéo 3lo5H8WWskU)_
+- La probabilité cumulée qu'un gap > 5% survienne pile au moment où vous êtes en position ET dans la direction opposée à votre trade est extrêmement faible.  _(vidéo 3lo5H8WWskU)_
+- Une stratégie rentable génère suffisamment de profits cumulés pour absorber les rares gaps défavorables à faible probabilité.  _(vidéo 3lo5H8WWskU)_
 - Se fier aux données statistiques réelles plutôt qu'aux croyances populaires en trading (03:11)  _(vidéo 3tukchKXQLc)_
 - Utiliser le volume comme une confirmation supplémentaire pour améliorer la qualité et le taux de réussite des trades.  _(vidéo 443kYoDDd1k)_
 - Le volume n'est pas suffisant à lui seul pour déterminer la force des acheteurs ou vendeurs, il indique l'activité globale.  _(vidéo 443kYoDDd1k)_
@@ -2316,9 +3249,30 @@
 - La Martingale peut fonctionner sur le papier mais est extrêmement dangereuse en conditions réelles  _(vidéo 4RLS7xKWGEY)_
 - Il est préférable d'utiliser des stratégies avec un taux de réussite éprouvé plutôt que de compter sur la Martingale  _(vidéo 4RLS7xKWGEY)_
 - Filtrer les faux signaux du RSI dans les marchés lents et en range en utilisant un indicateur de tendance à long terme comme l'Ichimoku Cloud et une EMA.  _(vidéo 4SslOXhsn6Q)_
+- Trend is your friend  _(vidéo 5Hrgdv81kiw)_
+- Trade major forex pairs with high volume  _(vidéo 5Hrgdv81kiw)_
+- Check market sessions for volatility  _(vidéo 5Hrgdv81kiw)_
+- Use multiple timeframes for confirmation  _(vidéo 5Hrgdv81kiw)_
 - Garder le trading simple ne garantit pas l'absence de faux signaux (00:15)  _(vidéo 5Iz8YQuQ_E4)_
+- Le compounding et l'ajustement de la position après chaque trade maximisent les gains sur le long terme si le winrate est bon.  _(vidéo 5Uu1p3tB4p8)_
+- Réduire la position après une perte protège l'ensemble du capital contre le drawdown sévère.  _(vidéo 5Uu1p3tB4p8)_
+- Trader dans le sens de la tendance de la timeframe supérieure pour augmenter son taux de réussite et limiter les pertes en range (01:42)  _(vidéo 5l1cxfF0H7Q)_
+- La patience est indispensable mais difficile à maintenir en live.  _(vidéo 5ztE1s1QrZE)_
+- L'expérience pratique est bien plus importante que les théories.  _(vidéo 5ztE1s1QrZE)_
+- La psychologie et la gestion des émotions jouent un rôle majeur dans la réussite.  _(vidéo 5ztE1s1QrZE)_
+- Le capital initial doit être suffisant pour encaisser les séries de pertes.  _(vidéo 5ztE1s1QrZE)_
+- L'apprentissage du trading comporte une courbe très abrupte et coûteuse.  _(vidéo 5ztE1s1QrZE)_
+- Gain enough experience before switching from fixed stop loss to advanced profit booking techniques  _(vidéo 65EjO2MGz-U)_
+- Subscribe to Trading Rush channel for tested trading strategies  _(vidéo 65EjO2MGz-U)_
 - Le taux de réussite d'une stratégie est inversement proportionnel au ratio récompense/risque (07:18)  _(vidéo 6DE_eEMfOP8)_
 - Il faut au moins 100 trades pour valider une stratégie (06:26)  _(vidéo 6DE_eEMfOP8)_
+- Utiliser une checklist visuelle et écrite pour éliminer l'émotivité lors des prises de position.  _(vidéo 6d-MoXFsphg)_
+- Tenir un journal de trading détaillé sur Excel pour comprendre d'où viennent les gains et les pertes.  _(vidéo 6d-MoXFsphg)_
+- Toujours privilégier la prise de décision basée sur des données de probabilité de backtest.  _(vidéo 6d-MoXFsphg)_
+- Trader sur des unités de temps plus élevées donne plus de liberté et réduit le stress [00:30]  _(vidéo 6kk3Gvs0OIU)_
+- Connaître à l'avance la durée d'un trade (combien de jours il va durer) aide à mieux organiser les entrées et sorties [00:58]  _(vidéo 6kk3Gvs0OIU)_
+- Développer plusieurs stratégies pour s'adapter à différentes conditions de marché [01:57]  _(vidéo 6kk3Gvs0OIU)_
+- Privilégier la qualité des trades à la quantité [03:43]  _(vidéo 6kk3Gvs0OIU)_
 - La tendance est votre alliée, particulièrement sur petit compte  _(vidéo 6o6mwZ0rPaY)_
 - Un taux de réussite faible ne signifie pas une stratégie non rentable, mais exige une discipline psychologique d'acier  _(vidéo 6o6mwZ0rPaY)_
 - Le ratio 1.5:1 est la zone idéale ('sweet spot') pour les débutants  _(vidéo 6o6mwZ0rPaY)_
@@ -2329,8 +3283,12 @@
 - Suivre la tendance améliore les résultats  _(vidéo 7lWMAe8P4N0)_
 - Un ratio R/R inférieur à 1 augmente le taux de réussite en marché en range  _(vidéo 7lWMAe8P4N0)_
 - Le timing d'entrée est crucial : plus l'entrée est proche de l'ouverture de la bougie de la news, meilleur est le win rate et le profit.  _(vidéo 7mXUy5NOJEo)_
+- Il faut constamment adapter ses stratégies aux nouveaux marchés car ce qui fonctionnait il y a 60 ans ne fonctionne plus forcément aujourd'hui (03:37)  _(vidéo 7u7lgWolC6M)_
+- Ne pas utiliser de stratégies obsolètes sans les tester d'abord (04:00)  _(vidéo 7u7lgWolC6M)_
 - Le 'edge' d'une unité de temps supérieure sur les actions provient de la tendance de fond du sous-jacent (drift haussier naturel des indices dû à l'inflation et la croissance des entreprises), pas de l'unité de temps elle-même.  _(vidéo 84vNytBORN8)_
 - Pour débuter, privilégier le trading acheteur sur les indices/grandes actions en swing trading (1h à 1D).  _(vidéo 84vNytBORN8)_
+- Gérer ses émotions en trading et éviter le 'revenge trading' (augmenter la taille de position pour se refaire après une perte)  _(vidéo 87h2i57FFSY)_
+- Trader pendant les sessions à forte volatilité (chevauchement Londres/New York)  _(vidéo 87h2i57FFSY)_
 - Prendre des trades dans la direction de la tendance long terme pour améliorer le ratio risque/récompense.  _(vidéo 8A0yF3OPeWE)_
 - La patience est clé pour attendre des configurations de haute qualité  _(vidéo 8BCsRau0d1o)_
 - Moins de trades peuvent mener à une meilleure performance globale  _(vidéo 8BCsRau0d1o)_
@@ -2338,6 +3296,12 @@
 - Le filtrage des conditions de marché est la clé pour transformer une stratégie neutre en stratégie très profitable.  _(vidéo 8DY59qAj2ZA)_
 - L'indicateur %B permet de repérer plus facilement et sans ambiguïté la bougie exacte qui clôture hors des bandes de Bollinger.  _(vidéo 8_QWC2KzRUA)_
 - La sélection de la condition de marché (marché en tendance forte) est le facteur numéro 1 pour obtenir un taux de réussite élevé.  _(vidéo 8_QWC2KzRUA)_
+- Ne suivez pas aveuglément les trading gurus  _(vidéo 9IzooO8323M)_
+- Basez vos décisions sur les données et votre propre expérience  _(vidéo 9IzooO8323M)_
+- Utilisez des unités de temps plus élevées (comme 5 minutes ou plus) où le volume est plus adapté  _(vidéo 9IzooO8323M)_
+- S'adapter rapidement aux nouveaux événements et aux changements de marché.  _(vidéo 9KY7lmMsVMs)_
+- Ne pas s'enfermer dans une seule unité de temps ou une seule configuration technique rigide.  _(vidéo 9KY7lmMsVMs)_
+- Utiliser le graphe de profits pour repérer les anomalies et savoir quand ralentir ou changer de stratégie.  _(vidéo 9KY7lmMsVMs)_
 - L'expérience est le multiplicateur des stratégies  _(vidéo A0J9ThN0YGo)_
 - Les indicateurs ne sont jamais le problème, c'est l'utilisateur qui manque d'expérience  _(vidéo A0J9ThN0YGo)_
 - Apprendre à ne pas trader est la clé pour arrêter de trader comme un bot  _(vidéo A0J9ThN0YGo)_
@@ -2345,11 +3309,14 @@
 - Attendre une confirmation supplémentaire comme une cassure de ligne de tendance (06:53)  _(vidéo A0uPiLtLTIA)_
 - Tester les indicateurs plusieurs fois avant de risquer de l'argent réel (00:15)  _(vidéo A3xnEIAXvvE)_
 - Préférer des stratégies avec un taux de réussite supérieur à 60% (07:30)  _(vidéo A3xnEIAXvvE)_
+- La DEMA réduit le retard (lag) d'une moyenne mobile classique en combinant deux EMA  _(vidéo AcsEPgD64cA)_
 - La préservation du capital est la priorité absolue du débutant.  _(vidéo AwLyX1ZbOhE)_
 - Le stress et les réactions physiques intenses (sueurs, palpitations) sont le symptôme d'un risque financier excessif par rapport au capital ou à la tolérance psychologique.  _(vidéo AwLyX1ZbOhE)_
 - Même une excellente stratégie traverse des séries de pertes ; la taille de position doit permettre de traverser ces séries sans impacter le moral ou le capital.  _(vidéo AwLyX1ZbOhE)_
 - Le filtrage des marchés sans tendance est crucial pour maintenir un taux de réussite élevé  _(vidéo B7jrlVeis6k)_
 - Un ratio Risk/Reward de 1.5:1 nécessite un taux de victoire supérieur à 40% pour être à l'équilibre  _(vidéo B7jrlVeis6k)_
+- Le robot n'a pas d'émotions et suit un plan écrit, ce qui est supérieur à 90% des traders humains (01:10)  _(vidéo BIGVu71IT1w)_
+- La gestion du risque et le suivi de la tendance sont les clés principales de la rentabilité (05:00)  _(vidéo BIGVu71IT1w)_
 - Le SuperTrend est un indicateur suiveur de tendance pur : ses performances dépendent entièrement de la qualité de la tendance.  _(vidéo BnOo3BbtPRo)_
 - Il est primordial d'identifier si le marché est en tendance ou en consolidation avant d'appliquer le SuperTrend.  _(vidéo BnOo3BbtPRo)_
 - Le Williams %R est mieux utilisé dans un marché en range, mais l'ajout de l'EMA 200 améliore les résultats en tendance.  _(vidéo CCcGYVAk7yI)_
@@ -2357,14 +3324,21 @@
 - Le trading est une profession qui nécessite de l'apprentissage et du temps  _(vidéo CRY6p13okSw)_
 - Écrire ses règles de stratégie sous forme de conditions si/sinon (if/else) dans un carnet  _(vidéo CRY6p13okSw)_
 - Attendre et filtrer les mauvaises conditions de marché fait partie du trading  _(vidéo CRY6p13okSw)_
+- Ne pas écouter les prétendus traders ayant un taux de réussite de 100% sans stop-loss (00:51)  _(vidéo E62-o3OXBEQ)_
+- Utiliser impérativement un stop-loss pour protéger son capital (03:48)  _(vidéo E62-o3OXBEQ)_
 - Le money management est crucial ; utiliser un stop loss approprié et un bon ratio risk-to-reward (05:30)  _(vidéo EAMe9As-0z4)_
 - Tenir compte de la volatilité pour placer ses stops (02:59)  _(vidéo EaY0-i8jiT4)_
 - Préférer MACD ou Bollinger Bands pour les signaux d'entrée (07:11)  _(vidéo EaY0-i8jiT4)_
+- Ne pas trader sur les petites unités de temps.  _(vidéo EgXtEiW9x1Y)_
+- Ne pas trader le bruit de marché.  _(vidéo EgXtEiW9x1Y)_
+- Le bruit de marché sur les petites unités de temps imite des tendances, des figures de retournement et des cassures, créant une illusion de profitabilité.  _(vidéo EgXtEiW9x1Y)_
 - Le trading est un business, pas un jeu (09:34)  _(vidéo FFM8DARRB0g)_
 - La discipline est plus importante que la stratégie (07:44)  _(vidéo FFM8DARRB0g)_
 - La patience est la clé de la réussite à long terme  _(vidéo FFM8DARRB0g)_
 - La discipline est cruciale pour suivre les règles de backtest  _(vidéo FGZVQwR9SuQ)_
 - Utiliser des indicateurs de tendance pour éviter les faux signaux dans les marchés latéraux  _(vidéo FGZVQwR9SuQ)_
+- La logique pure ne fonctionne pas de manière linéaire sur les marchés financiers en raison des asymétries de gains/pertes et de la structure du marché.  _(vidéo Fwr0p31Hezs)_
+- Comprendre l'impact du ratio risque/rendement : le point mort d'un R:R de 1:1.5 est 40%, ce qui explique pourquoi beaucoup de stratégies oscillent naturellement autour de 40% dans les marchés sans direction claire.  _(vidéo Fwr0p31Hezs)_
 - Back-tester une stratégie 100 fois prend environ 1 heure manuellement et suffit pour déterminer sa rentabilité (01:56)  _(vidéo G7C2mKg8W60)_
 - La réussite en trading dépend majoritairement du money management et de la psychologie du trader (06:36)  _(vidéo G7C2mKg8W60)_
 - Utiliser l'EMA 200 pour filtrer les faux signaux (03:38)  _(vidéo GKNVmb82IfE)_
@@ -2387,17 +3361,33 @@
 - La patience est cruciale (06:33)  _(vidéo IpSlHWMGgY4)_
 - Ne pas trader est aussi une forme de trading (07:28)  _(vidéo IpSlHWMGgY4)_
 - Se baser sur des données réelles plutôt que sur des conseils de gourous (01:32)  _(vidéo IpSlHWMGgY4)_
+- Comprendre sa psychologie représente 60 % du succès en trading.  _(vidéo JRwq7ITnXsU)_
+- Utiliser un journal de trading et analyser un échantillon d'au moins 100 trades.  _(vidéo JRwq7ITnXsU)_
+- Ne pas laisser les émotions (peur, avidité, orgueil) dicter ses décisions.  _(vidéo JRwq7ITnXsU)_
 - Utiliser le Fisher Transform de préférence avec d'autres indicateurs comme confirmation, en raison de sa nature bruyante (01:54)  _(vidéo KrvABN4uifY)_
 - Conserver une bibliothèque de captures d'écran de configurations idéales passées pour pouvoir repérer instantanément quand le marché actuel devient anormal ou haché  _(vidéo L4VDtcIWG-E)_
 - Tenir un journal rigoureux et tracer sa courbe de performance (equity curve) pour détecter les anomalies de comportement du marché  _(vidéo L4VDtcIWG-E)_
 - Agir comme un pilote de ligne : exécuter une checklist étape par étape avant d'appuyer sur le bouton d'entrée  _(vidéo L4VDtcIWG-E)_
+- La gestion du risque et le contrôle des marges protègent le compte contre l'ouverture simultanée de trop nombreux trades corrélés [01:57]  _(vidéo LTkG2L1LEqY)_
+- Le choix du timing (heures de trading actives vs heures creuses) impacte significativement le taux de réussite à cause des spreads [03:34]  _(vidéo LTkG2L1LEqY)_
 - 02:25 - Use a checklist to think logically and avoid emotional trading.  _(vidéo LXsBXNXaum4)_
 - 04:22 - Analyze one and lost trades from trading folders to find patterns and improve.  _(vidéo LXsBXNXaum4)_
+- La plupart du temps, le prix est en range et l'argent est fait en tendance  _(vidéo L_g9-BK1d5M)_
+- La croissance exponentielle (compounding) avec un nombre suffisant de trades et une gestion du risque adaptée est la clé de la réussite  _(vidéo M66nSSD_wa8)_
+- Augmenter légèrement le risque par trade (ex: de 1% à 2%) ou le nombre de trades de manière raisonnable compense un win rate moyen  _(vidéo M66nSSD_wa8)_
+- La qualité des trades prime sur la quantité  _(vidéo M66nSSD_wa8)_
 - Le Grid Trading est efficace dans les marchés en range  _(vidéo MLM9gC4-5AA)_
 - La discipline est cruciale pour fermer les positions perdantes avant qu'elles ne deviennent trop lourdes  _(vidéo MLM9gC4-5AA)_
 - Maintenir un taux de réussite élevé (autour de 60%) est crucial pour réussir ce type de challenge hautement risqué (10:29)  _(vidéo MUqW9zzeHro)_
 - Pour les débutants ou les petits comptes, les règles strictes de gestion du risque permettent d'éviter des pertes catastrophiques (11:30)  _(vidéo MUqW9zzeHro)_
+- Utiliser un indicateur de chandelier japonais pour garder les données non biaisées lors des tests  _(vidéo MXLKjnnUo8M)_
+- La patience et l'attente du retest transforment un trader débutant en trader rentable  _(vidéo MXLKjnnUo8M)_
+- Le ratio gain/risque et le taux de réussite sont inversement proportionnels  _(vidéo Miqh7kaTHFk)_
+- Une stratégie avec un taux de réussite élevé et un risque faible est plus facile à supporter psychologiquement pour les débutants  _(vidéo Miqh7kaTHFk)_
+- Éviter les séries de pertes trop longues qui peuvent vider un compte de trading  _(vidéo Miqh7kaTHFk)_
 - Adapter le mode de sortie à l'objectif : profit fixe pour capter les grands mouvements de tendance sans se faire sortir par la volatilité, trailing stop pour sécuriser les mouvements de momentum explosifs.  _(vidéo MrCWRS9npFE)_
+- Traiter la divergence comme l'indicateur de vitesse d'une voiture (ex: accélération vs compteur de vitesse) (05:56)  _(vidéo NFdGBExZJ2g)_
+- Utiliser la divergence pour la gestion du risque, la clôture ou l'ajustement des stops des positions existantes plutôt que pour ouvrir de nouvelles positions (03:50)  _(vidéo NFdGBExZJ2g)_
 - La discipline est essentielle  _(vidéo NdHGgmG1asM)_
 - Les stratégies à haut taux de réussite avec un ratio risque/récompense très faible nécessitent un taux de réussite quasi parfait pour être rentables à long terme  _(vidéo NdHGgmG1asM)_
 - Les patterns en chandeliers ne sont que des indicateurs de direction à court terme et non des systèmes de trading complets (00:55)  _(vidéo OegZ_mwF55g)_
@@ -2412,28 +3402,45 @@
 - Se limiter à un seul trade ou une seule configuration de qualité par jour  _(vidéo PxsiNNmqY5Q)_
 - Améliorer sa vision du marché en distinguant les bons et les mauvais marchés  _(vidéo PxsiNNmqY5Q)_
 - Passer par l'apprentissage global sur tous les setups avant de se restreindre  _(vidéo PxsiNNmqY5Q)_
+- Basculer sur des unités de temps supérieures pour vérifier si un support/résistance est visible (01:15)  _(vidéo QHTepj2orBo)_
+- Les supports et résistances sont des zones et non des lignes (04:13)  _(vidéo QHTepj2orBo)_
+- Savoir lire les graphiques pour identifier les bons et mauvais marchés  _(vidéo QHd8kiyikBs)_
 - Il n'y a pas de meilleur time frame unique, mais 5, 10 et 15 minutes sont les plus confortables pour l'intraday (00:03, 06:04)  _(vidéo QKx8XZONwMI)_
 - Utiliser une unité supérieure (30 min) pour déterminer la tendance globale et des unités inférieures pour exécuter (04:27)  _(vidéo QKx8XZONwMI)_
 - MACD is a leading indicator because it can predict a possible change in direction before other indicators (05:15)  _(vidéo RzGIdibpo8Q)_
 - Le ratio 1,5:1 est idéal pour les stratégies de suivi de tendance selon les statistiques globales de la chaîne.  _(vidéo S_TF6tzU9js)_
 - Combiner un indicateur de croisement rapide avec un filtre de tendance long terme (200 EMA) élimine la majorité des mauvais signaux.  _(vidéo S_TF6tzU9js)_
+- Prendre 1 ou 2 trades par jour pour éviter que les pertes n'influencent les décisions suivantes (05:49)  _(vidéo SjwW-CZaCRA)_
+- Ne pas juger une stratégie sur un seul trade perdant  _(vidéo SjwW-CZaCRA)_
+- Comprendre que les indicateurs mesurent des données passées et servent à identifier des tendances ou la volatilité  _(vidéo SjwW-CZaCRA)_
 - L'indicateur Alligator nécessite une tendance forte pour être performant, il sous-performe fortement en marché plat ou chaotique.  _(vidéo T3ToiAm5ibQ)_
 - Utiliser le compounding normal (% du solde courant du compte) pour obtenir la meilleure performance globale et préserver son capital.  _(vidéo T_lsTTMsaQM)_
 - Privilégier les méthodes qui réduisent le risque tout en faisant croître le compte comme la méthode Turtle  _(vidéo Tam36YpbXpE)_
 - L'echelle des risques doit s'adapter dynamiquement au capital réel  _(vidéo Tam36YpbXpE)_
+- Concentrer son activité de day trading de momentum sur les 60 à 120 premières minutes de la séance pour maximiser le taux de réussite et le ratio gain/perte.  _(vidéo Tf7yLUdPZuU)_
 - Les entrées en cours de bougie sur backtest peuvent être trompeuses si le stop loss est touché avant la clôture de la bougie (02:11).  _(vidéo TkqqeCB-CZE)_
 - Les stratégies de retest de cassure restent statistiquement supérieures aux cassures directes.  _(vidéo TkqqeCB-CZE)_
 - Savoir identifier les phases de tendance forte vs les phases de consolidation avant d'appliquer une stratégie de suivi de tendance.  _(vidéo UKUTDpjFq1k)_
 - L'indicateur Donchian Channel permet à la fois de repérer les reprises d'impulsion et de placer un Stop Loss objectif.  _(vidéo UKUTDpjFq1k)_
+- Le support et la résistance ne fonctionnent que parce que les gens croient que ça marche (01:11)  _(vidéo UrSc9L0Y58c)_
+- Combiner les zones proches pour éviter la confusion des traders (02:33)  _(vidéo UrSc9L0Y58c)_
 - Filtrer le bruit du marché en dessinant la tendance globale avec l'outil Pinceau  _(vidéo V269fpnDmO8)_
 - Noter par écrit les niveaux importants sur le graphique avec l'outil Texte pour ne pas oublier le contexte des trades  _(vidéo V269fpnDmO8)_
+- L'analyse technique n'est pas une boule de cristal mais une recherche d'asymétrie de probabilités (plus de 50% de chances de poursuivre le mouvement).  _(vidéo V8vk0mS7u3A)_
+- Classer ses paires dans des listes de surveillance selon leur état : mouvements latéraux (sideways) vs mouvements lents vs tendances fortes.  _(vidéo V8vk0mS7u3A)_
+- Reconnaître le biais rétrospectif pour éviter la frustration psychologique et les mauvaises conclusions lors des revues de trades.  _(vidéo V8vk0mS7u3A)_
 - Utiliser le PPO à la place du MACD si vous souhaitez comparer le momentum de plusieurs actifs différents de manière standardisée (02:01)  _(vidéo VfwsAhlIyJA)_
 - Utiliser des indicateurs pour rendre les décisions moins subjectives  _(vidéo Vh29d2mnVeo)_
 - Utiliser la moyenne mobile sur 200 périodes pour trouver la direction de la tendance à long terme et filtrer les faux signaux (03:10)  _(vidéo WGwNe_Z3grA)_
 - Utiliser le Fisher Transform pour identifier les retournements importants et trader les mouvements significatifs  _(vidéo WYlzvMhrVsA)_
+- Avoir une vue globale du marché et adapter son style de trading  _(vidéo Wb96Gv2Epko)_
+- Ne pas casser les règles de la stratégie sans backtest préalable  _(vidéo Wb96Gv2Epko)_
 - Utiliser le day trading au début de son parcours pour accumuler un maximum de feedback et d'expérience rapidement.  _(vidéo WbCgW9l-9mQ)_
 - Basculer vers le swing trading pour pérenniser ses gains, réduire les frais et éliminer le stress.  _(vidéo WbCgW9l-9mQ)_
 - Il est possible de pratiquer à la fois le day trading et le swing trading pour diversifier l'apprentissage et les opportunités.  _(vidéo WbCgW9l-9mQ)_
+- Utiliser Fibonacci dans les marchés en tendance uniquement.  _(vidéo Wv-sURlOdkY)_
+- Combiner Fibonacci avec des indicateurs testés (MACD, EMA) pour obtenir un avantage statistique.  _(vidéo Wv-sURlOdkY)_
+- Placer le profit target avant le swing high en tendance pour sécuriser le gain si le marché est en range.  _(vidéo Wv-sURlOdkY)_
 - Le Parabolic SAR est très utile comme Trailing Stop (stop suiveur).  _(vidéo WxpYH4CmQ1U)_
 - Le Parabolic SAR a tendance à sur-trader et créer des pertes consécutives en marché latéral.  _(vidéo WxpYH4CmQ1U)_
 - L'indicateur est utile pour identifier la direction de la tendance (05:02)  _(vidéo X2Al4ymrNb0)_
@@ -2445,8 +3452,13 @@
 - Le graphique Heikin Ashi aide à repérer facilement la tendance et la structure du marché mais masque des informations précises sur le prix exact d'ouverture et de clôture.  _(vidéo Xe2f4BbyoDU)_
 - Toujours respecter une gestion du risque rigoureuse (ex: 1% du capital).  _(vidéo XndJWHeFr_U)_
 - Ne pas juger une stratégie uniquement sur son taux de réussite dans un marché idéal, mais vérifier sa robustesse dans des conditions défavorables.  _(vidéo XndJWHeFr_U)_
+- La gestion du risque (money management) est le facteur clé qui détermine la survie et la rentabilité du trader.  _(vidéo Y48YjIJL-C0)_
+- En maîtrisant la gestion du risque, un trader surpasse automatiquement la majorité des 90% de traders perdants.  _(vidéo Y48YjIJL-C0)_
+- Réaliser cette expérience soi-même sur un compte démo pour réaliser visuellement l'efficacité de la gestion du risque.  _(vidéo Y48YjIJL-C0)_
 - Connaître le taux de réussite de sa stratégie avant de trader pour ne pas perdre d'argent  _(vidéo YfyEnFfAyfA)_
 - Éviter les méthodes de backtesting ennuyeuses et chronophages en utilisant l'application Trading Rush  _(vidéo YfyEnFfAyfA)_
+- Garder un ratio risque-rendement modéré pour préserver la psychologie (04:14)  _(vidéo YhtsOUBSyCM)_
+- Acheter un indice boursier est plus sûr que de tenter de prédire un krach (05:21)  _(vidéo YhtsOUBSyCM)_
 - Utiliser un stop loss si vous ne voulez pas finir avec un solde de compte négatif  _(vidéo Z0FPCus02pU)_
 - Ne pas se laisser tromper par les profits potentiels élevés des stratégies sans stop loss car le risque de ruine est extrême  _(vidéo Z0FPCus02pU)_
 - Le trading demande de la patience et de l'expérience  _(vidéo ZKJeoHdCzbA)_
@@ -2489,6 +3501,8 @@
 - L'indicateur Aroon est très efficace pour identifier la force d'un momentum unilatéral et les phases de range (quand les deux lignes sont parallèles).  _(vidéo dJWMTrg9Vok)_
 - Même en marché dégradé, cette stratégie a su maintenir un profil équilibré proche du point mort sans faire exploser le compte.  _(vidéo dJWMTrg9Vok)_
 - La discipline est cruciale, même si une stratégie inversée peut parfois donner des signaux corrects dans un marché en range.  _(vidéo dNVl59shRNc)_
+- Toujours combiner le volume avec l'action des prix pour repérer les niveaux clés et les acteurs institutionnels (smart money).  _(vidéo duPbac_fs4k)_
+- Surveiller les actualités et communiqués économiques qui impactent la volatilité sur les petits timeframes.  _(vidéo duPbac_fs4k)_
 - Le croisement de la ligne zéro donne plus de signaux, ce qui est avantageux dans les marchés en tendance.  _(vidéo dunFrzwhLik)_
 - On peut enseigner la finance à un physicien, mais pas la physique à un financier.  _(vidéo e3-dmG6EW5Y)_
 - Collecter un maximum de données (prix, météo, rapports, etc.) pour trouver des patterns robustes.  _(vidéo e3-dmG6EW5Y)_
@@ -2501,18 +3515,25 @@
 - Utiliser un indicateur de tendance de fond (SMA 200) pour améliorer les résultats.  _(vidéo e_sIKV_xA4s)_
 - Suivre la tendance donne de meilleures probabilités de succès (03:37)  _(vidéo f5ZW47Wlaek)_
 - Ne prendre que les trades où la fractale et la bougie d'entrée sont du même côté de la moyenne mobile (05:03)  _(vidéo f5ZW47Wlaek)_
+- Tester les stratégies sur un compte démo avant de passer en réel  _(vidéo fjvnQeMOMzo)_
+- Ne pas croire aveuglément au mythe des 90% de pertes  _(vidéo fjvnQeMOMzo)_
 - Utiliser le McGinley Dynamic de préférence sur les unités de temps supérieures (journalier et plus) pour bénéficier de son adaptation à la vitesse de déplacement du prix.  _(vidéo g3lgW2itn1E)_
 - Filtrer les faux signaux avec une période plus longue aide à stabiliser les performances (01:30)  _(vidéo guVSb-gYyzs)_
 - Le STC est rapide mais donne beaucoup de faux signaux en range, l'EMA 200 améliore grandement les résultats.  _(vidéo hZGU7TbcmkQ)_
 - Le DEMA reste un meilleur compromis (sweet spot) entre rapidité et faux signaux que le TEMA  _(vidéo i22zVKbEPLs)_
 - Une EMA classique période 9 donne souvent de meilleurs signaux d'entrée en tendance forte qu'une TEMA période 30  _(vidéo i22zVKbEPLs)_
+- Connaître le taux de réussite des stratégies en range est essentiel car le marché passe plus de 70% du temps en range (00:33)  _(vidéo i44dzTIuSkg)_
 - Se concentrer sur la gestion du capital et la psychologie du trading  _(vidéo iHhH-U4En6s)_
 - Ne pas croire aux gourous qui promettent 80% de win rate avec un haut ratio risque/récompense sur de petites unités de temps  _(vidéo iHhH-U4En6s)_
 - Suivre la tendance en utilisant les canaux de Donchian  _(vidéo icYe2SS3-4M)_
 - Utiliser un indicateur de tendance comme la 200 EMA pour filtrer les faux signaux  _(vidéo icYe2SS3-4M)_
 - Utiliser un backtester pour valider les stratégies (04:44).  _(vidéo ifekTKhtCKU)_
 - La patience est nécessaire pour attendre la confluence des signaux (05:46).  _(vidéo ifekTKhtCKU)_
+- Heikin-Ashi est excellent pour identifier la direction et la force de la tendance (04:34)  _(vidéo iv4YXmPhVYM)_
+- Utiliser de préférence sur des unités de temps plus élevées (06:36)  _(vidéo iv4YXmPhVYM)_
 - La combinaison de deux stratégies rentables ne garantit pas une meilleure performance globale.  _(vidéo j3aTPKWKB-g)_
+- Fixer une règle de limite de perte journalière (PDT rule) pour protéger son capital et laisser reposer son esprit (01:16)  _(vidéo jK4PdmsWo8s)_
+- Utiliser la probabilité de retournement basée sur les zones de support et de résistance pour décider des prises de profits partielles  _(vidéo jW1HQKr-yvw)_
 - Comprendre l'histoire derrière le prix (buyers vs sellers, Higher High / Lower Low) est plus important que de simples noms de figures.  _(vidéo jY5D8gcaBW8)_
 - Les meilleures figures chartistes sont celles qui s'appuient directement sur des supports/résistances horizontaux ou des lignes de tendance de pullback.  _(vidéo jY5D8gcaBW8)_
 - La psychologie et le money management font plus de 60% du succès en trading  _(vidéo k0we79y0CjI)_
@@ -2532,9 +3553,19 @@
 - Le trading est un jeu de probabilités (03:30)  _(vidéo nmffSjdZbWQ)_
 - La gestion du risque est plus importante que la stratégie elle-même (09:31)  _(vidéo nmffSjdZbWQ)_
 - Le backtesting est indispensable pour avoir confiance en sa stratégie (09:04)  _(vidéo nmffSjdZbWQ)_
+- Trader pendant les chevauchements de sessions (notamment Londres/New York) pour bénéficier d'une institution financière active et d'un bon ratio rendement/risque  _(vidéo oA87v0km_NQ)_
+- Connaître les fuseaux horaires et les adapter à l'heure EST sur sa plateforme  _(vidéo oA87v0km_NQ)_
 - Ne pas utiliser l'all-time high comme résistance pour trader à la baisse car le taux de réussite est de 42% (inférieur au seuil de 50%) (01:31)  _(vidéo oKIw9e74bLI)_
+- Préférer le trading normal aux options binaires  _(vidéo oa-IMY89OE4)_
+- Vérifier les données réelles et les backtests avant de risquer de l'argent  _(vidéo oa-IMY89OE4)_
+- Commencer en tant que trader price action pur pour survivre à long terme (00:01)  _(vidéo p3G6Xv2MQ5M)_
+- S'adapter au marché en changeant d'actif ou d'unité de temps si nécessaire (02:45)  _(vidéo p3G6Xv2MQ5M)_
+- Utiliser les indicateurs seulement après avoir acquis de l'expérience en price action (02:58)  _(vidéo p3G6Xv2MQ5M)_
 - Utiliser des indicateurs de filtre de tendance et de volatilité pour éliminer les marchés en range  _(vidéo pQCv_Jna0Bk)_
 - Ne pas utiliser l'Awesome Oscillator seul sans filtre de tendance  _(vidéo pQCv_Jna0Bk)_
+- La peur en trading aide à mieux gérer le risque (06:00)  _(vidéo puqXNdW9QqA)_
+- Ne pas laisser les émotions dicter les décisions de trading  _(vidéo puqXNdW9QqA)_
+- Respecter ses règles de gestion du capital et de stop loss en toutes circonstances  _(vidéo puqXNdW9QqA)_
 - Employer une échelle logarithmique lors de l'analyse des prix sur plusieurs décennies pour garder une proportionnalité dans les variations.  _(vidéo qv-lJwZFDPc)_
 - Comparer les indicateurs similaires comme le MACD et le CMO pour comprendre les forces et faiblesses  _(vidéo qzHUx8L0X1k)_
 - Le meilleur moyen d'utiliser l'Alligator avec le MACD n'est pas sur la même unité de temps, mais MACD sur l'unité d'entrée et Alligator sur une unité de temps supérieure.  _(vidéo r02ke40pCh0)_
@@ -2543,10 +3574,19 @@
 - La deuxième variante (croisements au-dessus de zéro) a un meilleur rendement sur le long terme en présence de tendances fortes.  _(vidéo r8STcH_XnfE)_
 - Tester une stratégie sur un grand nombre de trades (100, 1000, 10000) pour stabiliser le taux de réussite.  _(vidéo rtkBd9PXg9I)_
 - Ne pas changer de moyenne mobile en espérant des miracles si la base de la stratégie comporte de mauvais signaux d'entrée.  _(vidéo rtkBd9PXg9I)_
+- Les niveaux visibles sur les unités de temps supérieures attirent plus de traders institutionnels et offrent donc des réactions plus fiables.  _(vidéo ry6w8A4fUVQ)_
+- La confluence de plusieurs facteurs techniques indépendants (support statique, moyenne mobile dynamique, creux de pullback) crée les setups de la plus haute qualité.  _(vidéo ry6w8A4fUVQ)_
+- Un bon stop loss doit invalider la thèse du trade : s'il est touché, c'est que la tendance ou le rebond attendu a réellement échoué.  _(vidéo ry6w8A4fUVQ)_
 - Ajuster la période des moyennes mobiles selon la réactivité souhaitée : une période plus courte réagit plus vite, une période plus longue réagit plus lentement (01:26)  _(vidéo sftRqlaYVMA)_
 - La tendance est votre amie  _(vidéo sm4CHgiNiog)_
 - Utiliser des EMA plutôt que des SMA pour une meilleure réactivité aux nouvelles  _(vidéo sm4CHgiNiog)_
 - Plus le niveau de filtrage est élevé (ex: 40 au lieu de 20), plus les marchés agités sont filtrés, augmentant le winrate mais réduisant le nombre de trades  _(vidéo t0deK4Omx6A)_
+- Le ratio 1.5:1 est souvent le meilleur compromis en trading de tendance  _(vidéo tWK6nOPBAyY)_
+- La psychologie du trading est détruite par les séries de pertes et les drawdowns massifs  _(vidéo u7QaGRe27e0)_
+- Préférer des objectifs de taille moyenne (ratio 1:1) avec un taux de réussite autour de 60% pour réduire drastiquement le risque de ruine et le temps de récupération  _(vidéo u7QaGRe27e0)_
+- Le temps dans le marché bat le timing du marché.  _(vidéo u99mo-5EraI)_
+- Les drawdowns de plus de 10% sont rares (environ 8% du temps).  _(vidéo u99mo-5EraI)_
+- Les drawdowns de plus de 50% n'arrivent que 0.6% du temps.  _(vidéo u99mo-5EraI)_
 - Mélanger des indicateurs sans logique adaptée donne de mauvais résultats  _(vidéo uSkGE0ujyn4)_
 - Le RSI seul donne de faux signaux en tendance et en range  _(vidéo uSkGE0ujyn4)_
 - Les indicateurs plus rapides donnent plus de faux signaux lors des pullbacks importants (05:29)  _(vidéo uXWAEoYUD5k)_
@@ -2563,68 +3603,114 @@
 - Utiliser la EMA 200 pour filtrer la direction de la tendance  _(vidéo wFawEQ60Dx4)_
 - Garder les graphiques propres avec des indicateurs simples et utiles  _(vidéo we9et0xmmVY)_
 - L'EMA 200 reste l'un des indicateurs les plus fiables à long terme  _(vidéo we9et0xmmVY)_
+- Une augmentation de seulement 1% du winrate (ex: passer de 45% à 46%) peut augmenter considérablement le profit global avec le compoundage  _(vidéo wteS1hxZRBg)_
+- Privilégier les zones de support/résistance de haute qualité pour améliorer naturellement le winrate  _(vidéo wteS1hxZRBg)_
 - Comprendre comment les chandeliers sont formés sur différentes unités de temps.  _(vidéo wvkn-wCQxis)_
 - Toujours regarder comment les chandeliers sont construits et ne pas ignorer les motifs cachés sur d'autres timeframes (08:06).  _(vidéo wvkn-wCQxis)_
+- Plus de 50% du succès en trading dépend de la psychologie.  _(vidéo xC6Gr-OH444)_
+- Le compte démo est gagnant car il n'y a pas l'impact émotionnel du compte réel.  _(vidéo xC6Gr-OH444)_
+- Gérer l'émotion de la perte et du gain en augmentant progressivement la taille du compte (compounding progressif).  _(vidéo xC6Gr-OH444)_
+- Jouer le jeu à long terme pour être rentable sur le marché  _(vidéo xhH4D54DjtU)_
+- Ne pas changer de stratégie après une courte période de pertes (ex: 14 mois)  _(vidéo xhH4D54DjtU)_
+- Garder sa position malgré les fortes fluctuations et les phases de drawdown importantes  _(vidéo xhH4D54DjtU)_
 - Toujours backtester une stratégie avant de l'utiliser en conditions réelles (06:39).  _(vidéo yBjk9r9igcQ)_
 - La combinaison d'indicateurs ne garantit pas de meilleurs résultats.  _(vidéo yBjk9r9igcQ)_
 - La discipline est cruciale pour arrêter de trader après une série de pertes  _(vidéo yV4u24rCMwQ)_
 - Le marché peut être imprévisible, il faut savoir quand s'arrêter  _(vidéo yV4u24rCMwQ)_
+- Le money management est la clé d'un trading réussi (00:21)  _(vidéo ywJbMaONTFg)_
+- Penser en termes de probabilités et d'espérance mathématique plutôt que de se fier uniquement au taux de réussite (04:09)  _(vidéo ywJbMaONTFg)_
+- Toujours préférer prendre des trades dans la direction de la tendance globale (06:51)  _(vidéo ywJbMaONTFg)_
+- Filtrer les mauvais graphiques (le choix du graphique est le secret d'un bon win rate) (15:11)  _(vidéo z3On-N6vQN8)_
+- La majorité du temps, les marchés sont en range et non en tendance (14:53)  _(vidéo z3On-N6vQN8)_
 - Préférer des horizons de temps plus longs (4 heures) pour réduire le bruit par rapport aux 5 premières minutes.  _(vidéo zHDqZIouiZA)_
 - Le Connors RSI réagit très vite aux petits retracements mais offre une performance globale plus faible que d'autres indicateurs de tendance comme le SuperTrend ou le MACD.  _(vidéo zd15MyNmVsA)_
 - Le score TR global est de 31.1 en marché très favorable (13ème position) et de 18.9 en marché défavorable.  _(vidéo zd15MyNmVsA)_
+- Comprendre que les ordres stop loss des traders particuliers servent de liquidité aux institutions (Big Banks) pour entrer sur le marché (02:14)  _(vidéo zlVX_2WWhBE)_
+- La patience et la bonne gestion du risque sont indispensables pour réussir le trading de breakouts (07:54)  _(vidéo zlVX_2WWhBE)_
 
-## Idees a tester (193)
+## Idees a tester (277)
 
 - Ajouter un filtre de volatilité comme l'ATR pour éliminer les faux signaux  _(vidéo --AkI5rmtg4)_
 - Combiner avec un indicateur de momentum  _(vidéo --AkI5rmtg4)_
 - Tester la stratégie de %B combinée avec la 200 EMA 100 fois pour voir la rentabilité.  _(vidéo -0FL0l6nk-w)_
+- Tester l'analyse par IA avec une vue multi-unités de temps (ex: 4h et 30m simultanés) pour évaluer si le taux de réussite dépasse 48 %.  _(vidéo -TyXUqMDdik)_
+- Automatiser l'envoi de captures graphiques via API vers un LLM multimodal avec exécution automatique d'ordres.  _(vidéo -TyXUqMDdik)_
+- Système de suivi de tendance Donchian basé sur les cassures de plus hauts et plus bas historiques  _(vidéo -Yt1hOfKrYY)_
+- Backtester toutes ses strategies pour connaitre le win rate reel  _(vidéo -glVKXwK0Vs)_
+- Creer une liste de controle (checklist) d'entree rigoureuse  _(vidéo -glVKXwK0Vs)_
 - Tester l'ajout d'une marge d'1x ATR sous le dernier plus bas pour le stop-loss au lieu d'un stop serré.  _(vidéo -rTKojF388M)_
 - Tester le croisement haussier MACD (12, 26, 9) sous la ligne zéro uniquement lorsque le cours est au-dessus d'une moyenne mobile de tendance.  _(vidéo -rTKojF388M)_
 - Combiner l'EMA 200, la MACD et des zones de support/résistance multi-temporelles avec un objectif fixe de 1.5  _(vidéo -sh8E8K0ghM)_
 - Combiner Zero Lag MACD avec RSI pour filtrer les faux signaux (02:20)  _(vidéo -uTHp4zwYxQ)_
 - Tester un reward/risk ratio de 0.1/1 pour obtenir un winrate très élevé (05:59)  _(vidéo -uTHp4zwYxQ)_
 - Utiliser la MM 200 sur les prix de clôture pour filtrer la tendance globale sur les unités journalières  _(vidéo 1Dt-5dEO7qA)_
+- Tester l'inversion des signaux (acheter sur pattern baissier et vendre sur pattern haussier dans un marché haussier) (02:00)  _(vidéo 1FvG-B0lh0g)_
 - 01:29 - Combiner RSI et Supertrend en modifiant la stratégie pour utiliser le Supertrend comme filtre de tendance au lieu d'une moyenne mobile de 200 périodes.  _(vidéo 1eRYKQYRUro)_
 - Tester systématiquement le placement du TP au-dessus du plus haut récent plutôt qu'en dessous pour les stratégies de suivi de tendance sur le S&P 500 en Daily.  _(vidéo 1n6wAQFnU-4)_
 - Combiner le ZigZag avec des zones de support/résistance classiques plutôt que Fibonacci  _(vidéo 26s8e-92AzY)_
 - Tester la stratégie MACD + EMA 200 sur d'autres cryptomonnaies à forte liquidité (ETH, SOL).  _(vidéo 2NI44nAh3co)_
 - Filtrer les ranges avec un indicateur de volatilité ou de force de tendance comme l'ADX.  _(vidéo 2NI44nAh3co)_
+- Quantifier le taux de slippage maximal historique des stop-loss en swing trading sur indice vs actions individuelles.  _(vidéo 3lo5H8WWskU)_
 - Utiliser l'outil de Fibonacci uniquement pour mesurer le pourcentage de pullback visuellement, et non pour exécuter des trades (03:02)  _(vidéo 3tukchKXQLc)_
 - Confirmer chaque cassure de ligne de tendance ou de pullback par une augmentation significative du volume.  _(vidéo 443kYoDDd1k)_
 - Valider les figures en chandeliers (comme l'engouffrement) en comparant le volume des bougies opposées.  _(vidéo 443kYoDDd1k)_
 - Tester le Connor's RSI avec d'autres filtres de tendance ou différents niveaux de surachat/survente  _(vidéo 4QRMfBcWGe0)_
 - Tester la Martingale avec un risque initial plus faible (ex: 0.1%) pour voir si cela réduit le risque de ruine  _(vidéo 4RLS7xKWGEY)_
 - Combiner RSI, EMA 200 et Ichimoku Cloud pour augmenter le taux de réussite des stratégies de suivi de tendance.  _(vidéo 4SslOXhsn6Q)_
+- Utiliser la 200 EMA pour filtrer la tendance sur les paires majeures  _(vidéo 5Hrgdv81kiw)_
+- Combiner MACD avec la lecture des supports et resistances en multi-timeframe  _(vidéo 5Hrgdv81kiw)_
 - Tester des stratégies qui donnent des signaux en fin de repli (pullback) plutôt qu'aux sommets des swings (01:58)  _(vidéo 5Iz8YQuQ_E4)_
+- Comparer le compounding fixe à 10% avec le compounding après chaque trade  _(vidéo 5Uu1p3tB4p8)_
+- Simuler l'impact du winrate sur la méthode de compound  _(vidéo 5Uu1p3tB4p8)_
+- Ajouter un filtre de tendance multi-timeframes basé sur plusieurs unités de temps pour filtrer les faux signaux MACD  _(vidéo 5l1cxfF0H7Q)_
+- Tester l'impact de la journalisation des trades sur la performance à long terme.  _(vidéo 5ztE1s1QrZE)_
+- Comparer les résultats entre le trading sur les indices boursiers et le day trading sur les petites unités de temps.  _(vidéo 5ztE1s1QrZE)_
+- Candle trailing stop-loss technique on trending markets  _(vidéo 65EjO2MGz-U)_
+- ATR indicator stop-loss trailing on noisy markets  _(vidéo 65EjO2MGz-U)_
+- Partial profit taking at 1:1 risk ratio with breakeven stop adjustment  _(vidéo 65EjO2MGz-U)_
 - Filtrer les signaux MACD en vérifiant que la pente de l'EMA 200 n'est pas plate  _(vidéo 6DE_eEMfOP8)_
+- Comparer les résultats de trading avec et sans filtre de suivi de tendance.  _(vidéo 6d-MoXFsphg)_
+- Tester la réduction progressive de la taille du lot après chaque trade perdant.  _(vidéo 6d-MoXFsphg)_
+- Adapter l'unité de temps de 1min/15min à 4h/1D pour réduire le temps passé devant les graphiques  _(vidéo 6kk3Gvs0OIU)_
+- Créer une liste de 5 à 10 stratégies différentes correspondant à différentes conditions de marché  _(vidéo 6kk3Gvs0OIU)_
+- Vérifier les actualités fondamentales (news) avant d'appliquer une stratégie technique  _(vidéo 6kk3Gvs0OIU)_
 - Tester la stratégie 200 SMA + MACD avec un ratio 1.5:1 sur indices et devises en daily et 1h  _(vidéo 6o6mwZ0rPaY)_
 - Tester un trailing stop basé sur l'ATR au lieu d'un TP fixe lors des tendances fortes  _(vidéo 6o6mwZ0rPaY)_
 - null  _(vidéo 7-Ntn-5cw1U)_
 - Utiliser l'EMA 200 comme filtre de tendance pour éviter les marchés sans direction  _(vidéo 7dDdpL-byeI)_
 - Tester l'indicateur Beep Boop avec un ratio de 0.5/1 combiné au filtre de tendance de la moyenne mobile  _(vidéo 7lWMAe8P4N0)_
 - Créer un bot ou script pour automatiser la pose des ordres déclenchés par ATR juste avant la news CPI.  _(vidéo 7mXUy5NOJEo)_
+- Tester l'avalement haussier et baissier combiné avec des supports/résistances sur 65 ans de données (01:04)  _(vidéo 7u7lgWolC6M)_
 - Créer une stratégie purement acheteuse (long-only) sur QQQ ou SPY en 4h ou 1D avec croisement Supertrend ou MACD, et mesurer l'impact comparé au même setup en short.  _(vidéo 84vNytBORN8)_
+- Coder un robot de trading qui réagit aux pertes en augmentant la taille des positions et tester l'impact de l'ajout d'un filtre de tendance EMA 50  _(vidéo 87h2i57FFSY)_
 - Combiner l'Alligator avec l'indicateur MACD ou l'Ichimoku Cloud pour confirmer les signaux de tendance.  _(vidéo 8A0yF3OPeWE)_
 - Tester la stratégie sur d'autres actifs financiers avec une forte liquidité  _(vidéo 8BCsRau0d1o)_
 - Comparer l'automatisation par bot d'Ichimoku avec filtrage multi-timeframe 1D vs sans filtrage.  _(vidéo 8DY59qAj2ZA)_
 - Ajouter un filtre temporel ou un nombre minimal de bougies entre deux signaux pour éviter les entrées consécutives trop rapprochées.  _(vidéo 8_QWC2KzRUA)_
+- Privilégier les trades sur retest de cassure de support/résistance plutôt que sur la cassure directe  _(vidéo 9IzooO8323M)_
+- Ajuster la période (timeframe) en fonction de la volatilité du marché (ex: passer aux unités longues lors des krachs).  _(vidéo 9KY7lmMsVMs)_
 - Ajouter l'ATR à la distance du stop-loss pour absorber le bruit de marché  _(vidéo A0J9ThN0YGo)_
 - Combiner les moyennes mobiles EMA 9/21/200 pour le filtrage de tendance  _(vidéo A0J9ThN0YGo)_
 - Utiliser les canaux de Donchian et MACD histogram pour les retournements de tendance  _(vidéo A0J9ThN0YGo)_
 - Tester les niveaux de surachat/survente à 90/10 au lieu de 80/20 pour réduire les faux signaux (06:12)  _(vidéo A0uPiLtLTIA)_
 - Utiliser l'indicateur ATR pour affiner la taille du stop loss (07:11)  _(vidéo A3xnEIAXvvE)_
+- Créer une stratégie basée sur la DEMA et la tester 100 fois  _(vidéo AcsEPgD64cA)_
 - Simuler les courbes d'équité en réduisant le risque par trade de 1% à 0,1% ou 0,25% lors de la phase de test d'une nouvelle stratégie.  _(vidéo AwLyX1ZbOhE)_
 - Calculer le Max Drawdown théorique d'une stratégie selon différentes tailles de risque (0,1%, 0,5%, 1%, 2%) via simulation Monte Carlo.  _(vidéo AwLyX1ZbOhE)_
 - Utiliser la 9 EMA Daily pour filtrer l'accès aux stratégies de suivi de tendance en 30 minutes  _(vidéo B7jrlVeis6k)_
+- Tester un bot qui prend des trades uniquement dans le sens de la tendance globale sur plusieurs unités de temps (04:40)  _(vidéo BIGVu71IT1w)_
+- Combiner le suivi de tendance avec une gestion du risque stricte de moins de 1% par trade (05:52)  _(vidéo BIGVu71IT1w)_
 - Tester une sortie en trailing stop basée directement sur la ligne du SuperTrend plutôt qu'un R:R fixe à 1.5.  _(vidéo BnOo3BbtPRo)_
 - Ajouter un filtre ADX supérieur à 20 ou 25 pour éliminer automatiquement les périodes de range sans nécessiter de jugement visuel sur le Daily.  _(vidéo BnOo3BbtPRo)_
 - Combiner l'englobant haussier avec l'indicateur Alligator ou des zones de support/résistance  _(vidéo CHZjILOv_Mo)_
 - Vérifier si le volume de la bougie englobante est supérieur à la moyenne et si le chandelier englobe également la mèche de la bougie précédente  _(vidéo CHZjILOv_Mo)_
 - Créer une application ou utiliser un carnet avec des questions conditionnelles basées sur les règles de la stratégie  _(vidéo CRY6p13okSw)_
+- Tester la stratégie de croisement EMA 9 et EMA 21 avec un stop-loss strict et un objectif de 1% sur le Forex journalier  _(vidéo E62-o3OXBEQ)_
 - Utiliser d'autres indicateurs pour confirmer les signaux d'entrée de la Golden Cross (05:22)  _(vidéo EAMe9As-0z4)_
 - Utiliser l'indicateur ATR Trailing Stop pour suivre les tendances (05:22)  _(vidéo EaY0-i8jiT4)_
 - Test de l'opposé de sa stratégie pour vérifier l'existence d'un avantage statistique (06:57)  _(vidéo FFM8DARRB0g)_
 - Combiner le Chaikin Oscillator avec l'indicateur Alligator pour filtrer les périodes de range  _(vidéo FGZVQwR9SuQ)_
+- Tester l'inversion d'une stratégie en inversant également les distances de Stop Loss et Take Profit (inverser l'asymétrie du R:R).  _(vidéo Fwr0p31Hezs)_
 - Combiner le Supertrend avec d'autres indicateurs de momentum  _(vidéo GKNVmb82IfE)_
 - Combiner des indicateurs de momentum avec des filtres de tendance de long terme.  _(vidéo GVw0Rl8VHws)_
 - Utiliser les graphiques Renko pour identifier rapidement les zones de support et de résistance en raison de leur clarté (06:14)  _(vidéo Gl6EeXZ7sWE)_
@@ -2639,16 +3725,27 @@
 - Combiner Ichimoku Cloud avec d'autres indicateurs de momentum  _(vidéo IJRtkbH5dQo)_
 - Tester le ratio 1,5:1 vs 2:1 sur différents actifs  _(vidéo IpSlHWMGgY4)_
 - Définir une règle quantitative pour identifier un 'marché mauvais' afin d'arrêter de trader  _(vidéo IpSlHWMGgY4)_
+- Tester l'utilisation systématique de stop-losses et de take-profits basés sur un échantillon de 100 trades minimum.  _(vidéo JRwq7ITnXsU)_
+- Mettre en place une checklist stricte pour éliminer les biais comportementaux avant chaque prise de position.  _(vidéo JRwq7ITnXsU)_
 - Utiliser le Fisher Transform uniquement pour confirmer des retournements sur les supports et résistances majeurs lorsque la tendance est claire (02:05)  _(vidéo KrvABN4uifY)_
 - Tester l'ajout d'une condition d'écart minimal entre le prix et l'EMA 200 pour valider un signal de suivi de tendance  _(vidéo L4VDtcIWG-E)_
 - Tester un filtre d'alignement de tendance : interdire tout achat en 5m/15m si la clôture est sous l'EMA 200 sur 1h et 4h  _(vidéo L4VDtcIWG-E)_
 - Tester un filtre de bougies consécutives : exiger au moins 2 ou 3 bougies de même couleur dans la direction du trade avant de valider le signal  _(vidéo L4VDtcIWG-E)_
 - Tester l'arrêt temporaire du trading (circuit breaker) si la performance sur les 20 derniers trades dévie de plus de 2 écarts-types sous la moyenne historique  _(vidéo L4VDtcIWG-E)_
+- Lancer le robot MACD pendant une semaine entière avec un filtrage horaire strict pour éviter les heures de mauvais spreads [09:52]  _(vidéo LTkG2L1LEqY)_
 - 02:16 - Use a trading checklist with specific entry rules before taking any trade.  _(vidéo LXsBXNXaum4)_
+- Tester l'inversion d'autres indicateurs de tendance  _(vidéo L_g9-BK1d5M)_
+- Tester l'augmentation du nombre de trades par jour (1 à 3 trades)  _(vidéo M66nSSD_wa8)_
+- Tester l'augmentation du risque par trade de 1% à 2%  _(vidéo M66nSSD_wa8)_
+- Tester la méthode de composition Turtle (risque en % du solde courant)  _(vidéo M66nSSD_wa8)_
 - Automatiser le placement des ordres d'achat/vente à intervalles fixes basés sur l'ATR  _(vidéo MLM9gC4-5AA)_
 - Tester le challenge avec un taux de réussite de 60% et un ratio 1.3:1 sur 1000 bots (05:57)  _(vidéo MUqW9zzeHro)_
 - Tester le challenge avec un taux de réussite abaissé à 50% pour voir l'impact sur les bots (08:38)  _(vidéo MUqW9zzeHro)_
+- Tester l'attente d'un retest de niveau horizontal combiné avec des figures de chandeliers  _(vidéo MXLKjnnUo8M)_
+- Tester l'impact de la réduction de la taille du stop-loss de 50% sur le taux de réussite  _(vidéo Miqh7kaTHFk)_
+- Tester l'attente d'un mouvement de 50% en sens inverse après un signal MACD (late entry)  _(vidéo Miqh7kaTHFk)_
 - Utiliser le Parabolic SAR comme trailing stop uniquement après le franchissement d'un premier niveau de profit (ex: 1:1 RR).  _(vidéo MrCWRS9npFE)_
+- Utiliser l'apparition d'une divergence RSI ou MACD pour sécuriser les profits d'une position ouverte (passer le stop à break-even ou fermer partiellement)  _(vidéo NFdGBExZJ2g)_
 - Stratégie de couverture (options) sur actions détenues à long terme  _(vidéo NdHGgmG1asM)_
 - Utilisation d'un ratio risque/récompense de 0.1/1 sur des supports horizontaux  _(vidéo NdHGgmG1asM)_
 - Combiner l'englobante baissière avec un indicateur de tendance comme l'EMA 200 pour filtrer les signaux (02:05)  _(vidéo OegZ_mwF55g)_
@@ -2660,22 +3757,32 @@
 - Tester l'ORB 15 minutes sur SPY et QQQ avec fermeture systématique à 15h30 (30 min avant clôture NYSE).  _(vidéo PsY0EqAq1IQ)_
 - Tester l'impact d'un trailing stop plutôt que d'une simple sortie en fin de journée.  _(vidéo PsY0EqAq1IQ)_
 - Restreindre ses entrées à un seul trade par jour pour forcer la sélectivité  _(vidéo PxsiNNmqY5Q)_
+- Entrer sur croisement MACD en confluence avec la EMA 200 (03:44)  _(vidéo QHTepj2orBo)_
+- Combiner l'analyse du price action avec des indicateurs pour filtrer les faux signaux en range  _(vidéo QHd8kiyikBs)_
 - Utiliser l'indicateur MACD sur les unités 15m, 10m ou 5m dans le sens de la tendance de l'EMA 200 en 30m  _(vidéo QKx8XZONwMI)_
 - Use MACD histogram divergence or shrinking bars as a filter for support/resistance breakout strategies  _(vidéo RzGIdibpo8Q)_
 - Tester le Vortex avec un filtre de volatilité (ex: ADX ou ATR) pour éliminer les périodes de Spam.  _(vidéo S_TF6tzU9js)_
+- Combiner l'indicateur et l'action des prix pour créer une stratégie de trading  _(vidéo SjwW-CZaCRA)_
 - Ajouter un filtre d'ADX pour éviter de trader l'Alligator quand le marché est sans tendance.  _(vidéo T3ToiAm5ibQ)_
 - Comparer le compounding ajusté à chaque trade vs ajusté de manière périodique.  _(vidéo T_lsTTMsaQM)_
 - Tester l'ajustement dynamique du risque en pourcentage du solde actuel (méthode Turtle)  _(vidéo Tam36YpbXpE)_
 - Tester la méthode par paliers de croissance de capital  _(vidéo Tam36YpbXpE)_
+- Appliquer un filtre horaire strict interdisant toute nouvelle entrée de momentum au-delà de 90 à 120 minutes après l'ouverture (ex: 9h30 à 11h00 EST).  _(vidéo Tf7yLUdPZuU)_
 - Tester la stratégie de Trend Breakout en marché réel (live) pour valider la faisabilité des entrées sur bougie en cours.  _(vidéo TkqqeCB-CZE)_
 - Tester la stratégie des Canaux de Donchian combinée avec un filtre de volatilité (ex: ADX ou ATR) pour éliminer les faux signaux en marché latéral.  _(vidéo UKUTDpjFq1k)_
+- Acheter près d'un support et vendre près d'une résistance après fusion des zones proches (03:30)  _(vidéo UrSc9L0Y58c)_
 - Combinaison de l'outil Rectangle pour la détection de zone S/R avec l'outil Position Longue/Courte pour la prise de décision de trade au touché de la zone  _(vidéo V269fpnDmO8)_
+- Filtrer toute stratégie de tendance sur UT inférieure en vérifiant que l'UT journalière n'est pas en consolidation ou comprise dans un range majeur.  _(vidéo V8vk0mS7u3A)_
+- Tester la différence de win rate d'un croisement/rebond 9 EMA en marché directionnel vs marché en range.  _(vidéo V8vk0mS7u3A)_
 - Utiliser les stratégies MACD basées sur le croisement de la ligne zéro ou du signal avec le PPO pour trader sur n'importe quel marché sans se soucier de l'échelle de prix  _(vidéo VfwsAhlIyJA)_
 - Tester la stratégie avec différents ratios risque/récompense  _(vidéo Vh29d2mnVeo)_
 - Tester la stratégie de base Parabolic SAR 100 fois pour connaître son véritable taux de réussite (00:32)  _(vidéo WGwNe_Z3grA)_
 - Tester la stratégie Fisher Transform 100 fois pour évaluer son taux de réussite  _(vidéo WYlzvMhrVsA)_
+- Tester le placement du stop loss à 50% de la distance du pullback  _(vidéo Wb96Gv2Epko)_
+- Utiliser le MACD comme signal de sortie pour prolonger la tendance  _(vidéo Wb96Gv2Epko)_
 - Tester la stratégie VWAP bounce spécifiquement durant la première heure d'ouverture des marchés US.  _(vidéo WbCgW9l-9mQ)_
 - Calculer le rendement net de frais d'une stratégie de cassure sur 5m vs 4h.  _(vidéo WbCgW9l-9mQ)_
+- Stratégie de Fibonacci modifiée avec niveaux négatifs pour étendre les objectifs de profit dans les tendances fortes.  _(vidéo Wv-sURlOdkY)_
 - Tester l'utilisation du Parabolic SAR uniquement comme suiveur de tendance (Trailing Stop) plutôt que comme signal d'entrée.  _(vidéo WxpYH4CmQ1U)_
 - Tester l'indicateur sur d'autres paires de devises ou actifs  _(vidéo X2Al4ymrNb0)_
 - Ajuster les périodes de l'EMA pour optimiser les entrées  _(vidéo X2Al4ymrNb0)_
@@ -2684,7 +3791,9 @@
 - Utiliser le graphique Renko pour repérer automatiquement les zones de support/résistance, puis basculer sur les bougies japonaises pour exécuter le trade.  _(vidéo Xe2f4BbyoDU)_
 - Utiliser les bougies de volume pour valider les cassures (breakouts) de niveaux majeurs.  _(vidéo Xe2f4BbyoDU)_
 - Combiner le Fractal avec d'autres filtres de tendance comme le Supertrend ou le MACD à la place de l'Alligator.  _(vidéo XndJWHeFr_U)_
+- Vérifier sur compte démo qu'il est quasiment impossible de vider son compte en respectant la règle des 1% de risque par trade et un RR de 1:1 ou 1.5:1, même avec des entrées tirées au sort.  _(vidéo Y48YjIJL-C0)_
 - Tester ses indicateurs favoris via l'application mobile Trading Rush BackTester  _(vidéo YfyEnFfAyfA)_
+- Utiliser le pullback après une cassure de niveau (04:58)  _(vidéo YhtsOUBSyCM)_
 - Comparer les performances des stratégies avec stop loss et take profit par rapport au trading sans stop loss  _(vidéo Z0FPCus02pU)_
 - Tester des stratégies sur un petit compte pour limiter les risques psychologiques  _(vidéo ZKJeoHdCzbA)_
 - Combiner trading actif et investissement long terme  _(vidéo ZKJeoHdCzbA)_
@@ -2714,6 +3823,8 @@
 - Ajouter un filtre de distance minimale entre deux entrées consécutives pour éviter le surtrading (anti-spam).  _(vidéo dJWMTrg9Vok)_
 - Tester un trailing stop basé sur le Parabolic SAR au lieu d'un TP fixe à 1.5R.  _(vidéo dJWMTrg9Vok)_
 - Comparer les performances d'une stratégie de suivi de tendance vs une stratégie de retournement sur 100 trades.  _(vidéo dNVl59shRNc)_
+- Utiliser la divergence de volume pour confirmer les retournements sur niveaux de support/résistance.  _(vidéo duPbac_fs4k)_
+- Filtrer les faux breakouts en exigeant un volume supérieur à la moyenne lors de la cassure d'un range.  _(vidéo duPbac_fs4k)_
 - Combiner le croisement de la ligne zéro du CMO avec un indicateur de tendance pour filtrer les faux signaux.  _(vidéo dunFrzwhLik)_
 - Tester l'achat lors d'un repli sous la moyenne mobile des 20 derniers jours dans une tendance haussière.  _(vidéo e3-dmG6EW5Y)_
 - Tester une stratégie de mean reversion lorsque le prix s'écarte de son prix moyen sur N périodes.  _(vidéo e3-dmG6EW5Y)_
@@ -2723,14 +3834,21 @@
 - Tester le VWAP combiné avec des motifs de chandeliers japonais (05:40)  _(vidéo eGb2wBfPVRA)_
 - Combiner Aroon avec d'autres indicateurs de momentum pour confirmer les entrées.  _(vidéo e_sIKV_xA4s)_
 - Ajouter une moyenne mobile pour filtrer les faux signaux des fractales (03:41)  _(vidéo f5ZW47Wlaek)_
+- Tester différentes stratégies sur les plateformes de trading pour évaluer leur rentabilité réelle  _(vidéo fjvnQeMOMzo)_
 - Tester une stratégie de suivi de tendance basée sur le McGinley Dynamic sur le graphique journalier (1D) en comparant avec un double EMA.  _(vidéo g3lgW2itn1E)_
 - Comparer les performances d'un golden cross TEMA avec stop sur moyenne mobile versus stop sur pullback (00:54)  _(vidéo guVSb-gYyzs)_
 - Combiner STC avec 200 EMA pour filtrer les faux signaux  _(vidéo hZGU7TbcmkQ)_
 - Tester la stratégie TEMA 100 fois pour voir ses performances par rapport au weighted moving average (03:30)  _(vidéo i22zVKbEPLs)_
+- Tester MACD avec un filtre de ligne zéro sur d'autres timeframes en range  _(vidéo i44dzTIuSkg)_
 - Tester des stratégies simples compréhensibles par tous avec un ratio risque/récompense de 1.5:1 sur des unités de temps élevées  _(vidéo iHhH-U4En6s)_
 - Utiliser un trailing stop basé sur les bandes du canal de Donchian  _(vidéo icYe2SS3-4M)_
 - Filtrer les trades longs uniquement si la valeur K de la Stochastique est inférieure à 80 (06:46).  _(vidéo ifekTKhtCKU)_
 - Filtrer les trades courts uniquement si la valeur K de la Stochastique est supérieure à 20 (06:54).  _(vidéo ifekTKhtCKU)_
+- Entrée sur rebond de support/résistance confirmé par une bougie Heikin-Ashi directionnelle (03:16)  _(vidéo iv4YXmPhVYM)_
+- Entrée croisée MACD + confirmation Heikin-Ashi (04:09)  _(vidéo iv4YXmPhVYM)_
+- Implémenter une règle d'arrêt journalier basée sur un nombre de trades perdants consécutifs (01:21)  _(vidéo jK4PdmsWo8s)_
+- Automatiser le déplacement du stop-loss à break-even après x bougies sans mouvement ou dès l'apparition d'un range  _(vidéo jW1HQKr-yvw)_
+- Déclencher des prises de profits partielles de 50% dès qu'un range est détecté  _(vidéo jW1HQKr-yvw)_
 - Tester la cassure de trendline de pullback (Flag pattern) dans le sens de la tendance principale.  _(vidéo jY5D8gcaBW8)_
 - Comparer les performances des entrées sur rebond en range vs cassure après retest.  _(vidéo jY5D8gcaBW8)_
 - Entrer en position short sur un order block (zone de résistance) dans un marché en tendance haussière ou baissière après identification de la structure  _(vidéo k0we79y0CjI)_
@@ -2744,8 +3862,14 @@
 - Combiner la Golden Cross avec un filtre de confirmation de momentum (RSI ou MACD).  _(vidéo m_vjGoT5cJs)_
 - Tester la stratégie sur d'autres unités de temps (1h, 4h, 1d)  _(vidéo nmffSjdZbWQ)_
 - Tester avec d'autres indicateurs de tendance que l'EMA 200  _(vidéo nmffSjdZbWQ)_
+- Entrer en position uniquement pendant les heures de chevauchement Londres-New York (08:00 - 12:00 EST)  _(vidéo oA87v0km_NQ)_
+- Utiliser l'ATR pour dynamiser le placement du stop loss lors du changement de session  _(vidéo oA87v0km_NQ)_
 - Tester des stratégies de support/résistance sur d'autres horizons de temps ou marchés (02:07)  _(vidéo oKIw9e74bLI)_
+- Tester MACD crossover avec 200 EMA en forex  _(vidéo oa-IMY89OE4)_
+- Tester Parabolic SAR sur différentes unités de temps  _(vidéo oa-IMY89OE4)_
+- Tester MACD Zero Lag avec confirmation de tendance  _(vidéo oa-IMY89OE4)_
 - Ajouter d'autres indicateurs pour filtrer les faux signaux en range (ex: ADX, RSI)  _(vidéo pQCv_Jna0Bk)_
+- Augmenter progressivement le risque uniquement après des gains validés et en respectant une stratégie rigoureuse  _(vidéo puqXNdW9QqA)_
 - Tester si accorder une tolérance de +/- 1 an autour des dates théoriques de Benner améliore significativement le taux de réussite.  _(vidéo qv-lJwZFDPc)_
 - Ajouter un filtre de tendance pour éviter les faux signaux du TRIX  _(vidéo qzHUx8L0X1k)_
 - Combiner MACD et Alligator sur des unités de temps différentes  _(vidéo r02ke40pCh0)_
@@ -2753,9 +3877,15 @@
 - Tester le RVI combiné avec une moyenne mobile pour filtrer la tendance globale.  _(vidéo r8STcH_XnfE)_
 - Remplacer l'EMA 200 par une EMA 50 pour filtrer les faux signaux du MACD Zero-Lag.  _(vidéo rtkBd9PXg9I)_
 - Comparer les performances sur 100 à 200 trades avec différents types de moyennes mobiles.  _(vidéo rtkBd9PXg9I)_
+- Tester systématiquement l'ajout d'une marge ATR (0.5x ou 1x ATR) sous les swing lows par rapport à un stop collé au plus bas.  _(vidéo ry6w8A4fUVQ)_
+- Comparer les performances d'un stop sous swing low vs trailing stop bougie par bougie lors de phases de breakout de momentum.  _(vidéo ry6w8A4fUVQ)_
 - Tester la stratégie sur 100 trades pour trouver son taux de réussite (02:54)  _(vidéo sftRqlaYVMA)_
 - Combiner le croisement EMA 9/21 avec l'indicateur ATR pour identifier les ranges  _(vidéo sm4CHgiNiog)_
 - Combiner l'indicateur TR Choppy Market avec n'importe quelle stratégie de suivi de tendance pour filtrer les faux signaux  _(vidéo t0deK4Omx6A)_
+- Comparer les rapports risque/rendement sur d'autres indicateurs de tendance  _(vidéo tWK6nOPBAyY)_
+- Tester l'impact de différents ratios risque/récompense sur la probabilité de drawdown et de perte totale du compte  _(vidéo u7QaGRe27e0)_
+- Tester la stratégie de support et résistance horizontale avec un ratio 1:1  _(vidéo u7QaGRe27e0)_
+- Investir plus agressivement quand l'indice baisse de plus de 30% par rapport à son plus haut historique.  _(vidéo u99mo-5EraI)_
 - Combiner RSI, ADX et EMA 200 pour trader dans le sens de la tendance  _(vidéo uSkGE0ujyn4)_
 - Tester MACD Zero Lag avec d'autres filtres de tendance (07:54)  _(vidéo uXWAEoYUD5k)_
 - Tester le taux de réussite du retest sur cassure de ligne de tendance en tendance haussière.  _(vidéo uyQla3Fbgn8)_
@@ -2763,16 +3893,30 @@
 - Tester le MACD avec un stop loss basé sur l'ATR sur différentes paires de devises (04:10)  _(vidéo vq0mtlJNJMg)_
 - Tester le PPO avec d'autres réglages ou filtres de tendance  _(vidéo wFawEQ60Dx4)_
 - Utiliser EMA 200 comme filtre de tendance long terme et placer le stop loss en dessous  _(vidéo we9et0xmmVY)_
+- Appliquer le compoundage 'tortue' (1% ou 2% du capital actuel) sur des stratégies à bon winrate  _(vidéo wteS1hxZRBg)_
+- Doubler le nombre de trades pris par semaine ou doubler l'horizon temporel pour amplifier les profits  _(vidéo wteS1hxZRBg)_
+- Chercher à augmenter le taux de réussite de 1% via des zones de support/résistance  _(vidéo wteS1hxZRBg)_
 - Tester l'engulfing pattern sur 100 trades en combinant l'analyse multi-timeframe.  _(vidéo wvkn-wCQxis)_
+- Augmenter le capital du compte par paliers après chaque profit de 30% tout en augmentant la taille des positions de manière proportionnelle.  _(vidéo xC6Gr-OH444)_
+- Investir à long terme sur un indice boursier majeur en ignorant les drawdowns à court terme  _(vidéo xhH4D54DjtU)_
 - Tester la stratégie avec un filtre de tendance (ex: EMA 200) pour éviter les faux signaux en tendance.  _(vidéo yBjk9r9igcQ)_
 - Combiner les canaux de Keltner avec un filtre de tendance pour éviter les signaux en range  _(vidéo yV4u24rCMwQ)_
+- Tester des stratégies de trading combinées à un ratio reward/risk de 1.5/1 dans le sens de la tendance (07:08)  _(vidéo ywJbMaONTFg)_
+- Sélectionner les paires sur un timeframe supérieur non en range avant d'appliquer une stratégie de tendance (06:50)  _(vidéo z3On-N6vQN8)_
 - Trader l'EURUSD lors de la publication de l'inflation CPI US quand l'actual est différent du forecast  _(vidéo zHDqZIouiZA)_
 - Ajouter un deuxième filtre de momentum pour filtrer les faux rebonds du Connors RSI.  _(vidéo zd15MyNmVsA)_
+- Attendre un pullback après la cassure d'un support ou d'une résistance avant d'entrer en position (04:14)  _(vidéo zlVX_2WWhBE)_
+- Trader les cassures uniquement dans le sens de la tendance définie par la moyenne mobile 200 (06:26)  _(vidéo zlVX_2WWhBE)_
 
-## Exemples montres (214)
+## Exemples montres (324)
 
 - Exemple haussier : %B croise au-dessus de 100% avec le prix au-dessus de la 200 EMA.  _(vidéo -0FL0l6nk-w)_
 - Exemple baissier : %B croise en dessous de 0% avec le prix en dessous de la 200 EMA.  _(vidéo -0FL0l6nk-w)_
+- 00:13 : Graphique montrant une forte poussée parabolique haussière. L'IA identifie un épuisement de tendance et recommande une vente (Short) avec stop au-dessus du sommet.  _(vidéo -TyXUqMDdik)_
+- 01:28 : Graphique montrant un creux et le début d'une structure haussière (higher high, higher low). L'IA recommande un achat (Long) avec stop sous le creux récent.  _(vidéo -TyXUqMDdik)_
+- Compte de 10 000 $ avec une perte de 200 $ (2%) (02:11)  _(vidéo -Yt1hOfKrYY)_
+- Compte de 10 000 000 $ avec une perte de 200 000 $ (2%) (02:18)  _(vidéo -Yt1hOfKrYY)_
+- Exemple d'entree sur support avec pattern d'engulfing candlestick (02:35)  _(vidéo -glVKXwK0Vs)_
 - Exemple de croisement MACD sous le niveau zéro dans une tendance haussière (00:36 - 00:46)  _(vidéo -rTKojF388M)_
 - Exemple d'application du buffer ATR sur le stop-loss (01:05)  _(vidéo -rTKojF388M)_
 - Exemple de fausse cassure de range (03:20)  _(vidéo -rTKojF388M)_
@@ -2781,35 +3925,61 @@
 - Backtest Zero Lag MACD avant optimisation : 33% winrate (02:44)  _(vidéo -uTHp4zwYxQ)_
 - Backtest Zero Lag MACD après optimisation avec RSI 7 : 47% winrate (02:44)  _(vidéo -uTHp4zwYxQ)_
 - Crash boursier de 1987 (retour de 125.9% avec la stratégie de tendance et MM 200)  _(vidéo 1Dt-5dEO7qA)_
+- Backtest automatisé sur S&P 500 affichant des taux de réussite de 60.7% pour Bullish Engulfing et 45% pour Bearish Engulfing (00:59)  _(vidéo 1FvG-B0lh0g)_
 - 03:22 - Exemple d'achat avec RSI au-dessus de 70 et Supertrend haussier, stop loss sous le Supertrend.  _(vidéo 1eRYKQYRUro)_
 - 03:40 - Exemple de vente avec RSI en dessous de 30 et Supertrend baissier, stop loss au-dessus du Supertrend.  _(vidéo 1eRYKQYRUro)_
 - S&P 500 (1D) : plusieurs exemples de cassures nettes de résistances historiques où le marché continue de monter sans pullback significatif.  _(vidéo 1n6wAQFnU-4)_
 - Plusieurs exemples de tracés Fibonacci sur EUR/JPY 30m (05:40)  _(vidéo 26s8e-92AzY)_
 - Multiples exemples d'achats après repli sous l'EMA 200 avec croisement sous zéro qui repartent à la hausse.  _(vidéo 2NI44nAh3co)_
 - Multiples exemples de ventes en tendance baissière sous l'EMA 200 avec croisement au-dessus de zéro.  _(vidéo 2NI44nAh3co)_
+- 00:08 - Oracle Corporation (ORCL, 1D) : Gap haussier massif de plus de 30% suite aux résultats, entraînant une perte immense pour une position short engagée avant l'événement.  _(vidéo 3lo5H8WWskU)_
+- 01:05 - Graphique daily du S&P 500 montrant un gap baussier modéré suivi d'une reprise.  _(vidéo 3lo5H8WWskU)_
 - Pullback s'arrête au niveau 61.8% de Fibonacci sur le graphique journalier du S&P 500 (02:04)  _(vidéo 3tukchKXQLc)_
 - 100 trades testés automatiquement via l'application Trading Rush [04:16]  _(vidéo 4QRMfBcWGe0)_
 - Simulation de 1000 trades avec un taux de réussite de 55% (02:42)  _(vidéo 4RLS7xKWGEY)_
 - Simulation de 100 000 trades avec 100 bots (04:47)  _(vidéo 4RLS7xKWGEY)_
 - Exemples graphiques montrant des signaux d'achat au-dessus du nuage vert avec croisement RSI > 70  _(vidéo 4SslOXhsn6Q)_
 - Exemples graphiques montrant des signaux de vente en dessous du nuage rouge avec croisement RSI < 30  _(vidéo 4SslOXhsn6Q)_
+- EURUSD 15m (00:52)  _(vidéo 5Hrgdv81kiw)_
+- EURCHF 15m (01:48)  _(vidéo 5Hrgdv81kiw)_
+- USDJPY 4h (05:40)  _(vidéo 5Hrgdv81kiw)_
+- USDCAD 4h (06:23)  _(vidéo 5Hrgdv81kiw)_
 - 100 transactions testées avec un taux de réussite final de 38% (02:16)  _(vidéo 5Iz8YQuQ_E4)_
+- Test 1 avec winrate 30%, 1000 trades : Compte sans réduction de position détruit, compte avec réduction de position conserve 40% du capital (05:18)  _(vidéo 5Uu1p3tB4p8)_
+- Jour 1 : Bot sans filtre = 64% win rate, Bot avec filtre = 75% win rate (00:51)  _(vidéo 5l1cxfF0H7Q)_
+- Jour 2 : Bot sans filtre = 58% win rate / -$6717, Bot avec filtre = 64% win rate / -$2718 (01:04)  _(vidéo 5l1cxfF0H7Q)_
+- Jour 3 : Bot sans filtre = -$10000, Bot avec filtre = -$3622 (02:30)  _(vidéo 5l1cxfF0H7Q)_
+- Jour 4 : Bot sans filtre = -$16009, Bot avec filtre = +$1679 (02:48)  _(vidéo 5l1cxfF0H7Q)_
+- Jour 5 : Bot sans filtre = -$14978, Bot avec filtre = +$2500 (03:15)  _(vidéo 5l1cxfF0H7Q)_
+- Example 1: EUR/JPY 45m chart with candle trailing stop-loss resulting in 4.5:1 reward-to-risk ratio  _(vidéo 65EjO2MGz-U)_
+- Example 2: ATR indicator trailing stop-loss on the same entry, resulting in 4.2:1 reward-to-risk ratio  _(vidéo 65EjO2MGz-U)_
+- Example 3: Partial profit taking 25% at 1:1 RR with breakeven stop-loss and final target hit  _(vidéo 65EjO2MGz-U)_
 - Trade manqué sur 5 minutes car le prix a fait un grand mouvement sur la bougie de croisement MACD (02:08)  _(vidéo 6DE_eEMfOP8)_
+- 01:30 - Captures d'écran de tests sur 100 trades pour plusieurs indicateurs (Donchian, Aroon, MACD, etc.).  _(vidéo 6d-MoXFsphg)_
+- 02:20 - Comparaison entre 100 trades normaux et 100 trades opposés montrant des taux de réussite de 39% et 40% proches de l'équilibre.  _(vidéo 6d-MoXFsphg)_
 - 01:51 : Exemple d'achat sur S&P 500 en daily au-dessus de la SMA 200 lors d'un croisement MACD sous 0, sortie gagnante sur le Take Profit.  _(vidéo 6o6mwZ0rPaY)_
 - null  _(vidéo 7-Ntn-5cw1U)_
 - Exemples sur EUR/JPY en 30m  _(vidéo 7dDdpL-byeI)_
 - Backtest sur paire Forex avec 100 trades, 71 gagnants, 29 perdants, profit final 10632  _(vidéo 7lWMAe8P4N0)_
 - 03:12 - Trade gagnant avec ratio 6x supérieur à la perte  _(vidéo 7mXUy5NOJEo)_
 - 03:24 - Trade perdant dû au bruit de marché avant le mouvement directionnel  _(vidéo 7mXUy5NOJEo)_
+- Bullish Engulfing / Bearish Engulfing sur graphiques historiques S&P 500 (00:13)  _(vidéo 7u7lgWolC6M)_
 - Backtest MACD sur EUR/USD 5m : 104 trades, 33,65 % de victoires (00:59).  _(vidéo 84vNytBORN8)_
 - Backtest MACD sur EUR/USD 4h : 100 trades, 42 % de victoires (01:14).  _(vidéo 84vNytBORN8)_
 - Backtests complets montrant les tableaux comparatifs de médianes sur SPY, QQQ, AAPL, EURJPY, AUDJPY.  _(vidéo 84vNytBORN8)_
+- Test 1 sur AUD/USD en 1 minute : solde de départ 498,526.86 USD, solde final 497,773.86 USD (perte de 753 USD) [04:03, 05:16]  _(vidéo 87h2i57FFSY)_
+- Test 2 sur AUD/USD en 1 minute avec EMA 50 : solde de départ 498,701.86 USD, solde final 499,233.86 USD (gain de 532 USD) [06:44]  _(vidéo 87h2i57FFSY)_
 - Exemple de calcul de stop loss avec l'ATR (06:12)  _(vidéo 8A0yF3OPeWE)_
 - Plusieurs exemples de cassures et de rejets sur des graphiques S&P 500 et Nasdaq 100 (04:32)  _(vidéo 8BCsRau0d1o)_
 - 00:00 - Trade d'achat gagnant sur XAUUSD 30m.  _(vidéo 8DY59qAj2ZA)_
 - 01:27 - Configuration de signal d'achat sur XAUUSD 30m avec rebond sur la 200 EMA et croisement au-dessus du nuage vert.  _(vidéo 8DY59qAj2ZA)_
 - 01:56 - Configuration de signal de vente sur EURJPY 30m avec croisement en dessous du nuage rouge.  _(vidéo 8DY59qAj2ZA)_
 - 02:16 - Trade d'achat sur XAUUSD 30m lors d'une forte impulsion haussière franchissant la bande supérieure de Bollinger au-dessus de la 200 EMA.  _(vidéo 8_QWC2KzRUA)_
+- Trade avec risk/reward de 2 et taux de réussite tombant de 50% à 33% (00:27)  _(vidéo 9IzooO8323M)_
+- Exemple de faux breakout sur support/résistance (02:56)  _(vidéo 9IzooO8323M)_
+- Exemple de cassure de trendline en tant que ralentissement de pullback et non retournement (03:52)  _(vidéo 9IzooO8323M)_
+- 01:52: Un ordre de vente massif sur un support casse le support à la baisse.  _(vidéo 9KY7lmMsVMs)_
+- 07:32: Baisse du win-rate lors du krach de 2020 en raison de fondamentaux négatifs.  _(vidéo 9KY7lmMsVMs)_
 - Graphiques de prix en chandeliers japonais, graphiques de backtest avec courbes de capital (00:00 - 17:09)  _(vidéo A0J9ThN0YGo)_
 - Exemple d'achat modifié avec EMA 200 et Awesome Oscillator sur EUR/JPY 30m (03:44)  _(vidéo A3xnEIAXvvE)_
 - 00:43 : Compte initial de 150$. Perte de 50$ (33% du compte) en une série de trades consécutifs perdants en day trading.  _(vidéo AwLyX1ZbOhE)_
@@ -2817,15 +3987,23 @@
 - 02:44 : Dernier trade risquant les 50$ restants (tout ou rien), trade perdu en quelques minutes (compte à 0$, liquidation totale).  _(vidéo AwLyX1ZbOhE)_
 - 03:44 - Test en Bon Marché : 60% win rate (60 gagnés / 40 perdus), profit net important  _(vidéo B7jrlVeis6k)_
 - 05:04 - Test en Mauvais Marché : 32% win rate (32 gagnés / 68 perdus), perte du capital  _(vidéo B7jrlVeis6k)_
+- Trade sur EUR/USD, GBP/JPY, USD/JPY avec affichage des profits/pertes en pips et en dollars (02:04)  _(vidéo BIGVu71IT1w)_
+- Test de 100 trades aléatoires aboutissant à une perte nette de 26,06 $ (03:19)  _(vidéo BIGVu71IT1w)_
+- Test de 200 trades dans le sens de la tendance aboutissant à un gain de près de 2000 $ (09:25)  _(vidéo BIGVu71IT1w)_
 - Achat sur l'or (30m) au passage du SuperTrend au vert au-dessus de l'EMA 200, SL sur la ligne verte, TP atteint à 1.5R.  _(vidéo BnOo3BbtPRo)_
 - Vente sur l'or (30m) au passage du SuperTrend au rouge sous l'EMA 200, SL sur la ligne rouge, TP atteint à 1.5R.  _(vidéo BnOo3BbtPRo)_
 - Backtests multiples montrant des winrates variables selon les filtres (100% sur 1 trade, 80% sur 5 trades, 54% au total sur 100 trades)  _(vidéo CHZjILOv_Mo)_
 - Exemple de tendance haussière avec la 200 EMA et signaux d'achat (05:40)  _(vidéo CRY6p13okSw)_
+- Test sur 100 trades de paires forex en journalier (01:24)  _(vidéo E62-o3OXBEQ)_
+- Test sur le marché crypto avec un trade atteignant une perte non réalisée de 1489126% sans stop-loss (02:46)  _(vidéo E62-o3OXBEQ)_
 - Trade short sur AUD/USD : entrée à 1$, stop initial à 0.50$ au-dessus de la résistance, ATR = 0.30$, nouveau stop loss à 0.80$ (02:39)  _(vidéo EaY0-i8jiT4)_
 - Trade réel sur compte à 50$ sur USD/JPY : entrée sur résistance avec confirmation MACD, stop initial 0.132, ATR = 0.126, nouveau stop à 0.258, TP = 1:1 (03:36)  _(vidéo EaY0-i8jiT4)_
+- 10 exemples de graphiques présentés comme des configurations de trading classiques (range, cassure, tendance, MACD crossover, support/résistance) révélés comme du pur bruit aléatoire (01:56 à 02:59)  _(vidéo EgXtEiW9x1Y)_
 - Support et résistance sur S&P 500 (03:13)  _(vidéo FFM8DARRB0g)_
 - Trade d'achat EUR/JPY : entrée à la clôture de la bougie, stop sous le swing low, objectif 1.5x le risque (03:40)  _(vidéo FGZVQwR9SuQ)_
 - Trade de vente EUR/JPY : entrée à la clôture de la bougie, stop au-dessus du swing high, objectif 1.5x le risque (03:52)  _(vidéo FGZVQwR9SuQ)_
+- Backtest 1 (Marché haussier extrême) : 100 trades opposés -> 20 victoires, 80 pertes (Winrate 20%, solde en chute libre constante).  _(vidéo Fwr0p31Hezs)_
+- Backtest 2 (Marché choppy/mauvais) : 100 trades opposés -> 42 victoires, 58 pertes (Winrate 42%, solde oscillant en range sans profit net).  _(vidéo Fwr0p31Hezs)_
 - Graphiques de profit montrés pour chaque stratégie testée.  _(vidéo GVw0Rl8VHws)_
 - Comparaison EUR/USD 30 min chandelier vs Renko montrant un décalage sur le prix d'entrée (04:35)  _(vidéo Gl6EeXZ7sWE)_
 - Bill I : trade un double top sur un graphique 30 minutes dans une tendance haussière 4h -> Perte (03:20)  _(vidéo H1Wa5ilypVs)_
@@ -2839,17 +4017,38 @@
 - Trade gagnant sur EUR/JPY en unité 30 minutes avec un gain de 1.5R (03:26)  _(vidéo HypHqYSb5Fs)_
 - 100 trades exécutés dans l'application Trading Rush BackTester  _(vidéo IJRtkbH5dQo)_
 - Graphiques de backtest montrant des courbes de profit cumulé (00:20, 02:44)  _(vidéo IpSlHWMGgY4)_
+- Achat d'une action, prise de profit, puis le prix monte encore (regret d'avoir vendu trop tôt).  _(vidéo JRwq7ITnXsU)_
+- Trade perdant déclenchant le stop-loss, puis le prix repart dans le sens initial (stop-loss trop serré ou hindsight bias).  _(vidéo JRwq7ITnXsU)_
+- Achat d'une action sur la base de rumeurs sur Reddit (herd mentality / FOMO).  _(vidéo JRwq7ITnXsU)_
+- Flipping de pièce : obtenir 10 tails d'affilée n'augmente pas la probabilité d'avoir heads au 11ème (gambler's fallacy).  _(vidéo JRwq7ITnXsU)_
+- Garder une position perdante par ancrage sur le prix d'achat (anchoring bias).  _(vidéo JRwq7ITnXsU)_
+- Investir massivement dans une entreprise familière sans diversification (familiarity bias).  _(vidéo JRwq7ITnXsU)_
+- Vendre paniqué après une mauvaise nouvelle (availability heuristic).  _(vidéo JRwq7ITnXsU)_
+- Rester fidèle à une vieille stratégie inefficace par résistance au changement (status quo bias).  _(vidéo JRwq7ITnXsU)_
 - Exemple d'une tendance haussière avec creux et sommets réguliers par rapport à une tendance haussière hachée (choppy) générant de faux signaux  _(vidéo L4VDtcIWG-E)_
 - Exemple d'un pullback haussier en 15m qui s'est avéré être une simple correction d'une tendance baissière majeure en 4h  _(vidéo L4VDtcIWG-E)_
 - Relevés de backtest comparant 100 trades avec et sans filtre TR EMA (win rate passant de 45 % à 50 %)  _(vidéo L4VDtcIWG-E)_
 - Relevés comparant des séries de trades avec et sans indicateur de marché haché (win rate passant de 30 % à 41 %)  _(vidéo L4VDtcIWG-E)_
+- Trade 1 : USD/CAD, Perte de 200$ puis 400$ [00:37]  _(vidéo LTkG2L1LEqY)_
+- Trade sur AUD/USD : Perte de 500$ (mauvais timing de retournement) [00:48]  _(vidéo LTkG2L1LEqY)_
+- Trade sur AUD/JPY : Entrée en dehors des bonnes heures, perte de 515$ [03:25]  _(vidéo LTkG2L1LEqY)_
+- Trade sur GBP/JPY : Gain de 900$ à 1000$ (malgré un décalage de prix par le broker) [05:41]  _(vidéo LTkG2L1LEqY)_
+- Trades sur EUR/JPY en unité de temps 30 minutes  _(vidéo L_g9-BK1d5M)_
+- Graphiques de simulation montrant 1000 courbes de traders (best, worst, median/current median)  _(vidéo M66nSSD_wa8)_
+- Comparaison visuelle de la ligne médiane de chaque test (Baseline vs Test 2, Test 3, Test 4, Test 5, Test 6, Test 7, Test 8, Ultimate tests)  _(vidéo M66nSSD_wa8)_
 - Plusieurs trades de vente sur une tendance haussière (01:56)  _(vidéo MLM9gC4-5AA)_
 - Fermeture de trades en profit lors d'un retournement (04:04)  _(vidéo MLM9gC4-5AA)_
 - Tableau des 30 niveaux affiché de 20$ à 52 399.91$ (01:48)  _(vidéo MUqW9zzeHro)_
 - Tests sur 1000 bots avec un taux de réussite de 60% et 50% (05:57)  _(vidéo MUqW9zzeHro)_
+- 03:20 - Trade de Bill sur support EMA 200 avec effet de levier (résultat perdant en février 2020)  _(vidéo Miqh7kaTHFk)_
+- 03:25 - Trade d'Emma en position longue tardive avec effet de levier élevé (+300% en décembre 2021)  _(vidéo Miqh7kaTHFk)_
+- 06:12 - Backtest MACD sur Bitcoin avec 50% small SL (100 trades, 25% de winrate)  _(vidéo Miqh7kaTHFk)_
+- 06:21 - Backtest MACD sur Bitcoin avec 1.5:1 (100 trades, 62% de winrate)  _(vidéo Miqh7kaTHFk)_
 - 00:20 : Backtest 100 trades MACD objectif fixe 1.5:1 -> Winrate 62%, Profit +55%  _(vidéo MrCWRS9npFE)_
 - 02:18 : Backtest 100 trades MACD Trailing Stop SAR -> Winrate 46%, Profit +35%  _(vidéo MrCWRS9npFE)_
 - 02:40 : Comparaison stratégie RSI(2) -> Winrate 46%, Profit +15%  _(vidéo MrCWRS9npFE)_
+- Exemple de divergence négative sur graphique 4h EUR/USD avec RSI (01:08)  _(vidéo NFdGBExZJ2g)_
+- Exemple de divergence positive sur graphique 4h EUR/USD avec RSI (01:40)  _(vidéo NFdGBExZJ2g)_
 - Trade sur EUR/GBP avec support identifié, entrée longue, TP court (0.1%), SL large (1.0%)  _(vidéo NdHGgmG1asM)_
 - Gold Spot 30m : Trade d'achat RSI(14) rebondissant sur la zone 30 avec TP 1.5R atteint.  _(vidéo P3RCaNnPxO4)_
 - Gold Spot 30m : Trade MACD Zero Lag crossover sous zéro avec TP atteint.  _(vidéo P3RCaNnPxO4)_
@@ -2859,22 +4058,30 @@
 - Tableaux comparatifs sur SPY, QQQ, NI225, NIFTY montrant des résultats positifs  _(vidéo PsY0EqAq1IQ)_
 - Tableaux sur EURUSD, USDJPY, BTCUSD montrant des résultats négatifs  _(vidéo PsY0EqAq1IQ)_
 - Comparaison avec un pile ou face (entrées aléatoires) à 03:58 montrant des gains similaires dus à la sortie en fin de journée lors des crashs ou grosses hausses  _(vidéo PsY0EqAq1IQ)_
+- Support/résistance horizontal testé 100 fois avec 60% de réussite (00:08)  _(vidéo QHTepj2orBo)_
+- Croisement MACD près de la EMA 200 (03:44)  _(vidéo QHTepj2orBo)_
 - Example of a failed short trade due to trend weakness (01:25)  _(vidéo RzGIdibpo8Q)_
 - Example of a successful trade near a support area using histogram weakness (04:05)  _(vidéo RzGIdibpo8Q)_
 - 01:17 - Exemple d'achat sur Gold 30m : croisement VI+ au-dessus de VI-, prix au-dessus de la 200 EMA, Stop sous le point Parabolic SAR, objectif atteint à R:R 1.5.  _(vidéo S_TF6tzU9js)_
 - 01:58 - Exemple de vente sur Gold 30m : croisement VI- au-dessus de VI+, prix sous la 200 EMA, Stop au-dessus du Parabolic SAR, objectif atteint à R:R 1.5.  _(vidéo S_TF6tzU9js)_
+- Exemples de backtests avec des winrates affichés entre 35% et 62% sur le tableau Excel (01:10)  _(vidéo SjwW-CZaCRA)_
 - 01:43 - Exemple d'achat sur Gold 30m : Croisement Lips (verte) au-dessus de Jaw (bleue), bougie clôture au-dessus des lignes et de la SMA 200, SL sous l'Alligator, TP atteint à 1,5x le risque.  _(vidéo T3ToiAm5ibQ)_
 - 00:36 - Exemple Martingale : Trade 1 Perte (-$10), Trade 2 Perte (-$20), Trade 3 Perte (-$40), Trade 4 Gain (+$80, couvre toutes les pertes précédentes + $10 de profit).  _(vidéo T_lsTTMsaQM)_
 - 01:12 - Exemple Anti-Martingale : Trade 1 Gain (+$10), Trade 2 Gain (+$20), Trade 3 Perte (-$40, efface les gains précédents et remet le risque à $10).  _(vidéo T_lsTTMsaQM)_
 - Tableau de croissance de la règle du 1% de Janvier 2025 à Janvier 2027  _(vidéo Tam36YpbXpE)_
 - Tableau de la méthode par étapes avec des comptes de 10 000 $ à 16 900 $  _(vidéo Tam36YpbXpE)_
 - Graphiques de tests de bots pour la stratégie Martingale montrant des gains initiaux suivis d'un effondrement total  _(vidéo Tam36YpbXpE)_
+- Graphique de momentum intrajournalier combiné (médiane absolue de la variation du prix par 5 minutes).  _(vidéo Tf7yLUdPZuU)_
 - EUR/JPY 30m : Achat sur cassure de swing high au-dessus de l'EMA 200 (01:20).  _(vidéo TkqqeCB-CZE)_
 - EUR/JPY 30m : Vente sur cassure de swing low en dessous de l'EMA 200 (01:28).  _(vidéo TkqqeCB-CZE)_
 - 02:40 - Exemple de trade long gagnant déclenché après un plat du Donchian supérieur et un repli du Donchian inférieur.  _(vidéo UKUTDpjFq1k)_
 - 04:02 - Exemple de trade short gagnant en tendance baissière sous l'EMA 200.  _(vidéo UKUTDpjFq1k)_
 - 05:30 - Backtest de 100 trades en marché à forte tendance haussière (Winrate 60%).  _(vidéo UKUTDpjFq1k)_
 - 07:15 - Backtest de 100 trades en marché indécis/bruité (Winrate 30%).  _(vidéo UKUTDpjFq1k)_
+- Backtest de 100 trades : 63 gagnants, 37 perdants, 63% de winrate (03:16)  _(vidéo UrSc9L0Y58c)_
+- 00:08 Graphique de backtest de l'abonné sur EUR/USD en tendance simulée avec stop et take profit 1:1.  _(vidéo V8vk0mS7u3A)_
+- 00:16 EUR/USD en 1D montrant un faux démarrage haussier qui n'était qu'un swing dans un grand range.  _(vidéo V8vk0mS7u3A)_
+- 01:28 Rappel d'un test Trading Rush : stratégie v1 passant de 45% (bon marché) à 33% (mauvais marché), et v2 passant de 79% à 64%.  _(vidéo V8vk0mS7u3A)_
 - Deux graphiques en tendance baissière avec pullback montrant le PPO croisant au-dessus de 0 (02:06)  _(vidéo VfwsAhlIyJA)_
 - Plusieurs exemples de trades longs et courts montrés sur le backtester (01:48)  _(vidéo Vh29d2mnVeo)_
 - Trade d'achat filtré par EMA 200 avec entrée au retournement du SAR (04:40)  _(vidéo WGwNe_Z3grA)_
@@ -2883,8 +4090,11 @@
 - Vente en range basé sur la ligne zéro (03:00)  _(vidéo WYlzvMhrVsA)_
 - Achat en tendance avec filtre 200 EMA (03:36)  _(vidéo WYlzvMhrVsA)_
 - Vente en tendance avec filtre 200 EMA (03:48)  _(vidéo WYlzvMhrVsA)_
+- Trades de pullback sur Bitcoin avec déclenchement de stop loss sur gaps d'ouverture (00:54)  _(vidéo Wb96Gv2Epko)_
+- Trades comparatifs entre stop loss pullback, stop loss serré et sortie MACD (03:56)  _(vidéo Wb96Gv2Epko)_
 - Simulations comparatives de solde de compte (Trading Simulator) montrant la dégradation des comptes day trading en présence de frais et d'émotions.  _(vidéo WbCgW9l-9mQ)_
 - Trade de swing trading d'action présenté sur Discord/Patreon avec un gain de +145%.  _(vidéo WbCgW9l-9mQ)_
+- Trade haussier sur le Forex (EURUSD) avec la 200 EMA, 50 EMA, Fibonacci, MACD et croisement validé.  _(vidéo Wv-sURlOdkY)_
 - 01:24 - Exemple d'un trade d'achat avec Stop Loss sous le dot Parabolic SAR.  _(vidéo WxpYH4CmQ1U)_
 - 02:40 - Configuration idéale d'un trade long validé par Alligator, EMA 200 et SAR.  _(vidéo WxpYH4CmQ1U)_
 - 04:20 - Résultat du test en bon marché : 52% de victoires sur 100 trades.  _(vidéo WxpYH4CmQ1U)_
@@ -2894,6 +4104,7 @@
 - 03:20 - Résultat final 'Extreme Good Market' : 56 gagnés, 44 perdus.  _(vidéo XaMLtp-QqbQ)_
 - 04:52 - Résultat final 'Extreme Bad Market' : 36 gagnés, 64 perdus.  _(vidéo XaMLtp-QqbQ)_
 - 03:00 - Trade d'achat montré sur XAU/USD 30m : alignement haussier Alligator, creux fractal identifié, entrée à la clôture de la 2ème bougie après le creux, Stop Loss au creux fractal, Take Profit touché avec succès (RR 1.5).  _(vidéo XndJWHeFr_U)_
+- 01:33 - Test de 100 trades aléatoires sur EUR/JPY 30m : 43 gagnés, 57 perdus, Win Rate 43%, Profit +7.5% (solde initial 10 000, solde final 10 750).  _(vidéo Y48YjIJL-C0)_
 - Trade sur EUR/USD avec stop loss : perdu (-100$)  _(vidéo Z0FPCus02pU)_
 - Même trade sur EUR/USD sans stop loss : en profit final après 24h  _(vidéo Z0FPCus02pU)_
 - Trade sur GBP/USD avec stop loss et take profit : 150$  _(vidéo Z0FPCus02pU)_
@@ -2924,6 +4135,7 @@
 - 05:08 : Entrée prise proche du sommet d'un mouvement d'impulsion (style breakout)  _(vidéo dJWMTrg9Vok)_
 - 06:40 : Exemples de trades en marché difficile (Bad Market) avec alternance de pertes et gains  _(vidéo dJWMTrg9Vok)_
 - Plusieurs trades perdants au début (00:27), suivis de trades gagnants en fin de tendance (00:55)  _(vidéo dNVl59shRNc)_
+- Exemples graphiques sur EUR/JPY en timeframe 15m (00:31, 03:56, 04:28, 05:08, 06:20).  _(vidéo duPbac_fs4k)_
 - Comparaison visuelle de 6 signaux sur une tendance baissière (03:00).  _(vidéo dunFrzwhLik)_
 - Exemple de la Stratégie 3 : XYZ acheté à 10.00$ et vendu à 10.20$ simultanément, profit de 0.20$ (07:16).  _(vidéo e3-dmG6EW5Y)_
 - Trade sur GBP/USD avec le MACD et la moyenne mobile (00:09:20)  _(vidéo e4rIXV-AMsA)_
@@ -2939,8 +4151,12 @@
 - Backtest TEMA 2 (stop sur replis) avec 200 trades (01:56)  _(vidéo guVSb-gYyzs)_
 - 03:56 - Exemple trade long validé par EMA 200 et STC  _(vidéo hZGU7TbcmkQ)_
 - 04:12 - Exemple trade short validé par EMA 200 et STC  _(vidéo hZGU7TbcmkQ)_
+- Trades testés sur graphique journalier forex (03:52)  _(vidéo i44dzTIuSkg)_
 - Aroon trading strategy (01:10) avec break-even à 40% et ratio 1.5:1  _(vidéo iHhH-U4En6s)_
 - Trades gagnants et perdants affichés via l'application de backtesting Trading Rush  _(vidéo icYe2SS3-4M)_
+- Trade long avec prix évoluant en range puis cassure à la baisse touchant le stop-loss à break-even  _(vidéo jW1HQKr-yvw)_
+- Trade long avec prix rangeant et cassure à la hausse atteignant l'objectif  _(vidéo jW1HQKr-yvw)_
+- Prise de profits partiels (25%, 50% ou 75%) lors d'un range avec retournement près d'une résistance  _(vidéo jW1HQKr-yvw)_
 - Exemple de Head & Shoulders montrant la perte de contrôle des acheteurs.  _(vidéo jY5D8gcaBW8)_
 - Exemple de Triangle de compression de prix et cassure.  _(vidéo jY5D8gcaBW8)_
 - Exemple de Drapeau haussier (Bullish Flag) comme cassure de trendline de pullback.  _(vidéo jY5D8gcaBW8)_
@@ -2957,7 +4173,14 @@
 - Graphiques de backtest montrant l'enchaînement de victoires et de pertes selon les conditions de marché avec l'application Trading Rush BackTester.  _(vidéo m_vjGoT5cJs)_
 - Plusieurs trades gagnants montrés sur le graphique Euro/JPY 30m avec des zones de profit en vert et de perte en rouge (02:47, 04:16)  _(vidéo nmffSjdZbWQ)_
 - 100 trades testés sur le backtester Trading Rush (01:22)  _(vidéo oKIw9e74bLI)_
+- Test MACD sur 1 min, 5 min, 10 min, 15 min, 30 min avec 500 trades au total (06:25)  _(vidéo oa-IMY89OE4)_
+- Test Parabolic SAR avec 100 trades par unité de temps (10:44)  _(vidéo oa-IMY89OE4)_
+- Test MACD Zero Lag avec 100 trades par unité de temps (11:56)  _(vidéo oa-IMY89OE4)_
 - 100 tests backtestés avec un taux de réussite final de 45%  _(vidéo pQCv_Jna0Bk)_
+- Compte de 10 à 15$ monté à plus de 100% de profit (00:48)  _(vidéo puqXNdW9QqA)_
+- Série de pertes avec risque de 50$ sur un compte de 150$ menant à la perte totale (01:00)  _(vidéo puqXNdW9QqA)_
+- Série de trades perdants sur petites unités de temps avec violation des règles de fin de journée (03:12)  _(vidéo puqXNdW9QqA)_
+- Perte de 20% du compte en quelques minutes suite à une news et à l'absence de stop loss (04:44)  _(vidéo puqXNdW9QqA)_
 - 01:43 - Prédictions d'années de panique (Ligne A) : 1/6 réussie (1989 valide, 1927, 1945, 1965, 2005, 2019 manquées).  _(vidéo qv-lJwZFDPc)_
 - 01:50 - Prédictions d'années d'achat à bas prix (Ligne C) : 6/12 réussies.  _(vidéo qv-lJwZFDPc)_
 - 01:56 - Analyse du cas de 2005 : le prix était plus bas que le sommet de 2000 mais en hausse depuis 2002, comptabilisé comme échec.  _(vidéo qv-lJwZFDPc)_
@@ -2966,9 +4189,14 @@
 - Variante 1 : 100 trades, 40 gagnants, 60 perdants, Winrate 40%  _(vidéo r8STcH_XnfE)_
 - Variante 2 : 100 trades, 45 gagnants, 55 perdants, Winrate 45%  _(vidéo r8STcH_XnfE)_
 - 01:56: Trade sur GBPJPY en 5 minutes avec rebond sur 200 EMA et atteinte de l'objectif de profit.  _(vidéo rtkBd9PXg9I)_
+- Exemple de pullback en tendance haussière avec stop placé sous le creux (04:47).  _(vidéo ry6w8A4fUVQ)_
+- Exemple idéal avec confluence : support horizontal + rejet de pullback + EMA 200 en soutien + buffer ATR (05:27).  _(vidéo ry6w8A4fUVQ)_
 - Exemple d'achat : EUR/JPY, croisement EMA 9/21, stop sous swing low, sortie sur croisement inverse (05:04)  _(vidéo sm4CHgiNiog)_
 - Exemple de vente : EUR/JPY, croisement EMA 9/21, stop au-dessus du swing high, sortie sur croisement inverse (05:28)  _(vidéo sm4CHgiNiog)_
 - Test sur Aud Jpy 5m avec CCI sans filtre (winrate 29%) et avec filtre TR Choppy Market (winrate jusqu'à 41%)  _(vidéo t0deK4Omx6A)_
+- 300 trades backtestés sur Шафф Trend Cycle avec les ratios 1:1, 1.5:1 et 2:1  _(vidéo tWK6nOPBAyY)_
+- Trade avec profit target élevé (5X) et stop-loss serré (1X) se soldant par une perte à 00:36  _(vidéo u7QaGRe27e0)_
+- Stratégie de support et résistance horizontale avec un win rate de 63% et un ratio RR 1:1 à 05:16  _(vidéo u7QaGRe27e0)_
 - Trade long gagnant (05:15)  _(vidéo uSkGE0ujyn4)_
 - Trade court gagnant (05:32)  _(vidéo uSkGE0ujyn4)_
 - Exemple de trade gagnant sur tendance haussière rapide (03:37)  _(vidéo uXWAEoYUD5k)_
@@ -2980,9 +4208,30 @@
 - USDCAD auto-backtest : 47% de win rate (06:39)  _(vidéo vq0mtlJNJMg)_
 - GBPJPY backtest manuel : 44% de win rate (11:52)  _(vidéo vq0mtlJNJMg)_
 - Trade du 6 novembre (06:56) : premier trade perdant touchant le stop loss sur 5 minutes, suivi d'un trade gagnant basé sur un rejet à la résistance.  _(vidéo wvkn-wCQxis)_
+- Exemple de range (05:07) : achat sur support, vente sur résistance, clôture au milieu, transformant 10$ en 30$ avant de tout perdre le lendemain par excès de risque.  _(vidéo xC6Gr-OH444)_
+- Investissement au 1er janvier 2000 : baisse de 10% à la fin de l'année (00:58)  _(vidéo xhH4D54DjtU)_
+- Investissement le 24 mars 2000 : baisse de 50% au 10 octobre 2002, retour à l'équilibre après environ 8 ans (01:05)  _(vidéo xhH4D54DjtU)_
+- Krach de 2008 : baisse de 57%, retour à l'équilibre après environ 10 ans (01:44)  _(vidéo xhH4D54DjtU)_
+- Retour à l'équilibre le 8 mars 2013 après environ 14 ans sans profit net (02:08)  _(vidéo xhH4D54DjtU)_
 - Plusieurs exemples de trades perdants et gagnants montrés via l'application Trading Rush Backtester (04:00 - 07:00).  _(vidéo yBjk9r9igcQ)_
 - Plusieurs trades gagnants et perdants montrés sur le graphique de backtest  _(vidéo yV4u24rCMwQ)_
+- Trade 1: EURUSD, long sur pile, stop touché, perdu (04:18)  _(vidéo ywJbMaONTFg)_
+- Trade 2: GBPUSD, short sur pile, stop touché, perdu (04:26)  _(vidéo ywJbMaONTFg)_
+- Trade 3: GBPJPY, short sur pile, stop touché, perdu (04:32)  _(vidéo ywJbMaONTFg)_
+- Trade 4: USDCAD, long sur pile, take profit touché, gagné (04:42)  _(vidéo ywJbMaONTFg)_
+- Trade 5: USDCHF, long sur pile, take profit touché, gagné (04:58)  _(vidéo ywJbMaONTFg)_
+- Trade 6: AUDUSD, short sur pile, stop touché (risque réduit de moitié), break-even (05:07)  _(vidéo ywJbMaONTFg)_
+- Trade 7: USDCAD, short sur pile, stop touché, perdu (05:15)  _(vidéo ywJbMaONTFg)_
+- Trade 8: AUDCAD, long sur pile, take profit touché, gagné (05:21)  _(vidéo ywJbMaONTFg)_
+- Trade 9: GBPCAD, short sur pile, stop touché, perdu (05:29)  _(vidéo ywJbMaONTFg)_
+- Trade 10: CADJPY, long sur pile, take profit touché, gagné (05:35)  _(vidéo ywJbMaONTFg)_
+- Experiment 1 : bot testé sur AUD/USD et GBP/JPY pendant 48h (01:04)  _(vidéo z3On-N6vQN8)_
+- Experiment 3 : trades manuels avec MACD sur timeframes 5m/30m avec filtrage des graphiques en range (08:34)  _(vidéo z3On-N6vQN8)_
 - EURUSD 5m, 30m, 4h sur publication CPI US  _(vidéo zHDqZIouiZA)_
 - Exemple d'achat montré à 01:04 avec le Connors RSI croisant le niveau 10 à la hausse.  _(vidéo zd15MyNmVsA)_
 - Exemple de vente montré à 01:24 avec le Connors RSI croisant le niveau 90 à la baisse.  _(vidéo zd15MyNmVsA)_
+- Exemple de tendance baissière avec cassure de trendline (05:00)  _(vidéo zlVX_2WWhBE)_
+- Exemple de range avec faux breakout et prise de stop loss par les banques (02:13)  _(vidéo zlVX_2WWhBE)_
+- Exemple de cassure de résistance sur news suivi d'un retournement de panique (05:52)  _(vidéo zlVX_2WWhBE)_
+- Exemple de pullback de tendance haussière au-dessus de la MM200 (06:25)  _(vidéo zlVX_2WWhBE)_
 
