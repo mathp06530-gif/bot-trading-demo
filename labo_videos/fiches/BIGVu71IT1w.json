@@ -1,0 +1,105 @@
+{
+ "titre": "Trading Bot vs Random Trades & Trend Following",
+ "resume": "L'auteur teste un robot de trading prenant des ordres aléatoires, puis dans le sens de la tendance, avec différentes configurations de gestion du risque sur des paires forex (EUR/USD, GBP/JPY).",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "100 à 200 trades testés par expérimentation, durée d'environ 50 minutes à 2 heures pour 100-200 trades en timeframe de 1 minute.",
+ "notes": {
+  "regles_exactes": [
+   "Prendre des trades uniquement pendant la session de New York et Londres (01:44)",
+   "Ne pas utiliser de stratégie d'indicateur mais uniquement le sens de la tendance et la gestion du risque (00:47)",
+   "Premier test : 100 trades aléatoires sur 10 paires différentes, un trade toutes les 5 minutes (01:28)",
+   "Deuxième test : 100 trades inversés sur des paires corrélées (USD sur le même côté) (03:44)",
+   "Troisième test : 100 trades dans le sens de la tendance (tendance haussière sur GBP/JPY) sur 1 minute (04:40)",
+   "Quatrième test : 200 trades simultanés dans le sens de la tendance sur deux paires (GBP/JPY et EUR/USD) avec un risque inférieur à 1% par trade (06:30)"
+  ],
+  "reglages": [
+   "Timeframe : 1 minute (01:40)",
+   "Sessions : Londres (3h - 12h), New York (8h - 17h) (01:47)",
+   "Risque par trade : inférieur à 1% du capital au 4ème test (05:52)",
+   "Nombre de trades : 100 à 200 trades par test (01:28, 06:33)"
+  ],
+  "marches_et_unites": [
+   "EUR/USD",
+   "GBP/JPY",
+   "USD/JPY",
+   "EUR/JPY",
+   "AUD/USD",
+   "AUD/JPY",
+   "USD/CHF",
+   "USD/CAD",
+   "NZD/USD",
+   "Timeframe : 1 minute"
+  ],
+  "gestion_du_risque": [
+   "Stop loss et take profit définis à une distance fixe par rapport au prix d'entrée (02:11)",
+   "Taille de position ajustée pour éviter les appels de marge (02:40)",
+   "Risque réduit à moins de 1% du compte par trade lors des tests de suivi de tendance (05:52)"
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les sessions en dehors de Londres et New York en raison de spreads trop larges (01:44)",
+   "Attention aux annonces de news économiques provoquant de fortes variations et touchant les stop loss (06:56)"
+  ],
+  "exemples_montres": [
+   "Trade sur EUR/USD, GBP/JPY, USD/JPY avec affichage des profits/pertes en pips et en dollars (02:04)",
+   "Test de 100 trades aléatoires aboutissant à une perte nette de 26,06 $ (03:19)",
+   "Test de 200 trades dans le sens de la tendance aboutissant à un gain de près de 2000 $ (09:25)"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre des trades avec une taille de position trop grande provoquant une rupture de marge (02:35)",
+   "Risquer trop par trade en cas de mouvement soudain contraire dans un range ou sur annonce de news (05:37)"
+  ],
+  "conseils_generaux": [
+   "Le robot n'a pas d'émotions et suit un plan écrit, ce qui est supérieur à 90% des traders humains (01:10)",
+   "La gestion du risque et le suivi de la tendance sont les clés principales de la rentabilité (05:00)"
+  ],
+  "idees_a_tester": [
+   "Tester un bot qui prend des trades uniquement dans le sens de la tendance globale sur plusieurs unités de temps (04:40)",
+   "Combiner le suivi de tendance avec une gestion du risque stricte de moins de 1% par trade (05:52)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Trend Following sans indicateur (Bot Bill)",
+   "marches_montres": [
+    "GBP/JPY",
+    "EUR/USD"
+   ],
+   "unite_de_temps": "1m",
+   "achat": [
+    {
+     "a": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 1
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 20
+     }
+    }
+   ],
+   "vente": [],
+   "stop": {
+    "type": "pct",
+    "valeur": 0.5
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "La condition exacte de détection de tendance n'est pas codée en détail mathématique dans la vidéo, l'auteur indique simplement qu'il choisit une paire en tendance haussière et ordonne au bot de prendre des trades longs."
+  }
+ ],
+ "video_id": "BIGVu71IT1w",
+ "titre_youtube": "I Made A Trading Bot And Ran It For 1 HOUR Straight",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:38Z"
+}
