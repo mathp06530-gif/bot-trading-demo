@@ -40,7 +40,7 @@ Format :
  },
  "strategies": [ {
    "nom": str,
-   "marches_montres": [str], "unite_de_temps": "1m"|"5m"|"15m"|"1h"|"4h"|"1d",
+   "marches_montres": [str], "unite_de_temps": "1m"|"5m"|"15m"|"30m"|"1h"|"4h"|"1d",
    "achat": [CONDITION...], "vente": [CONDITION...],      // toutes les conditions doivent être vraies (ET)
    "stop": STOP, "objectif": OBJECTIF,
    "sortie_achat": [CONDITION...], "sortie_vente": [CONDITION...],   // sorties sur signal, [] si aucune

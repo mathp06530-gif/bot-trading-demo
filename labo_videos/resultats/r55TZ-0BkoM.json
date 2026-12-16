@@ -111,100 +111,113 @@
    "manque": "Le déplacement du stop loss à breakeven (dès que le trade atteint 1:1 RR) est une règle de gestion en cours de trade non représentable dans une condition fixe statique."
   },
   "resultat": {
-   "unite": "4h",
+   "unite": "30m",
    "developpement_2018_2022": {
-    "trades": 543,
-    "moy_pct": 0.564,
-    "gagnants_pct": 44.6,
-    "total_R": 46.1
+    "trades": 4485,
+    "moy_pct": -0.025,
+    "moy_sans_top5_pct": -0.42,
+    "gagnants_pct": 42.6,
+    "total_R": -136.0
    },
    "examen_2023_2026": {
-    "trades": 452,
-    "moy_pct": 0.17,
-    "gagnants_pct": 42.5,
-    "total_R": 5.6
+    "trades": 3973,
+    "moy_pct": -0.086,
+    "moy_sans_top5_pct": -0.314,
+    "gagnants_pct": 41.0,
+    "total_R": -467.8
    },
    "prix_melanges_2018_2022": {
-    "trades": 2780,
-    "moy_pct": -0.374,
-    "gagnants_pct": 38.4,
-    "total_R": -180.7
+    "trades": 21630,
+    "moy_pct": -0.131,
+    "moy_sans_top5_pct": -0.58,
+    "gagnants_pct": 39.3,
+    "total_R": -1746.5
    },
-   "marches_positifs_dev": 4,
-   "marches_positifs_examen": 3,
+   "marches_positifs_dev": 3,
+   "marches_positifs_examen": 0,
    "par_marche": {
     "BTCUSDT": {
      "dev": {
-      "trades": 118,
-      "moy_pct": 0.045,
-      "gagnants_pct": 41.5,
-      "total_R": 0.2
+      "trades": 956,
+      "moy_pct": 0.054,
+      "moy_sans_top5_pct": -0.213,
+      "gagnants_pct": 45.4,
+      "total_R": 10.0
      },
      "examen": {
-      "trades": 86,
-      "moy_pct": -0.102,
-      "gagnants_pct": 39.5,
-      "total_R": -6.4
+      "trades": 836,
+      "moy_pct": -0.061,
+      "moy_sans_top5_pct": -0.214,
+      "gagnants_pct": 42.7,
+      "total_R": -109.0
      }
     },
     "ETHUSDT": {
      "dev": {
-      "trades": 127,
-      "moy_pct": 0.312,
-      "gagnants_pct": 46.5,
-      "total_R": 16.6
+      "trades": 972,
+      "moy_pct": -0.056,
+      "moy_sans_top5_pct": -0.396,
+      "gagnants_pct": 42.0,
+      "total_R": -40.1
      },
      "examen": {
-      "trades": 104,
-      "moy_pct": 0.47,
-      "gagnants_pct": 50.0,
-      "total_R": 21.0
+      "trades": 856,
+      "moy_pct": -0.032,
+      "moy_sans_top5_pct": -0.234,
+      "gagnants_pct": 42.4,
+      "total_R": -77.2
      }
     },
     "SOLUSDT": {
      "dev": {
-      "trades": 59,
-      "moy_pct": 1.848,
-      "gagnants_pct": 44.1,
-      "total_R": 5.0
+      "trades": 507,
+      "moy_pct": 0.224,
+      "moy_sans_top5_pct": -0.481,
+      "gagnants_pct": 41.8,
+      "total_R": -5.7
      },
      "examen": {
-      "trades": 92,
-      "moy_pct": 0.118,
-      "gagnants_pct": 40.2,
-      "total_R": -2.2
+      "trades": 800,
+      "moy_pct": -0.128,
+      "moy_sans_top5_pct": -0.42,
+      "gagnants_pct": 40.8,
+      "total_R": -58.7
      }
     },
     "BNBUSDT": {
      "dev": {
-      "trades": 123,
-      "moy_pct": 1.293,
-      "gagnants_pct": 46.3,
-      "total_R": 16.2
+      "trades": 1058,
+      "moy_pct": -0.231,
+      "moy_sans_top5_pct": -0.585,
+      "gagnants_pct": 40.4,
+      "total_R": -85.7
      },
      "examen": {
-      "trades": 84,
-      "moy_pct": -0.332,
-      "gagnants_pct": 38.1,
-      "total_R": -8.6
+      "trades": 629,
+      "moy_pct": -0.062,
+      "moy_sans_top5_pct": -0.24,
+      "gagnants_pct": 40.7,
+      "total_R": -86.9
      }
     },
     "XRPUSDT": {
      "dev": {
-      "trades": 116,
-      "moy_pct": -0.057,
-      "gagnants_pct": 44.0,
-      "total_R": 8.2
+      "trades": 992,
+      "moy_pct": 0.021,
+      "moy_sans_top5_pct": -0.351,
+      "gagnants_pct": 43.2,
+      "total_R": -14.5
      },
      "examen": {
-      "trades": 86,
-      "moy_pct": 0.625,
-      "gagnants_pct": 43.0,
-      "total_R": 1.9
+      "trades": 852,
+      "moy_pct": -0.144,
+      "moy_sans_top5_pct": -0.405,
+      "gagnants_pct": 38.5,
+      "total_R": -136.0
      }
     }
    },
-   "verdict": "CONFIRMÉE"
+   "verdict": "rejetée"
   }
  }
 ]

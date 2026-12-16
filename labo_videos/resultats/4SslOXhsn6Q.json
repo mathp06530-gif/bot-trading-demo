@@ -72,96 +72,109 @@
    "manque": "La gestion précise du nuage Ichimoku (tenkan/kijun/senkou) et l'évaluation exacte du pullback pour le stop loss sont basées sur une appréciation visuelle."
   },
   "resultat": {
-   "unite": "4h",
+   "unite": "30m",
    "developpement_2018_2022": {
-    "trades": 39,
-    "moy_pct": 151.446,
-    "gagnants_pct": 10.3,
-    "total_R": 809.4
+    "trades": 88,
+    "moy_pct": 75.14,
+    "moy_sans_top5_pct": -6.947,
+    "gagnants_pct": 4.5,
+    "total_R": 856.7
    },
    "examen_2023_2026": {
-    "trades": 1,
-    "moy_pct": -21.95,
-    "gagnants_pct": 0.0,
-    "total_R": -1.0
+    "trades": 36,
+    "moy_pct": -1.862,
+    "moy_sans_top5_pct": -2.866,
+    "gagnants_pct": 2.8,
+    "total_R": -20.3
    },
    "prix_melanges_2018_2022": {
-    "trades": 431,
-    "moy_pct": 22.286,
-    "gagnants_pct": 5.3,
-    "total_R": 869.1
+    "trades": 1317,
+    "moy_pct": 6.069,
+    "moy_sans_top5_pct": -4.6,
+    "gagnants_pct": 1.8,
+    "total_R": 1052.3
    },
    "marches_positifs_dev": 4,
    "marches_positifs_examen": 0,
    "par_marche": {
     "BTCUSDT": {
      "dev": {
-      "trades": 10,
-      "moy_pct": 33.096,
-      "gagnants_pct": 10.0,
-      "total_R": 121.5
+      "trades": 27,
+      "moy_pct": 11.474,
+      "moy_sans_top5_pct": -3.823,
+      "gagnants_pct": 3.7,
+      "total_R": 274.9
      },
      "examen": {
       "trades": 0,
       "moy_pct": 0.0,
+      "moy_sans_top5_pct": 0.0,
       "gagnants_pct": 0.0,
       "total_R": 0.0
      }
     },
     "ETHUSDT": {
      "dev": {
-      "trades": 4,
-      "moy_pct": 5.491,
-      "gagnants_pct": 25.0,
-      "total_R": 0.2
+      "trades": 10,
+      "moy_pct": 5.553,
+      "moy_sans_top5_pct": -3.119,
+      "gagnants_pct": 10.0,
+      "total_R": 0.0
      },
      "examen": {
       "trades": 0,
       "moy_pct": 0.0,
+      "moy_sans_top5_pct": 0.0,
       "gagnants_pct": 0.0,
       "total_R": 0.0
      }
     },
     "SOLUSDT": {
      "dev": {
-      "trades": 6,
-      "moy_pct": 329.794,
-      "gagnants_pct": 16.7,
-      "total_R": 56.6
+      "trades": 21,
+      "moy_pct": 94.516,
+      "moy_sans_top5_pct": -11.176,
+      "gagnants_pct": 4.8,
+      "total_R": 68.3
      },
      "examen": {
       "trades": 0,
       "moy_pct": 0.0,
+      "moy_sans_top5_pct": 0.0,
       "gagnants_pct": 0.0,
       "total_R": 0.0
      }
     },
     "BNBUSDT": {
      "dev": {
-      "trades": 11,
-      "moy_pct": 332.576,
-      "gagnants_pct": 9.1,
-      "total_R": 639.2
+      "trades": 25,
+      "moy_pct": 173.095,
+      "moy_sans_top5_pct": -7.443,
+      "gagnants_pct": 4.0,
+      "total_R": 518.5
      },
      "examen": {
       "trades": 0,
       "moy_pct": 0.0,
+      "moy_sans_top5_pct": 0.0,
       "gagnants_pct": 0.0,
       "total_R": 0.0
      }
     },
     "XRPUSDT": {
      "dev": {
-      "trades": 8,
-      "moy_pct": -10.456,
+      "trades": 5,
+      "moy_pct": -13.045,
+      "moy_sans_top5_pct": -14.836,
       "gagnants_pct": 0.0,
-      "total_R": -8.1
+      "total_R": -5.1
      },
      "examen": {
-      "trades": 1,
-      "moy_pct": -21.95,
-      "gagnants_pct": 0.0,
-      "total_R": -1.0
+      "trades": 36,
+      "moy_pct": -1.862,
+      "moy_sans_top5_pct": -2.866,
+      "gagnants_pct": 2.8,
+      "total_R": -20.3
      }
     }
    },

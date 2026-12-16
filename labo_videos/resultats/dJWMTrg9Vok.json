@@ -55,100 +55,113 @@
    "manque": "L'indicateur Aroon (Aroon Up = 100 et Aroon Down = 0) et le Parabolic SAR (utilisé pour placer le stop loss exact) ne font pas partie de la liste fermée des indicateurs autorisés pour EXPR/STOP. Le stop loss a été approximé par le plus bas récent (extreme 3) et le filtre Daily EMA 9 ne peut pas être combiné multi-timeframe."
   },
   "resultat": {
-   "unite": "4h",
+   "unite": "30m",
    "developpement_2018_2022": {
-    "trades": 3085,
-    "moy_pct": 0.194,
-    "gagnants_pct": 41.1,
-    "total_R": -226.0
+    "trades": 21130,
+    "moy_pct": -0.07,
+    "moy_sans_top5_pct": -0.504,
+    "gagnants_pct": 39.9,
+    "total_R": -5659.9
    },
    "examen_2023_2026": {
-    "trades": 2829,
-    "moy_pct": -0.026,
-    "gagnants_pct": 40.2,
-    "total_R": -298.4
+    "trades": 19561,
+    "moy_pct": -0.105,
+    "moy_sans_top5_pct": -0.362,
+    "gagnants_pct": 38.0,
+    "total_R": -80236.3
    },
    "prix_melanges_2018_2022": {
-    "trades": 15788,
-    "moy_pct": -0.163,
-    "gagnants_pct": 37.0,
-    "total_R": -2388.1
+    "trades": 100079,
+    "moy_pct": -0.128,
+    "moy_sans_top5_pct": -0.593,
+    "gagnants_pct": 36.5,
+    "total_R": -54758.5
    },
-   "marches_positifs_dev": 5,
-   "marches_positifs_examen": 2,
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
    "par_marche": {
     "BTCUSDT": {
      "dev": {
-      "trades": 610,
-      "moy_pct": 0.116,
-      "gagnants_pct": 40.7,
-      "total_R": -29.1
+      "trades": 3601,
+      "moy_pct": -0.028,
+      "moy_sans_top5_pct": -0.379,
+      "gagnants_pct": 40.5,
+      "total_R": -964.5
      },
      "examen": {
-      "trades": 506,
-      "moy_pct": 0.03,
-      "gagnants_pct": 42.7,
-      "total_R": -35.8
+      "trades": 3369,
+      "moy_pct": -0.088,
+      "moy_sans_top5_pct": -0.288,
+      "gagnants_pct": 37.3,
+      "total_R": -70197.6
      }
     },
     "ETHUSDT": {
      "dev": {
-      "trades": 778,
-      "moy_pct": 0.355,
-      "gagnants_pct": 43.4,
-      "total_R": 7.2
+      "trades": 4909,
+      "moy_pct": -0.057,
+      "moy_sans_top5_pct": -0.429,
+      "gagnants_pct": 40.1,
+      "total_R": -1300.3
      },
      "examen": {
-      "trades": 507,
-      "moy_pct": -0.063,
-      "gagnants_pct": 39.8,
-      "total_R": -46.2
+      "trades": 4004,
+      "moy_pct": -0.101,
+      "moy_sans_top5_pct": -0.345,
+      "gagnants_pct": 38.8,
+      "total_R": -4550.3
      }
     },
     "SOLUSDT": {
      "dev": {
-      "trades": 315,
-      "moy_pct": 0.286,
-      "gagnants_pct": 39.7,
-      "total_R": -25.5
+      "trades": 2933,
+      "moy_pct": -0.092,
+      "moy_sans_top5_pct": -0.662,
+      "gagnants_pct": 39.1,
+      "total_R": -596.8
      },
      "examen": {
-      "trades": 669,
-      "moy_pct": 0.149,
-      "gagnants_pct": 40.2,
-      "total_R": -67.9
+      "trades": 4996,
+      "moy_pct": -0.072,
+      "moy_sans_top5_pct": -0.38,
+      "gagnants_pct": 38.7,
+      "total_R": -1489.0
      }
     },
     "BNBUSDT": {
      "dev": {
-      "trades": 746,
-      "moy_pct": 0.052,
-      "gagnants_pct": 39.7,
-      "total_R": -157.9
+      "trades": 5883,
+      "moy_pct": -0.087,
+      "moy_sans_top5_pct": -0.493,
+      "gagnants_pct": 39.4,
+      "total_R": -1985.0
      },
      "examen": {
-      "trades": 639,
-      "moy_pct": -0.114,
-      "gagnants_pct": 39.7,
-      "total_R": -82.9
+      "trades": 4825,
+      "moy_pct": -0.137,
+      "moy_sans_top5_pct": -0.314,
+      "gagnants_pct": 37.3,
+      "total_R": -3113.9
      }
     },
     "XRPUSDT": {
      "dev": {
-      "trades": 636,
-      "moy_pct": 0.193,
-      "gagnants_pct": 40.9,
-      "total_R": -20.7
+      "trades": 3804,
+      "moy_pct": -0.081,
+      "moy_sans_top5_pct": -0.57,
+      "gagnants_pct": 40.4,
+      "total_R": -813.3
      },
      "examen": {
-      "trades": 508,
-      "moy_pct": -0.165,
-      "gagnants_pct": 38.4,
-      "total_R": -65.6
+      "trades": 2367,
+      "moy_pct": -0.141,
+      "moy_sans_top5_pct": -0.499,
+      "gagnants_pct": 37.9,
+      "total_R": -885.6
      }
     }
    },
-   "verdict": "tient en dev, rate l'examen"
+   "verdict": "rejetée"
   }
  }
 ]

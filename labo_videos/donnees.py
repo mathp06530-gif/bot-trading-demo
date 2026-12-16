@@ -16,7 +16,7 @@ MARCHES = ["BTCUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT", "XRPUSDT"]
 # Source téléchargée selon l'unité de la stratégie (le 1 min pèse lourd : on part de 2021).
 SOURCE = {"1m": ("1m", (2021, 1)), "5m": ("5m", (2020, 1))}
 SOURCE_DEFAUT = ("15m", (2018, 1))
-REGROUPE = {"15m": "15min", "1h": "1h", "4h": "4h", "1d": "1D"}
+REGROUPE = {"15m": "15min", "30m": "30min", "1h": "1h", "4h": "4h", "1d": "1D"}
 
 
 def _mois(debut, fin):

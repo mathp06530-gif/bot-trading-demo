@@ -100,100 +100,113 @@
    "manque": null
   },
   "resultat": {
-   "unite": "4h",
+   "unite": "30m",
    "developpement_2018_2022": {
-    "trades": 324,
-    "moy_pct": 1.482,
-    "gagnants_pct": 46.6,
-    "total_R": 49.4
+    "trades": 2591,
+    "moy_pct": 0.022,
+    "moy_sans_top5_pct": -0.652,
+    "gagnants_pct": 42.5,
+    "total_R": 64.9
    },
    "examen_2023_2026": {
-    "trades": 334,
-    "moy_pct": -0.647,
-    "gagnants_pct": 35.9,
-    "total_R": -39.8
+    "trades": 2612,
+    "moy_pct": -0.204,
+    "moy_sans_top5_pct": -0.574,
+    "gagnants_pct": 39.7,
+    "total_R": -180.6
    },
    "prix_melanges_2018_2022": {
-    "trades": 2165,
-    "moy_pct": -0.209,
-    "gagnants_pct": 40.1,
-    "total_R": -23.2
+    "trades": 17446,
+    "moy_pct": -0.176,
+    "moy_sans_top5_pct": -0.79,
+    "gagnants_pct": 39.6,
+    "total_R": -675.5
    },
-   "marches_positifs_dev": 4,
+   "marches_positifs_dev": 1,
    "marches_positifs_examen": 0,
    "par_marche": {
     "BTCUSDT": {
      "dev": {
-      "trades": 73,
-      "moy_pct": -1.019,
-      "gagnants_pct": 38.4,
-      "total_R": -4.3
+      "trades": 528,
+      "moy_pct": -0.09,
+      "moy_sans_top5_pct": -0.597,
+      "gagnants_pct": 41.9,
+      "total_R": -0.3
      },
      "examen": {
-      "trades": 69,
-      "moy_pct": -1.047,
-      "gagnants_pct": 33.3,
-      "total_R": -13.0
+      "trades": 519,
+      "moy_pct": -0.209,
+      "moy_sans_top5_pct": -0.464,
+      "gagnants_pct": 39.5,
+      "total_R": -48.3
      }
     },
     "ETHUSDT": {
      "dev": {
-      "trades": 78,
-      "moy_pct": 2.978,
-      "gagnants_pct": 55.1,
-      "total_R": 28.5
+      "trades": 592,
+      "moy_pct": -0.152,
+      "moy_sans_top5_pct": -0.763,
+      "gagnants_pct": 40.2,
+      "total_R": -19.0
      },
      "examen": {
-      "trades": 67,
-      "moy_pct": -1.02,
-      "gagnants_pct": 32.8,
-      "total_R": -13.2
+      "trades": 532,
+      "moy_pct": -0.187,
+      "moy_sans_top5_pct": -0.521,
+      "gagnants_pct": 38.0,
+      "total_R": -59.1
      }
     },
     "SOLUSDT": {
      "dev": {
-      "trades": 38,
-      "moy_pct": 4.657,
-      "gagnants_pct": 52.6,
-      "total_R": 11.7
+      "trades": 305,
+      "moy_pct": 0.816,
+      "moy_sans_top5_pct": -0.23,
+      "gagnants_pct": 46.9,
+      "total_R": 45.8
      },
      "examen": {
-      "trades": 66,
-      "moy_pct": -0.19,
-      "gagnants_pct": 37.9,
-      "total_R": -4.1
+      "trades": 506,
+      "moy_pct": -0.297,
+      "moy_sans_top5_pct": -0.783,
+      "gagnants_pct": 39.5,
+      "total_R": -25.7
      }
     },
     "BNBUSDT": {
      "dev": {
-      "trades": 75,
-      "moy_pct": 0.529,
-      "gagnants_pct": 41.3,
-      "total_R": 1.7
+      "trades": 612,
+      "moy_pct": -0.079,
+      "moy_sans_top5_pct": -0.725,
+      "gagnants_pct": 43.3,
+      "total_R": 28.5
      },
      "examen": {
-      "trades": 70,
-      "moy_pct": -0.774,
-      "gagnants_pct": 37.1,
-      "total_R": -6.6
+      "trades": 551,
+      "moy_pct": -0.225,
+      "moy_sans_top5_pct": -0.479,
+      "gagnants_pct": 40.5,
+      "total_R": -33.2
      }
     },
     "XRPUSDT": {
      "dev": {
-      "trades": 60,
-      "moy_pct": 1.763,
-      "gagnants_pct": 48.3,
-      "total_R": 11.7
+      "trades": 554,
+      "moy_pct": -0.01,
+      "moy_sans_top5_pct": -0.611,
+      "gagnants_pct": 42.2,
+      "total_R": 9.9
      },
      "examen": {
-      "trades": 62,
-      "moy_pct": -0.142,
-      "gagnants_pct": 38.7,
-      "total_R": -2.9
+      "trades": 504,
+      "moy_pct": -0.1,
+      "moy_sans_top5_pct": -0.537,
+      "gagnants_pct": 40.9,
+      "total_R": -14.3
      }
     }
    },
-   "verdict": "tient en dev, rate l'examen"
+   "verdict": "rejetée"
   }
  }
 ]

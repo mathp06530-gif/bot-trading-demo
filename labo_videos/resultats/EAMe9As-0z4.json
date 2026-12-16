@@ -87,100 +87,113 @@
    "manque": "La gestion précise du trailing stop avec la SMA 200 n'est pas entièrement formalisable en conditions fixes."
   },
   "resultat": {
-   "unite": "4h",
+   "unite": "30m",
    "developpement_2018_2022": {
-    "trades": 177,
-    "moy_pct": -0.048,
-    "gagnants_pct": 46.3,
-    "total_R": 22.9
+    "trades": 1645,
+    "moy_pct": 0.096,
+    "moy_sans_top5_pct": -0.548,
+    "gagnants_pct": 43.6,
+    "total_R": -0.2
    },
    "examen_2023_2026": {
-    "trades": 193,
-    "moy_pct": -0.258,
-    "gagnants_pct": 40.9,
-    "total_R": -2.0
+    "trades": 1658,
+    "moy_pct": -0.066,
+    "moy_sans_top5_pct": -0.48,
+    "gagnants_pct": 40.1,
+    "total_R": -188.7
    },
    "prix_melanges_2018_2022": {
-    "trades": 1123,
-    "moy_pct": 0.37,
-    "gagnants_pct": 41.6,
-    "total_R": 23.3
+    "trades": 9220,
+    "moy_pct": -0.122,
+    "moy_sans_top5_pct": -0.87,
+    "gagnants_pct": 39.5,
+    "total_R": -583.8
    },
-   "marches_positifs_dev": 2,
-   "marches_positifs_examen": 2,
+   "marches_positifs_dev": 3,
+   "marches_positifs_examen": 1,
    "par_marche": {
     "BTCUSDT": {
      "dev": {
-      "trades": 43,
-      "moy_pct": -0.154,
-      "gagnants_pct": 48.8,
-      "total_R": 8.2
+      "trades": 361,
+      "moy_pct": -0.104,
+      "moy_sans_top5_pct": -0.598,
+      "gagnants_pct": 42.7,
+      "total_R": -9.3
      },
      "examen": {
-      "trades": 37,
-      "moy_pct": -0.441,
-      "gagnants_pct": 32.4,
-      "total_R": -8.5
+      "trades": 354,
+      "moy_pct": -0.127,
+      "moy_sans_top5_pct": -0.4,
+      "gagnants_pct": 38.4,
+      "total_R": -64.6
      }
     },
     "ETHUSDT": {
      "dev": {
-      "trades": 37,
-      "moy_pct": 0.253,
-      "gagnants_pct": 48.6,
-      "total_R": 7.1
+      "trades": 400,
+      "moy_pct": 0.181,
+      "moy_sans_top5_pct": -0.338,
+      "gagnants_pct": 44.0,
+      "total_R": 8.8
      },
      "examen": {
-      "trades": 37,
-      "moy_pct": 0.378,
-      "gagnants_pct": 45.9,
-      "total_R": 4.3
+      "trades": 331,
+      "moy_pct": -0.048,
+      "moy_sans_top5_pct": -0.423,
+      "gagnants_pct": 41.7,
+      "total_R": -31.6
      }
     },
     "SOLUSDT": {
      "dev": {
-      "trades": 13,
-      "moy_pct": 2.466,
-      "gagnants_pct": 38.5,
-      "total_R": -0.7
+      "trades": 193,
+      "moy_pct": 0.472,
+      "moy_sans_top5_pct": -0.52,
+      "gagnants_pct": 44.6,
+      "total_R": -4.6
      },
      "examen": {
-      "trades": 38,
-      "moy_pct": 1.155,
-      "gagnants_pct": 44.7,
-      "total_R": 3.6
+      "trades": 327,
+      "moy_pct": -0.05,
+      "moy_sans_top5_pct": -0.535,
+      "gagnants_pct": 41.0,
+      "total_R": -15.3
      }
     },
     "BNBUSDT": {
      "dev": {
-      "trades": 38,
-      "moy_pct": -0.317,
-      "gagnants_pct": 47.4,
-      "total_R": 6.2
+      "trades": 379,
+      "moy_pct": 0.218,
+      "moy_sans_top5_pct": -0.378,
+      "gagnants_pct": 43.8,
+      "total_R": 6.9
      },
      "examen": {
-      "trades": 41,
-      "moy_pct": -1.646,
-      "gagnants_pct": 36.6,
-      "total_R": -5.3
+      "trades": 314,
+      "moy_pct": -0.139,
+      "moy_sans_top5_pct": -0.471,
+      "gagnants_pct": 37.3,
+      "total_R": -63.2
      }
     },
     "XRPUSDT": {
      "dev": {
-      "trades": 46,
-      "moy_pct": -0.679,
-      "gagnants_pct": 43.5,
-      "total_R": 2.2
+      "trades": 312,
+      "moy_pct": -0.165,
+      "moy_sans_top5_pct": -0.893,
+      "gagnants_pct": 43.6,
+      "total_R": -2.1
      },
      "examen": {
-      "trades": 40,
-      "moy_pct": -0.594,
-      "gagnants_pct": 45.0,
-      "total_R": 4.0
+      "trades": 332,
+      "moy_pct": 0.036,
+      "moy_sans_top5_pct": -0.468,
+      "gagnants_pct": 42.2,
+      "total_R": -14.1
      }
     }
    },
-   "verdict": "rejetée"
+   "verdict": "tient en dev, rate l'examen"
   }
  }
 ]

@@ -39,96 +39,109 @@
    "manque": "L'indicateur MFI (Money Flow Index) intègre le volume contrairement au RSI classique. Le filtre multi-timeframe 1D avec l'EMA 9 (prix nettement au-dessus) nécessite un jugement visuel ou une règle multi-timeframe."
   },
   "resultat": {
-   "unite": "4h",
+   "unite": "30m",
    "developpement_2018_2022": {
-    "trades": 4,
-    "moy_pct": -5.879,
-    "gagnants_pct": 0.0,
-    "total_R": -4.1
+    "trades": 58,
+    "moy_pct": -0.734,
+    "moy_sans_top5_pct": -1.875,
+    "gagnants_pct": 32.8,
+    "total_R": -12.7
    },
    "examen_2023_2026": {
-    "trades": 8,
-    "moy_pct": 7.714,
-    "gagnants_pct": 75.0,
-    "total_R": 6.8
+    "trades": 25,
+    "moy_pct": -0.945,
+    "moy_sans_top5_pct": -2.843,
+    "gagnants_pct": 28.0,
+    "total_R": -8.8
    },
    "prix_melanges_2018_2022": {
-    "trades": 13,
-    "moy_pct": -1.795,
-    "gagnants_pct": 30.8,
-    "total_R": -3.4
+    "trades": 181,
+    "moy_pct": -0.142,
+    "moy_sans_top5_pct": -0.868,
+    "gagnants_pct": 33.7,
+    "total_R": -46.7
    },
-   "marches_positifs_dev": 0,
-   "marches_positifs_examen": 4,
+   "marches_positifs_dev": 2,
+   "marches_positifs_examen": 2,
    "par_marche": {
     "BTCUSDT": {
      "dev": {
-      "trades": 2,
-      "moy_pct": -7.658,
-      "gagnants_pct": 0.0,
-      "total_R": -2.0
+      "trades": 14,
+      "moy_pct": -2.649,
+      "moy_sans_top5_pct": -3.623,
+      "gagnants_pct": 21.4,
+      "total_R": -7.2
      },
      "examen": {
-      "trades": 2,
-      "moy_pct": 0.818,
-      "gagnants_pct": 50.0,
-      "total_R": 0.4
+      "trades": 5,
+      "moy_pct": -2.416,
+      "moy_sans_top5_pct": -2.874,
+      "gagnants_pct": 0.0,
+      "total_R": -5.4
      }
     },
     "ETHUSDT": {
      "dev": {
-      "trades": 0,
-      "moy_pct": 0.0,
-      "gagnants_pct": 0.0,
-      "total_R": 0.0
+      "trades": 15,
+      "moy_pct": -2.553,
+      "moy_sans_top5_pct": -3.226,
+      "gagnants_pct": 20.0,
+      "total_R": -8.2
      },
      "examen": {
-      "trades": 2,
-      "moy_pct": 3.585,
-      "gagnants_pct": 50.0,
-      "total_R": 0.5
+      "trades": 7,
+      "moy_pct": -0.362,
+      "moy_sans_top5_pct": -2.8,
+      "gagnants_pct": 28.6,
+      "total_R": -2.3
      }
     },
     "SOLUSDT": {
      "dev": {
-      "trades": 0,
-      "moy_pct": 0.0,
-      "gagnants_pct": 0.0,
-      "total_R": 0.0
+      "trades": 3,
+      "moy_pct": 10.044,
+      "moy_sans_top5_pct": 4.93,
+      "gagnants_pct": 100.0,
+      "total_R": 4.4
      },
      "examen": {
-      "trades": 0,
-      "moy_pct": 0.0,
-      "gagnants_pct": 0.0,
-      "total_R": 0.0
+      "trades": 1,
+      "moy_pct": 18.11,
+      "moy_sans_top5_pct": 18.11,
+      "gagnants_pct": 100.0,
+      "total_R": 1.5
      }
     },
     "BNBUSDT": {
      "dev": {
-      "trades": 0,
-      "moy_pct": 0.0,
-      "gagnants_pct": 0.0,
-      "total_R": 0.0
+      "trades": 8,
+      "moy_pct": -3.703,
+      "moy_sans_top5_pct": -5.558,
+      "gagnants_pct": 25.0,
+      "total_R": -3.3
      },
      "examen": {
-      "trades": 3,
-      "moy_pct": 9.427,
-      "gagnants_pct": 100.0,
-      "total_R": 4.4
+      "trades": 6,
+      "moy_pct": 0.209,
+      "moy_sans_top5_pct": -1.347,
+      "gagnants_pct": 33.3,
+      "total_R": -1.4
      }
     },
     "XRPUSDT": {
      "dev": {
-      "trades": 2,
-      "moy_pct": -4.1,
-      "gagnants_pct": 0.0,
-      "total_R": -2.1
+      "trades": 18,
+      "moy_pct": 1.795,
+      "moy_sans_top5_pct": 0.179,
+      "gagnants_pct": 44.4,
+      "total_R": 1.5
      },
      "examen": {
-      "trades": 1,
-      "moy_pct": 24.628,
-      "gagnants_pct": 100.0,
-      "total_R": 1.5
+      "trades": 6,
+      "moy_pct": -4.728,
+      "moy_sans_top5_pct": -10.408,
+      "gagnants_pct": 33.3,
+      "total_R": -1.1
      }
     }
    },

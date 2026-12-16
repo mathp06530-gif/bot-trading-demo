@@ -42,96 +42,109 @@
    "manque": "Le déclencheur d'entrée précis repose sur l'indicateur CCI (période 20) repassant au-dessus du niveau -100 après y être descendu, ce qui ne fait pas partie des indicateurs de base strictement énumérés dans le schéma EXPR. Seuls les trades longs (achats) ont été exécutés."
   },
   "resultat": {
-   "unite": "4h",
+   "unite": "30m",
    "developpement_2018_2022": {
-    "trades": 656,
-    "moy_pct": 2.012,
-    "gagnants_pct": 46.0,
-    "total_R": 87.3
+    "trades": 4314,
+    "moy_pct": 0.232,
+    "moy_sans_top5_pct": -0.545,
+    "gagnants_pct": 42.2,
+    "total_R": -27.4
    },
    "examen_2023_2026": {
-    "trades": 602,
-    "moy_pct": 0.715,
-    "gagnants_pct": 43.9,
-    "total_R": 33.0
+    "trades": 3798,
+    "moy_pct": 0.014,
+    "moy_sans_top5_pct": -0.494,
+    "gagnants_pct": 41.1,
+    "total_R": -1098.4
    },
    "prix_melanges_2018_2022": {
-    "trades": 4150,
-    "moy_pct": 0.511,
-    "gagnants_pct": 41.0,
-    "total_R": -43.1
+    "trades": 27173,
+    "moy_pct": -0.034,
+    "moy_sans_top5_pct": -0.756,
+    "gagnants_pct": 38.8,
+    "total_R": -9128.2
    },
-   "marches_positifs_dev": 5,
-   "marches_positifs_examen": 4,
+   "marches_positifs_dev": 4,
+   "marches_positifs_examen": 3,
    "par_marche": {
     "BTCUSDT": {
      "dev": {
-      "trades": 141,
-      "moy_pct": 1.168,
-      "gagnants_pct": 44.0,
-      "total_R": 10.2
+      "trades": 807,
+      "moy_pct": 0.06,
+      "moy_sans_top5_pct": -0.518,
+      "gagnants_pct": 42.4,
+      "total_R": -8.3
      },
      "examen": {
-      "trades": 128,
-      "moy_pct": 0.678,
-      "gagnants_pct": 43.0,
-      "total_R": 3.1
+      "trades": 694,
+      "moy_pct": 0.051,
+      "moy_sans_top5_pct": -0.296,
+      "gagnants_pct": 42.9,
+      "total_R": -60.8
      }
     },
     "ETHUSDT": {
      "dev": {
-      "trades": 178,
-      "moy_pct": 1.619,
-      "gagnants_pct": 45.5,
-      "total_R": 21.5
+      "trades": 1048,
+      "moy_pct": 0.323,
+      "moy_sans_top5_pct": -0.296,
+      "gagnants_pct": 43.1,
+      "total_R": 12.5
      },
      "examen": {
-      "trades": 110,
-      "moy_pct": 0.672,
-      "gagnants_pct": 44.5,
-      "total_R": 8.8
+      "trades": 555,
+      "moy_pct": 0.133,
+      "moy_sans_top5_pct": -0.348,
+      "gagnants_pct": 42.2,
+      "total_R": -798.9
      }
     },
     "SOLUSDT": {
      "dev": {
-      "trades": 80,
-      "moy_pct": 3.274,
-      "gagnants_pct": 43.8,
-      "total_R": 6.5
+      "trades": 487,
+      "moy_pct": 0.564,
+      "moy_sans_top5_pct": -0.483,
+      "gagnants_pct": 41.5,
+      "total_R": -3.2
      },
      "examen": {
-      "trades": 132,
-      "moy_pct": 1.571,
-      "gagnants_pct": 45.5,
-      "total_R": 12.7
+      "trades": 856,
+      "moy_pct": 0.121,
+      "moy_sans_top5_pct": -0.493,
+      "gagnants_pct": 41.5,
+      "total_R": -31.6
      }
     },
     "BNBUSDT": {
      "dev": {
-      "trades": 167,
-      "moy_pct": 2.458,
-      "gagnants_pct": 47.3,
-      "total_R": 27.6
+      "trades": 1175,
+      "moy_pct": 0.312,
+      "moy_sans_top5_pct": -0.454,
+      "gagnants_pct": 43.2,
+      "total_R": 14.5
      },
      "examen": {
-      "trades": 124,
-      "moy_pct": 0.623,
-      "gagnants_pct": 47.6,
-      "total_R": 16.6
+      "trades": 979,
+      "moy_pct": -0.094,
+      "moy_sans_top5_pct": -0.411,
+      "gagnants_pct": 41.1,
+      "total_R": -103.0
      }
     },
     "XRPUSDT": {
      "dev": {
-      "trades": 90,
-      "moy_pct": 2.16,
-      "gagnants_pct": 50.0,
-      "total_R": 21.5
+      "trades": 797,
+      "moy_pct": -0.033,
+      "moy_sans_top5_pct": -0.937,
+      "gagnants_pct": 39.9,
+      "total_R": -42.9
      },
      "examen": {
-      "trades": 108,
-      "moy_pct": -0.137,
+      "trades": 714,
+      "moy_pct": -0.095,
+      "moy_sans_top5_pct": -0.77,
       "gagnants_pct": 38.0,
-      "total_R": -8.3
+      "total_R": -104.2
      }
     }
    },

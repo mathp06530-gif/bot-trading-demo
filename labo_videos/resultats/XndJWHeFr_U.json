@@ -53,100 +53,113 @@
    "manque": "L'indicateur Williams Alligator utilise des moyennes mobiles lissées avec décalage futur spécifique (Jaw 13 offset 8, Teeth 8 offset 5, Lips 5 offset 3). De plus, la détection précise de la flèche Fractal requiert la confirmation du creux/sommet à la bougie i-2."
   },
   "resultat": {
-   "unite": "4h",
+   "unite": "30m",
    "developpement_2018_2022": {
-    "trades": 1864,
-    "moy_pct": 0.11,
-    "gagnants_pct": 40.9,
-    "total_R": -12.1
+    "trades": 11331,
+    "moy_pct": -0.03,
+    "moy_sans_top5_pct": -0.649,
+    "gagnants_pct": 41.1,
+    "total_R": -640.2
    },
    "examen_2023_2026": {
-    "trades": 1611,
-    "moy_pct": -0.044,
-    "gagnants_pct": 40.7,
-    "total_R": -56.9
+    "trades": 9919,
+    "moy_pct": -0.105,
+    "moy_sans_top5_pct": -0.474,
+    "gagnants_pct": 39.4,
+    "total_R": -1537.0
    },
    "prix_melanges_2018_2022": {
-    "trades": 10562,
-    "moy_pct": -0.167,
-    "gagnants_pct": 38.5,
-    "total_R": -738.5
+    "trades": 73147,
+    "moy_pct": -0.132,
+    "moy_sans_top5_pct": -0.672,
+    "gagnants_pct": 38.4,
+    "total_R": -9244.8
    },
-   "marches_positifs_dev": 3,
-   "marches_positifs_examen": 2,
+   "marches_positifs_dev": 1,
+   "marches_positifs_examen": 1,
    "par_marche": {
     "BTCUSDT": {
      "dev": {
-      "trades": 378,
-      "moy_pct": -0.326,
-      "gagnants_pct": 38.9,
-      "total_R": -25.3
+      "trades": 2282,
+      "moy_pct": -0.064,
+      "moy_sans_top5_pct": -0.534,
+      "gagnants_pct": 41.3,
+      "total_R": -151.4
      },
      "examen": {
-      "trades": 368,
-      "moy_pct": -0.067,
-      "gagnants_pct": 41.3,
-      "total_R": -12.9
+      "trades": 2044,
+      "moy_pct": -0.145,
+      "moy_sans_top5_pct": -0.402,
+      "gagnants_pct": 38.6,
+      "total_R": -447.1
      }
     },
     "ETHUSDT": {
      "dev": {
-      "trades": 416,
-      "moy_pct": -0.098,
-      "gagnants_pct": 39.4,
-      "total_R": -19.1
+      "trades": 2414,
+      "moy_pct": -0.07,
+      "moy_sans_top5_pct": -0.625,
+      "gagnants_pct": 40.4,
+      "total_R": -166.7
      },
      "examen": {
-      "trades": 384,
-      "moy_pct": -0.519,
-      "gagnants_pct": 35.2,
-      "total_R": -65.3
+      "trades": 2047,
+      "moy_pct": -0.052,
+      "moy_sans_top5_pct": -0.399,
+      "gagnants_pct": 40.8,
+      "total_R": -225.2
      }
     },
     "SOLUSDT": {
      "dev": {
-      "trades": 262,
-      "moy_pct": 0.153,
-      "gagnants_pct": 40.1,
-      "total_R": -4.1
+      "trades": 1459,
+      "moy_pct": 0.129,
+      "moy_sans_top5_pct": -0.731,
+      "gagnants_pct": 41.7,
+      "total_R": -21.9
      },
      "examen": {
-      "trades": 355,
-      "moy_pct": -0.082,
-      "gagnants_pct": 39.7,
-      "total_R": -16.2
+      "trades": 2320,
+      "moy_pct": -0.139,
+      "moy_sans_top5_pct": -0.59,
+      "gagnants_pct": 39.1,
+      "total_R": -270.2
      }
     },
     "BNBUSDT": {
      "dev": {
-      "trades": 503,
-      "moy_pct": 0.129,
-      "gagnants_pct": 42.3,
-      "total_R": 13.9
+      "trades": 3027,
+      "moy_pct": -0.053,
+      "moy_sans_top5_pct": -0.605,
+      "gagnants_pct": 40.7,
+      "total_R": -210.4
      },
      "examen": {
-      "trades": 301,
-      "moy_pct": 0.131,
-      "gagnants_pct": 44.5,
-      "total_R": 16.9
+      "trades": 2391,
+      "moy_pct": -0.165,
+      "moy_sans_top5_pct": -0.42,
+      "gagnants_pct": 38.8,
+      "total_R": -499.2
      }
     },
     "XRPUSDT": {
      "dev": {
-      "trades": 305,
-      "moy_pct": 0.866,
-      "gagnants_pct": 43.9,
-      "total_R": 22.5
+      "trades": 2149,
+      "moy_pct": -0.025,
+      "moy_sans_top5_pct": -0.721,
+      "gagnants_pct": 41.7,
+      "total_R": -89.8
      },
      "examen": {
-      "trades": 203,
-      "moy_pct": 0.697,
-      "gagnants_pct": 45.8,
-      "total_R": 20.5
+      "trades": 1117,
+      "moy_pct": 0.076,
+      "moy_sans_top5_pct": -0.498,
+      "gagnants_pct": 40.6,
+      "total_R": -95.2
      }
     }
    },
-   "verdict": "tient en dev, rate l'examen"
+   "verdict": "rejetée"
   }
  }
 ]
