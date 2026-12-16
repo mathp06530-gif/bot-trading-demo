@@ -1,0 +1,53 @@
+{
+ "titre": "Pourquoi les replis de marché sont surévalués",
+ "resume": "L'auteur analyse les données de replis (drawdowns) sur de grands indices boursiers en données journalières pour montrer que les petits investissements fréquents surpassent l'attente de grosses baisses.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Analyse de 2661 drawdowns sur les principaux indices boursiers (S&P 500, Nasdaq 100, etc.) en unité journalière depuis l'origine.",
+ "notes": {
+  "regles_exactes": [
+   "02:00 - Investir régulièrement de petits montants dans les grands indices boursiers.",
+   "04:22 - Déplacer les seuils d'achat lourd vers des baisses plus rares (ex: >30%)."
+  ],
+  "reglages": [
+   "Unité de temps : 1 jour (1D)"
+  ],
+  "marches_et_unites": [
+   "S&P 500",
+   "Russell 2000",
+   "Nasdaq 100",
+   "Nasdaq Composite",
+   "Dow Jones",
+   "FTSE 100",
+   "NIFTY 50",
+   "Nifty Bank",
+   "Hang Seng",
+   "Nikkei 225",
+   "Unité : 1D"
+  ],
+  "gestion_du_risque": [
+   "Investir de petits montants fréquemment (petits drawdowns fréquents < 10%).",
+   "Investir des montants plus importants lors de drawdowns rares (> 30%)."
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas attendre indéfiniment un krach majeur (>50%) car cela n'arrive que très rarement (0.6% du temps)."
+  ],
+  "exemples_montres": [],
+  "erreurs_a_eviter": [
+   "Attendre un gros krach boursier pour investir, car le temps sur le marché est plus important que le timing."
+  ],
+  "conseils_generaux": [
+   "Le temps dans le marché bat le timing du marché.",
+   "Les drawdowns de plus de 10% sont rares (environ 8% du temps).",
+   "Les drawdowns de plus de 50% n'arrivent que 0.6% du temps."
+  ],
+  "idees_a_tester": [
+   "Investir plus agressivement quand l'indice baisse de plus de 30% par rapport à son plus haut historique."
+  ]
+ },
+ "strategies": [],
+ "video_id": "u99mo-5EraI",
+ "titre_youtube": "I Analyzed +100 Stock Market CRASHES… and this happened!",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:16Z"
+}

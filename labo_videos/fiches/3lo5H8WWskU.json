@@ -1,0 +1,53 @@
+{
+ "titre": "Analyse de 52 000 Gap Opens en Bourse et Risques en Swing Trading",
+ "resume": "La vidéo analyse plus de 52 000 ouvertures en gap sur les grands indices boursiers depuis 1962 pour mesurer le risque de gap open en swing trading. L'auteur démontre que les gaps supérieurs à 5% sont extrêmement rares sur les indices (0,2%), contrairement aux actions individuelles qui peuvent faire des gaps massifs lors des annonces d'résultats. Il recommande donc de préférer le swing trading sur les indices majeurs pour réduire le risque de saut de stop loss.",
+ "a_une_strategie": false,
+ "statistiques_annoncees": "Analyse de 52 658 gap opens (> 0,1%) sur unités daily d'indices majeurs depuis 1962. Résultats : 84,9% des gaps font entre 0,1% et 1% ; 97% font moins de 2% ; 99% font moins de 3% ; 99,8% font moins de 5% ; les gaps > 10% ne représentent que 0,014% des occurrences.",
+ "notes": {
+  "regles_exactes": [
+   "00:13 - Ne pas garder de position swing courte sur une action individuelle juste avant une annonce d'résultats/earnings.",
+   "00:38 - Préférer le swing trading sur les grands indices boursiers plutôt que sur les actions individuelles pour réduire le risque d'ouverture en gap.",
+   "02:37 - Toujours appliquer une gestion du risque rigoureuse en gardant à l'esprit la possibilité d'un gap défavorable."
+  ],
+  "reglages": [
+   "Unité de temps analysée : 1 jour (Daily / 1D)",
+   "Seuil d'analyse minimal de gap : 0,1%"
+  ],
+  "marches_et_unites": [
+   "Indices boursiers : S&P 500, Russell 2000, Nasdaq-100, Nasdaq Composite, Dow Jones, FTSE 100, NIFTY 50, Nifty Bank, Hang Seng, Nikkei 225",
+   "Actions individuelles (ex: Oracle Corporation - ORCL)",
+   "Unité de temps : 1 jour (1D)"
+  ],
+  "gestion_du_risque": [
+   "Les stop loss ne protègent pas contre les gaps d'ouverture (le prix saute le niveau de stop et exécute au prix du gap).",
+   "Un gap défavorable trop grand peut non seulement vider le compte mais créer une dette envers le broker.",
+   "Diversifier le risque de gap en tradant des indices (composés de dizaines/centaines d'actions) plutôt que des actions isolées."
+  ],
+  "filtres_et_exceptions": [
+   "Éviter les ouvertures de positions swing sur actions individuelles avec des stops serres avant des événements d'actualité ou d'résultats."
+  ],
+  "exemples_montres": [
+   "00:08 - Oracle Corporation (ORCL, 1D) : Gap haussier massif de plus de 30% suite aux résultats, entraînant une perte immense pour une position short engagée avant l'événement.",
+   "01:05 - Graphique daily du S&P 500 montrant un gap baussier modéré suivi d'une reprise."
+  ],
+  "erreurs_a_eviter": [
+   "Croire qu'un stop loss protège contre un gap d'ouverture de marché.",
+   "Considérer le risque d'une action individuelle comme équivalent au risque d'un indice boursier.",
+   "Ignorer le risque d'écart de cours (gap open) lors du dimensionnement de position avant un week-end ou une annonce."
+  ],
+  "conseils_generaux": [
+   "Sur les indices majeurs, environ 85% des gaps font moins de 1%, et 97% font moins de 2%.",
+   "La probabilité cumulée qu'un gap > 5% survienne pile au moment où vous êtes en position ET dans la direction opposée à votre trade est extrêmement faible.",
+   "Une stratégie rentable génère suffisamment de profits cumulés pour absorber les rares gaps défavorables à faible probabilité."
+  ],
+  "idees_a_tester": [
+   "Quantifier le taux de slippage maximal historique des stop-loss en swing trading sur indice vs actions individuelles."
+  ]
+ },
+ "strategies": [],
+ "video_id": "3lo5H8WWskU",
+ "titre_youtube": "I Analyzed +52000 Stock Market Gap Opens... and this happened",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.6-flash",
+ "lu_le": "2026-12-16T04:14Z"
+}
