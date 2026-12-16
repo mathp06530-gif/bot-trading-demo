@@ -41,8 +41,113 @@
    "manque": "La stratégie Martingale est une méthode de gestion de mise, pas une stratégie d'entrée sur le marché. Les conditions d'entrée ne sont pas définies."
   },
   "resultat": {
-   "verdict": "illisible",
-   "erreur": "ValueError: expression illisible : close"
+   "unite": "4h",
+   "developpement_2018_2022": {
+    "trades": 20619,
+    "moy_pct": -0.337,
+    "moy_sans_top5_pct": -0.402,
+    "gagnants_pct": 38.2,
+    "total_R": -6944.9
+   },
+   "examen_2023_2026": {
+    "trades": 15097,
+    "moy_pct": -0.232,
+    "moy_sans_top5_pct": -0.292,
+    "gagnants_pct": 43.4,
+    "total_R": -3506.7
+   },
+   "prix_melanges_2018_2022": {
+    "trades": 105257,
+    "moy_pct": -0.348,
+    "moy_sans_top5_pct": -0.414,
+    "gagnants_pct": 37.6,
+    "total_R": -36625.4
+   },
+   "marches_positifs_dev": 0,
+   "marches_positifs_examen": 0,
+   "par_marche": {
+    "BTCUSDT": {
+     "dev": {
+      "trades": 4086,
+      "moy_pct": -0.266,
+      "moy_sans_top5_pct": -0.328,
+      "gagnants_pct": 41.7,
+      "total_R": -1088.6
+     },
+     "examen": {
+      "trades": 2415,
+      "moy_pct": -0.158,
+      "moy_sans_top5_pct": -0.213,
+      "gagnants_pct": 47.1,
+      "total_R": -380.5
+     }
+    },
+    "ETHUSDT": {
+     "dev": {
+      "trades": 4793,
+      "moy_pct": -0.305,
+      "moy_sans_top5_pct": -0.368,
+      "gagnants_pct": 39.8,
+      "total_R": -1460.3
+     },
+     "examen": {
+      "trades": 3006,
+      "moy_pct": -0.21,
+      "moy_sans_top5_pct": -0.268,
+      "gagnants_pct": 44.5,
+      "total_R": -630.6
+     }
+    },
+    "SOLUSDT": {
+     "dev": {
+      "trades": 2533,
+      "moy_pct": -0.504,
+      "moy_sans_top5_pct": -0.578,
+      "gagnants_pct": 29.8,
+      "total_R": -1276.3
+     },
+     "examen": {
+      "trades": 3700,
+      "moy_pct": -0.306,
+      "moy_sans_top5_pct": -0.369,
+      "gagnants_pct": 39.7,
+      "total_R": -1132.0
+     }
+    },
+    "BNBUSDT": {
+     "dev": {
+      "trades": 4790,
+      "moy_pct": -0.322,
+      "moy_sans_top5_pct": -0.387,
+      "gagnants_pct": 38.9,
+      "total_R": -1543.0
+     },
+     "examen": {
+      "trades": 2707,
+      "moy_pct": -0.159,
+      "moy_sans_top5_pct": -0.215,
+      "gagnants_pct": 47.1,
+      "total_R": -429.7
+     }
+    },
+    "XRPUSDT": {
+     "dev": {
+      "trades": 4417,
+      "moy_pct": -0.357,
+      "moy_sans_top5_pct": -0.423,
+      "gagnants_pct": 37.2,
+      "total_R": -1576.7
+     },
+     "examen": {
+      "trades": 3269,
+      "moy_pct": -0.286,
+      "moy_sans_top5_pct": -0.348,
+      "gagnants_pct": 40.7,
+      "total_R": -933.9
+     }
+    }
+   },
+   "verdict": "rejetée"
   }
  }
 ]
