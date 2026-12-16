@@ -1,0 +1,213 @@
+{
+ "titre": "300 Trades: MACD vs RSI vs Bollinger Bands in a Sideways Market",
+ "resume": "Cette vidéo teste 300 trades sur le marché en range en comparant trois stratégies populaires (MACD, RSI et Bollinger Bands/Percent B). Le MACD s'avère être la meilleure stratégie pour les marchés en range avec un taux de réussite de 78%.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "300 trades testés (100 par stratégie) sur une période de range en timeframe journalier sur le forex (British Pound / US Dollar), rapport risque/rendement de 0.5:1. Taux de réussite : MACD 78%, RSI 70%, Bollinger Bands (Percent B) 60%.",
+ "notes": {
+  "regles_exactes": [
+   "Identifier un range par les swing highs et swing lows récents (01:13)",
+   "Utiliser l'indicateur Percent B pour Bollinger Bands pour éviter le biais des bandes (02:10)",
+   "Entrée Long Bollinger B% : Percent B croise au-dessus de sa bande inférieure (02:35)",
+   "Entrée Short Bollinger B% : Percent B croise en dessous de sa bande supérieure (02:40)",
+   "Entrée Long RSI : RSI croise au-dessus de sa SMA (simple moving average), avec crossover au-dessus de la ligne 50 (03:10)",
+   "Entrée Short RSI : RSI croise en dessous de sa SMA, avec crossover en dessous de la ligne 50 (03:15)",
+   "Entrée Long MACD : MACD croise au-dessus du signal, et le croisement se produit en dessous de la ligne zéro (03:32)",
+   "Entrée Short MACD : MACD croise en dessous du signal, et le croisement se produit au-dessus de la ligne zéro (03:40)"
+  ],
+  "reglages": [
+   "Ratio Risque/Rendement : 0.5:1 (03:03)",
+   "RSI : 14 RSI - 14 SMA (03:12)",
+   "Ligne 50 pour le filtre RSI (03:24)",
+   "Ligne zéro pour le filtre MACD (03:38)"
+  ],
+  "marches_et_unites": [
+   "Forex - British Pound / US Dollar (GBP/USD)",
+   "Timeframe : 1D (Journalier) (03:53)"
+  ],
+  "gestion_du_risque": [
+   "Stop-loss placé juste en dehors du range (03:48)",
+   "Objectif de profit basé sur un ratio Risque/Rendement de 0.5:1 (03:03)"
+  ],
+  "filtres_et_exceptions": [
+   "Le prix doit être dans le range (pas de cassure claire) (01:28)",
+   "Filtrer les entrées RSI avec la ligne 50 pour éviter les faux signaux (03:21)",
+   "Filtrer les entrées MACD avec la ligne zéro pour éviter les signaux tardifs (03:35)"
+  ],
+  "exemples_montres": [
+   "Trades testés sur graphique journalier forex (03:52)"
+  ],
+  "erreurs_a_eviter": [
+   "Prendre des signaux Bollinger Bands trop tard ou basés sur un retour à l'intérieur de la bande qui génère des faux signaux (04:08)",
+   "Avoir un objectif de profit trop grand qui sort du range (02:49)"
+  ],
+  "conseils_generaux": [
+   "Connaître le taux de réussite des stratégies en range est essentiel car le marché passe plus de 70% du temps en range (00:33)"
+  ],
+  "idees_a_tester": [
+   "Tester MACD avec un filtre de ligne zéro sur d'autres timeframes en range"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "MACD Range Strategy",
+   "marches_montres": [
+    "GBP/USD"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 0
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "macd_signal",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "macd",
+      "rapide": 12,
+      "lente": 26,
+      "signal": 9,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 0
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "low",
+     "n": 10
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 0.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Définition exacte des paramètres MACD par défaut non explicitée textuellement dans l'audio au moment des règles mais standards (12, 26, 9), et niveau de stop-loss décrit comme 'hors du range' (approximé par un niveau bas/haut récent)."
+  },
+  {
+   "nom": "RSI Range Strategy",
+   "marches_montres": [
+    "GBP/USD"
+   ],
+   "unite_de_temps": "1d",
+   "achat": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessus",
+     "b": {
+      "ind": "sma",
+      "n": 14,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "<",
+     "b": 50
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": "croise_au_dessous",
+     "b": {
+      "ind": "sma",
+      "n": 14,
+      "decalage": 0
+     }
+    },
+    {
+     "a": {
+      "ind": "rsi",
+      "n": 14,
+      "decalage": 0
+     },
+     "op": ">",
+     "b": 50
+    }
+   ],
+   "stop": {
+    "type": "niveau",
+    "expr": {
+     "ind": "low",
+     "n": 10
+    }
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 0.5
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 4,
+   "manque": "Type exact de moyenne mobile sur le RSI (SMA 14 mentionnée)."
+  }
+ ],
+ "video_id": "i44dzTIuSkg",
+ "titre_youtube": "I took 300 Trades in Range and found this?",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:29Z"
+}

@@ -1,0 +1,95 @@
+{
+ "titre": "Comment dessiner les supports et résistances",
+ "resume": "Vidéo expliquant une méthode en 5 étapes pour tracer et fusionner les zones de support et résistance, testée sur 100 trades avec un taux de réussite de 63%.",
+ "a_une_strategie": true,
+ "statistiques_annoncees": "Taux de réussite de 63%, 100 trades analysés, sur support et résistance",
+ "notes": {
+  "regles_exactes": [
+   "Étape 1: Ouvrir un graphique propre et dézoomer pour voir la grande image (02:00)",
+   "Étape 2: Identifier où le prix a clairement réversé et dessiner la zone de réversion en l'étendant (02:05)",
+   "Étape 3: Chercher d'autres zones de réversion clairement visibles et les dessiner (02:14)",
+   "Étape 4: Si deux zones de résistance sont trop proches, les combiner en une seule zone plus large (02:22)",
+   "Étape 5: Aller sur une unité de temps supérieure pour vérifier si la même zone est clairement visible (02:55)"
+  ],
+  "reglages": [],
+  "marches_et_unites": [
+   "Unité de temps 1h (01:16)",
+   "Unité de temps 4h (01:19)"
+  ],
+  "gestion_du_risque": [
+   "Éviter d'acheter près d'une résistance et de vendre près d'un support (03:37)"
+  ],
+  "filtres_et_exceptions": [
+   "Ne pas trader sur une zone de support/résistance invisible sur les unités de temps supérieures (03:01)"
+  ],
+  "exemples_montres": [
+   "Backtest de 100 trades : 63 gagnants, 37 perdants, 63% de winrate (03:16)"
+  ],
+  "erreurs_a_eviter": [
+   "Tracer des supports et résistances sans vérifier leur winrate (00:06)",
+   "Trader des supports/résistances invisibles sur les unités de temps supérieures (01:25)",
+   "Laisser plusieurs zones de support/résistance trop proches l'une de l'autre créant de la confusion (02:32)"
+  ],
+  "conseils_generaux": [
+   "Le support et la résistance ne fonctionnent que parce que les gens croient que ça marche (01:11)",
+   "Combiner les zones proches pour éviter la confusion des traders (02:33)"
+  ],
+  "idees_a_tester": [
+   "Acheter près d'un support et vendre près d'une résistance après fusion des zones proches (03:30)"
+  ]
+ },
+ "strategies": [
+  {
+   "nom": "Support et Resistance Trading Rush",
+   "marches_montres": [],
+   "unite_de_temps": "1h",
+   "achat": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": ">",
+     "b": {
+      "ind": "plus_bas",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "vente": [
+    {
+     "a": {
+      "ind": "close",
+      "decalage": 0
+     },
+     "op": "<",
+     "b": {
+      "ind": "plus_haut",
+      "n": 20,
+      "decalage": 1
+     }
+    }
+   ],
+   "stop": {
+    "type": "extreme",
+    "n": 20
+   },
+   "objectif": {
+    "type": "rr",
+    "valeur": 1.0
+   },
+   "sortie_achat": [],
+   "sortie_vente": [],
+   "duree_max_bougies": null,
+   "levier_conseille": null,
+   "fidelite": 3,
+   "manque": "Le tracé exact des zones de support et résistance repose sur une analyse visuelle et subjective des points de réversion et de fusion des zones, non traduisible en formule mathématique stricte."
+  }
+ ],
+ "video_id": "UrSc9L0Y58c",
+ "titre_youtube": "I analyzed 100 Support Resistance and found this",
+ "chaine": "TRADING RUSH",
+ "modele": "models/gemini-3.5-flash-lite",
+ "lu_le": "2026-12-16T04:30Z"
+}
