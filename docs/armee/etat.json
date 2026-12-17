@@ -2215,9 +2215,9 @@
  },
  "levier_regle_le": "2026-12-17",
  "compte": {
-  "solde": 978.86,
-  "latent": 32.39,
-  "disponible": 684.44,
+  "solde": 979.19,
+  "latent": 32.72,
+  "disponible": 684.6,
   "devise": "EUR"
  },
  "depart": {
@@ -2233,20 +2233,20 @@
    "prix_entree": 26081.7,
    "stop": 26739.55,
    "objectif": null,
-   "latent": 30.78,
+   "latent": 31.93,
    "ouverte_le": "2026-12-16T17:45:23.867",
    "deal_id": "00000000-7b93-ca72-04a3-8b320015549e",
    "soldat": "elan"
   },
   {
-   "marche": "DE40DE",
+   "marche": "DE40",
    "nom": "Germany 40",
    "sens": "BUY",
    "taille": 0.041,
    "prix_entree": 25094.8,
    "stop": 24975.3,
    "objectif": null,
-   "latent": -0.0287,
+   "latent": 0.1558,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
@@ -2259,7 +2259,7 @@
    "prix_entree": 7113.6,
    "stop": 7149.95,
    "objectif": null,
-   "latent": -0.28,
+   "latent": -1.13,
    "ouverte_le": "2026-12-17T15:00:25.933",
    "deal_id": "00000000-7bbe-1a53-04a3-8b320015549e",
    "soldat": "rebond"
@@ -2272,7 +2272,7 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 1.85,
+   "latent": 1.86,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
@@ -2317,7 +2317,7 @@
   },
   {
    "date": "2026-12-16T17:05:03.383",
-   "marche": "DE40DE",
+   "marche": "DE40",
    "type": "TRADE",
    "euros": -4.98
   },
@@ -2341,7 +2341,7 @@
   },
   {
    "date": "2026-12-16T12:51:34.508",
-   "marche": "DE40DE",
+   "marche": "DE40",
    "type": "TRADE",
    "euros": 3.18
   },
@@ -2365,7 +2365,7 @@
   },
   {
    "date": "2026-12-15T22:02:28.739",
-   "marche": "DE40DE",
+   "marche": "DE40",
    "type": "SWAP",
    "euros": -0.04
   },
@@ -2419,7 +2419,7 @@
   },
   {
    "date": "2026-12-14T10:29:33.496",
-   "marche": "DE40DE",
+   "marche": "DE40",
    "type": "TRADE",
    "euros": -4.93
   },
@@ -2509,7 +2509,7 @@
   },
   {
    "date": "2026-12-11T15:07:53.060",
-   "marche": "DE40DE",
+   "marche": "DE40",
    "type": "TRADE",
    "euros": -4.92
   },
@@ -2659,7 +2659,7 @@
   }
  ],
  "recrues": 11,
- "maj": "2026-12-17T15:01:24Z",
+ "maj": "2026-12-17T15:02:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
