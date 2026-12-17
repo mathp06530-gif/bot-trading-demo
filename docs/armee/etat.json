@@ -2215,9 +2215,9 @@
  },
  "levier_regle_le": "2026-12-17",
  "compte": {
-  "solde": 983.19,
-  "latent": 36.72,
-  "disponible": 687.75,
+  "solde": 984.18,
+  "latent": 42.65,
+  "disponible": 782.26,
   "devise": "EUR"
  },
  "depart": {
@@ -2233,7 +2233,7 @@
    "prix_entree": 26081.7,
    "stop": 26874.15,
    "objectif": null,
-   "latent": 36.48,
+   "latent": 37.31,
    "ouverte_le": "2026-12-16T17:45:23.867",
    "deal_id": "00000000-7b93-ca72-04a3-8b320015549e",
    "soldat": "elan"
@@ -2246,23 +2246,10 @@
    "prix_entree": 25094.8,
    "stop": 24975.3,
    "objectif": null,
-   "latent": 3.3087,
+   "latent": 3.7187,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
-  },
-  {
-   "marche": "US500",
-   "nom": "US 500",
-   "sens": "SELL",
-   "taille": 0.14,
-   "prix_entree": 7113.6,
-   "stop": 7149.95,
-   "objectif": null,
-   "latent": -4.68,
-   "ouverte_le": "2026-12-17T15:00:25.933",
-   "deal_id": "00000000-7bbe-1a53-04a3-8b320015549e",
-   "soldat": "rebond"
   },
   {
    "marche": "GOLD",
@@ -2272,13 +2259,19 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 1.6,
+   "latent": 1.62,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-17T16:21:30.652",
+   "marche": "US500",
+   "type": "TRADE",
+   "euros": -4.75
+  },
   {
    "date": "2026-12-17T12:56:01.893",
    "marche": "EURUSD",
@@ -2650,16 +2643,10 @@
    "marche": "SILVER",
    "type": "TRADE",
    "euros": -5.03
-  },
-  {
-   "date": "2026-12-09T03:40:54.183",
-   "marche": "US30",
-   "type": "TRADE",
-   "euros": -4.9
   }
  ],
  "recrues": 11,
- "maj": "2026-12-17T16:21:24Z",
+ "maj": "2026-12-17T16:22:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -2670,7 +2657,6 @@
  "suivi": {
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
   "00000000-7b93-ca72-04a3-8b320015549e": 146.57532758407052,
-  "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961,
-  "00000000-7bbe-1a53-04a3-8b320015549e": 36.34959641652143
+  "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961
  }
 }
