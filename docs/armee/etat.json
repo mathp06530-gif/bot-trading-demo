@@ -2217,9 +2217,9 @@
   "US500|MINUTE_15": "2026-12-11T21:45Z",
   "GOLD|MINUTE_15": "2026-12-11T21:45Z",
   "OIL_CRUDE|HOUR": "2026-12-11T21:00Z",
-  "US100|MINUTE_15": "2026-12-18T13:00Z",
+  "US100|MINUTE_15": "2026-12-18T13:15Z",
   "SILVER|HOUR": "2026-12-11T21:00Z",
-  "EURUSD|MINUTE_15": "2026-12-18T13:00Z"
+  "EURUSD|MINUTE_15": "2026-12-18T13:15Z"
  },
  "levier": {
   "INTEREST_RATES": 5,
@@ -2232,9 +2232,9 @@
  },
  "levier_regle_le": "2026-12-18",
  "compte": {
-  "solde": 992.12,
-  "latent": 15.66,
-  "disponible": 692.83,
+  "solde": 991.35,
+  "latent": 14.89,
+  "disponible": 692.14,
   "devise": "EUR"
  },
  "depart": {
@@ -2250,7 +2250,7 @@
    "prix_entree": 25094.8,
    "stop": 25150.29,
    "objectif": null,
-   "latent": 8.5854,
+   "latent": 7.9376,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
@@ -2263,7 +2263,7 @@
    "prix_entree": 27148.0,
    "stop": 27182.46,
    "objectif": null,
-   "latent": 4.87,
+   "latent": 4.96,
    "ouverte_le": "2026-12-18T04:15:23.246",
    "deal_id": "00000000-7bc3-f49f-04a3-8b320015549e",
    "soldat": "elan"
@@ -2276,7 +2276,7 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 2.11,
+   "latent": 2.12,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
@@ -2669,7 +2669,7 @@
   }
  ],
  "recrues": 11,
- "maj": "2026-12-18T13:29:24Z",
+ "maj": "2026-12-18T13:30:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
