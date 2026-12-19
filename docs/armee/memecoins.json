@@ -17,7 +17,21 @@
    "latent": -0.04,
    "lien": "https://www.geckoterminal.com/solana/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
    "reel": null,
-   "prix_actuel": 1.0014863099623896
+   "prix_actuel": 1.0014876117052316
+  },
+  {
+   "pool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+   "nom": "USELESS / SOL",
+   "ouvert_le": "2026-12-19T10:14Z",
+   "prix_entree": 0.09997430632359391,
+   "stop": 0.0992373041554663,
+   "objectif": 0.10144831065984912,
+   "jeton": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "mise": 100.0,
+   "stop_pct": 0.74,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+   "reel": null
   }
  ],
  "fermes": [
@@ -3463,6 +3477,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-19T10:14Z",
+   "message": "ACHAT FICTIF USELESS / SOL : mise 100.0 €, stop -0.7 %, objectif +1.5 %."
+  },
+  {
    "date": "2026-12-19T09:13Z",
    "message": "jellyjelly / SOL : stop touché, -3.00 €."
   },
@@ -4057,10 +4075,6 @@
   {
    "date": "2026-12-13T11:49Z",
    "message": "JOB / SOL : OBJECTIF atteint, +8.42 €."
-  },
-  {
-   "date": "2026-12-13T11:26Z",
-   "message": "SPCX / USDC : stop touché, -1.83 €."
   }
  ],
  "derniere_bougie": {
@@ -4083,7 +4097,7 @@
   "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv": "1796227200",
   "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe": "1797000900",
   "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1797413100",
-  "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": "1797673800",
+  "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": "1797674400",
   "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": "1797667800",
   "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1797647400",
   "6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL": "1796227200",
@@ -4230,7 +4244,7 @@
  "encaisse": -224.32,
  "latent": -0.04,
  "gagnants": 60,
- "maj": "2026-12-19T10:11:17Z",
+ "maj": "2026-12-19T10:14:32Z",
  "reel": {
   "actif": false,
   "branche": true,
