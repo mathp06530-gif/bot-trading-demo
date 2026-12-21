@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-21T05:00Z",
+   "message": "Cassure 20 bougies sur DE40 : stop suiveur remonté à 25277.2906 (REJECTED)."
+  },
+  {
    "date": "2026-12-21T04:00Z",
    "message": "Cassure 20 bougies sur DE40 : stop suiveur remonté à 25275.0906 (REJECTED)."
   },
@@ -795,10 +799,6 @@
   {
    "date": "2026-12-11T08:15Z",
    "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-11T08:00Z",
-   "message": "Cassure 20 bougies sur DE40 (HOUR) : vente ignoré, déjà 5 positions ouvertes."
   }
  ],
  "ordres": [
@@ -2276,16 +2276,16 @@
   }
  ],
  "derniere_bougie": {
-  "GOLD|HOUR": "2026-12-21T03:00Z",
-  "DE40|HOUR": "2026-12-21T03:00Z",
-  "US500|HOUR": "2026-12-21T03:00Z",
+  "GOLD|HOUR": "2026-12-21T04:00Z",
+  "DE40|HOUR": "2026-12-21T04:00Z",
+  "US500|HOUR": "2026-12-21T04:00Z",
   "NATURALGAS|HOUR": "2026-12-11T21:00Z",
-  "US100|HOUR": "2026-12-21T03:00Z",
-  "US30|HOUR": "2026-12-21T03:00Z",
+  "US100|HOUR": "2026-12-21T04:00Z",
+  "US30|HOUR": "2026-12-21T04:00Z",
   "US500|MINUTE_15": "2026-12-11T21:45Z",
   "GOLD|MINUTE_15": "2026-12-11T21:45Z",
-  "OIL_CRUDE|HOUR": "2026-12-21T03:00Z",
-  "US100|MINUTE_15": "2026-12-21T04:30Z",
+  "OIL_CRUDE|HOUR": "2026-12-21T04:00Z",
+  "US100|MINUTE_15": "2026-12-21T04:45Z",
   "SILVER|HOUR": "2026-12-11T21:00Z",
   "EURUSD|MINUTE_15": "2026-12-18T21:45Z"
  },
@@ -2300,9 +2300,9 @@
  },
  "levier_regle_le": "2026-12-21",
  "compte": {
-  "solde": 993.17,
-  "latent": 19.71,
-  "disponible": 713.59,
+  "solde": 992.61,
+  "latent": 19.15,
+  "disponible": 713.09,
   "devise": "EUR"
  },
  "depart": {
@@ -2318,7 +2318,7 @@
    "prix_entree": 25094.8,
    "stop": 25254.09,
    "objectif": null,
-   "latent": 16.933,
+   "latent": 16.7075,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
@@ -2331,7 +2331,7 @@
    "prix_entree": 27942.1,
    "stop": 27858.75,
    "objectif": null,
-   "latent": 2.74,
+   "latent": 2.12,
    "ouverte_le": "2026-12-21T03:15:25.387",
    "deal_id": "00000000-7c33-348f-04a3-8b320015549e",
    "soldat": "elan"
@@ -2737,7 +2737,7 @@
   }
  ],
  "recrues": 9,
- "maj": "2026-12-21T04:59:23Z",
+ "maj": "2026-12-21T05:00:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
