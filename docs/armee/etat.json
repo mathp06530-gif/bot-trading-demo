@@ -2300,9 +2300,9 @@
  },
  "levier_regle_le": "2026-12-21",
  "compte": {
-  "solde": 1000.49,
-  "latent": 27.03,
-  "disponible": 720.8,
+  "solde": 996.27,
+  "latent": 28.12,
+  "disponible": 883.82,
   "devise": "EUR"
  },
  "depart": {
@@ -2318,23 +2318,10 @@
    "prix_entree": 25094.8,
    "stop": 25572.09,
    "objectif": null,
-   "latent": 25.6619,
+   "latent": 25.5594,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
-  },
-  {
-   "marche": "US100",
-   "nom": "US Tech 100",
-   "sens": "BUY",
-   "taille": 0.064,
-   "prix_entree": 27942.1,
-   "stop": 27858.75,
-   "objectif": null,
-   "latent": -1.26,
-   "ouverte_le": "2026-12-21T03:15:25.387",
-   "deal_id": "00000000-7c33-348f-04a3-8b320015549e",
-   "soldat": "elan"
   },
   {
    "marche": "GOLD",
@@ -2344,13 +2331,19 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 2.56,
+   "latent": 2.53,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-21T14:39:09.517",
+   "marche": "US100",
+   "type": "TRADE",
+   "euros": -4.98
+  },
   {
    "date": "2026-12-18T20:57:48.790",
    "marche": "EURUSD",
@@ -2728,16 +2721,10 @@
    "marche": "US100",
    "type": "SWAP",
    "euros": 0.0
-  },
-  {
-   "date": "2026-12-09T22:01:18.286",
-   "marche": "NATURALGAS",
-   "type": "SWAP",
-   "euros": -0.02
   }
  ],
  "recrues": 9,
- "maj": "2026-12-21T14:38:23Z",
+ "maj": "2026-12-21T14:39:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -2747,7 +2734,6 @@
  ],
  "suivi": {
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
-  "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961,
-  "00000000-7c33-348f-04a3-8b320015549e": 83.34635542827337
+  "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961
  }
 }
