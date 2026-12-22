@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-22T15:15Z",
+   "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : vente : ORDRE PASSÉ, taille 0.062, risque 4.93 €, pas d'objectif fixe, stop suiveur après +2 R."
+  },
+  {
    "date": "2026-12-22T13:00Z",
    "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : vente : ORDRE PASSÉ, taille 0.092, risque 4.97 €, pas d'objectif fixe, stop suiveur après +2 R."
   },
@@ -795,13 +799,26 @@
   {
    "date": "2026-12-14T08:00Z",
    "message": "Cassure 20 bougies sur DE40 (HOUR) : achat : ORDRE PASSÉ, taille 0.051, risque 4.93 €, pas d'objectif fixe, stop suiveur après +2 R."
-  },
-  {
-   "date": "2026-12-14T06:45Z",
-   "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : achat ignoré, position déjà ouverte sur ce marché."
   }
  ],
  "ordres": [
+  {
+   "date": "2026-12-22T15:15Z",
+   "marche": "US100",
+   "unite": "MINUTE_15",
+   "soldat": "elan",
+   "sens": "SELL",
+   "taille": 0.062,
+   "prix": 27425.0,
+   "stop": null,
+   "objectif": null,
+   "risque_eur": 4.93,
+   "gain_vise_eur": null,
+   "statut": "ACCEPTED",
+   "deal_id": "00000000-7c96-3437-04a3-8b320015549e",
+   "distance": 85.120549701871,
+   "raison": null
+  },
   {
    "date": "2026-12-22T13:00Z",
    "marche": "US100",
@@ -2319,7 +2336,7 @@
   "US500|MINUTE_15": "2026-12-11T21:45Z",
   "GOLD|MINUTE_15": "2026-12-11T21:45Z",
   "OIL_CRUDE|HOUR": "2026-12-22T14:00Z",
-  "US100|MINUTE_15": "2026-12-22T14:45Z",
+  "US100|MINUTE_15": "2026-12-22T15:00Z",
   "SILVER|HOUR": "2026-12-11T21:00Z",
   "EURUSD|MINUTE_15": "2026-12-18T21:45Z"
  },
@@ -2334,9 +2351,9 @@
  },
  "levier_regle_le": "2026-12-22",
  "compte": {
-  "solde": 997.02,
-  "latent": 39.76,
-  "disponible": 883.49,
+  "solde": 997.52,
+  "latent": 40.26,
+  "disponible": 883.94,
   "devise": "EUR"
  },
  "depart": {
@@ -2352,7 +2369,7 @@
    "prix_entree": 25094.8,
    "stop": 25838.69,
    "objectif": null,
-   "latent": 36.8549,
+   "latent": 37.2854,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
@@ -2752,7 +2769,7 @@
   }
  ],
  "recrues": 9,
- "maj": "2026-12-22T15:14:25Z",
+ "maj": "2026-12-22T15:15:26Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -2762,6 +2779,7 @@
  ],
  "suivi": {
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
-  "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961
+  "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961,
+  "00000000-7c96-3437-04a3-8b320015549e": 85.120549701871
  }
 }
