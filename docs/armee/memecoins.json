@@ -14,10 +14,10 @@
    "jeton": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
    "mise": 100.0,
    "stop_pct": 3.19,
-   "latent": 1.19,
+   "latent": 1.43,
    "lien": "https://www.geckoterminal.com/solana/pools/7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct",
    "reel": null,
-   "prix_actuel": 1878.3529640605768
+   "prix_actuel": 1882.7341541360556
   },
   {
    "pool": "FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
@@ -29,10 +29,24 @@
    "jeton": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
    "mise": 100.0,
    "stop_pct": 1.46,
-   "latent": 2.15,
+   "latent": 1.07,
    "lien": "https://www.geckoterminal.com/solana/pools/FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
    "reel": null,
-   "prix_actuel": 0.940466330809273
+   "prix_actuel": 0.9305934147404253
+  },
+  {
+   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "nom": "AgenC / SOL",
+   "ouvert_le": "2026-12-22T00:32Z",
+   "prix_entree": 0.002520143523332497,
+   "stop": 0.00243496249131546,
+   "objectif": 0.0026905055873665713,
+   "jeton": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "mise": 100.0,
+   "stop_pct": 3.38,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "reel": null
   }
  ],
  "fermes": [
@@ -4086,6 +4100,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-22T00:32Z",
+   "message": "ACHAT FICTIF AgenC / SOL : mise 100.0 €, stop -3.4 %, objectif +6.8 %."
+  },
+  {
    "date": "2026-12-22T00:23Z",
    "message": "neet / SOL : OBJECTIF atteint, +4.73 €."
   },
@@ -4680,10 +4698,6 @@
   {
    "date": "2026-12-16T15:55Z",
    "message": "ACHAT FICTIF Punch / SOL : mise 83.59 €, stop -5.0 %, objectif +10.0 %."
-  },
-  {
-   "date": "2026-12-16T15:33Z",
-   "message": "Pnut / SOL : stop touché, -4.44 €."
   }
  ],
  "derniere_bougie": {
@@ -4827,7 +4841,7 @@
   "4xxM4cdb6MEsCxM52xvYqkNbzvdeWWsPDZrBcTqVGUar": "1797163200",
   "8nfwgVPdsFiEMkuZJUi8wSMtYbsDNvPcfpEYaEMVzJTm": "1797132000",
   "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2": "1797174000",
-  "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1": "1797886200",
+  "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1": "1797899100",
   "4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS": "1797286800",
   "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4": "1797426000",
   "45ssPkUQs1ssbeDqxD2mZrMdJYAXF7GyQyhS5xDXuWC5": "1797627300",
@@ -4861,9 +4875,9 @@
  },
  "capital": -149.8,
  "encaisse": -249.8,
- "latent": 3.34,
+ "latent": 2.5,
  "gagnants": 71,
- "maj": "2026-12-22T00:30:08Z",
+ "maj": "2026-12-22T00:32:23Z",
  "reel": {
   "actif": false,
   "branche": true,
