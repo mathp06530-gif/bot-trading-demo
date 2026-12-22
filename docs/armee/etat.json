@@ -2385,9 +2385,9 @@
  },
  "levier_regle_le": "2026-12-22",
  "compte": {
-  "solde": 985.69,
-  "latent": 33.68,
-  "disponible": 588.95,
+  "solde": 985.01,
+  "latent": 38.17,
+  "disponible": 737.49,
   "devise": "EUR"
  },
  "depart": {
@@ -2409,19 +2409,6 @@
    "soldat": "cassure"
   },
   {
-   "marche": "US30",
-   "nom": "US Wall Street 30",
-   "sens": "SELL",
-   "taille": 0.032,
-   "prix_entree": 49650.5,
-   "stop": 49813.48,
-   "objectif": null,
-   "latent": -4.74,
-   "ouverte_le": "2026-12-22T18:00:26.288",
-   "deal_id": "00000000-7c97-a44b-04a3-8b320015549e",
-   "soldat": "supertrend"
-  },
-  {
    "marche": "US100",
    "nom": "US Tech 100",
    "sens": "SELL",
@@ -2429,7 +2416,7 @@
    "prix_entree": 27408.8,
    "stop": 27510.17,
    "objectif": null,
-   "latent": -3.61,
+   "latent": -3.85,
    "ouverte_le": "2026-12-22T16:00:26.553",
    "deal_id": "00000000-7c96-ad5d-04a3-8b320015549e",
    "soldat": "elan"
@@ -2449,6 +2436,12 @@
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-22T18:48:29.642",
+   "marche": "US30",
+   "type": "TRADE",
+   "euros": -4.87
+  },
   {
    "date": "2026-12-22T15:18:14.808",
    "marche": "US100",
@@ -2820,16 +2813,10 @@
    "marche": "GOLD",
    "type": "SWAP",
    "euros": 0.01
-  },
-  {
-   "date": "2026-12-10T14:31:05.014",
-   "marche": "US500",
-   "type": "TRADE",
-   "euros": -4.88
   }
  ],
  "recrues": 9,
- "maj": "2026-12-22T18:48:24Z",
+ "maj": "2026-12-22T18:49:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -2840,7 +2827,6 @@
  "suivi": {
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
   "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961,
-  "00000000-7c96-ad5d-04a3-8b320015549e": 101.3735048165041,
-  "00000000-7c97-a44b-04a3-8b320015549e": 162.97796570499025
+  "00000000-7c96-ad5d-04a3-8b320015549e": 101.3735048165041
  }
 }
