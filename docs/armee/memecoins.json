@@ -14,10 +14,10 @@
    "jeton": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
    "mise": 100.0,
    "stop_pct": 3.19,
-   "latent": 0.34,
+   "latent": 0.53,
    "lien": "https://www.geckoterminal.com/solana/pools/7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct",
    "reel": null,
-   "prix_actuel": 1862.6157437374097
+   "prix_actuel": 1865.9799672563452
   },
   {
    "pool": "FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
@@ -35,6 +35,22 @@
    "prix_actuel": 0.9299012888507264
   },
   {
+   "pool": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+   "nom": "ZEC / USDC",
+   "ouvert_le": "2026-12-22T02:37Z",
+   "prix_entree": 614.7000361249139,
+   "stop": 611.2526815209629,
+   "objectif": 621.5947453328159,
+   "jeton": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "mise": 100.0,
+   "stop_pct": 0.56,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+   "reel": null
+  }
+ ],
+ "fermes": [
+  {
    "pool": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
    "nom": "BANTHROPIC / SOL",
    "ouvert_le": "2026-12-22T02:35Z",
@@ -44,12 +60,15 @@
    "jeton": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
    "mise": 34.54,
    "stop_pct": 13.48,
-   "latent": 0.0,
+   "latent": -7.36,
    "lien": "https://www.geckoterminal.com/solana/pools/H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
-   "reel": null
-  }
- ],
- "fermes": [
+   "reel": null,
+   "prix_actuel": 0.0022388518884168735,
+   "sortie": "stop",
+   "prix_sortie": 0.0022388518884168735,
+   "euros": -7.7,
+   "ferme_le": "2026-12-22T02:37Z"
+  },
   {
    "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
    "nom": "AgenC / SOL",
@@ -4119,6 +4138,14 @@
  ],
  "journal": [
   {
+   "date": "2026-12-22T02:37Z",
+   "message": "ACHAT FICTIF ZEC / USDC : mise 100.0 €, stop -0.6 %, objectif +1.1 %."
+  },
+  {
+   "date": "2026-12-22T02:37Z",
+   "message": "BANTHROPIC / SOL : stop touché, -7.70 €."
+  },
+  {
    "date": "2026-12-22T02:35Z",
    "message": "ACHAT FICTIF BANTHROPIC / SOL : mise 34.54 €, stop -13.5 %, objectif +27.0 %."
   },
@@ -4709,14 +4736,6 @@
   {
    "date": "2026-12-16T17:33Z",
    "message": "AgenC / SOL : stop touché, -6.51 €."
-  },
-  {
-   "date": "2026-12-16T16:41Z",
-   "message": "ACHAT FICTIF JOB / SOL : mise 75.34 €, stop -5.6 %, objectif +11.3 %."
-  },
-  {
-   "date": "2026-12-16T16:36Z",
-   "message": "ACHAT FICTIF AgenC / SOL : mise 39.62 €, stop -11.6 %, objectif +23.2 %."
   }
  ],
  "derniere_bougie": {
@@ -4735,7 +4754,7 @@
   "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i": "1797884400",
   "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC": "1797674400",
   "CsioJDbZethDNdy6M6HV5ECeowF8zm7BFvTBcb7FZeCt": "1797875700",
-  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1797906300",
+  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1797906600",
   "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv": "1796227200",
   "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe": "1797000900",
   "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1797800100",
@@ -4894,11 +4913,11 @@
   "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX": "1797901200",
   "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt": "1797906600"
  },
- "capital": -142.01,
- "encaisse": -242.01,
- "latent": 1.34,
+ "capital": -149.71,
+ "encaisse": -249.71,
+ "latent": 1.53,
  "gagnants": 72,
- "maj": "2026-12-22T02:35:20Z",
+ "maj": "2026-12-22T02:37:31Z",
  "reel": {
   "actif": false,
   "branche": true,
