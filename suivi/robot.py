@@ -126,19 +126,35 @@ class Robot:
         e["a_prendre"].append({"id": id_, "piste": piste, "pf": pf, "tok": tok, "t0": t0, "cible": t0 + g["entree_s"]})
         self.noter(f"{tok} s'échange sur {pf} : trade fictif prévu à la {g['entree_s'] // 60}e minute.")
 
+    def preparer(self, a):
+        b = self.source("Liste Binance", lambda: self.src.symbole_binance(a["tok"]))
+        k = self.source("Contrats", lambda: self.src.contrat(a["tok"], a["t0"])) if b else None
+        a.update(binance=b, contrat=k)
+
+    def prochaine(self):
+        """Heure exacte de la prochaine entrée ou sortie prévue, ou None."""
+        t = self.h()
+        h = [a["cible"] for a in self.e["a_prendre"]] + [p["fin"] for c in self.e["comptes"].values() for p in c["ouverts"] if p["fin"]]
+        return min((x for x in h if x > t), default=None)
+
     def entrees(self):
         for a in list(self.e["a_prendre"]):
             if self.h() < a["cible"]:
+                if a["cible"] - self.h() <= R.PREPARE_S and "contrat" not in a:
+                    try:  # recherches lentes faites d'avance : à la seconde dite, il ne reste que le prix à lire
+                        self.preparer(a)
+                    except Indisponible:
+                        pass
                 continue
             g, c = R.PISTES[a["piste"]], self.e["comptes"][a["piste"]]
             s = next(x for x in self.e["signaux"] if x["id"] == a["id"])
             retard = self.h() - a["cible"]
             try:
-                b = self.source("Liste Binance", lambda: self.src.symbole_binance(a["tok"]))
-                s["binance"] = b
-                if b is None:
+                if "contrat" not in a:
+                    self.preparer(a)
+                s["binance"], k = a["binance"], a["contrat"]
+                if s["binance"] is None:
                     raise Refus("pas de contrat Binance : hors de la règle testée")
-                k = self.source("Contrats", lambda: self.src.contrat(a["tok"], a["t0"]))
                 if k is None:
                     raise Refus("aucun contrat coté depuis plus de 4 h sur Bitget, Gate ou OKX")
                 if retard > g["retard_max_s"]:
@@ -169,7 +185,7 @@ class Robot:
             else:
                 t = self.h()
                 p = {"id": a["id"], "tok": a["tok"], "pf": a["pf"], "t0": int(a["t0"]), "contrat": k, "sens": g["sens"], "mise": mise,
-                     "entree": t, "prix_entree": prix, "milieu": milieu, "retard_s": round(retard, 1), "fin": a["t0"] + g["entree_s"] + g["duree_s"],
+                     "entree": t, "prix_entree": prix, "milieu": milieu, "retard_s": round(t - a["cible"], 1), "fin": a["t0"] + g["entree_s"] + g["duree_s"],
                      "stop": prix * (1 - g["sens"] * g["stop"]) if g["stop"] else None, "verifie": t, "latent_pct": 0.0, "prix": prix}
                 c["ouverts"].append(p)
                 self.fin_signal(a["id"], "pris")
@@ -381,6 +397,7 @@ class Robot:
             del e["pannes"][200:]
             e["secondes_panne"] += int(trou)
             self.noter(f"Robot absent pendant {trou / 60:.0f} min. Je vérifie ce qui s'est passé entre-temps.")
+        self.entrees()  # d'abord ce qui est à l'heure près, ensuite la surveillance
         self.positions_crypto()
         self.ouvertures()
         self.entrees()

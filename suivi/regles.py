@@ -27,6 +27,7 @@ PISTES = {
         "test": {"gagnants": 72, "net": 0.55, "cas": 705, "periode": "2018 à décembre 2026"},
     },
 }
+PREPARE_S = 40         # le contrat est cherché 40 s avant l'entrée
 COMMISSION = 0.0006    # par ordre sur contrat crypto (tarif « preneur » de Bitget ; Gate et OKX sont autour)
 GLISSE_STOP = 0.01     # un stop touché est toujours compté 1 % plus loin que son niveau, au moins
 FRAIS_ETF = 0.0003     # par ordre, seulement si le prix Capital.com manque
