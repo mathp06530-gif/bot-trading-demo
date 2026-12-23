@@ -43,6 +43,8 @@ FIN_TEST = "2026-12-09"
 # La page de suivi le retire du résultat. Ajouter une ligne à chaque nouveau dépôt.
 DEPOTS = [
     {"date": "2026-12-02T13:45Z", "euros": 9.47, "note": "Compte démo remis à 100 € par Mathis"},
+    # Le 5/12 vers 21 h 15 (Paris), le compte démo a été remis à 1 000 € : il valait 83,39 € (positions comprises).
+    {"date": "2026-12-05T20:15Z", "euros": 916.61, "note": "Compte démo remis à 1 000 €"},
 ]
 
 # Sorties (labo armee/sorties.py, 04/12/2026) : plus d'objectif fixe, un stop suiveur protège les gains.

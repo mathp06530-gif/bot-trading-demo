@@ -56,6 +56,10 @@ td.large{white-space:normal;min-width:230px}
 .liste>div:last-child{border-bottom:0}
 .deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:12px}
 time{color:var(--doux);margin-right:9px;font-variant-numeric:tabular-nums}
+.pages{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.pages a{display:block;text-decoration:none;border:1px solid var(--bord);border-radius:6px;padding:9px 13px;background:var(--carte)}
+.pages a[aria-current]{border-color:var(--texte)}
+.pages b{display:block;font-size:14px}
 @media(max-width:640px){
   .onglets{gap:6px}.onglets button{padding:10px}.onglets .v{font-size:18px}.onglets .n{font-size:13px;line-height:1.2;min-height:2.4em}.onglets .doux{font-size:12px}
   .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -67,9 +71,13 @@ time{color:var(--doux);margin-right:9px;font-variant-numeric:tabular-nums}
 </head>
 <body>
 <main>
+  <nav class="pages" aria-label="Pages">
+    <a href="index.html"><b>← Armée de bots</b><span class="doux">Compte démo Capital.com</span></a>
+    <a href="suivi.html" aria-current="page"><b>Suivi des 3 pistes</b><span class="doux">Corée, Coinbase, Wall Street (argent fictif)</span></a>
+  </nav>
   <div class="haut">
     <div><h1>Suivi des 3 pistes</h1><p class="doux">Argent fictif, aucun ordre réel. Chaque piste a son propre compte de 1 000 €.</p></div>
-    <div><div class="etat" id="etat">Chargement…</div><a class="doux" href="index.html">Retour à l'appli</a></div>
+    <div><div class="etat" id="etat">Chargement…</div></div>
   </div>
   <div class="onglets" role="tablist" id="onglets"></div>
   <div id="detail" role="tabpanel"></div>
