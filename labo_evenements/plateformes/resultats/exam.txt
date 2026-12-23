@@ -1,0 +1,59 @@
+== ouverture_coinbase +1 tenue 15 sens +1 stop None
+   choix  sens juste  57% n 74 gagn  51% net  +0.28 [-0.32;+0.95] med +0.01 sans5 -0.25 pire -5
+   EXAMEN sens juste  70% n 87 gagn  63% net  +1.56 [+0.76;+2.51] med +0.48 sans5 +0.80 pire -5
+      par an {2025: (64, np.float64(1.51)), 2026: (23, np.float64(1.7))}
+== ouverture_kraken +1 tenue 15 sens +1 stop None
+   choix  sens juste  62% n 94 gagn  38% net  -0.05 [-0.26;+0.18] med -0.10 sans5 -0.21 pire -3
+   EXAMEN sens juste  45% n128 gagn  35% net  -0.27 [-0.98;+0.42] med -0.36 sans5 -0.74 pire -18
+      par an {2025: (102, np.float64(-0.31)), 2026: (26, np.float64(-0.15))}
+== ouverture_okx +1 tenue 15 sens +1 stop None
+   choix  sens juste  59% n 33 gagn  52% net  -0.20 [-0.73;+0.27] med +0.01 sans5 -0.53 pire -5
+   EXAMEN sens juste  49% n 47 gagn  34% net  +0.14 [-0.94;+1.19] med -0.39 sans5 -0.77 pire -13
+      par an {2025: (28, np.float64(0.31)), 2026: (19, np.float64(-0.12))}
+== ouverture_okx +15 tenue 60 sens -1 stop None
+   choix  sens juste  75% n 33 gagn  67% net  +0.57 [-0.37;+1.47] med +0.72 sans5 -0.20 pire -6
+   EXAMEN sens juste  47% n 47 gagn  40% net  -0.70 [-2.25;+0.93] med -0.64 sans5 -1.89 pire -15
+      par an {2025: (28, np.float64(-1.89)), 2026: (19, np.float64(1.05))}
+== ouverture_bithumb +5 tenue 240 sens -1 stop None
+   choix  sens juste  70% n103 gagn  66% net  -0.02 [-1.32;+1.08] med +0.71 sans5 -0.50 pire -41
+   EXAMEN sens juste  67% n142 gagn  66% net  +0.51 [-1.51;+2.33] med +1.90 sans5 -0.21 pire -65
+      par an {2025: (84, np.float64(0.5)), 2026: (58, np.float64(0.51))}
+== ouverture_bithumb +5 tenue 1440 sens -1 stop None
+   choix  sens juste  70% n103 gagn  67% net  +0.86 [-1.86;+3.09] med +3.04 sans5 +0.20 pire -92
+   EXAMEN sens juste  69% n142 gagn  68% net  -0.38 [-4.92;+3.67] med +3.67 sans5 -1.43 pire -140
+      par an {2025: (84, np.float64(0.71)), 2026: (58, np.float64(-1.97))}
+== ouverture_bithumb +5 tenue 1440 sens -1 stop 0.2
+   choix  sens juste  70% n103 gagn  65% net  +1.37 [-0.31;+2.94] med +2.37 sans5 +0.76 pire -21
+   EXAMEN sens juste  69% n142 gagn  65% net  +2.15 [-0.34;+4.52] med +3.20 sans5 +1.20 pire -21
+      par an {2025: (84, np.float64(3.07)), 2026: (58, np.float64(0.82))}
+== ouverture_contrat +5 tenue 1440 sens -1 stop 0.2
+   choix  sens juste  59% n371 gagn  53% net  -1.12 [-2.59;+0.36] med +0.87 sans5 -1.60 pire -21
+   EXAMEN sens juste  63% n309 gagn  50% net  -0.22 [-2.67;+2.23] med +0.05 sans5 -1.23 pire -21
+      par an {2025: (231, np.float64(-0.13)), 2026: (78, np.float64(-0.48))}
+== annonce_upbit +1 tenue 60 sens +1 stop None
+   choix  sens juste  52% n 21 gagn  52% net  +0.75 [-2.81;+4.58] med +0.54 sans5 -3.00 pire -12
+   EXAMEN sens juste  66% n 33 gagn  70% net  +4.46 [+0.67;+8.51] med +2.40 sans5 +0.50 pire -17
+== annonce_bithumb +1 tenue 60 sens +1 stop None
+   choix  sens juste  59% n 17 gagn  59% net  +1.55 [-1.99;+5.41] med +1.62 sans5 -2.42 pire -10
+   EXAMEN sens juste  24% n 21 gagn  19% net  -4.16 [-6.49;-1.78] med -5.27 sans5 -6.43 pire -15
+== annonce_upbit +15 tenue 240 sens -1 stop None
+   choix  sens juste  62% n 21 gagn  62% net  -1.70 [-8.95;+5.01] med +1.77 sans5 -7.15 pire -45
+   EXAMEN sens juste  58% n 33 gagn  58% net  +0.48 [-2.67;+3.49] med +0.85 sans5 -1.78 pire -29
+== annonce_upbit +15 tenue 1440 sens -1 stop 0.2
+   choix  sens juste  71% n 21 gagn  57% net  +0.25 [-7.73;+8.33] med +4.93 sans5 -7.53 pire -21
+   EXAMEN sens juste  65% n 33 gagn  52% net  -0.29 [-4.83;+4.28] med +3.37 sans5 -3.51 pire -21
+== annonce_bithumb +15 tenue 1440 sens -1 stop 0.2
+   choix  sens juste  53% n 17 gagn  47% net  -0.35 [-7.94;+7.35] med -1.38 sans5 -8.27 pire -21
+   EXAMEN sens juste  69% n 21 gagn  71% net  +5.63 [-2.22;+12.92] med +10.50 sans5 -0.95 pire -21
+== retrait_upbit +1 tenue 240 sens -1 stop None
+   choix  sens juste 100% n1
+   EXAMEN sens juste  40% n 10 gagn  40% net  -0.29 [-5.09;+4.51] med -1.80 sans5 -6.19 pire -14
+== retrait_bithumb +1 tenue 240 sens -1 stop None
+   choix  sens juste 100% n1
+   EXAMEN sens juste  31% n  8 gagn  25% net  -0.68 [-6.42;+5.37] med -2.08 sans5 -8.24 pire -14
+== indice_ajout +5 tenue 1440 sens +1 stop None
+   EXAMEN sens juste  38% n  4 gagn  25% net  +1.04 [-3.99;+8.39] med -1.29 sans5 +nan pire -5
+      par an {2025: (3, np.float64(1.94)), 2026: (1, np.float64(-1.67))}
+== indice_retrait +5 tenue 1440 sens -1 stop None
+   EXAMEN sens juste  75% n  4 gagn  75% net  -0.96 [-6.39;+1.97] med +1.54 sans5 +nan pire -9
+      par an {2025: (3, np.float64(-2.0)), 2026: (1, np.float64(2.15))}

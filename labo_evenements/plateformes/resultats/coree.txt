@@ -1,0 +1,34 @@
+retard 1 
+ choix  baisse 73% n142 gagn  69% net  +2.28 [+0.45;+4.04] med +3.40 sans5 +1.24 pire -21 | semaines 100 t2.3 
+ EXAM   baisse 71% n210 gagn  67% net  +3.29 [+1.37;+5.25] med +5.13 sans5 +2.66 pire -21 | semaines 88 t2.3
+retard 5 
+ choix  baisse 73% n142 gagn  68% net  +2.44 [+0.78;+4.09] med +3.28 sans5 +1.48 pire -21 | semaines 100 t2.6 
+ EXAM   baisse 70% n210 gagn  65% net  +3.03 [+1.16;+5.00] med +4.24 sans5 +2.41 pire -21 | semaines 88 t2.0
+retard 15 
+ choix  baisse 69% n142 gagn  66% net  +2.29 [+0.64;+3.94] med +2.56 sans5 +1.34 pire -21 | semaines 100 t2.5 
+ EXAM   baisse 67% n210 gagn  63% net  +2.37 [+0.47;+4.27] med +3.62 sans5 +1.71 pire -21 | semaines 88 t1.7
+tout 2020-26 baisse 71% n352 gagn  66% net  +2.79 [+1.43;+4.16] med +3.62 sans5 +2.36 pire -21 | semaines 188 t3.2
+stop 0.1 choix baisse 73% n142 gagn  63% net  +1.71 [+0.29;+3.21] med +1.96 sans5 +0.90 pire -11 | semaines 100 t1.8 
+          exam baisse 70% n210 gagn  56% net  +2.11 [+0.50;+3.78] med +1.85 sans5 +1.46 pire -11 | semaines 88 t2.0
+stop 0.15 choix baisse 73% n142 gagn  65% net  +1.83 [+0.25;+3.44] med +2.71 sans5 +0.95 pire -16 | semaines 100 t1.8 
+          exam baisse 70% n210 gagn  61% net  +2.67 [+0.96;+4.46] med +3.37 sans5 +2.04 pire -16 | semaines 88 t2.2
+stop 0.2 choix baisse 73% n142 gagn  68% net  +2.44 [+0.78;+4.09] med +3.28 sans5 +1.48 pire -21 | semaines 100 t2.6 
+          exam baisse 70% n210 gagn  65% net  +3.03 [+1.16;+5.00] med +4.24 sans5 +2.41 pire -21 | semaines 88 t2.0
+stop 0.25 choix baisse 73% n142 gagn  69% net  +2.39 [+0.59;+4.13] med +3.34 sans5 +1.43 pire -26 | semaines 100 t2.2 
+          exam baisse 70% n210 gagn  66% net  +2.63 [+0.59;+4.71] med +4.28 sans5 +1.99 pire -26 | semaines 88 t1.8
+stop 0.3 choix baisse 73% n142 gagn  69% net  +2.18 [+0.27;+4.02] med +3.34 sans5 +1.22 pire -31 | semaines 100 t2.0 
+          exam baisse 70% n210 gagn  66% net  +2.59 [+0.47;+4.72] med +4.34 sans5 +1.96 pire -31 | semaines 88 t1.5
+stop None choix baisse 73% n142 gagn  70% net  +2.12 [-0.20;+4.10] med +3.34 sans5 +1.15 pire -92 | semaines 100 t1.3 
+          exam baisse 70% n210 gagn  68% net  +1.47 [-1.94;+4.48] med +4.79 sans5 +0.70 pire -140 | semaines 88 t0.7
+frais 0.6 baisse 70% n210 gagn  65% net  +2.73 [+0.86;+4.70] med +3.94 sans5 +2.11 pire -22 | semaines 88 t1.8
+tenue 4h stop20 baisse 66% n210 gagn  64% net  +0.73 [-0.57;+2.02] med +1.90 sans5 +0.25 pire -21 | semaines 88 t0.6
+par an {2020: (11, np.float64(4.26), 100), 2021: (25, np.float64(5.74), 80), 2022: (10, np.float64(2.44), 70), 2023: (42, np.float64(-0.34), 57), 2024: (58, np.float64(2.77), 79), 2025: (127, np.float64(3.4), 72), 2026: (93, np.float64(2.53), 68)}
+Bithumb hors Upbit (independant), exam: baisse 73% n104 gagn  69% net  +2.85 [+0.36;+5.30] med +2.85 sans5 +1.59 pire -21 | semaines 66 t1.2
+temoin choix baisse 51% net -0.48
+temoin exam baisse 54% net -0.31
+Coree 25% x4.26 baisse max -26%  {2025: 159, 2026: 64}
+   semaines avec trade 90 positives 64 mediane 1.85 max 16.9
+Coinbase 100% x3.60 baisse max -8%  {2025: 151, 2026: 43}
+   semaines avec trade 50 positives 68 mediane 1.02 max 22.9
+ensemble x15.33 baisse max -25%  {2025: 552, 2026: 135}
+   semaines avec trade 96 positives 69 mediane 2.8 max 31.0
