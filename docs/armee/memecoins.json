@@ -3,7 +3,22 @@
   "date": "2026-12-02T13:14:50Z",
   "capital": 100.0
  },
- "positions": [],
+ "positions": [
+  {
+   "pool": "FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
+   "nom": "FRONTIER / SOL",
+   "ouvert_le": "2026-12-23T17:49Z",
+   "prix_entree": 0.9455303375971619,
+   "stop": 0.9253746309610094,
+   "objectif": 0.9858417508694668,
+   "jeton": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
+   "mise": 100.0,
+   "stop_pct": 2.13,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
+   "reel": null
+  }
+ ],
  "fermes": [
   {
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
@@ -4378,6 +4393,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-23T17:49Z",
+   "message": "ACHAT FICTIF FRONTIER / SOL : mise 100.0 €, stop -2.1 %, objectif +4.3 %."
+  },
+  {
    "date": "2026-12-23T17:07Z",
    "message": "SOLC / SOL : stop touché, -5.53 €."
   },
@@ -4972,10 +4991,6 @@
   {
    "date": "2026-12-17T17:24Z",
    "message": "PINO / SOL : OBJECTIF atteint, +8.12 €."
-  },
-  {
-   "date": "2026-12-17T17:22Z",
-   "message": "ACHAT FICTIF PINO / SOL : mise 78.17 €, stop -5.4 %, objectif +10.8 %."
   }
  ],
  "derniere_bougie": {
@@ -5013,7 +5028,7 @@
   "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama": "1796475900",
   "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391": "1796263200",
   "6VxucyJRTbi6WzX3wSZe4bpW5eHHC4EeJrCcsJXhynPw": "1796273100",
-  "FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44": "1797880200",
+  "FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44": "1798047600",
   "8ztFxjFPfVUtEf4SLSapcFj8GW2dxyUA9no2bLPq7H7V": "1797774600",
   "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn": "1796637000",
   "EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5": "1796662500",
@@ -5162,9 +5177,9 @@
  },
  "capital": -165.52,
  "encaisse": -265.52,
- "latent": 0,
+ "latent": 0.0,
  "gagnants": 79,
- "maj": "2026-12-23T17:47:03Z",
+ "maj": "2026-12-23T17:50:15Z",
  "reel": {
   "actif": false,
   "branche": true,
