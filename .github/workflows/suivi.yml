@@ -1,0 +1,38 @@
+name: Suivi des 3 pistes - ARGENT FICTIF
+
+# Corée, Coinbase et Rebond Wall Street : 1 000 € fictifs chacune, AUCUN ordre (page docs/suivi.html).
+# Le robot tourne environ 5 h 40 puis se relance ; la planification le redémarre s'il s'est arrêté.
+# Pour arrêter : onglet Actions > « Suivi des 3 pistes » > Disable workflow.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-ibnrqs]
+    paths: ["suivi/**", ".github/workflows/suivi.yml"]
+  schedule:
+    - cron: "9,24,39,54 * * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: suivi-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+      CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+      CAPITAL_PASSWORD: ${{ secrets.CAPITAL_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Essai (branche de travail, rien n'est enregistré)
+        if: github.ref_name != 'main'
+        run: python -m suivi.diagnostic
