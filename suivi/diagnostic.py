@@ -34,7 +34,7 @@ def principal():
     try:
         api = s.capital()
     except Exception as e:
-        print("KO  Capital.com", type(e).__name__)
+        print("KO  Capital.com", type(e).__name__, str(e)[:300])
         api = None
     if not api:
         print("KO  Capital.com : pas de clés ici")
