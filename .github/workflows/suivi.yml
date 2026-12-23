@@ -1,7 +1,7 @@
 name: Suivi des 3 pistes - ARGENT FICTIF
 
 # Corée, Coinbase et Rebond Wall Street : 1 000 € fictifs chacune, AUCUN ordre (page docs/suivi.html).
-# Le robot tourne environ 5 h 40 puis se relance ; la planification le redémarre s'il s'est arrêté.
+# Le robot tourne environ 5 h 35 puis se relance ; la planification le redémarre s'il s'est arrêté.
 # Pour arrêter : onglet Actions > « Suivi des 3 pistes » > Disable workflow.
 on:
   workflow_dispatch:
@@ -33,6 +33,25 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - name: Essai (branche de travail, rien n'est enregistré)
+      - name: Essais du robot (scénarios de panne, stop, retard)
+        run: python -m suivi.essais
+      - name: Essai en direct (branche de travail, rien n'est enregistré)
         if: github.ref_name != 'main'
-        run: python -m suivi.diagnostic
+        run: |
+          python -m suivi.diagnostic
+          python -m suivi.lancer --essai
+      - name: Tourner en continu (environ 5 h 35, un tour toutes les 10 s)
+        if: github.ref_name == 'main'
+        run: |
+          git config user.name "armee-de-bots"
+          git config user.email "armee-de-bots@users.noreply.github.com"
+          python -u -m suivi.lancer 335
+      - name: Se relancer pour la suite
+        if: ${{ !cancelled() && github.ref_name == 'main' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RATE: ${{ job.status != 'success' }}
+        # après un échec, une pause évite de relancer en boucle
+        run: |
+          if [ "$RATE" = "true" ]; then sleep 180; fi
+          gh workflow run suivi.yml --ref main -R "$GITHUB_REPOSITORY"

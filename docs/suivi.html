@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Suivi des 3 pistes</title>
+<meta name="theme-color" content="#0b0c0e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-v3-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon-v3.png">
+<style>
+:root{color-scheme:dark;--fond:#0b0c0e;--carte:#14161a;--bord:#23262d;--texte:#e6e8eb;--doux:#9aa1ac;--vert:#22c55e;--rouge:#f87171;--jaune:#eab308;--trait:#3987e5;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;padding:16px 16px 48px}
+main{max-width:1080px;margin:0 auto}
+a{color:inherit}
+h1{font-size:22px;margin:0}
+h2{font-size:15px;margin:28px 0 10px}
+p{margin:0}
+.haut{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+.doux{color:var(--doux);font-size:13px}
+.etat{font-size:13px;display:flex;align-items:center;gap:7px}
+.etat:before,.puce:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,var(--doux));flex:none}
+.puce{display:flex;gap:9px;align-items:baseline}
+.ok{--c:var(--vert)}.ko{--c:var(--rouge)}.moyen{--c:var(--jaune)}
+.onglets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.onglets button{all:unset;box-sizing:border-box;cursor:pointer;background:var(--carte);border:1px solid var(--bord);border-radius:6px;padding:13px 15px;min-width:0}
+.onglets button:focus-visible,.choix button:focus-visible,.lien:focus-visible{outline:2px solid var(--trait);outline-offset:2px}
+.onglets button[aria-selected=true]{border-color:var(--texte)}
+.onglets .n{font-weight:600}
+.onglets .v{font-size:25px;font-weight:600;margin-top:3px}
+.pos{color:var(--vert)}.neg{color:var(--rouge)}.att{color:var(--jaune)}
+.regle{margin-top:18px;max-width:75ch}
+.grille{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--bord);border:1px solid var(--bord);border-radius:6px;overflow:hidden;margin-top:16px}
+.grille>div{background:var(--carte);padding:11px 14px}
+.grille .v{font-size:19px;font-weight:600;margin-top:2px}
+.cadre{background:var(--carte);border:1px solid var(--bord);border-radius:6px}
+.graphe{padding:14px;position:relative}
+.graphe svg{display:block;width:100%;height:240px;touch-action:pan-y}
+.bulle{position:absolute;pointer-events:none;background:#000;border:1px solid var(--bord);border-radius:4px;padding:6px 9px;font-size:13px;white-space:nowrap;display:none}
+.choix{display:flex;gap:6px}
+.choix button,.lien{all:unset;cursor:pointer;font-size:13px;color:var(--doux);padding:5px 10px;border:1px solid var(--bord);border-radius:4px}
+.choix button[aria-pressed=true]{color:var(--texte);border-color:var(--doux)}
+.titre{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin:28px 0 10px}
+.titre h2{margin:0}
+.tab{overflow:auto;max-height:520px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bord);white-space:nowrap;vertical-align:top}
+th{color:var(--doux);font-weight:500;position:sticky;top:0;background:var(--carte)}
+tr:last-child td{border-bottom:0}
+.d{text-align:right;font-variant-numeric:tabular-nums}
+td small{display:block;color:var(--doux);font-size:12px}
+td.large{white-space:normal;min-width:230px}
+.vide{color:var(--doux);padding:16px}
+.liste>div{padding:9px 14px;border-bottom:1px solid var(--bord);font-size:14px}
+.liste>div:last-child{border-bottom:0}
+.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:12px}
+time{color:var(--doux);margin-right:9px;font-variant-numeric:tabular-nums}
+@media(max-width:640px){
+  .onglets{gap:6px}.onglets button{padding:10px}.onglets .v{font-size:18px}.onglets .n{font-size:13px;line-height:1.2;min-height:2.4em}.onglets .doux{font-size:12px}
+  .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .graphe svg{height:200px}
+  th{white-space:normal}th,td{padding:8px 9px}
+  .tab{max-height:420px}
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="haut">
+    <div><h1>Suivi des 3 pistes</h1><p class="doux">Argent fictif, aucun ordre réel. Chaque piste a son propre compte de 1 000 €.</p></div>
+    <div><div class="etat" id="etat">Chargement…</div><a class="doux" href="index.html">Retour à l'appli</a></div>
+  </div>
+  <div class="onglets" role="tablist" id="onglets"></div>
+  <div id="detail" role="tabpanel"></div>
+  <h2 id="t-fiab">Fiabilité du suivi</h2>
+  <div id="fiabilite"></div>
+  <h2>Journal du robot</h2>
+  <div class="cadre liste" id="journal"></div>
+</main>
+<script>
+"use strict";
+const BRUT = "https://raw.githubusercontent.com/mathp06530-gif/bot-trading-demo/main/docs/suivi/etat.json";
+const PISTES = ["coree", "coinbase", "wallstreet"], DEPART = 1000;
+const $ = id => document.getElementById(id);
+const h = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nb = (v, d = 2) => Number(v).toLocaleString("fr-FR", {minimumFractionDigits: d, maximumFractionDigits: d});
+const signe = (v, d = 2) => (Number(v.toFixed(d)) > 0 ? "+" : "") + nb(Number(v.toFixed(d)) || 0, d);
+const eur = v => nb(v) + " €", deur = v => signe(v) + " €", pct = (v, d = 2) => signe(v, d) + " %";
+const cl = v => v > 0.004 ? "pos" : v < -0.004 ? "neg" : "";
+const quand = t => new Date(t * 1000).toLocaleString("fr-FR", {day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"});
+const duree = s => { s = Math.max(0, Math.round(s)); return s < 90 ? s + " s" : s < 5400 ? Math.round(s / 60) + " min" : s < 172800 ? Math.floor(s / 3600) + " h " + String(Math.floor(s % 3600 / 60)).padStart(2, "0") : Math.round(s / 86400) + " jours"; };
+const cours = v => v == null ? "–" : Number(v) >= 1000 ? nb(v, 1) : Number(v).toLocaleString("fr-FR", {maximumSignificantDigits: 5});
+const moyenne = l => l.reduce((a, b) => a + b, 0) / l.length;
+let E = null, piste = PISTES.includes(location.hash.slice(1)) ? location.hash.slice(1) : "coree", jours = 0;
+
+function tableau(tetes, lignes, vide) {
+  if (!lignes.length) return `<div class="cadre vide">${vide}</div>`;
+  return `<div class="cadre tab" tabindex="0"><table><thead><tr>${tetes.map(t => `<th${t[0] == ">" ? ' class="d"' : ""}>${t.replace(">", "")}</th>`).join("")}</tr></thead><tbody>${lignes.map(l => `<tr>${l.join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+const tuile = (l, v, c = "", n = "") => `<div><div class="doux">${l}</div><div class="v ${c}">${v}</div>${n ? `<div class="doux">${n}</div>` : ""}</div>`;
+const latent = c => c.ouverts.reduce((a, p) => a + p.mise * p.latent_pct / 100, 0);
+
+function onglets() {
+  $("onglets").innerHTML = PISTES.map(k => {
+    const c = E.comptes[k], v = c.capital + latent(c), g = v - DEPART;
+    return `<button role="tab" aria-selected="${k == piste}" data-k="${k}"><div class="n">${h(E.regles[k].nom)}</div><div class="v">${eur(v)}</div><div class="${cl(g)}">${pct(g / DEPART * 100)}</div><div class="doux">${c.fermes.length} trade${c.fermes.length > 1 ? "s" : ""}, ${c.ouverts.length} en cours</div></button>`;
+  }).join("");
+}
+
+function courbe() {
+  const c = E.comptes[piste], el = $("graphe");
+  let L = E.courbe[piste].concat([[E.battement, c.capital + latent(c)]]);
+  if (jours) { const d = E.battement - jours * 86400, avant = L.filter(p => p[0] < d).pop(); L = L.filter(p => p[0] >= d); if (avant) L.unshift([d, avant[1]]); }
+  const W = Math.max(300, el.clientWidth - 28), H = matchMedia("(max-width:640px)").matches ? 200 : 240, G = 58, B = 24;
+  const t0 = L[0][0], t1 = Math.max(L[L.length - 1][0], t0 + 3600);
+  let a = Math.min(DEPART, ...L.map(p => p[1])), b = Math.max(DEPART, ...L.map(p => p[1]));
+  const marge = Math.max((b - a) * .12, 5); a -= marge; b += marge;
+  const brut = (b - a) / 4, base = 10 ** Math.floor(Math.log10(brut)), pas = [1, 2, 5, 10].map(m => m * base).find(m => m >= brut);
+  const X = t => G + (t - t0) / (t1 - t0) * (W - G - 8), Y = v => 8 + (b - v) / (b - a) * (H - B - 8);
+  let s = "";
+  for (let v = Math.ceil(a / pas) * pas; v <= b; v += pas) s += `<line x1="${G}" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" stroke="#23262d"/><text x="${G - 8}" y="${Y(v) + 4}" text-anchor="end" fill="#9aa1ac" font-size="12">${nb(v, pas < 1 ? 1 : 0)}</text>`;
+  s += `<line x1="${G}" x2="${W}" y1="${Y(DEPART)}" y2="${Y(DEPART)}" stroke="#6b7280" stroke-dasharray="4 4"/>`;
+  const court = t1 - t0 < 3 * 86400, n = W < 500 ? 2 : 4;
+  for (let i = 0; i <= n; i++) { const t = t0 + (t1 - t0) * i / n; s += `<text x="${X(t)}" y="${H - 5}" text-anchor="${i == 0 ? "start" : i == n ? "end" : "middle"}" fill="#9aa1ac" font-size="12">${new Date(t * 1000).toLocaleString("fr-FR", court ? {day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"} : {day: "2-digit", month: "2-digit"})}</text>`; }
+  s += `<path d="${L.map((p, i) => (i ? "L" : "M") + X(p[0]).toFixed(1) + " " + Y(p[1]).toFixed(1)).join("")}" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round"/>`;
+  s += `<g id="vise" visibility="hidden"><line y1="8" y2="${H - B}" stroke="#6b7280"/><circle r="5" fill="#3987e5" stroke="#14161a" stroke-width="2"/></g>`;
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Valeur du compte ${h(E.regles[piste].nom)}, de ${eur(L[0][1])} à ${eur(L[L.length - 1][1])}">${s}</svg><div class="bulle"></div>`;
+  const svg = el.firstChild, bulle = el.lastChild, vise = svg.querySelector("#vise");
+  svg.onpointermove = ev => {
+    const r = svg.getBoundingClientRect(), t = t0 + ((ev.clientX - r.left) / r.width * W - G) / (W - G - 8) * (t1 - t0);
+    const p = L.reduce((m, q) => Math.abs(q[0] - t) < Math.abs(m[0] - t) ? q : m);
+    vise.setAttribute("visibility", "visible"); vise.children[0].setAttribute("x1", X(p[0])); vise.children[0].setAttribute("x2", X(p[0]));
+    vise.children[1].setAttribute("cx", X(p[0])); vise.children[1].setAttribute("cy", Y(p[1]));
+    bulle.innerHTML = `<b>${eur(p[1])}</b> <span class="${cl(p[1] - DEPART)}">${pct((p[1] - DEPART) / 10)}</span><br><span class="doux">${quand(p[0])}</span>`;
+    bulle.style.display = "block"; bulle.style.top = "10px"; bulle.style.left = Math.min(Math.max(8, X(p[0]) - bulle.offsetWidth / 2 + 14), el.clientWidth - bulle.offsetWidth - 8) + "px";
+  };
+  svg.onpointerleave = () => { vise.setAttribute("visibility", "hidden"); bulle.style.display = "none"; };
+}
+
+function detail() {
+  const c = E.comptes[piste], f = c.fermes, R = E.regles[piste], T = R.test, ws = piste == "wallstreet", l = latent(c);
+  const nets = f.map(x => x.net_pct), gagn = nets.filter(x => x > 0), perd = nets.filter(x => x <= 0);
+  let haut = DEPART, baisse = 0; for (const [, v] of E.courbe[piste]) { haut = Math.max(haut, v); baisse = Math.min(baisse, v / haut - 1); }
+  baisse = Math.min(baisse, (c.capital + l) / haut - 1);
+  const eg = f.filter(x => x.euros > 0).reduce((a, x) => a + x.euros, 0), ep = -f.filter(x => x.euros < 0).reduce((a, x) => a + x.euros, 0);
+  const n = f.length, S = E.signaux.filter(s => s.piste == piste), manq = S.filter(s => s.statut == "manque");
+  const verdict = n < 30 ? `Encore ${30 - n} trade${30 - n > 1 ? "s" : ""} avant un premier avis fiable. D'ici là, un bon ou un mauvais chiffre peut venir du hasard.` : "Assez de trades pour un premier avis. Plus il y en a, plus il est solide.";
+  const mois = {}; for (const x of f) (mois[new Date(x.sortie * 1000).toLocaleString("fr-FR", {month: "long", year: "numeric"})] ??= []).push(x);
+  const dernier = Object.entries(E.ws.dernier);
+  $("detail").innerHTML = `
+  <p class="regle">${h(R.regle)}</p><p class="doux">${nb(R.part * 100, 0)} % du compte par trade, ${R.max} positions au plus.</p>
+  <div class="grille">
+    ${tuile("Capital encaissé", eur(c.capital), "", deur(c.capital - DEPART) + " depuis le départ")}
+    ${tuile("En cours", c.ouverts.length ? deur(l) : "Aucun", cl(l), c.ouverts.length ? c.ouverts.length + " position" + (c.ouverts.length > 1 ? "s" : "") : "")}
+    ${tuile("Trades gagnants", n ? `${gagn.length} sur ${n}` : "–", "", n ? nb(gagn.length / n * 100, 0) + " %" : "")}
+    ${tuile("Gain moyen par trade", n ? pct(moyenne(nets)) : "–", n ? cl(moyenne(nets)) : "", "frais compris")}
+    ${tuile("Pire baisse du compte", pct(baisse * 100, 1), baisse < -.0004 ? "neg" : "")}
+    ${tuile("Gain moyen / perte moyenne", gagn.length && perd.length ? `${pct(moyenne(gagn), 1)} / ${pct(moyenne(perd), 1)}` : "–")}
+    ${tuile("Meilleur / pire trade", n ? `${pct(Math.max(...nets), 1)} / ${pct(Math.min(...nets), 1)}` : "–")}
+    ${tuile("Euros gagnés pour 1 € perdu", ep ? nb(eg / ep) : "–")}
+  </div>
+  <div class="titre"><h2>Valeur du compte</h2><div class="choix">${[[7, "7 jours"], [30, "30 jours"], [0, "Tout"]].map(([j, t]) => `<button data-j="${j}" aria-pressed="${j == jours}">${t}</button>`).join("")}</div></div>
+  <div class="cadre graphe" id="graphe"></div>
+  <h2>En direct contre les tests</h2>
+  ${tableau(["", ">Trades gagnants", ">Gain moyen par trade", ">Nombre de trades"], [
+    ["<td>En direct</td>", `<td class="d">${n ? nb(gagn.length / n * 100, 0) + " %" : "–"}</td>`, `<td class="d">${n ? pct(moyenne(nets)) : "–"}</td>`, `<td class="d">${n}</td>`],
+    [`<td>Tests sur le passé<small>${h(T.periode)}</small></td>`, `<td class="d">${T.gagnants} %</td>`, `<td class="d">${pct(T.net)}</td>`, `<td class="d">${T.cas}</td>`]])}
+  <p class="doux" style="margin-top:8px">${verdict}</p>
+  <h2>Positions en cours</h2>
+  ${tableau(["Marché", "Sens", "Entrée", ">Prix d'entrée", ">Prix actuel", ">Engagé", ">Résultat", ws ? "Sortie" : ">Stop", ...(ws ? [] : ["Sortie prévue"])], c.ouverts.map(p => [
+    `<td>${h(p.tok)}<small>${h(p.pf)}${p.contrat ? ", prix " + h(p.contrat.venue) : ""}</small>${p.alerte ? `<small class="att">${h(p.alerte)}</small>` : ""}</td>`, `<td>${p.sens > 0 ? "Achat" : "Vente"}</td>`, `<td>${quand(p.entree)}</td>`,
+    `<td class="d">${cours(p.prix_entree)}</td>`, `<td class="d">${cours(p.prix)}</td>`, `<td class="d">${eur(p.mise)}</td>`, `<td class="d ${cl(p.latent_pct)}">${pct(p.latent_pct)}<small>${deur(p.mise * p.latent_pct / 100)}</small></td>`,
+    ws ? `<td class="large">Clôture au-dessus du plus haut de la veille, 5 séances au plus</td>` : `<td class="d">${p.stop ? cours(p.stop) : "–"}</td>`, ...(ws ? [] : [`<td>${quand(p.fin)}<small>dans ${duree(p.fin - Date.now() / 1000)}</small></td>`])]), ws ? "Aucune position. Le robot juge chaque clôture de Wall Street." : "Aucune position. Le robot attend la prochaine ouverture.")}
+  ${ws ? `<h2>Dernière clôture</h2>${tableau(["Indice", ">Clôture dans la journée", ">Seuil d'achat", "Séance"], dernier.filter(([, d]) => d.position != null).map(([k, d]) => [`<td>${h(({SPY: "S&P 500", QQQ: "Nasdaq 100", DIA: "Dow Jones", IWM: "Russell 2000"})[k])}</td>`, `<td class="d">${nb(d.position * 100, 0)} %<small>0 % = au plus bas</small></td>`, `<td class="d">moins de 10 %</td>`, `<td>${h(d.jour.split("-").reverse().join("/"))}</td>`]), "Pas encore de séance lue.")}` : ""}
+  <div class="titre"><h2>Trades fermés</h2>${n ? `<button class="lien" id="csv">Télécharger (CSV)</button>` : ""}</div>
+  ${tableau(["Marché", "Entrée", "Sortie", ">Prix entrée / sortie", ">Engagé", ">Frais", ws ? ">Nuits" : ">Financement", ">Résultat net", ...(ws ? [] : [">Contrôle Binance"])], f.slice(0, 200).map(x => [
+    `<td>${h(x.tok)}<small>${x.sens > 0 ? "Achat" : "Vente"}, ${h(x.pf)}</small></td>`, `<td>${quand(x.entree)}<small>retard ${duree(x.retard_s)}</small></td>`, `<td>${quand(x.sortie)}<small>${h(x.motif)}${x.reconstitue ? ", prix recalculé" : ""}</small></td>`,
+    `<td class="d">${cours(x.prix_entree)}<small>${cours(x.prix_sortie)}</small></td>`, `<td class="d">${eur(x.mise)}</td>`, `<td class="d">${pct(-x.frais_pct)}</td>`, `<td class="d">${pct(x.financement_pct)}</td>`,
+    `<td class="d ${cl(x.net_pct)}">${pct(x.net_pct)}<small>${deur(x.euros)}</small></td>`, ...(ws ? [] : [`<td class="d">${x.controle == null ? "à venir" : pct(x.controle)}</td>`])]), "Aucun trade fermé pour l'instant.")}
+  ${n > 200 ? `<p class="doux" style="margin-top:8px">Les 200 derniers sur ${n}. Le fichier CSV les contient tous.</p>` : ""}
+  ${n ? `<h2>Mois par mois</h2>${tableau(["Mois", ">Trades", ">Gagnants", ">Résultat"], Object.entries(mois).map(([m, x]) => { const s = x.reduce((a, y) => a + y.euros, 0); return [`<td>${h(m)}</td>`, `<td class="d">${x.length}</td>`, `<td class="d">${x.filter(y => y.euros > 0).length}</td>`, `<td class="d ${cl(s)}">${deur(s)}</td>`]; }))}` : ""}
+  <h2>Tous les signaux vus</h2>
+  ${tableau(["Date", "Marché", "Décision", "Raison", ...(ws ? [] : [">Résultat théorique"])], S.slice(0, 60).map(s => [`<td>${quand(s.t0)}</td>`, `<td>${h(s.tok)}<small>${h(s.pf)}</small></td>`,
+    `<td class="${{pris: "pos", manque: "att"}[s.statut] || ""}">${{pris: "Pris", manque: "Manqué", hors: "Hors règle", attente: "Prévu"}[s.statut]}</td>`, `<td class="large">${h(s.raison) || "–"}</td>`,
+    ...(ws ? [] : [`<td class="d">${s.theorique == null ? "–" : pct(s.theorique)}</td>`])]), "Aucun signal depuis le départ.")}
+  <p class="doux" style="margin-top:8px">${manq.length ? `${manq.length} signal${manq.length > 1 ? "x" : ""} manqué${manq.length > 1 ? "s" : ""}. ` : ""}Un signal manqué n'entre jamais dans le capital.</p>`;
+  courbe();
+}
+
+function fiabilite() {
+  const now = Date.now() / 1000, age = now - E.battement, total = Math.max(1, E.battement - E.depart), actif = 100 * (1 - Math.min(1, E.secondes_panne / total));
+  const tous = PISTES.flatMap(k => E.comptes[k].fermes), ctl = tous.filter(x => x.controle != null), ent = tous.concat(PISTES.flatMap(k => E.comptes[k].ouverts));
+  const vivant = age < 900, faux = E.controles.filter(x => !x[1]);
+  const e = $("etat"); e.className = "etat " + (!vivant || faux.length ? "ko" : "ok");
+  e.textContent = !vivant ? `Pas de nouvelles du robot depuis ${duree(age)}` : faux.length ? "Une vérification est fausse, voir plus bas" : `Robot en marche, vu il y a ${duree(age)}`;
+  const ligne = (ok, t, n = "") => `<div><div class="puce ${ok}"><span>${t}${n ? `<br><span class="doux">${n}</span>` : ""}</span></div></div>`;
+  const src = Object.entries(E.sources).map(([k, s]) => { const bon = s.ok >= s.ko; return ligne(bon ? "ok" : "moyen", h(k), bon ? `répond, lu le ${quand(s.ok)}` : `en erreur le ${quand(s.ko)} : ${h(s.erreur)}`); }).join("");
+  $("fiabilite").innerHTML = `<div class="grille" style="margin-top:0">
+    ${tuile("Robot actif", nb(actif, 1) + " %", "", "depuis le " + quand(E.depart))}
+    ${tuile("Retard moyen à l'entrée", ent.length ? duree(moyenne(ent.map(x => x.retard_s))) : "–")}
+    ${tuile("Écart avec Binance", ctl.length ? pct(moyenne(ctl.map(x => x.net_pct - x.controle))) : "–", "", ctl.length ? `par trade, sur ${ctl.length}` : "calculé le lendemain de chaque trade")}
+    ${tuile("Signaux manqués", String(E.signaux.filter(s => s.statut == "manque").length))}
+  </div>
+  <div class="deux" style="margin-top:12px"><div class="cadre liste">${E.controles.map(([t, ok]) => ligne(ok ? "ok" : "ko", h(t), ok ? "" : "FAUX : ne te fie pas aux chiffres tant que ce n'est pas corrigé")).join("")}</div>
+  <div class="cadre liste">${src}${E.derniere_erreur ? ligne(now - E.derniere_erreur[0] < 86400 ? "moyen" : "ok", "Dernière erreur du programme", quand(E.derniere_erreur[0]) + " : " + h(E.derniere_erreur[1])) : ""}
+  ${E.pannes.length ? ligne("moyen", "Dernières absences du robot", E.pannes.slice(0, 5).map(p => `${quand(p[0])}, ${duree(p[1] - p[0])}`).join("<br>")) : ligne("ok", "Aucune absence du robot")}</div></div>
+  <p class="doux" style="margin-top:10px">Entrées et sorties aux vrais prix acheteur et vendeur. Commission crypto de 0,06 % par ordre, financement réel, coût de chaque nuit sur les indices. Un stop touché est compté 1 % plus loin que son niveau. Le « contrôle Binance » refait chaque trade crypto avec le calcul des tests ; il compte 0,30 % de frais et ignore le financement, donc un petit écart est normal. L'euro et le dollar sont comptés à égalité.</p>`;
+  $("journal").innerHTML = E.journal.slice(0, 40).map(([t, m]) => `<div><time>${quand(t)}</time>${h(m)}</div>`).join("") || `<div class="vide">Le robot surveille, rien à signaler.</div>`;
+}
+
+function dessiner() { onglets(); detail(); fiabilite(); }
+function csv() {
+  const col = ["tok", "pf", "sens", "mise", "entree", "sortie", "prix_entree", "prix_sortie", "motif", "retard_s", "frais_pct", "financement_pct", "net_pct", "euros", "controle", "reconstitue", "venue"];
+  const cel = v => { let s = typeof v == "number" ? String(v).replace(".", ",") : String(v ?? ""); if (typeof v != "number" && /^[=+\-@]/.test(s)) s = "'" + s; return `"${s.replace(/"/g, '""')}"`; };
+  const txt = "\ufeff" + [col.join(";"), ...E.comptes[piste].fermes.map(x => col.map(k => cel(k == "entree" || k == "sortie" ? new Date(x[k] * 1000).toISOString() : x[k])).join(";"))].join("\r\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([txt], {type: "text/csv"})); a.download = `suivi-${piste}.csv`; a.click(); URL.revokeObjectURL(a.href);
+}
+document.addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if (!b || !E) return;
+  if (b.dataset.k) { piste = b.dataset.k; history.replaceState(null, "", "#" + piste); onglets(); detail(); }
+  else if (b.dataset.j) { jours = +b.dataset.j; document.querySelectorAll("[data-j]").forEach(x => x.setAttribute("aria-pressed", x == b)); courbe(); }
+  else if (b.id == "csv") csv();
+});
+async function lire(u) { try { const r = await fetch(u + "?t=" + Date.now(), {cache: "no-store"}); return r.ok ? await r.json() : null; } catch { return null; } }
+async function charger() {
+  // deux copies du même fichier : on garde la plus récente
+  const d = (await Promise.all([lire("suivi/etat.json"), location.hostname.endsWith("github.io") ? lire(BRUT) : null])).filter(x => x && x.battement && x.regles);
+  if (d.length) { const n = d.sort((a, b) => b.battement - a.battement)[0]; if (!E || n.battement >= E.battement) E = n; }
+  if (E) { const x = scrollY; dessiner(); scrollTo(0, x); }
+  else { $("etat").className = "etat moyen"; $("etat").textContent = "Le robot n'a pas encore fait son premier tour."; }
+}
+let largeur = innerWidth; addEventListener("resize", () => { if (E && innerWidth != largeur) { largeur = innerWidth; courbe(); } });
+charger(); setInterval(charger, 60000);
+</script>
+</body>
+</html>

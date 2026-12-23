@@ -50,7 +50,7 @@ def marches(plateforme):
     """Cryptos cotées, même si le premier échange n'a pas encore eu lieu."""
     if plateforme == "Coinbase":
         d = get("https://api.exchange.coinbase.com/products", delai=20)
-        r = {x["base_currency"] for x in d if x["quote_currency"] == "USD"}
+        r = {x["base_currency"] for x in d if x["quote_currency"] == "USD" and x["status"] != "delisted"}
     else:
         hote = "https://api.upbit.com" if plateforme == "Upbit" else "https://api.bithumb.com"
         r = {x["market"][4:] for x in get(f"{hote}/v1/market/all") if x["market"].startswith("KRW-")}
@@ -80,6 +80,20 @@ def premiere_minute(plateforme, tok):
         vieux = get(f"{hote}/v1/candles/days", {"market": f"KRW-{tok}", "count": 200})
         t = min([t] + [_utc(x["candle_date_time_utc"]) for x in vieux])
     return t
+
+
+def sans_echange(plateforme, liste):
+    """Au tout premier tour : cryptos déjà affichées mais pas encore échangées, donc encore à surveiller."""
+    if plateforme == "Coinbase":
+        d = get("https://api.exchange.coinbase.com/products/stats", delai=20)
+        actifs = {k[:-4] for k, v in d.items() if k.endswith("-USD") and float((v.get("stats_30day") or v).get("volume_30day") or (v.get("stats_30day") or {}).get("volume") or 0) > 0}
+    else:
+        hote = "https://api.upbit.com" if plateforme == "Upbit" else "https://api.bithumb.com"
+        L, actifs = sorted(liste), set()
+        for i in range(0, len(L), 80):
+            d = get(f"{hote}/v1/ticker", {"markets": ",".join("KRW-" + x for x in L[i:i + 80])})
+            actifs |= {x["market"][4:] for x in d if x.get("acc_trade_price_24h")}
+    return {x for x in liste - actifs if premiere_minute(plateforme, x) is None}
 
 
 def prix_plateforme(plateforme, tok):
