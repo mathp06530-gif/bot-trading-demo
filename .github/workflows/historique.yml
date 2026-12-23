@@ -1,0 +1,41 @@
+name: Armée - historique pour les graphiques
+
+# Relit les anciennes versions de docs/armee/etat.json (une par heure) pour tracer la courbe du vrai résultat
+# de l'armée et garder tous les trades fermés. Ne touche ni au robot ni au compte.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: historique
+  cancel-in-progress: false
+
+jobs:
+  historique:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Mettre à jour l'historique
+        run: |
+          git config user.name "armee-de-bots"
+          git config user.email "armee-de-bots@users.noreply.github.com"
+          for essai in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            TZ=UTC python -m armee.historique
+            git add docs/armee/historique.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "Historique de l'armée $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 5 + 2))
+          done
+          exit 1

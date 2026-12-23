@@ -9,231 +9,425 @@
 <link rel="icon" href="icone-v3-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon-v3.png">
 <style>
-:root{--fond:#0b0c0e;--carte:#14161a;--bord:#23262d;--texte:#e6e8eb;--doux:#8a919c;--vert:#22c55e;--rouge:#ef4444;--jaune:#eab308;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+:root{color-scheme:dark;--fond:#0b0c0e;--carte:#14161a;--bord:#23262d;--texte:#e6e8eb;--doux:#9aa1ac;--vert:#22c55e;--rouge:#f87171;--jaune:#eab308;--trait:#3987e5;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
-body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;padding:16px;padding-bottom:40px}
-main{max-width:980px;margin:0 auto}
-h1{font-size:22px;margin:0 0 2px;letter-spacing:.3px}
-h2{font-size:15px;margin:26px 0 10px;color:var(--doux);text-transform:uppercase;letter-spacing:1px}
-.sous{color:var(--doux);font-size:13px}
-.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
-.carte{background:var(--carte);border:1px solid var(--bord);border-radius:10px;padding:12px 14px}
-.carte .l{color:var(--doux);font-size:12px}
-.carte .v{font:600 22px var(--mono);margin-top:4px}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;padding:16px 16px 48px}
+main{max-width:1080px;margin:0 auto}
+a{color:inherit}
+h1{font-size:22px;margin:0}
+h2{font-size:17px;margin:34px 0 4px}
+p{margin:0}
+.doux{color:var(--doux);font-size:13px}
+.explique{color:var(--doux);font-size:14px;max-width:75ch;margin-bottom:12px}
+.pages{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.pages a{display:block;text-decoration:none;border:1px solid var(--bord);border-radius:6px;padding:9px 13px;background:var(--carte)}
+.pages a[aria-current]{border-color:var(--texte)}
+.pages b{display:block;font-size:14px}
+.etat{font-size:13px;display:flex;align-items:center;gap:7px;margin-top:4px}
+.etat:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,var(--doux));flex:none}
+.ok{--c:var(--vert)}.ko{--c:var(--rouge)}
 .pos{color:var(--vert)}.neg{color:var(--rouge)}.att{color:var(--jaune)}
-.barre{height:8px;background:var(--bord);border-radius:5px;overflow:hidden;margin-top:8px}
-.barre i{display:block;height:100%;background:var(--vert)}
-.tab{overflow-x:auto;background:var(--carte);border:1px solid var(--bord);border-radius:10px}
+.heros{background:var(--carte);border:1px solid var(--bord);border-radius:6px;padding:16px 18px;margin-top:14px}
+.heros .v{font-size:38px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15;margin:2px 0}
+.grille{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--bord);border:1px solid var(--bord);border-radius:6px;overflow:hidden;margin-top:10px}
+.grille>div{background:var(--carte);padding:11px 14px}
+.grille .v{font-size:20px;font-weight:600;margin-top:2px;font-variant-numeric:tabular-nums}
+.cadre{background:var(--carte);border:1px solid var(--bord);border-radius:6px}
+.graphe{padding:14px;position:relative}
+.graphe svg{display:block;width:100%;touch-action:pan-y}
+.legende{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--doux);padding:12px 14px 0}
+.legende span:before{content:"";display:inline-block;width:16px;height:0;border-top:2px var(--s,solid) var(--c);vertical-align:middle;margin-right:6px}
+.bulle{position:absolute;pointer-events:none;background:#000;border:1px solid var(--bord);border-radius:4px;padding:6px 9px;font-size:13px;white-space:nowrap;display:none;z-index:2}
+.choix{display:flex;gap:6px;flex-wrap:wrap}
+.choix button{all:unset;cursor:pointer;font-size:13px;color:var(--doux);padding:5px 10px;border:1px solid var(--bord);border-radius:4px}
+.choix button[aria-pressed=true]{color:var(--texte);border-color:var(--doux)}
+.choix button:focus-visible{outline:2px solid var(--trait);outline-offset:2px}
+.titre{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:end;margin:22px 0 8px}
+.titre h3{margin:0;font-size:15px}
+.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:12px}
+.tab{overflow:auto;max-height:520px}
 table{width:100%;border-collapse:collapse;font-size:13px}
-th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--bord);white-space:nowrap}
-th{color:var(--doux);font-weight:500}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bord);white-space:nowrap}
+th{color:var(--doux);font-weight:500;position:sticky;top:0;background:var(--carte)}
 tr:last-child td{border-bottom:0}
-td.n{font-family:var(--mono);text-align:right}
-.vide{color:var(--doux);padding:14px}
-.journal div{padding:7px 12px;border-bottom:1px solid var(--bord);font-size:13px}
-.journal div:last-child{border-bottom:0}
-.journal time{color:var(--doux);font-family:var(--mono);margin-right:8px}
-.note{color:var(--doux);font-size:12px;margin-top:8px}
+.d{text-align:right;font-variant-numeric:tabular-nums}
+td small{display:block;color:var(--doux);font-size:12px}
+.vide{color:var(--doux);padding:16px}
+.liste>div{padding:8px 14px;border-bottom:1px solid var(--bord);font-size:13px}
+.liste>div:last-child{border-bottom:0}
+time{color:var(--doux);margin-right:9px;font-variant-numeric:tabular-nums}
+details{background:var(--carte);border:1px solid var(--bord);border-radius:6px;margin-top:10px}
+details>summary{cursor:pointer;padding:12px 14px;list-style:none;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+details>summary::-webkit-details-marker{display:none}
+details>summary:before{content:"▸";color:var(--doux)}
+details[open]>summary:before{content:"▾"}
+details>summary b{font-size:15px}
+details>.dedans{padding:0 14px 14px}
+details .cadre{background:var(--fond)}
+details .grille>div{background:var(--fond)}
+.alerte{border-left:3px solid var(--jaune);padding:8px 12px;background:#1b1910;border-radius:4px;font-size:13px;margin-top:10px}
+@media(max-width:640px){
+  .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .heros .v{font-size:30px}
+  th,td{padding:8px 9px}
+}
 </style>
 </head>
 <body>
 <main>
-  <h1>⚔️ Armée de bots</h1>
-  <div class="sous" id="entete">Chargement…</div>
+  <nav class="pages" aria-label="Pages">
+    <a href="index.html" aria-current="page"><b>⚔️ Armée de bots</b><span class="doux">Compte démo Capital.com</span></a>
+    <a href="suivi.html"><b>Suivi des 3 pistes →</b><span class="doux">Corée, Coinbase, Wall Street (argent fictif)</span></a>
+  </nav>
 
-  <a class="carte" href="suivi.html" style="display:block;color:inherit;text-decoration:none;margin-top:14px"><div class="l">Argent fictif, 1 000 € par piste</div><div class="v" style="font-size:17px">Suivi des 3 pistes : Corée, Coinbase, Wall Street →</div></a>
+  <h1>Armée de bots</h1>
+  <p class="doux">5 soldats choisissent les meilleurs signaux sur 12 marchés et passent de vrais ordres sur le compte <b>démo</b> Capital.com (argent fictif). 5 € de risque maximum par trade, levier x10.</p>
+  <div class="etat" id="etat">Chargement…</div>
 
-  <div class="grille">
-    <div class="carte"><div class="l">Solde du compte démo</div><div class="v" id="solde">–</div></div>
-    <div class="carte"><div class="l">Encaissé depuis le départ (hors dépôts)</div><div class="v" id="encaisse">–</div><div class="note" id="depots"></div></div>
-    <div class="carte"><div class="l">En cours (positions ouvertes)</div><div class="v" id="latent">–</div></div>
-    <div class="carte"><div class="l">Test de 7 jours</div><div class="v" id="jour">–</div><div class="barre"><i id="avance" style="width:0"></i></div></div>
+  <!-- 1. LE RÉSULTAT -->
+  <div class="heros">
+    <div class="doux">Résultat de l'armée depuis le départ (2 décembre)</div>
+    <div class="v" id="total">–</div>
+    <div class="doux" id="total-detail"></div>
+  </div>
+  <div class="grille" id="tuiles"></div>
+  <div class="alerte" id="alerte-depots" hidden></div>
+
+  <!-- 2. LES GRAPHIQUES -->
+  <h2>L'évolution du résultat</h2>
+  <p class="explique">La ligne bleue, c'est ce que l'armée a gagné ou perdu en tout, positions ouvertes comprises. La ligne grise en pointillés, c'est seulement l'argent déjà encaissé (trades fermés). Au-dessus de la ligne 0 : l'armée gagne. En dessous : elle perd.</p>
+  <div class="cadre">
+    <div class="legende"><span style="--c:#3987e5">Résultat total</span><span style="--c:#9aa1ac;--s:dashed">Déjà encaissé</span><span style="--c:#6b7280;--s:dotted">0 € (point de départ)</span></div>
+    <div class="titre" style="margin:8px 14px 0;justify-content:flex-end"><div class="choix" id="periode"></div></div>
+    <div class="graphe" id="g-courbe"></div>
   </div>
 
-  <h2>Positions ouvertes</h2>
-  <div class="tab" id="positions"></div>
+  <div class="deux" style="margin-top:12px">
+    <div class="cadre">
+      <div class="titre" style="margin:12px 14px 0"><h3>Gagné ou perdu chaque jour</h3></div>
+      <p class="doux" style="padding:2px 14px 0">Vert = jour gagnant, rouge = jour perdant (positions ouvertes comprises).</p>
+      <div class="graphe" id="g-jours"></div>
+    </div>
+    <div class="cadre">
+      <div class="titre" style="margin:12px 14px 0"><h3>Résultat par marché</h3></div>
+      <p class="doux" style="padding:2px 14px 0">Trades fermés seulement, frais de nuit compris.</p>
+      <div class="graphe" id="g-marches"></div>
+    </div>
+  </div>
 
-  <h2>Derniers ordres</h2>
-  <div class="tab" id="ordres"></div>
+  <!-- 3. EN CE MOMENT -->
+  <h2>Positions ouvertes en ce moment</h2>
+  <p class="explique">Ces trades ne sont pas finis : leur gain ou leur perte peut encore changer. Le stop est le prix où le trade se coupe tout seul pour limiter la perte ; il remonte pour protéger les gains.</p>
+  <div id="positions"></div>
 
-  <h2>Trades fermés (argent réel du compte démo)</h2>
-  <div class="tab" id="fermes"></div>
+  <h2>Derniers trades fermés</h2>
+  <p class="explique">Argent vraiment encaissé (ou perdu) sur le compte démo, du plus récent au plus ancien.</p>
+  <div class="grille" id="stats-fermes" style="margin-bottom:10px"></div>
+  <div id="fermes"></div>
 
-  <h2>Journal du général</h2>
-  <div class="tab journal" id="journal"></div>
+  <details>
+    <summary><b>Ordres et journal du général</b><span class="doux">ce que le robot a décidé, minute par minute</span></summary>
+    <div class="dedans">
+      <div class="titre"><h3>Derniers ordres</h3></div><div id="ordres"></div>
+      <div class="titre"><h3>Journal</h3></div><div class="cadre liste" id="journal"></div>
+    </div>
+  </details>
 
-  <h2>Soldat memecoins (FICTIF, aucun argent réel)</h2>
-  <div class="grille" id="meme-chiffres"></div>
-  <div class="tab" id="meme-positions" style="margin-top:10px"></div>
-  <div class="tab" id="meme-fermes" style="margin-top:10px"></div>
-  <div class="note">Memecoins Solana tendance (prix publics GeckoTerminal, les mêmes pools que MoonX). 100 € fictifs, 5 € de risque par trade, stop 1,5 ATR, objectif 2 fois le stop, 1 % de frais comptés. Si le prix saute le stop, la perte est comptée au vrai prix.</div>
+  <details>
+    <summary><b>Entraînement des soldats</b><span class="doux">les combinaisons qui ont gagné sur l'historique</span></summary>
+    <div class="dedans"><div class="grille" id="backtest"></div><div id="recrues" style="margin-top:10px"></div><p class="doux" id="note-entrainement" style="margin-top:8px"></p></div>
+  </details>
 
-  <h2>Absorption 4 h bitcoin (test direct SANS ORDRES)</h2>
-  <div class="grille" id="abs-chiffres"></div>
-  <div class="tab" id="abs-fermes" style="margin-top:10px"></div>
-  <div class="tab journal" id="abs-journal" style="margin-top:10px"></div>
-  <div class="note">Piste du labo footprint : acheteurs (ou vendeurs) agressifs sur 4 h mais le prix ne suit pas. Jauge ≥ +5 : achat fictif ; ≤ −5 : vente fictive ; sortie 4 h plus tard ; 0,10 % de frais comptés ; 100 € fictifs. Backtest : 2017-21 98 trades, 65 %, +0,73 %/trade ; 2022-26 jamais vu 60 trades, 58 %, +0,52 %/trade. Environ 1 trade par mois : il faut plusieurs mois pour juger. Aucun ordre envoyé.</div>
+  <!-- 4. LES AUTRES ROBOTS -->
+  <h2>Robots d'essai (argent fictif, aucun ordre)</h2>
+  <p class="explique">Ces robots ne passent aucun ordre : ils notent ce qu'ils auraient fait, pour tester une idée avant d'y mettre de l'argent. Leur résultat ne compte pas dans celui de l'armée.</p>
 
-  <h2>Nouveaux listings Binance (test direct SANS ORDRES)</h2>
-  <div class="grille" id="lst-chiffres"></div>
-  <div class="tab" id="lst-ouverts" style="margin-top:10px"></div>
-  <div class="tab" id="lst-fermes" style="margin-top:10px"></div>
-  <div class="tab journal" id="lst-journal" style="margin-top:10px"></div>
-  <div class="note">Labo x2 du 13/12. A : dès l'annonce « Binance Will List », achat fictif sur OKX/Gate/KuCoin (si l'annonce a moins de 5 min), revente 60 min après, 100 €, 1 % de frais (backtest 50 annonces : médiane +2,9 %, 62 % gagnants). B : 1 jour après l'ouverture du nouveau marché sur Binance, vente fictive tenue 30 jours, stop si le prix double, 100 € par trade, 3 max (backtest 68 listings : +6,9 %/trade, 71 % gagnants ; 2023-26 +5,6 %). 300 € fictifs, aucun ordre. Environ 1 à 2 listings par mois : juger après plusieurs mois.</div>
+  <details id="d-meme">
+    <summary><b>Memecoins Solana</b><span class="doux" id="s-meme">…</span></summary>
+    <div class="dedans">
+      <p class="doux" style="margin-bottom:10px">Memecoins Solana tendance (prix publics, les mêmes pools que MoonX). 100 € fictifs, 5 € de risque par trade, stop 1,5 ATR, objectif 2 fois le stop, 1 % de frais comptés.</p>
+      <div class="grille" id="meme-chiffres"></div>
+      <div class="titre"><h3>En cours</h3></div><div id="meme-positions"></div>
+      <div class="titre"><h3>Fermés</h3></div><div id="meme-fermes"></div>
+    </div>
+  </details>
 
-  <h2>Réel MoonX (section à part)</h2>
-  <div class="carte" id="reel"><div class="l">Statut</div><div class="v att" style="font-size:16px">Désactivé</div></div>
+  <details id="d-abs">
+    <summary><b>Absorption 4 h bitcoin</b><span class="doux" id="s-abs">…</span></summary>
+    <div class="dedans">
+      <p class="doux" style="margin-bottom:10px">Acheteurs (ou vendeurs) agressifs sur 4 h mais le prix ne suit pas. Jauge ≥ +5 : achat fictif ; ≤ −5 : vente fictive ; sortie 4 h plus tard ; 0,10 % de frais ; 100 € fictifs. Environ 1 signal par mois : il faut plusieurs mois pour juger.</p>
+      <div class="grille" id="abs-chiffres"></div>
+      <div class="titre"><h3>Trades fermés</h3></div><div id="abs-fermes"></div>
+      <div class="titre"><h3>Journal</h3></div><div class="cadre liste" id="abs-journal"></div>
+    </div>
+  </details>
 
-  <h2>Les recrues (soldats qui ont réussi l'entraînement)</h2>
-  <div class="grille" id="backtest"></div>
-  <div class="tab" id="recrues" style="margin-top:10px"></div>
-  <div class="note" id="note-entrainement"></div>
+  <details id="d-lst">
+    <summary><b>Nouveaux listings Binance</b><span class="doux" id="s-lst">…</span></summary>
+    <div class="dedans">
+      <p class="doux" style="margin-bottom:10px">A : achat fictif dès l'annonce « Binance Will List », revente 60 min après. B : vente fictive 1 jour après l'ouverture du marché, tenue 30 jours. 300 € fictifs, 1 % de frais. Environ 1 à 2 listings par mois.</p>
+      <div class="grille" id="lst-chiffres"></div>
+      <div class="titre"><h3>En cours</h3></div><div id="lst-ouverts"></div>
+      <div class="titre"><h3>Fermés</h3></div><div id="lst-fermes"></div>
+      <div class="titre"><h3>Journal</h3></div><div class="cadre liste" id="lst-journal"></div>
+    </div>
+  </details>
+
+  <h2>Argent réel (MoonX)</h2>
+  <div class="cadre" style="padding:12px 14px" id="reel">Chargement…</div>
 </main>
 <script>
-const eur = v => v == null || isNaN(v) ? "–" : (v > 0 ? "+" : "") + Number(v).toFixed(2) + " €";
-const cl = v => v > 0 ? "pos" : v < 0 ? "neg" : "";
-const heure = s => s ? new Date(s.endsWith("Z") || s.includes("+") ? s : s + "Z").toLocaleString("fr-FR", {day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit"}) : "";
-const unite = u => ({MINUTE_15:"15 min", HOUR:"1 h", MINUTE_5:"5 min", HOUR_4:"4 h"}[u] || u);
-const soldats = {tendance:"Tendance", cassure:"Cassure", rebond:"Rebond", elan:"Élan", supertrend:"Supertrend"};
-function table(id, entetes, lignes, vide){
-  const el = document.getElementById(id);
-  if(!lignes.length){ el.innerHTML = `<div class="vide">${vide}</div>`; return; }
-  el.innerHTML = `<table><tr>${entetes.map(h=>`<th>${h}</th>`).join("")}</tr>${lignes.map(l=>`<tr>${l.join("")}</tr>`).join("")}</table>`;
-}
-// Lu directement sur le dépôt : la copie du site n'est refaite que lorsqu'une page change.
+"use strict";
+// Chiffres lus d'abord sur le dépôt (raw) : la copie du site n'est refaite que lorsqu'une page change.
 const DEPOT = "https://raw.githubusercontent.com/mathp06530-gif/bot-trading-demo/main/docs/";
-async function lire(f){
-  for(const u of [DEPOT + f, f]){ try{ const r = await fetch(u + "?t=" + Date.now(), {cache:"no-store"}); if(r.ok) return await r.json(); }catch(e){} }
+const $ = id => document.getElementById(id);
+const h = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nb = (v, d = 2) => Number(v).toLocaleString("fr-FR", {minimumFractionDigits: d, maximumFractionDigits: d});
+const eur = v => v == null || isNaN(v) ? "–" : nb(v) + " €";
+const deur = v => v == null || isNaN(v) ? "–" : (Number(v.toFixed(2)) > 0 ? "+" : "") + nb(Number(v.toFixed(2)) || 0) + " €";
+const cl = v => v > 0.004 ? "pos" : v < -0.004 ? "neg" : "";
+const iso = s => new Date(s && !/[Z+]/.test(s.slice(10)) ? s + "Z" : s);
+const quand = s => s ? iso(s).toLocaleString("fr-FR", {day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"}) : "";
+const unite = u => ({MINUTE_15: "15 min", HOUR: "1 h", MINUTE_5: "5 min", HOUR_4: "4 h"}[u] || u);
+const SOLDATS = {tendance: "Tendance", cassure: "Cassure", rebond: "Rebond", elan: "Élan", supertrend: "Supertrend"};
+const tuile = (l, v, c = "", n = "") => `<div><div class="doux">${l}</div><div class="v ${c}">${v}</div>${n ? `<div class="doux">${n}</div>` : ""}</div>`;
+function tableau(tetes, lignes, vide) {
+  if (!lignes.length) return `<div class="cadre vide">${vide}</div>`;
+  return `<div class="cadre tab" tabindex="0"><table><thead><tr>${tetes.map(t => `<th${t[0] == ">" ? ' class="d"' : ""}>${t.replace(">", "")}</th>`).join("")}</tr></thead><tbody>${lignes.map(l => `<tr>${l.join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+async function lire(f) {
+  for (const u of [DEPOT + f, f]) { try { const r = await fetch(u + "?t=" + Date.now(), {cache: "no-store"}); if (r.ok) return await r.json(); } catch (e) {} }
   return {};
 }
-async function charger(){
-  const [e, t] = await Promise.all([lire("armee/etat.json"), lire("armee/entrainement.json")]);
-  const c = e.compte || {}, d = e.depart || {};
-  document.getElementById("entete").textContent = e.maj
-    ? `Compte DÉMO Capital.com · 5 € max par trade · levier x10 · mis à jour ${heure(e.maj)}`
-    : "Le général n'a pas encore fait son premier tour.";
-  document.getElementById("solde").textContent = c.solde != null ? Number(c.solde).toFixed(2) + " €" : "–";
-  // Capital.com : le solde inclut déjà le latent. Argent encaissé = solde - latent, moins les dépôts faits à la main.
-  const depots = (e.depots || []).reduce((a, x) => a + x.euros, 0);
-  const enc = c.solde != null && d.solde != null ? (c.solde - (c.latent || 0)) - d.solde - depots : null;
-  const s1 = document.getElementById("encaisse"); s1.textContent = eur(enc); s1.className = "v " + cl(enc);
-  document.getElementById("depots").textContent = depots ? `Dépôts retirés du calcul : ${eur(depots)}` : "";
-  const s2 = document.getElementById("latent"); s2.textContent = eur(c.latent); s2.className = "v " + cl(c.latent);
-  if(d.date){
-    const j = Math.min(7, Math.max(0, (Date.now() - new Date(d.date)) / 864e5));
-    document.getElementById("jour").textContent = `Jour ${Math.min(7, Math.floor(j) + 1)} / 7`;
-    document.getElementById("avance").style.width = (j / 7 * 100) + "%";
-  }
-  table("positions", ["Marché","Sens","Soldat","Entrée","Stop","Objectif","En cours"],
-    (e.positions || []).map(p => [`<td>${p.nom || p.marche}</td>`, `<td>${p.sens == "BUY" ? "Achat" : "Vente"}</td>`,
-      `<td>${soldats[p.soldat] || "?"}</td>`, `<td class="n">${p.prix_entree}</td>`, `<td class="n neg">${p.stop ?? "–"}</td>`,
-      `<td class="n pos">${p.objectif ?? "suiveur"}</td>`, `<td class="n ${cl(p.latent)}">${eur(p.latent)}</td>`]),
-    "Aucune position ouverte : les soldats attendent un bon signal.");
-  table("ordres", ["Date","Marché","Soldat","Graphique","Sens","Risque","Gain visé","Statut"],
-    (e.ordres || []).slice(0, 30).map(o => [`<td>${heure(o.date)}</td>`, `<td>${o.marche}</td>`, `<td>${soldats[o.soldat] || o.soldat}</td>`,
-      `<td>${unite(o.unite)}</td>`, `<td>${o.sens == "BUY" ? "Achat" : "Vente"}</td>`, `<td class="n neg">-${(o.risque_eur||0).toFixed(2)} €</td>`,
-      (o.gain_vise_eur == null ? `<td class="n">suiveur</td>` : `<td class="n pos">+${o.gain_vise_eur.toFixed(2)} €</td>`), `<td class="${o.statut == "ACCEPTED" ? "pos" : "att"}">${o.statut == "ACCEPTED" ? "Passé" : (o.raison || o.statut)}</td>`]),
-    "Aucun ordre pour l'instant.");
-  const fermes = (e.fermes || []).filter(f => f.type == "TRADE");
-  const total = fermes.reduce((a, f) => a + f.euros, 0);
-  table("fermes", ["Date","Marché",`Résultat (total ${eur(total)})`],
-    fermes.map(f => [`<td>${heure(f.date)}</td>`, `<td>${f.marche}</td>`, `<td class="n ${cl(f.euros)}">${eur(f.euros)}</td>`]),
-    "Aucun trade fermé pour l'instant.");
-  const jr = document.getElementById("journal");
-  jr.innerHTML = (e.journal || []).slice(0, 40).map(m => `<div><time>${heure(m.date)}</time>${m.message}</div>`).join("") || `<div class="vide">Rien pour l'instant.</div>`;
 
+// ---------- Graphiques (SVG fait main) ----------
+function echelle(a, b, n = 4) {
+  const brut = (b - a) / n || 1, base = 10 ** Math.floor(Math.log10(brut));
+  return [1, 2, 2.5, 5, 10].map(m => m * base).find(m => m >= brut);
+}
+function bulle(el, x, html) {
+  const b = el.querySelector(".bulle"); b.innerHTML = html; b.style.display = "block"; b.style.top = "10px";
+  b.style.left = Math.min(Math.max(8, x - b.offsetWidth / 2 + 14), el.clientWidth - b.offsetWidth - 8) + "px";
+}
+let H = null, E = {}, jours = 0;
+
+function courbe() {
+  const el = $("g-courbe");
+  let L = (H.points || []).map(p => [iso(p.t).getTime() / 1000, p.total, p.encaisse]);
+  const c = E.compte || {};
+  if (E.maj && c.solde != null) L.push([iso(E.maj).getTime() / 1000, resultat().total, resultat().encaisse]);
+  if (L.length < 2) { el.innerHTML = `<div class="vide">Pas encore assez de points.</div>`; return; }
+  const fin = L[L.length - 1][0];
+  if (jours) { const d = fin - jours * 86400, avant = L.filter(p => p[0] < d).pop(); L = L.filter(p => p[0] >= d); if (avant) L.unshift([d, avant[1], avant[2]]); }
+  const W = Math.max(300, el.clientWidth - 28), Hh = matchMedia("(max-width:640px)").matches ? 210 : 260, G = 56, B = 24;
+  const t0 = L[0][0], t1 = Math.max(fin, t0 + 3600);
+  let a = Math.min(0, ...L.map(p => Math.min(p[1], p[2]))), b = Math.max(0, ...L.map(p => Math.max(p[1], p[2])));
+  const m = Math.max((b - a) * .1, 3); a -= m; b += m;
+  const pas = echelle(a, b);
+  const X = t => G + (t - t0) / (t1 - t0) * (W - G - 8), Y = v => 8 + (b - v) / (b - a) * (Hh - B - 8);
+  let s = "";
+  for (let v = Math.ceil(a / pas) * pas; v <= b; v += pas) s += `<line x1="${G}" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" stroke="#23262d"/><text x="${G - 8}" y="${Y(v) + 4}" text-anchor="end" fill="#9aa1ac" font-size="12">${nb(v, 0)} €</text>`;
+  s += `<line x1="${G}" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#6b7280" stroke-dasharray="2 4"/>`;
+  const n = W < 500 ? 3 : 6;
+  for (let i = 0; i <= n; i++) { const t = t0 + (t1 - t0) * i / n; s += `<text x="${X(t)}" y="${Hh - 5}" text-anchor="${i == 0 ? "start" : i == n ? "end" : "middle"}" fill="#9aa1ac" font-size="12">${new Date(t * 1000).toLocaleDateString("fr-FR", {day: "2-digit", month: "2-digit"})}</text>`; }
+  const ligne = k => L.map((p, i) => (i ? "L" : "M") + X(p[0]).toFixed(1) + " " + Y(p[k]).toFixed(1)).join("");
+  s += `<path d="${ligne(2)}" fill="none" stroke="#9aa1ac" stroke-width="2" stroke-dasharray="5 4"/>`;
+  s += `<path d="${ligne(1)}" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round"/>`;
+  s += `<g id="vise" visibility="hidden"><line y1="8" y2="${Hh - B}" stroke="#6b7280"/><circle r="5" fill="#3987e5" stroke="#14161a" stroke-width="2"/></g>`;
+  const der = L[L.length - 1];
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${Hh}" height="${Hh}" role="img" aria-label="Résultat de l'armée : ${deur(der[1])} au total, ${deur(der[2])} encaissés">${s}</svg><div class="bulle"></div>`;
+  const svg = el.firstChild, vise = svg.querySelector("#vise");
+  svg.onpointermove = ev => {
+    const r = svg.getBoundingClientRect(), t = t0 + ((ev.clientX - r.left) / r.width * W - G) / (W - G - 8) * (t1 - t0);
+    const p = L.reduce((q, z) => Math.abs(z[0] - t) < Math.abs(q[0] - t) ? z : q);
+    vise.setAttribute("visibility", "visible");
+    for (const k of ["x1", "x2"]) vise.children[0].setAttribute(k, X(p[0]));
+    vise.children[1].setAttribute("cx", X(p[0])); vise.children[1].setAttribute("cy", Y(p[1]));
+    bulle(el, X(p[0]), `<b class="${cl(p[1])}">${deur(p[1])}</b> au total<br><span class="${cl(p[2])}">${deur(p[2])}</span> encaissés<br><span class="doux">${new Date(p[0] * 1000).toLocaleString("fr-FR", {weekday: "short", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"})}</span>`);
+  };
+  svg.onpointerleave = () => { vise.setAttribute("visibility", "hidden"); el.querySelector(".bulle").style.display = "none"; };
+}
+
+function barres(el, donnees, horizontal) {
+  // donnees : [{l: étiquette, v: valeur, n: texte de la bulle}]
+  if (!donnees.length) { el.innerHTML = `<div class="vide">Rien pour l'instant.</div>`; return; }
+  const W = Math.max(280, el.clientWidth - 28);
+  let a = Math.min(0, ...donnees.map(d => d.v)), b = Math.max(0, ...donnees.map(d => d.v));
+  if (a == b) b = 1;
+  let s = "", Hh;
+  if (horizontal) {
+    const ligne = 26, G = 104, D = 70; Hh = donnees.length * ligne + 8;
+    const X = v => G + (a < 0 ? 66 : 0) + (v - a) / (b - a) * (W - G - D - (a < 0 ? 66 : 0));
+    s += `<line x1="${X(0)}" x2="${X(0)}" y1="0" y2="${Hh}" stroke="#6b7280"/>`;
+    donnees.forEach((d, i) => {
+      const y = 4 + i * ligne, x0 = Math.min(X(0), X(d.v)), w = Math.max(2, Math.abs(X(d.v) - X(0)));
+      s += `<g data-i="${i}"><rect x="0" y="${y}" width="${W}" height="${ligne}" fill="transparent"/>
+        <text x="${G - 8}" y="${y + 17}" text-anchor="end" fill="#e6e8eb" font-size="12">${h(d.l)}</text>
+        <rect x="${x0}" y="${y + 5}" width="${w}" height="${ligne - 10}" rx="3" fill="${d.v >= 0 ? "#22c55e" : "#f87171"}"/>
+        <text x="${d.v >= 0 ? X(d.v) + 6 : X(d.v) - 6}" y="${y + 17}" text-anchor="${d.v >= 0 ? "start" : "end"}" fill="#9aa1ac" font-size="12">${deur(d.v)}</text></g>`;
+    });
+  } else {
+    Hh = matchMedia("(max-width:640px)").matches ? 190 : 220; const G = 48, B = 22;
+    const pas = echelle(a, b, 4); a = Math.floor(a / pas) * pas; b = Math.ceil(b / pas) * pas;
+    const Y = v => 8 + (b - v) / (b - a) * (Hh - B - 8), larg = (W - G) / donnees.length;
+    for (let v = a; v <= b + 1e-9; v += pas) s += `<line x1="${G}" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" stroke="#23262d"/><text x="${G - 6}" y="${Y(v) + 4}" text-anchor="end" fill="#9aa1ac" font-size="12">${nb(v, 0)}</text>`;
+    s += `<line x1="${G}" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#6b7280"/>`;
+    const tous = Math.ceil(donnees.length / (W < 500 ? 5 : 9));
+    donnees.forEach((d, i) => {
+      const x = G + i * larg, bw = Math.max(2, Math.min(28, larg - 2)), y0 = Math.min(Y(0), Y(d.v)), hh = Math.max(1.5, Math.abs(Y(d.v) - Y(0)));
+      s += `<g data-i="${i}"><rect x="${x}" y="0" width="${larg}" height="${Hh - B}" fill="transparent"/>
+        <rect x="${x + (larg - bw) / 2}" y="${y0}" width="${bw}" height="${hh}" rx="2" fill="${d.v >= 0 ? "#22c55e" : "#f87171"}"/>
+        ${i % tous == 0 ? `<text x="${Math.min(x + larg / 2, W - 16)}" y="${Hh - 5}" text-anchor="middle" fill="#9aa1ac" font-size="12">${h(d.l)}</text>` : ""}</g>`;
+    });
+  }
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${Hh}" height="${Hh}" role="img" aria-label="${h(donnees.map(d => d.l + " " + deur(d.v)).join(", "))}">${s}</svg><div class="bulle"></div>`;
+  el.firstChild.querySelectorAll("g[data-i]").forEach(g => {
+    g.onpointerenter = g.onpointermove = () => { const d = donnees[g.dataset.i], r = g.getBBox(); bulle(el, r.x + r.width / 2, d.n); };
+    g.onpointerleave = () => { el.querySelector(".bulle").style.display = "none"; };
+  });
+}
+
+function parJour() {
+  const P = (H.points || []).slice(); const r = resultat();
+  if (E.maj) P.push({t: E.maj, total: r.total});
+  const fin = {};
+  for (const p of P) fin[iso(p.t).toLocaleDateString("fr-CA")] = p.total;   // dernier point de chaque jour (heure de l'appareil)
+  const cles = Object.keys(fin).sort(); let avant = 0;
+  return cles.map(k => { const v = fin[k] - avant; avant = fin[k]; const d = new Date(k + "T12:00");
+    return {l: d.toLocaleDateString("fr-FR", {day: "2-digit", month: "2-digit"}), v,
+            n: `<b>${d.toLocaleDateString("fr-FR", {weekday: "long", day: "numeric", month: "long"})}</b><br><span class="${cl(v)}">${deur(v)}</span>`}; });
+}
+
+function parMarche() {
+  const F = (H.fermes || []).filter(f => ["TRADE", "SWAP"].includes(f.type)), M = {};
+  for (const f of F) { const m = M[f.marche] ??= {v: 0, n: 0, g: 0, frais: 0}; m.v += f.euros; if (f.type == "TRADE") { m.n++; if (f.euros > 0) m.g++; } else m.frais += f.euros; }
+  return Object.entries(M).filter(([, m]) => m.n).sort((x, y) => y[1].v - x[1].v).map(([k, m]) => ({l: k, v: m.v,
+    n: `<b>${h(k)}</b><br><span class="${cl(m.v)}">${deur(m.v)}</span><br><span class="doux">${m.n} trades, ${m.g} gagnants${m.frais ? `, frais de nuit ${deur(m.frais)}` : ""}</span>`}));
+}
+
+// ---------- Calcul du vrai résultat ----------
+const listeDepots = () => ((H && H.depots || []).length > (E.depots || []).length ? H.depots : E.depots) || [];
+function resultat() {
+  const c = E.compte || {}, d = E.depart || {};
+  const depots = listeDepots().reduce((s, x) => s + x.euros, 0);
+  const latent = Number(c.latent || 0);
+  // Capital.com : le solde inclut déjà le gain en cours. Encaissé = solde - en cours - départ - argent ajouté à la main.
+  const encaisse = c.solde != null && d.solde != null ? c.solde - latent - d.solde - depots : null;
+  return {encaisse, latent, total: encaisse == null ? null : encaisse + latent, depots, mise: (d.solde || 0) + depots};
+}
+
+function afficher() {
+  const c = E.compte || {}, r = resultat();
+  const age = E.maj ? (Date.now() - iso(E.maj)) / 60000 : 1e9;
+  $("etat").className = "etat " + (age < 15 ? "ok" : "ko");
+  $("etat").textContent = E.maj ? (age < 15 ? `Robot en marche, mis à jour ${quand(E.maj)}` : `Robot absent depuis ${Math.round(age)} min (dernier tour ${quand(E.maj)})`) : "Le robot n'a pas encore fait son premier tour.";
+  $("total").textContent = deur(r.total); $("total").className = "v " + cl(r.total);
+  const joursDepuis = E.depart?.date ? Math.floor((Date.now() - iso(E.depart.date)) / 864e5) : 0;
+  $("total-detail").innerHTML = r.total == null ? "" : `Soit <b class="${cl(r.total)}">${deur(r.encaisse)}</b> déjà encaissés et <b class="${cl(r.latent)}">${deur(r.latent)}</b> sur les positions encore ouvertes, en ${joursDepuis} jours.`;
+  $("tuiles").innerHTML =
+    tuile("Déjà encaissé", deur(r.encaisse), cl(r.encaisse), "trades fermés") +
+    tuile("En cours", deur(r.latent), cl(r.latent), `${(E.positions || []).length} positions ouvertes`) +
+    tuile("Solde Capital.com", eur(c.solde), "", "argent ajouté compris") +
+    tuile("Argent ajouté à la main", eur(r.mise), "", "départ + remises à zéro");
+  const dep = listeDepots();
+  $("alerte-depots").hidden = !dep.length;
+  $("alerte-depots").innerHTML = `Pourquoi le solde Capital.com (${eur(c.solde)}) ne veut pas dire gain : le compte démo est parti de ${eur(E.depart?.solde)}, puis de l'argent fictif a été ajouté à la main (${dep.map(x => `${deur(x.euros)} le ${quand(x.date)}`).join(", ")}). Cet argent n'a pas été gagné par l'armée, donc il est retiré du résultat.`;
+
+  courbe();
+  barres($("g-jours"), parJour(), false);
+  barres($("g-marches"), parMarche(), true);
+
+  $("positions").innerHTML = tableau(["Marché", "Sens", "Soldat", ">Prix d'entrée", ">Stop", ">Gain / perte maintenant"],
+    (E.positions || []).map(p => [`<td>${h(p.nom || p.marche)}</td>`, `<td>${p.sens == "BUY" ? "Achat (parie sur la hausse)" : "Vente (parie sur la baisse)"}</td>`,
+      `<td>${SOLDATS[p.soldat] || "?"}</td>`, `<td class="d">${p.prix_entree}</td>`, `<td class="d">${p.stop ?? "–"}</td>`,
+      `<td class="d ${cl(p.latent)}"><b>${deur(Number(p.latent))}</b></td>`]),
+    "Aucune position ouverte : les soldats attendent un bon signal.");
+
+  const F = (H.fermes || []).filter(f => f.type == "TRADE"), S = (H.fermes || []).filter(f => f.type == "SWAP");
+  const g = F.filter(f => f.euros > 0), p = F.filter(f => f.euros <= 0), moy = l => l.length ? l.reduce((a, f) => a + f.euros, 0) / l.length : null;
+  $("stats-fermes").innerHTML =
+    tuile("Trades fermés", String(F.length)) +
+    tuile("Gagnants", F.length ? Math.round(g.length / F.length * 100) + " %" : "–", "", `${g.length} sur ${F.length}`) +
+    tuile("Gain moyen", deur(moy(g)), "pos", "quand ça gagne") +
+    tuile("Perte moyenne", deur(moy(p)), "neg", `quand ça perd · frais de nuit ${deur(S.reduce((a, f) => a + f.euros, 0))}`);
+  $("fermes").innerHTML = tableau(["Fermé le", "Marché", ">Résultat"],
+    F.slice().reverse().slice(0, 60).map(f => [`<td>${quand(f.date)}</td>`, `<td>${h(f.marche)}</td>`, `<td class="d ${cl(f.euros)}">${deur(f.euros)}</td>`]),
+    "Aucun trade fermé pour l'instant.");
+
+  $("ordres").innerHTML = tableau(["Date", "Marché", "Soldat", "Graphique", "Sens", ">Risque", "Statut"],
+    (E.ordres || []).slice(0, 40).map(o => [`<td>${quand(o.date)}</td>`, `<td>${h(o.marche)}</td>`, `<td>${SOLDATS[o.soldat] || h(o.soldat)}</td>`,
+      `<td>${unite(o.unite)}</td>`, `<td>${o.sens == "BUY" ? "Achat" : "Vente"}</td>`, `<td class="d">${eur(o.risque_eur)}</td>`,
+      `<td class="${o.statut == "ACCEPTED" ? "pos" : "att"}">${o.statut == "ACCEPTED" ? "Passé" : h(o.raison || o.statut)}</td>`]), "Aucun ordre pour l'instant.");
+  $("journal").innerHTML = (E.journal || []).slice(0, 40).map(m => `<div><time>${quand(m.date)}</time>${h(m.message)}</div>`).join("") || `<div class="vide">Rien pour l'instant.</div>`;
+}
+
+function entrainement(t) {
   const a = t.armee_controle || {};
-  document.getElementById("backtest").innerHTML = t.date ? [
-    ["Recrues", `${t.nb_recrues} / ${t.nb_testes}`, ""],
-    ["Semaine moyenne (test)", eur(a.semaine_moyenne), cl(a.semaine_moyenne)],
-    ["Meilleure semaine", eur(a.meilleure_semaine), "pos"],
-    ["Pire semaine", eur(a.pire_semaine), "neg"],
-    ["Semaines gagnantes", a.semaines ? `${a.semaines_positives} / ${a.semaines}` : "–", ""],
-    ["Trades par semaine", a.trades_par_semaine ?? "–", ""],
-  ].map(([l, v, k]) => `<div class="carte"><div class="l">${l}</div><div class="v ${k}">${v}</div></div>`).join("") : "";
-  table("recrues", ["Soldat","Marché","Graphique","Objectif","Réussite","€ / trade (test)","Trades / sem."],
-    (t.recrues || []).map(r => [`<td>${soldats[r.soldat]}</td>`, `<td>${r.marche}</td>`, `<td>${unite(r.unite)}</td>`,
-      `<td class="n">${r.objectif_r} x stop</td>`, `<td class="n">${Math.round(r.reussite_controle*100)} %</td>`,
-      `<td class="n ${cl(r.euros_par_trade_controle)}">${eur(r.euros_par_trade_controle)}</td>`, `<td class="n">${r.trades_par_semaine}</td>`]),
-    t.date ? "Aucune recrue n'a réussi l'entraînement." : "Entraînement en cours…");
-  document.getElementById("note-entrainement").textContent = t.date
-    ? `Entraînement du ${heure(t.date)} : chaque soldat est choisi sur 70 % de l'historique puis contrôlé sur les 30 % les plus récents, jamais vus. Résultats après spread, stop compté en premier si stop et objectif sont touchés dans la même bougie.`
-    : "";
+  $("backtest").innerHTML = t.date ? tuile("Soldats retenus", `${t.nb_recrues} / ${t.nb_testes}`) + tuile("Semaine moyenne (test)", deur(a.semaine_moyenne), cl(a.semaine_moyenne)) +
+    tuile("Semaines gagnantes", a.semaines ? `${a.semaines_positives} / ${a.semaines}` : "–") + tuile("Pire semaine", deur(a.pire_semaine), "neg") : "";
+  $("recrues").innerHTML = tableau(["Soldat", "Marché", "Graphique", ">Réussite", ">€ par trade (test)", ">Trades / semaine"],
+    (t.recrues || []).map(r => [`<td>${SOLDATS[r.soldat]}</td>`, `<td>${r.marche}</td>`, `<td>${unite(r.unite)}</td>`, `<td class="d">${Math.round(r.reussite_controle * 100)} %</td>`,
+      `<td class="d ${cl(r.euros_par_trade_controle)}">${deur(r.euros_par_trade_controle)}</td>`, `<td class="d">${r.trades_par_semaine}</td>`]), "Entraînement en cours…");
+  $("note-entrainement").textContent = t.date ? `Entraînement du ${quand(t.date)} : chaque soldat est choisi sur 70 % de l'historique puis contrôlé sur les 30 % les plus récents, jamais vus, frais compris. Un bon test ne garantit pas les gains en direct.` : "";
 }
-async function chargerMeme(){
+
+// ---------- Robots d'essai ----------
+async function chargerMeme() {
   const m = await lire("armee/memecoins.json");
-  if(!m.maj){ document.getElementById("meme-chiffres").innerHTML = `<div class="carte"><div class="l">Statut</div><div class="v">En attente</div></div>`; return; }
-  const f = m.fermes || [];
-  document.getElementById("meme-chiffres").innerHTML = [
-    ["Capital fictif", Number(m.capital).toFixed(2) + " €", ""],
-    ["Encaissé", eur(m.encaisse), cl(m.encaisse)],
-    ["En cours", eur(m.latent), cl(m.latent)],
-    ["Trades gagnants", `${m.gagnants} / ${f.length}`, ""],
-  ].map(([l, v, k]) => `<div class="carte"><div class="l">${l}</div><div class="v ${k}">${v}</div></div>`).join("");
-  table("meme-positions", ["Memecoin","Ouvert","Mise","Stop","En cours"],
-    (m.positions || []).map(p => [`<td><a href="${p.lien}" target="_blank" rel="noopener" style="color:inherit">${p.nom}</a></td>`, `<td>${heure(p.ouvert_le)}</td>`,
-      `<td class="n">${p.mise.toFixed(2)} €</td>`, `<td class="n neg">-${p.stop_pct} %</td>`, `<td class="n ${cl(p.latent)}">${eur(p.latent)}</td>`]),
-    "Aucun achat fictif en cours : le soldat attend un bon signal.");
-  table("meme-fermes", ["Fermé","Memecoin","Sortie","Résultat"],
-    f.slice(0, 30).map(x => [`<td>${heure(x.ferme_le)}</td>`, `<td>${x.nom}</td>`, `<td>${x.sortie == "objectif" ? "Objectif" : "Stop"}</td>`,
-      `<td class="n ${cl(x.euros)}">${eur(x.euros)}</td>`]),
-    "Aucun trade fictif fermé pour l'instant.");
+  if (!m.maj) { $("s-meme").textContent = "en attente"; return; }
+  const f = m.fermes || [], g = m.capital + (m.latent || 0) - 100;
+  $("s-meme").innerHTML = `<span class="${cl(g)}">${deur(g)}</span> sur 100 € fictifs · ${f.length} trades fermés`;
+  $("meme-chiffres").innerHTML = tuile("Capital fictif", eur(m.capital)) + tuile("Encaissé", deur(m.encaisse), cl(m.encaisse)) + tuile("En cours", deur(m.latent), cl(m.latent)) + tuile("Gagnants", `${m.gagnants} / ${f.length}`);
+  $("meme-positions").innerHTML = tableau(["Memecoin", "Ouvert le", ">Mise", ">Stop", ">En cours"],
+    (m.positions || []).map(p => [`<td><a href="${h(p.lien)}" target="_blank" rel="noopener">${h(p.nom)}</a></td>`, `<td>${quand(p.ouvert_le)}</td>`,
+      `<td class="d">${eur(p.mise)}</td>`, `<td class="d">-${p.stop_pct} %</td>`, `<td class="d ${cl(p.latent)}">${deur(p.latent)}</td>`]), "Aucun achat fictif en cours.");
+  $("meme-fermes").innerHTML = tableau(["Fermé le", "Memecoin", "Sortie", ">Résultat"],
+    f.slice(0, 30).map(x => [`<td>${quand(x.ferme_le)}</td>`, `<td>${h(x.nom)}</td>`, `<td>${x.sortie == "objectif" ? "Objectif" : "Stop"}</td>`, `<td class="d ${cl(x.euros)}">${deur(x.euros)}</td>`]), "Aucun trade fictif fermé.");
 }
-async function chargerReel(){
+async function chargerAbs() {
+  const a = await lire("absorption/etat.json");
+  if (!a.maj) { $("s-abs").textContent = "en attente"; return; }
+  const p = a.position, f = a.fermes || [], j = a.jauge;
+  $("s-abs").innerHTML = `<span class="${cl(a.capital - 100)}">${deur(a.capital - 100)}</span> sur 100 € fictifs · ${a.trades} trades · ${p ? "position en cours" : "en attente d'un signal"}`;
+  $("abs-chiffres").innerHTML = tuile("Jauge d'absorption", (j > 0 ? "+" : "") + nb(j, 1) + " / ±" + a.seuil, Math.abs(j) >= a.seuil ? (j > 0 ? "pos" : "neg") : "") +
+    tuile("Position fictive", p ? (p.sens == 1 ? "Achat " : "Vente ") + (p.latent_pct > 0 ? "+" : "") + nb(p.latent_pct) + " %" : "Aucune", p ? cl(p.latent_pct) : "", p ? "sortie " + quand(p.sortie_prevue) : "") +
+    tuile("Capital fictif", eur(a.capital), cl(a.capital - 100)) + tuile("Gagnants", `${a.gagnants} / ${a.trades}`);
+  $("abs-fermes").innerHTML = tableau(["Entrée", "Sens", ">Prix d'entrée", ">Prix de sortie", ">Après frais"],
+    f.slice(0, 30).map(x => [`<td>${quand(x.entree)}</td>`, `<td>${x.sens == 1 ? "Achat" : "Vente"}</td>`, `<td class="d">${Math.round(x.prix_entree)}</td>`, `<td class="d">${Math.round(x.prix_sortie)}</td>`,
+      `<td class="d ${cl(x.net_pct)}">${x.net_pct > 0 ? "+" : ""}${nb(x.net_pct)} %</td>`]), "Aucun trade fictif fermé (environ 1 signal par mois).");
+  $("abs-journal").innerHTML = (a.journal || []).slice(0, 10).map(x => `<div>${h(x)}</div>`).join("") || `<div class="vide">Mis à jour ${quand(a.maj)} : pas encore de signal.</div>`;
+}
+async function chargerListings() {
+  const a = await lire("listings/etat.json");
+  if (!a.maj) { $("s-lst").textContent = "en attente"; return; }
+  const f = a.fermes || [], ouv = [...(a.a_ouverts || []).map(p => ({...p, piste: "A achat annonce"})), ...(a.b_ouverts || []).map(p => ({...p, piste: "B vente listing"}))];
+  const g = a.capital + (a.latent_eur || 0) - 300;
+  $("s-lst").innerHTML = `<span class="${cl(g)}">${deur(g)}</span> sur 300 € fictifs · ${a.trades} trades · ${ouv.length} en cours`;
+  $("lst-chiffres").innerHTML = tuile("Capital fictif", eur(a.capital), cl(a.capital - 300)) + tuile("En cours", deur(a.latent_eur), cl(a.latent_eur)) +
+    tuile("Gagnants", `${a.gagnants} / ${a.trades}`) + tuile("Annonces Binance", a.source_annonces == "OK" ? "Lues" : "Bloquées", a.source_annonces == "OK" ? "pos" : "neg");
+  $("lst-ouverts").innerHTML = tableau(["Piste", "Token", "Entrée", ">Prix d'entrée", ">En cours"],
+    ouv.map(p => [`<td>${p.piste}</td>`, `<td>${h(p.tok)}</td>`, `<td>${quand(p.entree)}</td>`, `<td class="d">${Number(p.prix_entree).toPrecision(5)}</td>`,
+      `<td class="d ${cl(p.latent_pct)}">${p.latent_pct == null ? "–" : (p.latent_pct > 0 ? "+" : "") + nb(p.latent_pct) + " %"}</td>`]), "Aucune position fictive.");
+  $("lst-fermes").innerHTML = tableau(["Sortie", "Piste", "Token", ">Résultat"],
+    f.slice(0, 30).map(x => [`<td>${quand(x.sortie)}</td>`, `<td>${h(x.piste)}</td>`, `<td>${h(x.tok)}</td>`, `<td class="d ${cl(x.euros)}">${deur(x.euros)} (${x.net_pct > 0 ? "+" : ""}${nb(x.net_pct, 1)} %)</td>`]), "Aucun trade fictif fermé.");
+  $("lst-journal").innerHTML = (a.journal || []).slice(0, 10).map(x => `<div>${h(x)}</div>`).join("") || `<div class="vide">Mis à jour ${quand(a.maj)}.</div>`;
+}
+async function chargerReel() {
   const [m, o] = await Promise.all([lire("armee/memecoins.json"), lire("armee/moonx_outils.json")]);
   const r = m.reel || {};
-  const outils = (o.outils || []).length;
-  document.getElementById("reel").innerHTML = `<div class="l">Statut</div>
-    <div class="v ${r.actif ? "pos" : "att"}" style="font-size:16px">${r.actif ? "ACTIF (argent réel)" : "Désactivé"}</div>
-    <div class="note">${r.message || "MoonX pas encore branché."}</div>
-    <div class="note">MoonX : ${o.statut || "pas encore contacté"}${outils ? " · " + (o.outils || []).map(x => x.nom).join(", ") : ""}</div>`;
+  $("reel").innerHTML = `<div class="${r.actif ? "pos" : "att"}" style="font-weight:600">${r.actif ? "ACTIF : de l'argent réel est engagé" : "Désactivé : aucun argent réel n'est engagé"}</div><div class="doux">${h(r.message || "MoonX pas encore branché.")} MoonX : ${h(o.statut || "pas encore contacté")}</div>`;
 }
-async function chargerAbs(){
-  const a = await lire("absorption/etat.json");
-  if(!a.maj){ document.getElementById("abs-chiffres").innerHTML = `<div class="carte"><div class="l">Statut</div><div class="v">En attente</div></div>`; return; }
-  const p = a.position, f = a.fermes || [];
-  const j = a.jauge, k = Math.abs(j) >= a.seuil ? (j > 0 ? "pos" : "neg") : Math.abs(j) >= 3 ? "att" : "";
-  document.getElementById("abs-chiffres").innerHTML = [
-    ["Jauge d'absorption", (j > 0 ? "+" : "") + j.toFixed(1) + " / ±" + a.seuil, k],
-    ["Position fictive", p ? (p.sens == 1 ? "ACHAT" : "VENTE") + " " + (p.latent_pct > 0 ? "+" : "") + p.latent_pct.toFixed(2) + " %" : "Aucune", p ? cl(p.latent_pct) : ""],
-    ["Capital fictif", Number(a.capital).toFixed(2) + " €", cl(a.capital - 100)],
-    ["Trades gagnants", `${a.gagnants} / ${a.trades}`, ""],
-    ["Bitcoin", Math.round(a.prix).toLocaleString("fr-FR") + " $", ""],
-  ].map(([l, v, c]) => `<div class="carte"><div class="l">${l}</div><div class="v ${c}">${v}</div></div>`).join("")
-    + (p ? `<div class="carte"><div class="l">Sortie prévue</div><div class="v" style="font-size:16px">${heure(p.sortie_prevue)}</div></div>` : "");
-  table("abs-fermes", ["Entrée","Sens","Prix entrée","Prix sortie","Après frais"],
-    f.slice(0, 30).map(x => [`<td>${heure(x.entree)}</td>`, `<td>${x.sens == 1 ? "Achat" : "Vente"}</td>`, `<td class="n">${Math.round(x.prix_entree)}</td>`,
-      `<td class="n">${Math.round(x.prix_sortie)}</td>`, `<td class="n ${cl(x.net_pct)}">${x.net_pct > 0 ? "+" : ""}${x.net_pct.toFixed(2)} %</td>`]),
-    "Aucun trade fictif fermé pour l'instant (environ 1 signal par mois).");
-  document.getElementById("abs-journal").innerHTML = (a.journal || []).slice(0, 10).map(x => `<div>${x}</div>`).join("")
-    || `<div class="vide">Mis à jour ${heure(a.maj)} : le robot surveille, pas encore de signal.</div>`;
+
+// ---------- Lancement ----------
+$("periode").innerHTML = [[0, "Tout"], [14, "14 jours"], [7, "7 jours"], [2, "48 h"]].map(([j, t]) => `<button aria-pressed="${j == jours}" data-j="${j}">${t}</button>`).join("");
+$("periode").onclick = ev => { const b = ev.target.closest("button"); if (!b) return; jours = +b.dataset.j; $("periode").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x == b)); courbe(); };
+async function charger() {
+  const [e, hi, t] = await Promise.all([lire("armee/etat.json"), lire("armee/historique.json"), lire("armee/entrainement.json")]);
+  E = e; H = hi; afficher(); entrainement(t);
 }
-async function chargerListings(){
-  const a = await lire("listings/etat.json");
-  if(!a.maj){ document.getElementById("lst-chiffres").innerHTML = `<div class="carte"><div class="l">Statut</div><div class="v">En attente</div></div>`; return; }
-  const f = a.fermes || [], ouv = [...(a.a_ouverts || []).map(p => ({...p, piste:"A achat annonce"})), ...(a.b_ouverts || []).map(p => ({...p, piste:"B vente listing"}))];
-  document.getElementById("lst-chiffres").innerHTML = [
-    ["Capital fictif", Number(a.capital).toFixed(2) + " €", cl(a.capital - 300)],
-    ["En cours", eur(a.latent_eur), cl(a.latent_eur)],
-    ["Trades gagnants", `${a.gagnants} / ${a.trades}`, ""],
-    ["Annonces Binance", a.source_annonces == "OK" ? "Lues" : "Bloquées", a.source_annonces == "OK" ? "pos" : "neg"],
-    ["Marchés à vendre bientôt", String((a.b_attente || []).length), ""],
-  ].map(([l, v, k]) => `<div class="carte"><div class="l">${l}</div><div class="v ${k}">${v}</div></div>`).join("");
-  table("lst-ouverts", ["Piste","Token","Entrée","Prix entrée","En cours"],
-    ouv.map(p => [`<td>${p.piste}</td>`, `<td>${p.tok}</td>`, `<td>${heure(p.entree)}</td>`, `<td class="n">${Number(p.prix_entree).toPrecision(5)}</td>`,
-      `<td class="n ${cl(p.latent_pct)}">${p.latent_pct == null ? "–" : (p.latent_pct > 0 ? "+" : "") + p.latent_pct.toFixed(2) + " %"}</td>`]),
-    "Aucune position fictive : le robot attend la prochaine annonce de listing.");
-  table("lst-fermes", ["Sortie","Piste","Token","Résultat"],
-    f.slice(0, 30).map(x => [`<td>${heure(x.sortie)}</td>`, `<td>${x.piste}</td>`, `<td>${x.tok}</td>`, `<td class="n ${cl(x.euros)}">${eur(x.euros)} (${x.net_pct > 0 ? "+" : ""}${x.net_pct.toFixed(1)} %)</td>`]),
-    "Aucun trade fictif fermé pour l'instant.");
-  document.getElementById("lst-journal").innerHTML = (a.journal || []).slice(0, 10).map(x => `<div>${x}</div>`).join("")
-    || `<div class="vide">Mis à jour ${heure(a.maj)} : le robot lit les annonces Binance chaque minute.</div>`;
-}
-chargerListings(); setInterval(chargerListings, 60000);
-chargerAbs(); setInterval(chargerAbs, 60000);
-chargerReel(); setInterval(chargerReel, 60000);
-chargerMeme(); setInterval(chargerMeme, 60000);
+let attente; addEventListener("resize", () => { clearTimeout(attente); attente = setTimeout(() => E.maj && afficher(), 200); });
 charger(); setInterval(charger, 60000);
+for (const f of [chargerMeme, chargerAbs, chargerListings, chargerReel]) { f(); setInterval(f, 120000); }
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
