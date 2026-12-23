@@ -3,7 +3,8 @@
   "date": "2026-12-02T13:14:50Z",
   "capital": 100.0
  },
- "positions": [
+ "positions": [],
+ "fermes": [
   {
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
    "nom": "SOLC / SOL",
@@ -14,13 +15,15 @@
    "jeton": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
    "mise": 49.12,
    "stop_pct": 9.18,
-   "latent": 8.63,
+   "latent": 9.76,
    "lien": "https://www.geckoterminal.com/solana/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
    "reel": null,
-   "prix_actuel": 0.0021108591921678807
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.0021521406129897352,
+   "sortie": "objectif",
+   "prix_sortie": 0.0021521406129897352,
+   "euros": 9.27,
+   "ferme_le": "2026-12-23T09:57Z"
+  },
   {
    "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
    "nom": "JOB / SOL",
@@ -4299,6 +4302,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-23T09:57Z",
+   "message": "SOLC / SOL : OBJECTIF atteint, +9.27 €."
+  },
+  {
    "date": "2026-12-23T03:50Z",
    "message": "ACHAT FICTIF SOLC / SOL : mise 49.12 €, stop -9.2 %, objectif +18.4 %."
   },
@@ -4893,10 +4900,6 @@
   {
    "date": "2026-12-17T09:28Z",
    "message": "ACHAT FICTIF JOB / SOL : mise 78.43 €, stop -5.4 %, objectif +10.8 %."
-  },
-  {
-   "date": "2026-12-17T08:10Z",
-   "message": "BROK / AgenC : OBJECTIF atteint, +8.39 €."
   }
  ],
  "derniere_bougie": {
@@ -5070,7 +5073,7 @@
   "4W5mUBSJ8ESTFp7JxRvrPdfHsUZSQZ8ZwoD1jnrqME7C": "1797825600",
   "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g": "1798008900",
   "E8TRsCYBVaB4GD4Nx3F8SGpH3KMYTADR1EkdQC2EJFGK": "1797872400",
-  "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC": "1797997500",
+  "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC": "1798019400",
   "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX": "1797901200",
   "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt": "1797911100",
   "9ToMYnmEeYKc1AWYAFo8yjPKM1bt3vPhgw1U6qh9RxBd": "1797983700",
@@ -5079,11 +5082,11 @@
   "8h1LnkH6YfnnfZrTyfGks7v3uJ4u6q1K7eGjERikU9wh": "1798019400",
   "HPTHBbE5QTdq9wzkmij62MVxGakVrDmXKHy9bJWS7UQV": "1798006500"
  },
- "capital": -159.1,
- "encaisse": -259.1,
- "latent": 8.63,
- "gagnants": 77,
- "maj": "2026-12-23T09:55:05Z",
+ "capital": -149.83,
+ "encaisse": -249.83,
+ "latent": 0,
+ "gagnants": 78,
+ "maj": "2026-12-23T09:57:15Z",
  "reel": {
   "actif": false,
   "branche": true,
