@@ -2436,9 +2436,9 @@
  },
  "levier_regle_le": "2026-12-23",
  "compte": {
-  "solde": 1017.76,
-  "latent": 64.86,
-  "disponible": 611.28,
+  "solde": 1013.04,
+  "latent": 65.58,
+  "disponible": 839.22,
   "devise": "EUR"
  },
  "depart": {
@@ -2454,7 +2454,7 @@
    "prix_entree": 25094.8,
    "stop": 26107.49,
    "objectif": null,
-   "latent": 52.1192,
+   "latent": 51.9962,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
@@ -2467,23 +2467,10 @@
    "prix_entree": 82.615,
    "stop": 82.54,
    "objectif": null,
-   "latent": 10.57,
+   "latent": 10.32,
    "ouverte_le": "2026-12-23T08:00:25.162",
    "deal_id": "00000000-7c9d-044f-04a3-8b320015549e",
    "soldat": "supertrend"
-  },
-  {
-   "marche": "US100",
-   "nom": "US Tech 100",
-   "sens": "SELL",
-   "taille": 0.09,
-   "prix_entree": 27515.7,
-   "stop": 27574.77,
-   "objectif": null,
-   "latent": -1.33,
-   "ouverte_le": "2026-12-23T11:30:25.484",
-   "deal_id": "00000000-7c9e-30c6-04a3-8b320015549e",
-   "soldat": "elan"
   },
   {
    "marche": "GOLD",
@@ -2493,13 +2480,19 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 3.3,
+   "latent": 3.31,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-23T14:40:42.170",
+   "marche": "US100",
+   "type": "TRADE",
+   "euros": -4.98
+  },
   {
    "date": "2026-12-23T04:41:57.632",
    "marche": "US100",
@@ -2871,22 +2864,10 @@
    "marche": "US100",
    "type": "TRADE",
    "euros": 11.73
-  },
-  {
-   "date": "2026-12-10T22:02:24.570",
-   "marche": "OIL_CRUDE",
-   "type": "SWAP",
-   "euros": -0.03
-  },
-  {
-   "date": "2026-12-10T22:02:22.862",
-   "marche": "US30",
-   "type": "SWAP",
-   "euros": 0.0
   }
  ],
  "recrues": 9,
- "maj": "2026-12-23T14:40:24Z",
+ "maj": "2026-12-23T14:41:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -2902,7 +2883,6 @@
  "suivi": {
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
   "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961,
-  "00000000-7c9d-044f-04a3-8b320015549e": 0.6917544280637777,
-  "00000000-7c9e-30c6-04a3-8b320015549e": 59.06770649043004
+  "00000000-7c9d-044f-04a3-8b320015549e": 0.6917544280637777
  }
 }
