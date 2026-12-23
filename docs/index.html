@@ -100,7 +100,12 @@ function table(id, entetes, lignes, vide){
   if(!lignes.length){ el.innerHTML = `<div class="vide">${vide}</div>`; return; }
   el.innerHTML = `<table><tr>${entetes.map(h=>`<th>${h}</th>`).join("")}</tr>${lignes.map(l=>`<tr>${l.join("")}</tr>`).join("")}</table>`;
 }
-async function lire(f){ try{ const r = await fetch(f + "?t=" + Date.now(), {cache:"no-store"}); return r.ok ? r.json() : {}; }catch(e){ return {}; } }
+// Lu directement sur le dépôt : la copie du site n'est refaite que lorsqu'une page change.
+const DEPOT = "https://raw.githubusercontent.com/mathp06530-gif/bot-trading-demo/main/docs/";
+async function lire(f){
+  for(const u of [DEPOT + f, f]){ try{ const r = await fetch(u + "?t=" + Date.now(), {cache:"no-store"}); if(r.ok) return await r.json(); }catch(e){} }
+  return {};
+}
 async function charger(){
   const [e, t] = await Promise.all([lire("armee/etat.json"), lire("armee/entrainement.json")]);
   const c = e.compte || {}, d = e.depart || {};
