@@ -69,7 +69,7 @@ def moment_critique(etat, t):
 
 def principal(minutes=335, essai=False):
     robot = Robot(neuf(time.time()) if essai else charger())
-    debut, publie, controle_le = time.time(), 0, 0
+    debut, publie, controle_le, attendu = time.time(), 0, 0, False
     while True:
         t = time.time()
         if essai and t - debut > 45 or t - debut > minutes * 60 and not moment_critique(robot.e, t) or t - debut > (minutes + 12) * 60:
@@ -77,19 +77,26 @@ def principal(minutes=335, essai=False):
         urgent = False
         try:
             urgent = robot.tour()
-            if t - controle_le > 900:
+            prochaine = robot.prochaine()
+            if t - controle_le > 900 and (prochaine is None or prochaine - time.time() > 120):
                 controle_le = t
                 urgent |= controle.controler(robot.e, sources, t)
         except Exception:  # un tour raté ne doit pas tuer le robot ; l'état garde ce qui a déjà été fait
             traceback.print_exc()
             robot.e["derniere_erreur"] = [int(t), traceback.format_exc().strip().splitlines()[-1][:200]]
         ouvert = any(c["ouverts"] for c in robot.e["comptes"].values())
-        if not essai and (urgent or t - publie > (60 if ouvert else 180)):
+        cible = robot.prochaine()
+        libre = cible is None or cible - time.time() > 30  # enregistrer prend quelques secondes : jamais juste avant un trade
+        if not essai and libre and (urgent or attendu or t - publie > (60 if ouvert else 180)):
+            attendu = False
             if publier(robot.e):
                 publie = t
-        attente = 10 - (time.time() - t)
-        prochaines = [a["cible"] - time.time() for a in robot.e["a_prendre"] if a["cible"] > time.time()]
-        time.sleep(max(0.5, min([attente] + prochaines)))
+        attendu |= urgent and not libre
+        # un tour toutes les 10 s, et réveil à la seconde exacte de chaque entrée et de chaque sortie
+        attente, cible = max(0.5, t + 10 - time.time()), robot.prochaine()
+        if cible is not None and cible - time.time() < attente + 5:
+            attente = max(0, cible - time.time())
+        time.sleep(attente + 0.02)
     if essai:
         e = robot.e
         print({k: len(v) for k, v in e["vus"].items()}, "attente", list(e["attente"]), "\nsources", e["sources"], "\nws", e["ws"], "\ncontroles", e["controles"], e.get("derniere_erreur"))

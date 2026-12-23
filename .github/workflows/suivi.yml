@@ -1,10 +1,16 @@
 name: Suivi des 3 pistes - ARGENT FICTIF
 
 # Corée, Coinbase et Rebond Wall Street : 1 000 € fictifs chacune, AUCUN ordre (page docs/suivi.html).
-# Le robot tourne environ 5 h 35 puis se relance ; la planification le redémarre s'il s'est arrêté.
+# Le robot tourne environ 5 h 35 puis passe le relais. cron-job.org (toutes les 5 min) et la planification de GitHub
+# (souvent en retard) appellent ce fichier : si le robot tourne déjà, l'appel s'arrête en quelques secondes, sinon il le relance.
 # Pour arrêter : onglet Actions > « Suivi des 3 pistes » > Disable workflow.
 on:
   workflow_dispatch:
+    inputs:
+      relais:
+        description: "Démarrer dès que le robot en cours s'arrête"
+        type: boolean
+        default: false
   push:
     branches: [claude/project-thread-ibnrqs]
     paths: ["suivi/**", ".github/workflows/suivi.yml"]
@@ -15,12 +21,37 @@ permissions:
   contents: write
   actions: write
 
-concurrency:
-  group: suivi-${{ github.ref_name }}
-  cancel-in-progress: false
-
 jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      lancer: ${{ steps.voir.outputs.lancer }}
+    steps:
+      - id: voir
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELAIS: ${{ inputs.relais || github.ref_name != 'main' }}
+        run: |
+          lancer=true
+          if [ "$RELAIS" != "true" ]; then
+            for etat in in_progress queued pending; do
+              for id in $(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/suivi.yml/runs?branch=main&status=$etat&per_page=20" --jq '.workflow_runs[].id'); do
+                [ "$id" = "$GITHUB_RUN_ID" ] && continue
+                n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/jobs" --jq '[.jobs[] | select(.name == "robot" and .status != "completed")] | length')
+                if [ "${n:-0}" != "0" ]; then lancer=false; fi
+              done
+            done
+          fi
+          if [ "$lancer" = "true" ]; then echo "Robot arrêté ou relais demandé : lancement."; else echo "Le robot tourne déjà, rien à faire."; fi
+          echo "lancer=$lancer" >> "$GITHUB_OUTPUT"
+
   robot:
+    needs: veille
+    if: needs.veille.outputs.lancer == 'true'
+    concurrency:  # jamais deux robots en même temps
+      group: suivi-${{ github.ref_name }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 355
     env:
@@ -54,4 +85,4 @@ jobs:
         # après un échec, une pause évite de relancer en boucle
         run: |
           if [ "$RATE" = "true" ]; then sleep 180; fi
-          gh workflow run suivi.yml --ref main -R "$GITHUB_REPOSITORY"
+          gh workflow run suivi.yml --ref main -f relais=true -R "$GITHUB_REPOSITORY"
