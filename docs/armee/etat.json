@@ -1,6 +1,110 @@
 {
  "journal": [
   {
+   "date": "2026-12-23T11:30Z",
+   "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : vente : ORDRE PASSÉ, taille 0.09, risque 4.98 €, pas d'objectif fixe, stop suiveur après +2 R."
+  },
+  {
+   "date": "2026-12-23T11:00Z",
+   "message": "Supertrend sur OIL_CRUDE : stop suiveur remonté à 82.53851 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T11:00Z",
+   "message": "Cassure 20 bougies sur DE40 : stop suiveur remonté à 26056.2906 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T10:00Z",
+   "message": "Rebond (RSI + Bollinger) sur DE40 (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
+  },
+  {
+   "date": "2026-12-23T10:00Z",
+   "message": "Cassure 20 bougies sur DE40 (HOUR) : achat ignoré, position déjà ouverte sur ce marché."
+  },
+  {
+   "date": "2026-12-23T10:00Z",
+   "message": "Cassure 20 bougies sur DE40 : stop suiveur remonté à 26028.2906 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T09:00Z",
+   "message": "Rebond (RSI + Bollinger) sur DE40 (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
+  },
+  {
+   "date": "2026-12-23T09:00Z",
+   "message": "Cassure 20 bougies sur DE40 : stop suiveur remonté à 25987.8906 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T08:00Z",
+   "message": "Supertrend sur OIL_CRUDE (HOUR) : vente : ORDRE PASSÉ, taille 7.7, risque 4.99 €, pas d'objectif fixe, stop suiveur après +2 R."
+  },
+  {
+   "date": "2026-12-23T08:00Z",
+   "message": "Rebond (RSI + Bollinger) sur DE40 (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
+  },
+  {
+   "date": "2026-12-23T08:00Z",
+   "message": "Cassure 20 bougies sur DE40 (HOUR) : achat ignoré, position déjà ouverte sur ce marché."
+  },
+  {
+   "date": "2026-12-23T08:00Z",
+   "message": "Cassure 20 bougies sur DE40 : stop suiveur remonté à 25962.8906 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T07:00Z",
+   "message": "Cassure 20 bougies sur DE40 : stop suiveur remonté à 25887.8906 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T04:00Z",
+   "message": "Tendance (retour sur EMA 20) sur GOLD (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
+  },
+  {
+   "date": "2026-12-23T02:45Z",
+   "message": "Élan (MACD + EMA 200) sur US100 : stop suiveur remonté à 27426.35489 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T02:30Z",
+   "message": "Élan (MACD + EMA 200) sur US100 : stop suiveur remonté à 27445.45489 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T02:15Z",
+   "message": "Élan (MACD + EMA 200) sur US100 : stop suiveur remonté à 27501.75489 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T02:00Z",
+   "message": "Tendance (retour sur EMA 20) sur US100 (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
+  },
+  {
+   "date": "2026-12-23T02:00Z",
+   "message": "Cassure 20 bougies sur DE40 (HOUR) : achat ignoré, position déjà ouverte sur ce marché."
+  },
+  {
+   "date": "2026-12-23T02:00Z",
+   "message": "Élan (MACD + EMA 200) sur US100 : stop suiveur remonté à 27551.85489 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T02:00Z",
+   "message": "Cassure 20 bougies sur DE40 : stop suiveur remonté à 25876.3906 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T01:45Z",
+   "message": "Élan (MACD + EMA 200) sur US100 : stop suiveur remonté à 27576.85489 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T00:45Z",
+   "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : vente : ORDRE PASSÉ, taille 0.08, risque 4.98 €, pas d'objectif fixe, stop suiveur après +2 R."
+  },
+  {
+   "date": "2026-12-23T00:00Z",
+   "message": "Cassure 20 bougies sur DE40 : stop suiveur remonté à 25843.7906 (ACCEPTED)."
+  },
+  {
+   "date": "2026-12-23T00:00Z",
+   "message": "Levier réglé : interest_rates x5, shares x5, currencies x10, indices x10, bonds x5, cryptocurrencies x2, commodities x10"
+  },
+  {
+   "date": "2026-12-22T22:00Z",
+   "message": "Tendance (retour sur EMA 20) sur GOLD (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
+  },
+  {
    "date": "2026-12-22T18:00Z",
    "message": "Supertrend sur US30 (HOUR) : vente : ORDRE PASSÉ, taille 0.032, risque 4.87 €, pas d'objectif fixe, stop suiveur après +2 R."
   },
@@ -695,113 +799,60 @@
   {
    "date": "2026-12-15T17:00Z",
    "message": "Supertrend sur US30 : stop suiveur remonté à 48646.93632 (ACCEPTED)."
-  },
-  {
-   "date": "2026-12-15T16:00Z",
-   "message": "Cassure 20 bougies sur DE40 (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-15T16:00Z",
-   "message": "Supertrend sur US30 : stop suiveur remonté à 48720.03632 (ACCEPTED)."
-  },
-  {
-   "date": "2026-12-15T15:00Z",
-   "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-15T15:00Z",
-   "message": "Tendance (retour sur EMA 20) sur US100 (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-15T15:00Z",
-   "message": "Supertrend sur US30 : stop suiveur remonté à 49050.38632 (ACCEPTED)."
-  },
-  {
-   "date": "2026-12-15T14:00Z",
-   "message": "Tendance (retour sur EMA 20) sur GOLD (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-15T14:00Z",
-   "message": "Cassure 20 bougies sur DE40 (HOUR) : vente : ORDRE PASSÉ, taille 0.041, risque 4.96 €, pas d'objectif fixe, stop suiveur après +2 R."
-  },
-  {
-   "date": "2026-12-15T12:30Z",
-   "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : achat ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-15T09:00Z",
-   "message": "Tendance (retour sur EMA 20) sur US100 (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-15T08:45Z",
-   "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-15T07:00Z",
-   "message": "Tendance (retour sur EMA 20) sur US100 (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-15T02:00Z",
-   "message": "Tendance (retour sur EMA 20) sur GOLD (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-15T02:00Z",
-   "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-15T00:00Z",
-   "message": "Levier réglé : interest_rates x5, shares x5, currencies x10, indices x10, bonds x5, cryptocurrencies x2, commodities x10"
-  },
-  {
-   "date": "2026-12-14T23:00Z",
-   "message": "Supertrend sur US30 : stop suiveur remonté à 49131.53632 (ACCEPTED)."
-  },
-  {
-   "date": "2026-12-14T22:00Z",
-   "message": "Supertrend sur US30 : stop suiveur remonté à 49131.53632 (ACCEPTED)."
-  },
-  {
-   "date": "2026-12-14T18:00Z",
-   "message": "Supertrend sur US100 (HOUR) : vente : ORDRE PASSÉ, taille 0.021, risque 4.91 €, pas d'objectif fixe, stop suiveur après +2 R."
-  },
-  {
-   "date": "2026-12-14T18:00Z",
-   "message": "Supertrend sur US30 : stop suiveur remonté à 49242.13632 (ACCEPTED)."
-  },
-  {
-   "date": "2026-12-14T17:00Z",
-   "message": "Supertrend sur US30 (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-14T17:00Z",
-   "message": "Supertrend sur US30 : stop suiveur remonté à 49374.13632 (ACCEPTED)."
-  },
-  {
-   "date": "2026-12-14T16:00Z",
-   "message": "Supertrend sur US30 (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-14T15:00Z",
-   "message": "Tendance (retour sur EMA 20) sur GOLD (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-14T15:00Z",
-   "message": "Supertrend sur US100 : stop suiveur remonté à 26190.45944 (ACCEPTED)."
-  },
-  {
-   "date": "2026-12-14T14:00Z",
-   "message": "Tendance (retour sur EMA 20) sur US100 (HOUR) : achat ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-14T13:45Z",
-   "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : achat ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-14T12:00Z",
-   "message": "Tendance (retour sur EMA 20) sur US100 (HOUR) : achat ignoré, position déjà ouverte sur ce marché."
   }
  ],
  "ordres": [
+  {
+   "date": "2026-12-23T11:30Z",
+   "marche": "US100",
+   "unite": "MINUTE_15",
+   "soldat": "elan",
+   "sens": "SELL",
+   "taille": 0.09,
+   "prix": 27515.7,
+   "stop": null,
+   "objectif": null,
+   "risque_eur": 4.98,
+   "gain_vise_eur": null,
+   "statut": "ACCEPTED",
+   "deal_id": "00000000-7c9e-30c6-04a3-8b320015549e",
+   "distance": 59.06770649043004,
+   "raison": null
+  },
+  {
+   "date": "2026-12-23T08:00Z",
+   "marche": "OIL_CRUDE",
+   "unite": "HOUR",
+   "soldat": "supertrend",
+   "sens": "SELL",
+   "taille": 7.7,
+   "prix": 82.615,
+   "stop": null,
+   "objectif": null,
+   "risque_eur": 4.99,
+   "gain_vise_eur": null,
+   "statut": "ACCEPTED",
+   "deal_id": "00000000-7c9d-044f-04a3-8b320015549e",
+   "distance": 0.6917544280637777,
+   "raison": null
+  },
+  {
+   "date": "2026-12-23T00:45Z",
+   "marche": "US100",
+   "unite": "MINUTE_15",
+   "soldat": "elan",
+   "sens": "SELL",
+   "taille": 0.08,
+   "prix": 27584.4,
+   "stop": null,
+   "objectif": null,
+   "risque_eur": 4.98,
+   "gain_vise_eur": null,
+   "statut": "ACCEPTED",
+   "deal_id": "00000000-7c9a-eca3-04a3-8b320015549e",
+   "distance": 66.57744723130372,
+   "raison": null
+  },
   {
    "date": "2026-12-22T18:00Z",
    "marche": "US30",
@@ -2361,16 +2412,16 @@
   }
  ],
  "derniere_bougie": {
-  "GOLD|HOUR": "2026-12-22T18:00Z",
-  "DE40|HOUR": "2026-12-22T18:00Z",
-  "US500|HOUR": "2026-12-22T18:00Z",
+  "GOLD|HOUR": "2026-12-23T10:00Z",
+  "DE40|HOUR": "2026-12-23T10:00Z",
+  "US500|HOUR": "2026-12-23T10:00Z",
   "NATURALGAS|HOUR": "2026-12-11T21:00Z",
-  "US100|HOUR": "2026-12-22T18:00Z",
-  "US30|HOUR": "2026-12-22T18:00Z",
+  "US100|HOUR": "2026-12-23T10:00Z",
+  "US30|HOUR": "2026-12-23T10:00Z",
   "US500|MINUTE_15": "2026-12-11T21:45Z",
   "GOLD|MINUTE_15": "2026-12-11T21:45Z",
-  "OIL_CRUDE|HOUR": "2026-12-22T18:00Z",
-  "US100|MINUTE_15": "2026-12-22T18:45Z",
+  "OIL_CRUDE|HOUR": "2026-12-23T10:00Z",
+  "US100|MINUTE_15": "2026-12-23T11:30Z",
   "SILVER|HOUR": "2026-12-11T21:00Z",
   "EURUSD|MINUTE_15": "2026-12-18T21:45Z"
  },
@@ -2383,11 +2434,11 @@
   "CRYPTOCURRENCIES": 2,
   "COMMODITIES": 10
  },
- "levier_regle_le": "2026-12-22",
+ "levier_regle_le": "2026-12-23",
  "compte": {
-  "solde": 985.01,
-  "latent": 38.17,
-  "disponible": 737.53,
+  "solde": 1012.83,
+  "latent": 59.93,
+  "disponible": 606.53,
   "devise": "EUR"
  },
  "depart": {
@@ -2401,24 +2452,37 @@
    "sens": "BUY",
    "taille": 0.041,
    "prix_entree": 25094.8,
-   "stop": 25838.69,
+   "stop": 26056.29,
    "objectif": null,
-   "latent": 38.5974,
+   "latent": 50.2865,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
   },
   {
+   "marche": "OIL_CRUDE",
+   "nom": "Crude Oil Spot",
+   "sens": "SELL",
+   "taille": 7.7,
+   "prix_entree": 82.615,
+   "stop": 82.54,
+   "objectif": null,
+   "latent": 8.44,
+   "ouverte_le": "2026-12-23T08:00:25.162",
+   "deal_id": "00000000-7c9d-044f-04a3-8b320015549e",
+   "soldat": "supertrend"
+  },
+  {
    "marche": "US100",
    "nom": "US Tech 100",
    "sens": "SELL",
-   "taille": 0.052,
-   "prix_entree": 27408.8,
-   "stop": 27510.17,
+   "taille": 0.09,
+   "prix_entree": 27515.7,
+   "stop": 27574.77,
    "objectif": null,
-   "latent": -3.49,
-   "ouverte_le": "2026-12-22T16:00:26.553",
-   "deal_id": "00000000-7c96-ad5d-04a3-8b320015549e",
+   "latent": -1.8,
+   "ouverte_le": "2026-12-23T11:30:25.484",
+   "deal_id": "00000000-7c9e-30c6-04a3-8b320015549e",
    "soldat": "elan"
   },
   {
@@ -2429,13 +2493,37 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 3.18,
+   "latent": 3.02,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-23T04:41:57.632",
+   "marche": "US100",
+   "type": "TRADE",
+   "euros": 11.84
+  },
+  {
+   "date": "2026-12-22T22:01:55.803",
+   "marche": "DE40",
+   "type": "SWAP",
+   "euros": -0.19
+  },
+  {
+   "date": "2026-12-22T22:01:02.376",
+   "marche": "GOLD",
+   "type": "SWAP",
+   "euros": 0.01
+  },
+  {
+   "date": "2026-12-22T20:55:00.809",
+   "marche": "US100",
+   "type": "TRADE",
+   "euros": -4.92
+  },
   {
    "date": "2026-12-22T18:48:29.642",
    "marche": "US30",
@@ -2795,28 +2883,10 @@
    "marche": "US30",
    "type": "SWAP",
    "euros": 0.0
-  },
-  {
-   "date": "2026-12-10T22:02:19.443",
-   "marche": "US100",
-   "type": "SWAP",
-   "euros": 0.0
-  },
-  {
-   "date": "2026-12-10T22:01:05.756",
-   "marche": "NATURALGAS",
-   "type": "SWAP",
-   "euros": -0.02
-  },
-  {
-   "date": "2026-12-10T22:00:54.446",
-   "marche": "GOLD",
-   "type": "SWAP",
-   "euros": 0.01
   }
  ],
  "recrues": 9,
- "maj": "2026-12-22T19:10:26Z",
+ "maj": "2026-12-23T11:48:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -2827,6 +2897,7 @@
  "suivi": {
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
   "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961,
-  "00000000-7c96-ad5d-04a3-8b320015549e": 101.3735048165041
+  "00000000-7c9d-044f-04a3-8b320015549e": 0.6917544280637777,
+  "00000000-7c9e-30c6-04a3-8b320015549e": 59.06770649043004
  }
 }
