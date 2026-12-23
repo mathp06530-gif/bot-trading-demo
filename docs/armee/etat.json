@@ -1,6 +1,10 @@
 {
  "journal": [
   {
+   "date": "2026-12-23T07:00Z",
+   "message": "Cassure 20 bougies sur DE40 : stop suiveur remonté à 25887.8906 (ACCEPTED)."
+  },
+  {
    "date": "2026-12-23T04:00Z",
    "message": "Tendance (retour sur EMA 20) sur GOLD (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
   },
@@ -795,10 +799,6 @@
   {
    "date": "2026-12-15T02:00Z",
    "message": "Tendance (retour sur EMA 20) sur GOLD (HOUR) : vente ignoré, position déjà ouverte sur ce marché."
-  },
-  {
-   "date": "2026-12-15T02:00Z",
-   "message": "Élan (MACD + EMA 200) sur US100 (MINUTE_15) : vente ignoré, position déjà ouverte sur ce marché."
   }
  ],
  "ordres": [
@@ -2378,16 +2378,16 @@
   }
  ],
  "derniere_bougie": {
-  "GOLD|HOUR": "2026-12-23T05:00Z",
-  "DE40|HOUR": "2026-12-23T05:00Z",
-  "US500|HOUR": "2026-12-23T05:00Z",
+  "GOLD|HOUR": "2026-12-23T06:00Z",
+  "DE40|HOUR": "2026-12-23T06:00Z",
+  "US500|HOUR": "2026-12-23T06:00Z",
   "NATURALGAS|HOUR": "2026-12-11T21:00Z",
-  "US100|HOUR": "2026-12-23T05:00Z",
-  "US30|HOUR": "2026-12-23T05:00Z",
+  "US100|HOUR": "2026-12-23T06:00Z",
+  "US30|HOUR": "2026-12-23T06:00Z",
   "US500|MINUTE_15": "2026-12-11T21:45Z",
   "GOLD|MINUTE_15": "2026-12-11T21:45Z",
-  "OIL_CRUDE|HOUR": "2026-12-23T05:00Z",
-  "US100|MINUTE_15": "2026-12-23T06:30Z",
+  "OIL_CRUDE|HOUR": "2026-12-23T06:00Z",
+  "US100|MINUTE_15": "2026-12-23T06:45Z",
   "SILVER|HOUR": "2026-12-11T21:00Z",
   "EURUSD|MINUTE_15": "2026-12-18T21:45Z"
  },
@@ -2402,9 +2402,9 @@
  },
  "levier_regle_le": "2026-12-23",
  "compte": {
-  "solde": 997.76,
-  "latent": 44.86,
-  "disponible": 883.74,
+  "solde": 998.4,
+  "latent": 45.5,
+  "disponible": 884.32,
   "devise": "EUR"
  },
  "depart": {
@@ -2420,7 +2420,7 @@
    "prix_entree": 25094.8,
    "stop": 25876.39,
    "objectif": null,
-   "latent": 41.6396,
+   "latent": 42.3161,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
@@ -2433,7 +2433,7 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 3.18,
+   "latent": 3.16,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
@@ -2826,7 +2826,7 @@
   }
  ],
  "recrues": 9,
- "maj": "2026-12-23T06:59:24Z",
+ "maj": "2026-12-23T07:00:25Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
