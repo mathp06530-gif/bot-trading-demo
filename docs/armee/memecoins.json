@@ -3,7 +3,8 @@
   "date": "2026-12-02T13:14:50Z",
   "capital": 100.0
  },
- "positions": [
+ "positions": [],
+ "fermes": [
   {
    "pool": "DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6",
    "nom": "67 / SOL",
@@ -14,12 +15,15 @@
    "jeton": "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump",
    "mise": 79.9,
    "stop_pct": 5.26,
-   "latent": 0.0,
+   "latent": -4.84,
    "lien": "https://www.geckoterminal.com/solana/pools/DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6",
-   "reel": null
-  }
- ],
- "fermes": [
+   "reel": null,
+   "prix_actuel": 0.0015668254041764668,
+   "sortie": "stop",
+   "prix_sortie": 0.0015668254041764668,
+   "euros": -5.64,
+   "ferme_le": "2026-12-23T14:18Z"
+  },
   {
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
    "nom": "SOLC / SOL",
@@ -4355,6 +4359,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-23T14:18Z",
+   "message": "67 / SOL : stop touché, -5.64 €."
+  },
+  {
    "date": "2026-12-23T14:16Z",
    "message": "ACHAT FICTIF 67 / SOL : mise 79.9 €, stop -5.3 %, objectif +10.5 %."
   },
@@ -4949,10 +4957,6 @@
   {
    "date": "2026-12-17T15:18Z",
    "message": "ZEC / USDC : stop touché, -1.86 €."
-  },
-  {
-   "date": "2026-12-17T15:04Z",
-   "message": "SPCX / USDC : OBJECTIF atteint, +1.19 €."
   }
  ],
  "derniere_bougie": {
@@ -5136,11 +5140,11 @@
   "HPTHBbE5QTdq9wzkmij62MVxGakVrDmXKHy9bJWS7UQV": "1798006500",
   "DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6": "1798035000"
  },
- "capital": -154.35,
- "encaisse": -254.35,
- "latent": 0.0,
+ "capital": -159.99,
+ "encaisse": -259.99,
+ "latent": 0,
  "gagnants": 79,
- "maj": "2026-12-23T14:16:36Z",
+ "maj": "2026-12-23T14:19:33Z",
  "reel": {
   "actif": false,
   "branche": true,
