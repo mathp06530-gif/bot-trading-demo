@@ -255,7 +255,7 @@ def seances(etf):
 def capital():
     """Connexion en lecture au compte démo Capital.com ; None si les clés ne sont pas là."""
     from armee.capital import CapitalDemo
-    cles = [os.environ.get(k) for k in ("CAPITAL_API_KEY", "CAPITAL_IDENTIFIER", "CAPITAL_PASSWORD")]
+    cles = [os.environ.get(k, "").strip() for k in ("CAPITAL_API_KEY", "CAPITAL_IDENTIFIER", "CAPITAL_PASSWORD")]
     if not all(cles):
         return None
     api = CapitalDemo(*cles)
