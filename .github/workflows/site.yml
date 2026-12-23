@@ -1,0 +1,34 @@
+name: Mettre le site en ligne
+
+# Les robots enregistrent leur état sur main plusieurs fois par minute : chaque enregistrement annule la mise en ligne
+# automatique de GitHub avant sa fin. Celle-ci ne part que si une page change, et rien ne l'annule.
+# Les chiffres, eux, sont lus en direct sur le dépôt par les pages.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["docs/*", ".github/workflows/site.yml"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.site.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+      - id: site
+        uses: actions/deploy-pages@v4
