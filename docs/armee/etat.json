@@ -2470,9 +2470,9 @@
  },
  "levier_regle_le": "2026-12-23",
  "compte": {
-  "solde": 1012.84,
-  "latent": 70.47,
-  "disponible": 674.31,
+  "solde": 1012.27,
+  "latent": 69.96,
+  "disponible": 673.74,
   "devise": "EUR"
  },
  "depart": {
@@ -2534,6 +2534,12 @@
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-23T22:01:31.590",
+   "marche": "OIL_CRUDE",
+   "type": "SWAP",
+   "euros": -0.06
+  },
   {
    "date": "2026-12-23T15:19:31.386",
    "marche": "US100",
@@ -2905,16 +2911,10 @@
    "marche": "DE40",
    "type": "TRADE",
    "euros": -4.92
-  },
-  {
-   "date": "2026-12-11T11:56:50.703",
-   "marche": "NATURALGAS",
-   "type": "TRADE",
-   "euros": 7.29
   }
  ],
  "recrues": 9,
- "maj": "2026-12-23T22:01:26Z",
+ "maj": "2026-12-23T22:02:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
