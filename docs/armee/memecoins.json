@@ -14,10 +14,38 @@
    "jeton": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
    "mise": 100.0,
    "stop_pct": 2.13,
-   "latent": 0.38,
+   "latent": 0.79,
    "lien": "https://www.geckoterminal.com/solana/pools/FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
    "reel": null,
-   "prix_actuel": 0.94910544880224
+   "prix_actuel": 0.9530038692854657
+  },
+  {
+   "pool": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+   "nom": "ZEC / SOL",
+   "ouvert_le": "2026-12-24T14:51Z",
+   "prix_entree": 766.2484760356195,
+   "stop": 755.792297040125,
+   "objectif": 787.1608340266087,
+   "jeton": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "mise": 100.0,
+   "stop_pct": 1.36,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+   "reel": null
+  },
+  {
+   "pool": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+   "nom": "ZEC / USDC",
+   "ouvert_le": "2026-12-24T14:51Z",
+   "prix_entree": 766.6006894690515,
+   "stop": 757.840977479705,
+   "objectif": 784.1201134477448,
+   "jeton": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "mise": 100.0,
+   "stop_pct": 1.14,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+   "reel": null
   }
  ],
  "fermes": [
@@ -4470,6 +4498,14 @@
  ],
  "journal": [
   {
+   "date": "2026-12-24T14:51Z",
+   "message": "ACHAT FICTIF ZEC / USDC : mise 100.0 €, stop -1.1 %, objectif +2.3 %."
+  },
+  {
+   "date": "2026-12-24T14:51Z",
+   "message": "ACHAT FICTIF ZEC / SOL : mise 100.0 €, stop -1.4 %, objectif +2.7 %."
+  },
+  {
    "date": "2026-12-24T05:55Z",
    "message": "SOLC / SOL : stop touché, -6.68 €."
   },
@@ -5060,14 +5096,6 @@
   {
    "date": "2026-12-17T23:07Z",
    "message": "NOAH / SOL : stop touché, -5.33 €."
-  },
-  {
-   "date": "2026-12-17T22:45Z",
-   "message": "ACHAT FICTIF LAURA / WBTC : mise 78.21 €, stop -5.4 %, objectif +10.8 %."
-  },
-  {
-   "date": "2026-12-17T22:29Z",
-   "message": "ACHAT FICTIF NOAH / SOL : mise 51.51 €, stop -8.7 %, objectif +17.4 %."
   }
  ],
  "derniere_bougie": {
@@ -5086,13 +5114,13 @@
   "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i": "1797929700",
   "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC": "1797674400",
   "CsioJDbZethDNdy6M6HV5ECeowF8zm7BFvTBcb7FZeCt": "1798052100",
-  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1798123200",
+  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": "1798123500",
   "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv": "1796227200",
   "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe": "1797000900",
   "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1797800100",
   "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": "1798120200",
   "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": "1798101900",
-  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1798123200",
+  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1798123500",
   "6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL": "1796227200",
   "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777": "1796238900",
   "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": "1797616200",
@@ -5134,7 +5162,7 @@
   "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb": "1798005300",
   "ABrbDSKbDZRvn4oByMksSTQLmc5JZZ7c7U2zx1Lkmq1w": "1796443800",
   "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX": "1797420600",
-  "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1": "1798123200",
+  "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1": "1798123500",
   "7gkB2D1SqhUYgKrSpDU5cma4tK9efijHouYituABdJcG": "1796387100",
   "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9": "1796896500",
   "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF": "1796400000",
@@ -5266,9 +5294,9 @@
  },
  "capital": -185.1,
  "encaisse": -285.1,
- "latent": 0.38,
+ "latent": 0.79,
  "gagnants": 79,
- "maj": "2026-12-24T14:49:41Z",
+ "maj": "2026-12-24T14:51:58Z",
  "reel": {
   "actif": false,
   "branche": true,
