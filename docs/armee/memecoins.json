@@ -3,7 +3,8 @@
   "date": "2026-12-02T13:14:50Z",
   "capital": 100.0
  },
- "positions": [
+ "positions": [],
+ "fermes": [
   {
    "pool": "FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
    "nom": "FRONTIER / SOL",
@@ -14,13 +15,15 @@
    "jeton": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
    "mise": 100.0,
    "stop_pct": 2.13,
-   "latent": -0.98,
+   "latent": -2.16,
    "lien": "https://www.geckoterminal.com/solana/pools/FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
    "reel": null,
-   "prix_actuel": 0.9362632982341792
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.9251375538065035,
+   "sortie": "stop",
+   "prix_sortie": 0.9251375538065035,
+   "euros": -3.16,
+   "ferme_le": "2026-12-25T14:53Z"
+  },
   {
    "pool": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
    "nom": "ZEC / SOL",
@@ -4641,6 +4644,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-25T14:53Z",
+   "message": "FRONTIER / SOL : stop touché, -3.16 €."
+  },
+  {
    "date": "2026-12-25T13:02Z",
    "message": "ZEC / SOL : stop touché, -2.74 €."
   },
@@ -5235,10 +5242,6 @@
   {
    "date": "2026-12-18T11:01Z",
    "message": "ACHAT FICTIF AgenC / SOL : mise 100.0 €, stop -3.1 %, objectif +6.2 %."
-  },
-  {
-   "date": "2026-12-18T10:46Z",
-   "message": "ACHAT FICTIF JOB / SOL : mise 67.58 €, stop -6.4 %, objectif +12.8 %."
   }
  ],
  "derniere_bougie": {
@@ -5440,11 +5443,11 @@
   "2Zi5WRnFBVJUiKTmZ8WqNoBmdLySrY4X7USmEkTrfqqM": "1798209900",
   "2xov8cUkLEaYKJzFWvyeMmAqr3aNv3am7WLmEU8SW2d5": "1798203900"
  },
- "capital": -199.81,
- "encaisse": -299.81,
- "latent": -0.98,
+ "capital": -202.97,
+ "encaisse": -302.97,
+ "latent": 0,
  "gagnants": 82,
- "maj": "2026-12-25T14:51:49Z",
+ "maj": "2026-12-25T14:54:42Z",
  "reel": {
   "actif": false,
   "branche": true,
