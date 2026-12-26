@@ -3,7 +3,8 @@
   "date": "2026-12-02T13:14:50Z",
   "capital": 100.0
  },
- "positions": [
+ "positions": [],
+ "fermes": [
   {
    "pool": "Hxw77h9fEx598afiiZunwHaX3vYu9UskDk9EpPNZp1mG",
    "nom": "ORCA / SOL",
@@ -14,13 +15,15 @@
    "jeton": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
    "mise": 100.0,
    "stop_pct": 1.38,
-   "latent": 2.4,
+   "latent": 5.42,
    "lien": "https://www.geckoterminal.com/solana/pools/Hxw77h9fEx598afiiZunwHaX3vYu9UskDk9EpPNZp1mG",
    "reel": null,
-   "prix_actuel": 1.0887317921865263
-  }
- ],
- "fermes": [
+   "prix_actuel": 1.120862770508744,
+   "sortie": "objectif",
+   "prix_sortie": 1.120862770508744,
+   "euros": 4.42,
+   "ferme_le": "2026-12-26T06:45Z"
+  },
   {
    "pool": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
    "nom": "ZEC / SOL",
@@ -4736,6 +4739,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-26T06:45Z",
+   "message": "ORCA / SOL : OBJECTIF atteint, +4.42 €."
+  },
+  {
    "date": "2026-12-26T05:09Z",
    "message": "ACHAT FICTIF ORCA / SOL : mise 100.0 €, stop -1.4 %, objectif +2.8 %."
   },
@@ -5330,10 +5337,6 @@
   {
    "date": "2026-12-18T19:34Z",
    "message": "Punch / SOL : stop touché, -5.45 €."
-  },
-  {
-   "date": "2026-12-18T19:02Z",
-   "message": "AgenC / SOL : stop touché, -4.18 €."
   }
  ],
  "derniere_bougie": {
@@ -5356,9 +5359,9 @@
   "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv": "1796227200",
   "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe": "1797000900",
   "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "1797800100",
-  "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": "1798266600",
+  "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": "1798267200",
   "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": "1798257900",
-  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1798266300",
+  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": "1798267200",
   "6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL": "1796227200",
   "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777": "1796238900",
   "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": "1798258800",
@@ -5383,7 +5386,7 @@
   "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71": "1796433300",
   "ArisQNcbjXPJD7RgPRvysatX3xcfHPTbcTkfD8kDoZ9i": "1798066500",
   "ApoSSiAFFxLYtRoDxCQsm8aagxeaqDARSG3F8ksNneze": "1798107300",
-  "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy": "1798266300",
+  "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy": "1798267200",
   "ForWDAgkpGS5CnvDN8YBuEcDFtKtuhiu7CDm4bpn15TZ": "1798257300",
   "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg": "1798232100",
   "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS": "1796320200",
@@ -5418,7 +5421,7 @@
   "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp": "1796662500",
   "BTccxxTFi7a9xJTE1exKn38Jgie35s6gNeRxd8DM61Rc": "1798063200",
   "6fteKNvMdv7tYmBoJHhj1jx6rHcEwC6RdSEmVpyS613J": "1796828700",
-  "Hxw77h9fEx598afiiZunwHaX3vYu9UskDk9EpPNZp1mG": "1798261200",
+  "Hxw77h9fEx598afiiZunwHaX3vYu9UskDk9EpPNZp1mG": "1798267200",
   "4xgvoc9bQv6L5o8pJMLWMkuDen5iMCdVktwrFCgkEcv": "1798215900",
   "AsSyvUnbfaZJPRrNh3kUuvZTeHKoMVWEoHz86f4Q5D9x": "1796594700",
   "BofA2ViUSudPBTUms2KRuG6AHNeMawjNfwqTJDgx5BKW": "1796473500",
@@ -5507,7 +5510,7 @@
   "4W5mUBSJ8ESTFp7JxRvrPdfHsUZSQZ8ZwoD1jnrqME7C": "1797825600",
   "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g": "1798117200",
   "E8TRsCYBVaB4GD4Nx3F8SGpH3KMYTADR1EkdQC2EJFGK": "1797872400",
-  "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC": "1798266300",
+  "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC": "1798267200",
   "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX": "1797901200",
   "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt": "1797911100",
   "9ToMYnmEeYKc1AWYAFo8yjPKM1bt3vPhgw1U6qh9RxBd": "1797983700",
@@ -5535,11 +5538,11 @@
   "2Zi5WRnFBVJUiKTmZ8WqNoBmdLySrY4X7USmEkTrfqqM": "1798224900",
   "2xov8cUkLEaYKJzFWvyeMmAqr3aNv3am7WLmEU8SW2d5": "1798203900"
  },
- "capital": -204.92,
- "encaisse": -304.92,
- "latent": 2.4,
- "gagnants": 84,
- "maj": "2026-12-26T06:37:21Z",
+ "capital": -200.5,
+ "encaisse": -300.5,
+ "latent": 0,
+ "gagnants": 85,
+ "maj": "2026-12-26T06:46:23Z",
  "reel": {
   "actif": false,
   "branche": true,
