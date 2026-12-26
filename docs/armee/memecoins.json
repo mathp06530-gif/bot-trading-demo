@@ -3,7 +3,8 @@
   "date": "2026-12-02T13:14:50Z",
   "capital": 100.0
  },
- "positions": [
+ "positions": [],
+ "fermes": [
   {
    "pool": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
    "nom": "ZEC / SOL",
@@ -14,13 +15,15 @@
    "jeton": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
    "mise": 100.0,
    "stop_pct": 0.71,
-   "latent": -0.62,
+   "latent": -0.76,
    "lien": "https://www.geckoterminal.com/solana/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
    "reel": null,
-   "prix_actuel": 802.2569660432533
-  }
- ],
- "fermes": [
+   "prix_actuel": 801.1276835097602,
+   "sortie": "stop",
+   "prix_sortie": 801.1276835097602,
+   "euros": -1.76,
+   "ferme_le": "2026-12-26T21:29Z"
+  },
   {
    "pool": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
    "nom": "Bonk / SOL",
@@ -4812,6 +4815,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-26T21:29Z",
+   "message": "ZEC / SOL : stop touché, -1.76 €."
+  },
+  {
    "date": "2026-12-26T18:10Z",
    "message": "ACHAT FICTIF ZEC / SOL : mise 100.0 €, stop -0.7 %, objectif +1.4 %."
   },
@@ -5406,10 +5413,6 @@
   {
    "date": "2026-12-19T02:42Z",
    "message": "ACHAT FICTIF Punch / SOL : mise 100.0 €, stop -3.5 %, objectif +7.1 %."
-  },
-  {
-   "date": "2026-12-19T00:06Z",
-   "message": "ACHAT FICTIF SPCX / USDC : mise 100.0 €, stop -1.0 %, objectif +2.1 %."
   }
  ],
  "derniere_bougie": {
@@ -5618,11 +5621,11 @@
   "EW8R1qiNw536sQQEsbnwszDtGfsuuYLBTHhAym4BGQtr": "1798311300",
   "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez": "1798320000"
  },
- "capital": -207.7,
- "encaisse": -307.7,
- "latent": -0.62,
+ "capital": -209.46,
+ "encaisse": -309.46,
+ "latent": 0,
  "gagnants": 85,
- "maj": "2026-12-26T21:27:10Z",
+ "maj": "2026-12-26T21:29:15Z",
  "reel": {
   "actif": false,
   "branche": true,
