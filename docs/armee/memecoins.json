@@ -14,11 +14,13 @@
    "jeton": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
    "mise": 87.35,
    "stop_pct": 4.72,
-   "latent": 1.28,
+   "latent": 1.63,
    "lien": "https://www.geckoterminal.com/solana/pools/HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
    "reel": null,
-   "prix_actuel": 0.0014383928157643395
-  },
+   "prix_actuel": 0.001443955339368616
+  }
+ ],
+ "fermes": [
   {
    "pool": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
    "nom": "Bonk / SOL",
@@ -29,13 +31,15 @@
    "jeton": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
    "mise": 100.0,
    "stop_pct": 0.58,
-   "latent": -0.14,
+   "latent": -0.64,
    "lien": "https://www.geckoterminal.com/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
    "reel": null,
-   "prix_actuel": 1.9344970788974243e-06
-  }
- ],
- "fermes": [
+   "prix_actuel": 1.9248683171586918e-06,
+   "sortie": "stop",
+   "prix_sortie": 1.9248683171586918e-06,
+   "euros": -1.64,
+   "ferme_le": "2026-12-27T02:12Z"
+  },
   {
    "pool": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
    "nom": "ZEC / SOL",
@@ -4846,6 +4850,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-27T02:12Z",
+   "message": "Bonk / SOL : stop touché, -1.64 €."
+  },
+  {
    "date": "2026-12-27T02:02Z",
    "message": "ACHAT FICTIF Bonk / SOL : mise 100.0 €, stop -0.6 %, objectif +1.2 %."
   },
@@ -5440,10 +5448,6 @@
   {
    "date": "2026-12-19T06:36Z",
    "message": "CLAUDIA / SOL : OBJECTIF atteint, +3.67 €."
-  },
-  {
-   "date": "2026-12-19T03:46Z",
-   "message": "ACHAT FICTIF CLAUDIA / SOL : mise 100.0 €, stop -1.7 %, objectif +3.4 %."
   }
  ],
  "derniere_bougie": {
@@ -5654,11 +5658,11 @@
   "2ZE3oh9WBwXzkkm1buWw4xPbguADewaidt3RVTqUMoD2": "1798331400",
   "6q9nafPBa5ST2unnQoeXfFXEUxpahNjPaQHGR2LvF8TB": "1798331400"
  },
- "capital": -209.46,
- "encaisse": -309.46,
- "latent": 1.14,
+ "capital": -211.1,
+ "encaisse": -311.1,
+ "latent": 1.63,
  "gagnants": 85,
- "maj": "2026-12-27T02:10:15Z",
+ "maj": "2026-12-27T02:12:17Z",
  "reel": {
   "actif": false,
   "branche": true,
