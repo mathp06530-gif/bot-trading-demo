@@ -2572,9 +2572,9 @@
  },
  "levier_regle_le": "2026-12-28",
  "compte": {
-  "solde": 992.69,
-  "latent": 59.1,
-  "disponible": 452.97,
+  "solde": 991.54,
+  "latent": 63.37,
+  "disponible": 660.35,
   "devise": "EUR"
  },
  "depart": {
@@ -2590,7 +2590,7 @@
    "prix_entree": 50044.5,
    "stop": 50255.61,
    "objectif": null,
-   "latent": 8.92,
+   "latent": 9.33,
    "ouverte_le": "2026-12-23T19:00:25.311",
    "deal_id": "00000000-7ca1-92f5-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -2603,23 +2603,10 @@
    "prix_entree": 80.96,
    "stop": 80.17,
    "objectif": null,
-   "latent": -1.44,
+   "latent": -1.85,
    "ouverte_le": "2026-12-28T08:00:24.629",
    "deal_id": "00000000-7d70-5544-04a3-8b320015549e",
    "soldat": "supertrend"
-  },
-  {
-   "marche": "US100",
-   "nom": "US Tech 100",
-   "sens": "SELL",
-   "taille": 0.08,
-   "prix_entree": 27723.0,
-   "stop": 27789.7,
-   "objectif": null,
-   "latent": -3.83,
-   "ouverte_le": "2026-12-28T07:15:24.391",
-   "deal_id": "00000000-7d70-06ea-04a3-8b320015549e",
-   "soldat": "elan"
   },
   {
    "marche": "DE40",
@@ -2629,7 +2616,7 @@
    "prix_entree": 25094.8,
    "stop": 26249.79,
    "objectif": null,
-   "latent": 52.1643,
+   "latent": 52.5948,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
@@ -2642,13 +2629,19 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 3.36,
+   "latent": 3.35,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-28T13:34:03.825",
+   "marche": "US100",
+   "type": "TRADE",
+   "euros": -5.0
+  },
   {
    "date": "2026-12-28T07:09:46.734",
    "marche": "US100",
@@ -3044,16 +3037,10 @@
    "marche": "GOLD",
    "type": "SWAP",
    "euros": 0.01
-  },
-  {
-   "date": "2026-12-15T17:55:25.826",
-   "marche": "EURUSD",
-   "type": "TRADE",
-   "euros": -4.95
   }
  ],
  "recrues": 11,
- "maj": "2026-12-28T13:33:23Z",
+ "maj": "2026-12-28T13:34:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -3070,7 +3057,6 @@
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
   "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961,
   "00000000-7ca1-92f5-04a3-8b320015549e": 150.64268830885473,
-  "00000000-7d70-06ea-04a3-8b320015549e": 66.69659870852821,
   "00000000-7d70-5544-04a3-8b320015549e": 0.788543827181137
  }
 }
