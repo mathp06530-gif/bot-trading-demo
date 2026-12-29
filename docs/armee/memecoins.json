@@ -18,6 +18,20 @@
    "lien": "https://www.geckoterminal.com/solana/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
    "reel": null,
    "prix_actuel": 154.0090941979559
+  },
+  {
+   "pool": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+   "nom": "TROLL / SOL",
+   "ouvert_le": "2026-12-29T11:40Z",
+   "prix_entree": 0.03152430375320235,
+   "stop": 0.030979706257669586,
+   "objectif": 0.03261349874426788,
+   "jeton": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+   "mise": 100.0,
+   "stop_pct": 1.73,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+   "reel": null
   }
  ],
  "fermes": [
@@ -5097,6 +5111,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-29T11:40Z",
+   "message": "ACHAT FICTIF TROLL / SOL : mise 100.0 €, stop -1.7 %, objectif +3.5 %."
+  },
+  {
    "date": "2026-12-29T11:36Z",
    "message": "BIRB / USDC : stop touché, -2.29 €."
   },
@@ -5691,10 +5709,6 @@
   {
    "date": "2026-12-20T12:05Z",
    "message": "ACHAT FICTIF AgenC / SOL : mise 100.0 €, stop -3.0 %, objectif +6.0 %."
-  },
-  {
-   "date": "2026-12-20T10:46Z",
-   "message": "AgenC / SOL : stop touché, -3.78 €."
   }
  ],
  "derniere_bougie": {
@@ -5729,7 +5743,7 @@
   "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49": "1796317200",
   "ASAxmEaTT1HFe3mVC3zbKDE4tuB28W7732XQrEMBM5W2": "1797022800",
   "AHNN6JmvaGG6XUoSg7sEr38gRYDB2jTbUvqXVuqaRHpq": "1796892900",
-  "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama": "1798543500",
+  "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama": "1798544100",
   "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391": "1796263200",
   "6VxucyJRTbi6WzX3wSZe4bpW5eHHC4EeJrCcsJXhynPw": "1796273100",
   "FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44": "1798047600",
@@ -5926,7 +5940,7 @@
  "encaisse": -316.75,
  "latent": -0.14,
  "gagnants": 89,
- "maj": "2026-12-29T11:37:30Z",
+ "maj": "2026-12-29T11:40:16Z",
  "reel": {
   "actif": false,
   "branche": true,
