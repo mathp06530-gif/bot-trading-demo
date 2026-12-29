@@ -14,11 +14,13 @@
    "jeton": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
    "mise": 100.0,
    "stop_pct": 1.6,
-   "latent": -0.1,
+   "latent": 0.39,
    "lien": "https://www.geckoterminal.com/solana/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
    "reel": null,
-   "prix_actuel": 154.07300772831127
-  },
+   "prix_actuel": 154.8288173779995
+  }
+ ],
+ "fermes": [
   {
    "pool": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
    "nom": "MEOWZILLA / SOL",
@@ -29,13 +31,15 @@
    "jeton": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
    "mise": 54.89,
    "stop_pct": 8.11,
-   "latent": -3.66,
+   "latent": -5.31,
    "lien": "https://www.geckoterminal.com/solana/pools/CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
    "reel": null,
-   "prix_actuel": 0.0026342747058386348
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.0025490410492231574,
+   "sortie": "stop",
+   "prix_sortie": 0.0025490410492231574,
+   "euros": -5.86,
+   "ferme_le": "2026-12-29T01:19Z"
+  },
   {
    "pool": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
    "nom": "SPCX / USDC",
@@ -5036,6 +5040,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-29T01:19Z",
+   "message": "MEOWZILLA / SOL : stop touché, -5.86 €."
+  },
+  {
    "date": "2026-12-28T23:20Z",
    "message": "ACHAT FICTIF MEOWZILLA / SOL : mise 54.89 €, stop -8.1 %, objectif +16.2 %."
   },
@@ -5630,10 +5638,6 @@
   {
    "date": "2026-12-20T04:44Z",
    "message": "AgenC / SOL : OBJECTIF atteint, +5.03 €."
-  },
-  {
-   "date": "2026-12-20T04:22Z",
-   "message": "ACHAT FICTIF AgenC / SOL : mise 100.0 €, stop -3.0 %, objectif +5.9 %."
   }
  ],
  "derniere_bougie": {
@@ -5859,11 +5863,11 @@
   "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu": "1798506000",
   "2YPtoyTU9XPYBLRGk5mfHXa9xnRnoYcr53d8uYQF99VW": "1798504500"
  },
- "capital": -217.06,
- "encaisse": -317.06,
- "latent": -3.76,
+ "capital": -222.92,
+ "encaisse": -322.92,
+ "latent": 0.39,
  "gagnants": 88,
- "maj": "2026-12-29T01:17:23Z",
+ "maj": "2026-12-29T01:19:41Z",
  "reel": {
   "actif": false,
   "branche": true,
