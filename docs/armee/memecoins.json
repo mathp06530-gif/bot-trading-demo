@@ -18,6 +18,20 @@
    "lien": "https://www.geckoterminal.com/solana/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
    "reel": null,
    "prix_actuel": 155.56419746640606
+  },
+  {
+   "pool": "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1",
+   "nom": "BIRB / USDC",
+   "ouvert_le": "2026-12-29T08:38Z",
+   "prix_entree": 0.08698629088125642,
+   "stop": 0.08592047247273431,
+   "objectif": 0.08911792769830064,
+   "jeton": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "mise": 100.0,
+   "stop_pct": 1.23,
+   "latent": 0.0,
+   "lien": "https://www.geckoterminal.com/solana/pools/GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1",
+   "reel": null
   }
  ],
  "fermes": [
@@ -5078,6 +5092,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-29T08:38Z",
+   "message": "ACHAT FICTIF BIRB / USDC : mise 100.0 €, stop -1.2 %, objectif +2.5 %."
+  },
+  {
    "date": "2026-12-29T07:45Z",
    "message": "baton / PUMP : stop touché, -5.38 €."
   },
@@ -5672,10 +5690,6 @@
   {
    "date": "2026-12-20T10:40Z",
    "message": "ACHAT FICTIF AgenC / SOL : mise 100.0 €, stop -2.6 %, objectif +5.2 %."
-  },
-  {
-   "date": "2026-12-20T10:37Z",
-   "message": "USELESS / SOL : OBJECTIF atteint, +3.28 €."
   }
  ],
  "derniere_bougie": {
@@ -5742,7 +5756,7 @@
   "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb": "1798509300",
   "ABrbDSKbDZRvn4oByMksSTQLmc5JZZ7c7U2zx1Lkmq1w": "1796443800",
   "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX": "1797420600",
-  "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1": "1798518300",
+  "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1": "1798533000",
   "7gkB2D1SqhUYgKrSpDU5cma4tK9efijHouYituABdJcG": "1796387100",
   "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9": "1796896500",
   "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF": "1796400000",
@@ -5898,7 +5912,7 @@
   "5PmBVYvNWeLwChQDprwf3H3CtHQpT9bbjXcAVAemTToY": "1798443000",
   "GYqHjuDzTiw7i52Xv1qohDE6eJr6eSZpsrBVikGZyaFV": "1798458900",
   "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": "1798531500",
-  "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu": "1798532700",
+  "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu": "1798533000",
   "2YPtoyTU9XPYBLRGk5mfHXa9xnRnoYcr53d8uYQF99VW": "1798504500",
   "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN": "1798528800",
   "3CTfKj1J38c1cB6c1mUAAe6eAsf9i2yhz1x5auysA9Li": "1798530900"
@@ -5907,7 +5921,7 @@
  "encaisse": -314.46,
  "latent": 0.87,
  "gagnants": 89,
- "maj": "2026-12-29T08:36:23Z",
+ "maj": "2026-12-29T08:39:23Z",
  "reel": {
   "actif": false,
   "branche": true,
