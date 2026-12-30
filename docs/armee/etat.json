@@ -2623,9 +2623,9 @@
  },
  "levier_regle_le": "2026-12-30",
  "compte": {
-  "solde": 981.64,
-  "latent": 62.78,
-  "disponible": 774.08,
+  "solde": 981.2,
+  "latent": 67.43,
+  "disponible": 865.1,
   "devise": "EUR"
  },
  "depart": {
@@ -2634,19 +2634,6 @@
  },
  "positions": [
   {
-   "marche": "US100",
-   "nom": "US Tech 100",
-   "sens": "BUY",
-   "taille": 0.035,
-   "prix_entree": 27824.4,
-   "stop": 27675.54,
-   "objectif": null,
-   "latent": -4.56,
-   "ouverte_le": "2026-12-28T17:00:25.799",
-   "deal_id": "00000000-7d73-f3b8-04a3-8b320015549e",
-   "soldat": "tendance"
-  },
-  {
    "marche": "DE40",
    "nom": "Germany 40",
    "sens": "BUY",
@@ -2654,7 +2641,7 @@
    "prix_entree": 25094.8,
    "stop": 26413.29,
    "objectif": null,
-   "latent": 63.0826,
+   "latent": 63.1851,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
@@ -2667,13 +2654,19 @@
    "prix_entree": 3764.71,
    "stop": 3971.81,
    "objectif": null,
-   "latent": 4.19,
+   "latent": 4.24,
    "ouverte_le": "2026-12-10T14:45:25.229",
    "deal_id": "00000000-79ff-69fe-04a3-8b320015549e",
    "soldat": "tendance"
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-30T15:35:46.355",
+   "marche": "US100",
+   "type": "TRADE",
+   "euros": -4.91
+  },
   {
    "date": "2026-12-30T15:32:32.887",
    "marche": "US30",
@@ -3081,16 +3074,10 @@
    "marche": "DE40",
    "type": "TRADE",
    "euros": -4.98
-  },
-  {
-   "date": "2026-12-16T15:10:01.488",
-   "marche": "US100",
-   "type": "TRADE",
-   "euros": -4.95
   }
  ],
  "recrues": 11,
- "maj": "2026-12-30T15:35:23Z",
+ "maj": "2026-12-30T15:36:23Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -3105,7 +3092,6 @@
  ],
  "suivi": {
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
-  "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961,
-  "00000000-7d73-f3b8-04a3-8b320015549e": 148.85982071995528
+  "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961
  }
 }
