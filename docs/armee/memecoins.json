@@ -14,10 +14,13 @@
    "jeton": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
    "mise": 50.18,
    "stop_pct": 8.96,
-   "latent": 0.0,
+   "latent": -0.55,
    "lien": "https://www.geckoterminal.com/solana/pools/3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
-   "reel": null
-  },
+   "reel": null,
+   "prix_actuel": 0.003877189232580432
+  }
+ ],
+ "fermes": [
   {
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
    "nom": "SOLC / SOL",
@@ -28,12 +31,15 @@
    "jeton": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
    "mise": 100.0,
    "stop_pct": 3.89,
-   "latent": 0.0,
+   "latent": -5.57,
    "lien": "https://www.geckoterminal.com/solana/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-   "reel": null
-  }
- ],
- "fermes": [
+   "reel": null,
+   "prix_actuel": 0.0016441610475115232,
+   "sortie": "stop",
+   "prix_sortie": 0.0016441610475115232,
+   "euros": -6.57,
+   "ferme_le": "2026-12-31T16:08Z"
+  },
   {
    "pool": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
    "nom": "ZEC / SOL",
@@ -5604,6 +5610,10 @@
  ],
  "journal": [
   {
+   "date": "2026-12-31T16:08Z",
+   "message": "SOLC / SOL : stop touché, -6.57 €."
+  },
+  {
    "date": "2026-12-31T16:05Z",
    "message": "ACHAT FICTIF SOLC / SOL : mise 100.0 €, stop -3.9 %, objectif +7.8 %."
   },
@@ -6198,10 +6208,6 @@
   {
    "date": "2026-12-22T12:48Z",
    "message": "OPENAI / USDC : stop touché, -4.34 €."
-  },
-  {
-   "date": "2026-12-22T11:02Z",
-   "message": "ACHAT FICTIF JOB / SOL : mise 73.63 €, stop -5.8 %, objectif +11.6 %."
   }
  ],
  "derniere_bougie": {
@@ -6440,11 +6446,11 @@
   "HBS7a3br8GMMWuqVa7VB3SMFa7xVi1tSFdoF5w4ZZ3kS": "1798703700",
   "CidRADE9zNhmNjEKv8SfvUbnAvRkCi7DQ6UWrqQ4xMrT": "1798707600"
  },
- "capital": -206.37,
- "encaisse": -306.37,
- "latent": 0.0,
+ "capital": -212.94,
+ "encaisse": -312.94,
+ "latent": -0.55,
  "gagnants": 102,
- "maj": "2026-12-31T16:06:09Z",
+ "maj": "2026-12-31T16:09:24Z",
  "reel": {
   "actif": false,
   "branche": true,
