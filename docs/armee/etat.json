@@ -2742,9 +2742,9 @@
  },
  "levier_regle_le": "2026-12-31",
  "compte": {
-  "solde": 1032.78,
-  "latent": 17.17,
-  "disponible": 756.81,
+  "solde": 1032.74,
+  "latent": 17.21,
+  "disponible": 756.77,
   "devise": "EUR"
  },
  "depart": {
@@ -2793,6 +2793,12 @@
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-31T22:00:36.003",
+   "marche": "DE40",
+   "type": "SWAP",
+   "euros": -0.08
+  },
   {
    "date": "2026-12-31T20:55:04.775",
    "marche": "US100",
@@ -3194,16 +3200,10 @@
    "marche": "US100",
    "type": "TRADE",
    "euros": 12.88
-  },
-  {
-   "date": "2026-12-17T23:38:19.731",
-   "marche": "US100",
-   "type": "TRADE",
-   "euros": 35.5
   }
  ],
  "recrues": 11,
- "maj": "2026-12-31T22:00:25Z",
+ "maj": "2026-12-31T22:01:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
