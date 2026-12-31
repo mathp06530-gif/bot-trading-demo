@@ -2708,9 +2708,9 @@
  },
  "levier_regle_le": "2026-12-31",
  "compte": {
-  "solde": 1016.38,
-  "latent": 105.49,
-  "disponible": 341.34,
+  "solde": 1014.17,
+  "latent": 92.44,
+  "disponible": 627.51,
   "devise": "EUR"
  },
  "depart": {
@@ -2719,19 +2719,6 @@
  },
  "positions": [
   {
-   "marche": "US100",
-   "nom": "US Tech 100",
-   "sens": "SELL",
-   "taille": 0.111,
-   "prix_entree": 27539.4,
-   "stop": 27430.64,
-   "objectif": null,
-   "latent": 12.11,
-   "ouverte_le": "2026-12-31T05:15:24.205",
-   "deal_id": "00000000-7e16-2a7e-04a3-8b320015549e",
-   "soldat": "elan"
-  },
-  {
    "marche": "OIL_CRUDE",
    "nom": "Crude Oil Spot",
    "sens": "BUY",
@@ -2739,7 +2726,7 @@
    "prix_entree": 78.137,
    "stop": 79.39,
    "objectif": null,
-   "latent": 12.69,
+   "latent": 11.92,
    "ouverte_le": "2026-12-31T02:00:24.625",
    "deal_id": "00000000-7e15-1fdc-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -2752,7 +2739,7 @@
    "prix_entree": 50237.6,
    "stop": 49930.42,
    "objectif": null,
-   "latent": 20.25,
+   "latent": 19.87,
    "ouverte_le": "2026-12-30T16:00:25.436",
    "deal_id": "00000000-7dc3-df07-04a3-8b320015549e",
    "soldat": "supertrend"
@@ -2765,7 +2752,7 @@
    "prix_entree": 25094.8,
    "stop": 26433.29,
    "objectif": null,
-   "latent": 56.744,
+   "latent": 56.8834,
    "ouverte_le": "2026-12-17T00:00:23.445",
    "deal_id": "00000000-7b96-dd29-04a3-8b320015549e",
    "soldat": "cassure"
@@ -2785,6 +2772,12 @@
   }
  ],
  "fermes": [
+  {
+   "date": "2026-12-31T13:50:16.808",
+   "marche": "US100",
+   "type": "TRADE",
+   "euros": 11.42
+  },
   {
    "date": "2026-12-31T02:51:16.698",
    "marche": "US100",
@@ -3192,16 +3185,10 @@
    "marche": "US500",
    "type": "TRADE",
    "euros": -4.75
-  },
-  {
-   "date": "2026-12-17T12:56:01.893",
-   "marche": "EURUSD",
-   "type": "TRADE",
-   "euros": -4.92
   }
  ],
  "recrues": 11,
- "maj": "2026-12-31T13:49:24Z",
+ "maj": "2026-12-31T13:50:24Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
@@ -3218,7 +3205,6 @@
   "00000000-79ff-69fe-04a3-8b320015549e": 207.09645,
   "00000000-7b96-dd29-04a3-8b320015549e": 119.5047015535961,
   "00000000-7dc3-df07-04a3-8b320015549e": 112.91046539933726,
-  "00000000-7e15-1fdc-04a3-8b320015549e": 0.8144747909223892,
-  "00000000-7e16-2a7e-04a3-8b320015549e": 47.418060767115655
+  "00000000-7e15-1fdc-04a3-8b320015549e": 0.8144747909223892
  }
 }
