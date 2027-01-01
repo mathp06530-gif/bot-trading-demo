@@ -2726,7 +2726,7 @@
   "US30|HOUR": "2026-12-31T21:00Z",
   "US500|MINUTE_15": "2026-12-11T21:45Z",
   "GOLD|MINUTE_15": "2026-12-11T21:45Z",
-  "OIL_CRUDE|HOUR": "2026-12-31T21:00Z",
+  "OIL_CRUDE|HOUR": "2027-01-01T21:00Z",
   "US100|MINUTE_15": "2026-12-31T21:45Z",
   "SILVER|HOUR": "2026-12-11T21:00Z",
   "EURUSD|MINUTE_15": "2026-12-18T21:45Z"
@@ -2742,9 +2742,9 @@
  },
  "levier_regle_le": "2027-01-01",
  "compte": {
-  "solde": 1032.8,
+  "solde": 1032.67,
   "latent": 17.02,
-  "disponible": 756.85,
+  "disponible": 756.72,
   "devise": "EUR"
  },
  "depart": {
@@ -2793,6 +2793,18 @@
   }
  ],
  "fermes": [
+  {
+   "date": "2027-01-01T22:01:09.580",
+   "marche": "DE40",
+   "type": "SWAP",
+   "euros": -0.08
+  },
+  {
+   "date": "2027-01-01T22:01:03.916",
+   "marche": "OIL_CRUDE",
+   "type": "SWAP",
+   "euros": -0.05
+  },
   {
    "date": "2026-12-31T22:02:19.224",
    "marche": "GOLD",
@@ -3200,16 +3212,10 @@
    "marche": "US500",
    "type": "TRADE",
    "euros": -4.94
-  },
-  {
-   "date": "2026-12-18T17:03:08.273",
-   "marche": "US100",
-   "type": "TRADE",
-   "euros": -4.83
   }
  ],
  "recrues": 11,
- "maj": "2027-01-01T22:00:24Z",
+ "maj": "2027-01-01T22:01:35Z",
  "depots": [
   {
    "date": "2026-12-02T13:45Z",
