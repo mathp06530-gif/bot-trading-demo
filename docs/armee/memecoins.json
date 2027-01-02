@@ -3,7 +3,8 @@
   "date": "2026-12-02T13:14:50Z",
   "capital": 100.0
  },
- "positions": [
+ "positions": [],
+ "fermes": [
   {
    "pool": "DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha",
    "nom": "Ban / SOL",
@@ -14,13 +15,15 @@
    "jeton": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
    "mise": 100.0,
    "stop_pct": 2.52,
-   "latent": 4.94,
+   "latent": 5.07,
    "lien": "https://www.geckoterminal.com/solana/pools/DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha",
    "reel": null,
-   "prix_actuel": 0.12569878676988663
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.1258609363245008,
+   "sortie": "objectif",
+   "prix_sortie": 0.1258609363245008,
+   "euros": 4.07,
+   "ferme_le": "2027-01-02T03:59Z"
+  },
   {
    "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
    "nom": "AgenC / SOL",
@@ -5701,28 +5704,13 @@
    "prix_sortie": 0.017032478818139976,
    "euros": -5.1,
    "ferme_le": "2026-12-03T11:19Z"
-  },
-  {
-   "pool": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
-   "nom": "STONK / SOL",
-   "ouvert_le": "2026-12-03T00:22Z",
-   "prix_entree": 0.06367563003839014,
-   "stop": 0.06143371659640397,
-   "objectif": 0.06815945692236247,
-   "jeton": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-   "mise": 100.0,
-   "stop_pct": 3.52,
-   "latent": 10.16,
-   "lien": "https://www.geckoterminal.com/solana/pools/zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
-   "reel": null,
-   "prix_actuel": 0.07014454383084523,
-   "sortie": "objectif",
-   "prix_sortie": 0.07014454383084523,
-   "euros": 9.16,
-   "ferme_le": "2026-12-03T01:23Z"
   }
  ],
  "journal": [
+  {
+   "date": "2027-01-02T03:59Z",
+   "message": "Ban / SOL : OBJECTIF atteint, +4.07 €."
+  },
   {
    "date": "2027-01-02T03:54Z",
    "message": "AgenC / SOL : stop touché, -5.62 €."
@@ -6318,10 +6306,6 @@
   {
    "date": "2026-12-24T01:05Z",
    "message": "ACHAT FICTIF SOLC / SOL : mise 57.46 €, stop -7.7 %, objectif +15.4 %."
-  },
-  {
-   "date": "2026-12-23T23:03Z",
-   "message": "ACHAT FICTIF JOB / SOL : mise 69.18 €, stop -6.2 %, objectif +12.5 %."
   }
  ],
  "derniere_bougie": {
@@ -6566,11 +6550,11 @@
   "F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W": "1798861800",
   "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p": "1798855500"
  },
- "capital": -241.34,
- "encaisse": -341.34,
- "latent": 4.94,
- "gagnants": 102,
- "maj": "2027-01-02T03:57:08Z",
+ "capital": -237.27,
+ "encaisse": -337.27,
+ "latent": 0,
+ "gagnants": 103,
+ "maj": "2027-01-02T03:59:23Z",
  "reel": {
   "actif": false,
   "branche": true,
