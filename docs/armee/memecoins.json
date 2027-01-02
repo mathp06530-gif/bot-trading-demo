@@ -14,11 +14,13 @@
    "jeton": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
    "mise": 100.0,
    "stop_pct": 2.52,
-   "latent": 3.17,
+   "latent": 3.16,
    "lien": "https://www.geckoterminal.com/solana/pools/DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha",
    "reel": null,
-   "prix_actuel": 0.12358374331214993
-  },
+   "prix_actuel": 0.12356517412401452
+  }
+ ],
+ "fermes": [
   {
    "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
    "nom": "AgenC / SOL",
@@ -29,13 +31,15 @@
    "jeton": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
    "mise": 73.66,
    "stop_pct": 5.79,
-   "latent": -3.96,
+   "latent": -4.88,
    "lien": "https://www.geckoterminal.com/solana/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
    "reel": null,
-   "prix_actuel": 0.0021972047925221164
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.0021680854134567074,
+   "sortie": "stop",
+   "prix_sortie": 0.0021680854134567074,
+   "euros": -5.62,
+   "ferme_le": "2027-01-02T03:54Z"
+  },
   {
    "pool": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
    "nom": "SIR / SOL",
@@ -5716,28 +5720,13 @@
    "prix_sortie": 0.07014454383084523,
    "euros": 9.16,
    "ferme_le": "2026-12-03T01:23Z"
-  },
-  {
-   "pool": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
-   "nom": "STONK / USDC",
-   "ouvert_le": "2026-12-03T00:22Z",
-   "prix_entree": 0.06321336605665337,
-   "stop": 0.06095585727330723,
-   "objectif": 0.06772838362334564,
-   "jeton": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-   "mise": 100.0,
-   "stop_pct": 3.57,
-   "latent": 7.55,
-   "lien": "https://www.geckoterminal.com/solana/pools/5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
-   "reel": null,
-   "prix_actuel": 0.06798745642856006,
-   "sortie": "objectif",
-   "prix_sortie": 0.06798745642856006,
-   "euros": 6.55,
-   "ferme_le": "2026-12-03T01:15Z"
   }
  ],
  "journal": [
+  {
+   "date": "2027-01-02T03:54Z",
+   "message": "AgenC / SOL : stop touché, -5.62 €."
+  },
   {
    "date": "2027-01-02T03:47Z",
    "message": "ACHAT FICTIF AgenC / SOL : mise 73.66 €, stop -5.8 %, objectif +11.6 %."
@@ -6333,10 +6322,6 @@
   {
    "date": "2026-12-23T23:03Z",
    "message": "ACHAT FICTIF JOB / SOL : mise 69.18 €, stop -6.2 %, objectif +12.5 %."
-  },
-  {
-   "date": "2026-12-23T22:50Z",
-   "message": "ZEC / SOL : stop touché, -2.34 €."
   }
  ],
  "derniere_bougie": {
@@ -6480,7 +6465,7 @@
   "4xxM4cdb6MEsCxM52xvYqkNbzvdeWWsPDZrBcTqVGUar": "1797163200",
   "8nfwgVPdsFiEMkuZJUi8wSMtYbsDNvPcfpEYaEMVzJTm": "1797132000",
   "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2": "1797174000",
-  "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1": "1798861200",
+  "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1": "1798861500",
   "4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS": "1797286800",
   "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4": "1797426000",
   "45ssPkUQs1ssbeDqxD2mZrMdJYAXF7GyQyhS5xDXuWC5": "1798398000",
@@ -6581,11 +6566,11 @@
   "F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W": "1798861500",
   "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p": "1798855500"
  },
- "capital": -229.17,
- "encaisse": -329.17,
- "latent": -0.79,
+ "capital": -234.79,
+ "encaisse": -334.79,
+ "latent": 3.16,
  "gagnants": 103,
- "maj": "2027-01-02T03:52:48Z",
+ "maj": "2027-01-02T03:54:58Z",
  "reel": {
   "actif": false,
   "branche": true,
