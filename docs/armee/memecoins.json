@@ -3,7 +3,8 @@
   "date": "2026-12-02T13:14:50Z",
   "capital": 100.0
  },
- "positions": [
+ "positions": [],
+ "fermes": [
   {
    "pool": "F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W",
    "nom": "KINS / SOL",
@@ -14,13 +15,15 @@
    "jeton": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
    "mise": 100.0,
    "stop_pct": 3.79,
-   "latent": -3.29,
+   "latent": -3.81,
    "lien": "https://www.geckoterminal.com/solana/pools/F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W",
    "reel": null,
-   "prix_actuel": 0.0017686211655744248
-  }
- ],
- "fermes": [
+   "prix_actuel": 0.001759226461300292,
+   "sortie": "stop",
+   "prix_sortie": 0.001759226461300292,
+   "euros": -4.81,
+   "ferme_le": "2027-01-02T10:39Z"
+  },
   {
    "pool": "DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha",
    "nom": "Ban / SOL",
@@ -5701,28 +5704,13 @@
    "prix_sortie": 137.52781333084422,
    "euros": -2.63,
    "ferme_le": "2026-12-03T11:34Z"
-  },
-  {
-   "pool": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
-   "nom": "SI / NVDAx",
-   "ouvert_le": "2026-12-03T10:42Z",
-   "prix_entree": 0.018771028302974724,
-   "stop": 0.01706863275699241,
-   "objectif": 0.022175819394939355,
-   "jeton": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-   "mise": 49.66,
-   "stop_pct": 9.07,
-   "latent": -4.6,
-   "lien": "https://www.geckoterminal.com/solana/pools/B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
-   "reel": null,
-   "prix_actuel": 0.017032478818139976,
-   "sortie": "stop",
-   "prix_sortie": 0.017032478818139976,
-   "euros": -5.1,
-   "ferme_le": "2026-12-03T11:19Z"
   }
  ],
  "journal": [
+  {
+   "date": "2027-01-02T10:39Z",
+   "message": "KINS / SOL : stop touché, -4.81 €."
+  },
   {
    "date": "2027-01-02T10:10Z",
    "message": "ACHAT FICTIF KINS / SOL : mise 100.0 €, stop -3.8 %, objectif +7.6 %."
@@ -6318,10 +6306,6 @@
   {
    "date": "2026-12-24T03:26Z",
    "message": "JOB / SOL : stop touché, -5.04 €."
-  },
-  {
-   "date": "2026-12-24T02:00Z",
-   "message": "SOLC / SOL : stop touché, -5.52 €."
   }
  ],
  "derniere_bougie": {
@@ -6566,11 +6550,11 @@
   "F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W": "1798884300",
   "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p": "1798855500"
  },
- "capital": -246.43,
- "encaisse": -346.43,
- "latent": -3.29,
+ "capital": -251.24,
+ "encaisse": -351.24,
+ "latent": 0,
  "gagnants": 102,
- "maj": "2027-01-02T10:37:03Z",
+ "maj": "2027-01-02T10:40:21Z",
  "reel": {
   "actif": false,
   "branche": true,
